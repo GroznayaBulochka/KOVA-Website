@@ -2,3 +2,7 @@
 /qa/artifacts/localization/cache/
 
 /qa/artifacts/audit-2026-10-24/production-samples/
+
+# Failed local diagnostic runs can contain workstation-specific paths.
+/qa/artifacts/presentation-2026-12-02-native/tests-initial.log
+/qa/artifacts/presentation-2026-12-02-native/tests-release-mode-initial.log

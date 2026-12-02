@@ -3,9 +3,9 @@
 
   const supported = new Set(window.KOVA_LANGUAGES.codes);
   const copy = {
-    pl: { language:'Język', back:'Strona główna', source:'Treść używana w aplikacji KOVA', loading:'Ładowanie dokumentu…', error:'Nie udało się wczytać dokumentu.', privacy:'Prywatność', terms:'Warunki użycia', cookies:'Cookies' },
-    en: { language:'Language', back:'Home', source:'Content used by the KOVA app', loading:'Loading document…', error:'The document could not be loaded.', privacy:'Privacy', terms:'Terms of Use', cookies:'Cookies' },
-    ru: { language:'Язык', back:'Главная', source:'Текст, используемый в приложении KOVA', loading:'Загрузка документа…', error:'Не удалось загрузить документ.', privacy:'Конфиденциальность', terms:'Условия использования', cookies:'Cookies' }
+    pl: { language:'Język', back:'Strona główna', source:'Wcześniejszy projekt dokumentu na stronie', loading:'Ładowanie dokumentu…', error:'Nie udało się wczytać dokumentu.', privacy:'Prywatność', terms:'Warunki użycia', cookies:'Cookies' },
+    en: { language:'Language', back:'Home', source:'Earlier website document draft', loading:'Loading document…', error:'The document could not be loaded.', privacy:'Privacy', terms:'Terms of Use', cookies:'Cookies' },
+    ru: { language:'Язык', back:'Главная', source:'Предыдущий проект документа на сайте', loading:'Загрузка документа…', error:'Не удалось загрузить документ.', privacy:'Конфиденциальность', terms:'Условия использования', cookies:'Cookies' }
   };
 
   const documentKind = document.body.dataset.legalDocument;

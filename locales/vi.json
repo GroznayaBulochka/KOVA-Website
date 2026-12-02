@@ -1,7 +1,7 @@
 {
   "home": {
     "skip": "Chuyển đến nội dung",
-    "tagline": "Tài chính ở một nơi.",
+    "tagline": "Ghi chép tài chính cá nhân.",
     "language": "Ngôn ngữ",
     "openMenu": "Mở trình đơn",
     "close": "Đóng",
@@ -11,9 +11,9 @@
     "navLegal": "Tài liệu",
     "navRoadmap": "Lộ trình",
     "heroKicker": "KOVA: Money & Budget · Android · Beta",
-    "heroTitle": "Chi tiêu. Ngân sách.<br><em>Thu nhập từ công việc.</em>",
-    "heroCopy": "KOVA giúp bạn sắp xếp tài chính hằng ngày: ghi chi tiêu, lập ngân sách và xem còn bao nhiêu cho mục tiêu. Làm việc theo giờ? Kết hợp giờ làm với thu nhập ước tính và theo dõi cả tháng tại một nơi.",
-    "heroPrivacy": "Tài chính của bạn là chuyện riêng của bạn. Chúng tôi xây dựng KOVA với sự chú trọng để dữ liệu tài chính ở lại với bạn, trên điện thoại, và không đến tay bên thứ ba.",
+    "heroTitle": "Ngân sách và chi tiêu<br><em>trên điện thoại.</em>",
+    "heroCopy": "Ghi lại chi tiêu và thu nhập, đặt giới hạn và theo dõi mục tiêu thu nhập. KOVA Premium còn cho phép ước tính thu nhập dựa trên giờ làm và lịch làm việc.",
+    "heroPrivacy": "Hồ sơ tài chính lưu trên điện thoại, không tự động tải lên đám mây.",
     "projectStatus": "Kiểm tra trạng thái dự án",
     "watchVideo": "Xem ứng dụng",
     "pauseVideo": "Tạm dừng",
@@ -36,12 +36,12 @@
     "featureCalendar": "Lịch",
     "featureCalendarCopy": "Pro · Gom ngày thanh toán hóa đơn, tiền sắp nhận và các sự kiện tài chính vào một lịch.",
     "featureReports": "Báo cáo",
-    "featureReportsCopy": "Pro · So sánh thu nhập và chi tiêu, nhận ra xu hướng và xem dự báo dựa trên dữ liệu đã ghi.",
+    "featureReportsCopy": "Pro · Xem báo cáo thu chi và dự báo dựa trên lịch sử đã ghi. Khả năng phân tích phụ thuộc vào lượng dữ liệu.",
     "featureGoals": "Bàn thắng",
-    "featureGoalsCopy": "Chọn mục tiêu tiết kiệm, đặt số tiền cần có và theo dõi tiến độ.",
+    "featureGoalsCopy": "Theo dõi tiến độ hướng tới mục tiêu thu nhập của bạn.",
     "clarityKicker": "ứng dụng",
-    "clarityTitle": "Nhìn vào bên trong KOVA.",
-    "clarityCopy": "Màn hình KOVA thực tế với dữ liệu mẫu. Xem cách ghi chi tiêu, lập ngân sách và sắp xếp tài chính hằng ngày.",
+    "clarityTitle": "Xem trước ứng dụng",
+    "clarityCopy": "Các màn hình thật của ứng dụng với dữ liệu hư cấu. Bản xem trước chỉ hỗ trợ một số thao tác chuyển màn hình và không lưu dữ liệu.",
     "clarityAccounts": "Tài khoản, giao dịch và danh mục",
     "clarityReports": "Báo cáo và dự báo",
     "clarityWork": "Công việc & Thu nhập",
@@ -54,20 +54,20 @@
     "screenFeatures": "Chủ đề nhẹ nhàng",
     "screenFeaturesCopy": "Cùng một dữ liệu, một cái nhìn khác",
     "screenWork": "Ghi chú địa phương",
-    "screenWorkCopy": "Giao diện ứng dụng bằng tiếng Anh · 2026-10-29",
+    "screenWorkCopy": "Dữ liệu minh họa hư cấu · 2026-12-02",
     "securityKicker": "Quyền riêng tư",
-    "securityTitle": "Quyền riêng tư là ưu tiên hàng đầu của chúng tôi.",
-    "securityCopy": "Dữ liệu tài chính nằm trên thiết bị này. Không cần tài khoản đám mây KOVA, đăng ký hay đồng bộ tài chính lên đám mây. Các giao dịch mua được kiểm tra thông qua Google Play mà không cần máy chủ KOVA. Quyền truy cập có thể vẫn khả dụng ngoại tuyến trong tối đa 48 sau khi kiểm tra kết nối. Khởi động lại hoặc thay đổi đồng hồ quan trọng yêu cầu kiểm tra lại. Thời hạn đăng ký chính xác không có sẵn trong ứng dụng này; xem Google Play.",
+    "securityTitle": "Dữ liệu tài chính trên thiết bị của bạn.",
+    "securityCopy": "Dữ liệu tài chính nằm trên thiết bị này. Không cần tài khoản đám mây KOVA, đăng ký hay đồng bộ tài chính lên đám mây. Premium có thể tiếp tục dùng ngoại tuyến tối đa 48 giờ sau khi xác minh qua Google Play. Cần xác minh lại sau khi khởi động lại hoặc thay đổi đáng kể đồng hồ. Hồ sơ tài chính và các chức năng Free cơ bản vẫn khả dụng.",
     "securityModel": "Đọc về bảo mật",
     "secureLocal": "Mã hóa cục bộ",
     "secureOwner": "Cách ly dữ liệu",
     "secureOwnerCopy": "Hồ sơ được giao cho chủ sở hữu của họ",
     "secureNoBank": "Không có mật khẩu ngân hàng",
     "secureNoBankCopy": "KOVA không kết nối với ngân hàng của bạn",
-    "secureOnline": "Dữ liệu của bạn, sự lựa chọn của bạn",
+    "secureOnline": "Sao lưu và xuất dữ liệu",
     "secureOnlineCopy": "Sao lưu và xuất thủ công",
     "legalKicker": "Tài liệu",
-    "legalTitle": "KOVA chính sách.",
+    "legalTitle": "Tài liệu và chính sách",
     "legalCopy": "Các điều khoản đăng ký và quyền riêng tư của ứng dụng là bản dự thảo đang chờ phê duyệt cuối cùng. Trang web có thông tin cookie và phân tích riêng biệt.",
     "privacyTitle": "Chính sách bảo mật",
     "privacyCopy": "Tài chính địa phương, mua và hỗ trợ Google Play.",
@@ -82,7 +82,7 @@
     "cookieSettings": "Cài đặt",
     "navFaq": "Câu hỏi thường gặp",
     "navStatus": "dự án",
-    "galleryHint": "Chạm vào các nút trong điện thoại. Mở “Thêm” để khám phá các màn hình khác.",
+    "galleryHint": "Chạm vào nút đang hoạt động trên màn hình hoặc chọn một màn hình trong danh sách.",
     "secureLocalCopy": "Cơ sở dữ liệu được mã hóa trên thiết bị của bạn",
     "projectKicker": "Bản phát hành đầu tiên",
     "projectHeading": "Một cơ sở miễn phí. Thêm với Premium.",
@@ -91,110 +91,120 @@
     "roadmapLink": "Những gì chúng tôi đang làm",
     "updatesLink": "Cập nhật gần đây",
     "faqKicker": "Thật tốt khi biết",
-    "faqTitle": "Một vài câu trả lời đơn giản.",
-    "faqCopy": "Trước khi bạn bắt đầu sử dụng KOVA.",
+    "faqTitle": "Câu hỏi về ứng dụng",
+    "faqCopy": "Thông tin về khả năng sử dụng, dữ liệu và các chức năng.",
     "faqDownloadQ": "Tôi có thể tải xuống KOVA chưa?",
     "faqDownloadA": "KOVA mở đăng ký thử nghiệm kín. Hãy gửi từ địa chỉ email dùng cho Google Play hoặc ghi địa chỉ đó trong thư. Không gửi mật khẩu hay thông tin tài chính. Nếu được thêm vào đợt thử nghiệm, bạn sẽ nhận được lời mời riêng. Ứng dụng chưa phát hành công khai.",
     "faqOfflineQ": "Ứng dụng có hoạt động mà không có internet không?",
     "faqOfflineA": "Hồ sơ tài chính và cơ sở miễn phí hoạt động tại địa phương. Tùy chọn mua, khôi phục và truy cập làm mới Premium sử dụng Google Play và cần kết nối. Quyền truy cập Premium hiện tại có thể yêu cầu kiểm tra kết nối mới sau tối đa 48 giờ hoặc khởi động lại điện thoại. Điều này không xóa hồ sơ của bạn hoặc chặn việc sử dụng và xuất cơ bản. Không có đồng bộ hóa đám mây tài chính hoặc kết nối ngân hàng được cung cấp.",
     "faqBankQ": "Tôi có cần kết nối tài khoản ngân hàng của mình không?",
-    "faqBankA": "Không. KOVA không yêu cầu mật khẩu ngân hàng của bạn. Tài khoản trong ứng dụng giúp sắp xếp thông tin tài chính bạn ghi lại.",
+    "faqBankA": "Không. KOVA không yêu cầu mật khẩu ngân hàng của bạn. Tài khoản trong ứng dụng giúp sắp xếp thông tin tài chính bạn ghi lại. Khi được cấp quyền tùy chọn truy cập thông báo Android, KOVA nhận diện một số khoản thanh toán ngay trên thiết bị. Bạn tự kiểm tra và xác nhận từng đề xuất.",
     "faqEstimateQ": "Các dự báo và số tiền lương ròng có được đảm bảo không?",
     "faqEstimateA": "Không. Chúng là những ước tính dựa trên dữ liệu và cấu hình được ghi lại. Chúng có thể khác với các khoản thanh toán thực tế và không thay thế các tài liệu của người sử dụng lao động hoặc lời khuyên cá nhân.",
     "faqWebsiteQ": "Trang web này có thể truy cập tài chính của tôi không?",
-    "faqWebsiteA": "Không. Trang web giới thiệu dự án và không kết nối với cơ sở dữ liệu tài chính trên điện thoại của bạn. Phân tích trang web tùy chọn tùy thuộc vào sự đồng ý của bạn.",
-    "altHome": "KOVA: Tài chính của bạn hôm nay — dữ liệu demo hư cấu. Giao diện ứng dụng bằng tiếng Anh",
-    "altProfile": "KOVA: Tài khoản — dữ liệu demo hư cấu. Giao diện ứng dụng bằng tiếng Anh",
-    "altFeatures": "KOVA: Tài chính của bạn hôm nay — dữ liệu demo hư cấu. Giao diện ứng dụng bằng tiếng Anh",
-    "altWork": "KOVA: Công việc & Thu nhập · Pro — Giao diện ứng dụng bằng tiếng Anh · Pro · 2026-10-29",
+    "faqWebsiteA": "Phân tích trang web và cookie phân tích đã bị tắt. Trang web không thể truy cập dữ liệu tài chính trong ứng dụng.",
+    "altHome": "KOVA: Tài chính của bạn hôm nay — Dữ liệu minh họa hư cấu",
+    "altProfile": "KOVA: Tài khoản — Dữ liệu minh họa hư cấu",
+    "altFeatures": "KOVA: Tài chính của bạn hôm nay — Dữ liệu minh họa hư cấu",
+    "altWork": "KOVA: Công việc & Thu nhập · Pro — Dữ liệu minh họa hư cấu",
     "previous": "Màn hình trước",
     "next": "Màn hình tiếp theo",
     "navigation": "Điều hướng chính",
     "pageTitle": "KOVA — tài chính ở một nơi",
     "faqFreeQ": "KOVA có miễn phí không?",
-    "faqFreeA": "KOVA Premium. Lập kế hoạch cuộc sống · Pro. Lịch sử giá · Pro. Vault · Pro. Premium gồm công việc và thu nhập, lịch tài chính, mọi báo cáo, quét hóa đơn và trung tâm thuế. Ghi chép cơ bản, ghi chú, mã hóa, sao lưu, khôi phục và xuất dữ liệu vẫn miễn phí. Dữ liệu đã lưu vẫn truy cập được. Thao tác mới trong mô-đun này cần Premium. Sao lưu và xuất dữ liệu vẫn miễn phí. Thời gian dùng thử chỉ bắt đầu sau khi bạn xác nhận mua ưu đãi đủ điều kiện trong Google Play. Miễn phí 30 ngày, sau đó giá Google Play hiển thị trước khi mua (Thanh toán hàng tháng / Thanh toán mỗi năm một lần). Tự động gia hạn nếu không hủy trước khi hết dùng thử. Google Play xác định điều kiện áp dụng.",
-    "tourNote": "Màn hình ứng dụng thực · dữ liệu demo hư cấu · không phải bản ghi video",
+    "faqFreeA": "KOVA Premium · Đăng ký tùy chọn cho các công cụ cục bộ nâng cao. Tài chính hàng ngày, hồ sơ và bản sao lưu của bạn vẫn miễn phí. Không cần tài khoản KOVA. Các bản ghi, tính năng cơ bản, bản sao lưu và xuất thông thường của bạn vẫn có sẵn khi Pro kết thúc.",
+    "tourNote": "Các màn hình thật của ứng dụng với dữ liệu hư cấu. Bản xem trước chỉ hỗ trợ một số thao tác chuyển màn hình và không lưu dữ liệu.",
     "tourChapters": "Chọn màn hình tham quan",
     "factAndroid": "Android 7.0+",
     "factOffline": "Cơ sở miễn phí",
     "factAccount": "Tùy chọn Premium",
     "faqBackupQ": "Làm cách nào để bảo vệ dữ liệu của tôi hoặc thay đổi điện thoại?",
-    "faqBackupA": "Tạo bản xuất thủ công được bảo vệ bằng mật khẩu và lưu trữ an toàn bên ngoài điện thoại của bạn. Quá trình nhập yêu cầu xác nhận và thay thế dữ liệu được hỗ trợ của cấu hình đã chọn. Đây là bản sao một phần, không phải hình ảnh ứng dụng đầy đủ: bao gồm hình ảnh ghi chú được nhúng nhưng các tệp đính kèm bên ngoài và ảnh biên nhận cần có bản sao riêng. Nhà xuất bản không thể khôi phục dữ liệu từ đám mây hoặc khôi phục mật khẩu sao lưu của bạn.",
+    "faqBackupA": "Bản sao lưu thủ công có mật khẩu chứa các bản ghi được hỗ trợ và ghi chú cùng ảnh, tệp được nhúng. Khóa cài đặt, cài đặt tiện ích và hộp thông báo không được sao lưu. Liên kết tới tệp trong kho hoặc ảnh hóa đơn không chứa bản gốc; hãy lưu riêng. Ghi chú xuất riêng (ví dụ TXT hoặc ZIP) hay hóa đơn PDF không được bảo vệ bằng mật khẩu sao lưu. Kiểm tra nội dung, tệp đính kèm và người nhận trước khi chia sẻ. Sau khi xác nhận, quá trình nhập sẽ thay thế dữ liệu được hỗ trợ của cấu hình đã chọn; giữ một bản sao trước đó và kiểm tra tệp cũng như hồ sơ đích.",
     "faqOcrQ": "Quét biên nhận có hoạt động ngoại tuyến không?",
     "faqOcrA": "OCR sử dụng mô hình đi kèm với ứng dụng. Chụp ảnh hoặc chọn ảnh từ thư viện của bạn thông qua bộ chọn Android. Việc nhận dạng có thể sai — hãy kiểm tra số tiền, loại tiền tệ và ngày tháng trước khi lưu. Việc từ chối quyền truy cập vào máy ảnh không chặn việc lựa chọn tệp. Pro: Dữ liệu đã lưu vẫn truy cập được. Thao tác mới trong mô-đun này cần Premium. Sao lưu và xuất dữ liệu vẫn miễn phí.",
     "faqDeviceQ": "KOVA dành cho thiết bị và đối tượng nào?",
     "faqDeviceA": "KOVA đang được chuẩn bị cho điện thoại Android chạy Android 7.0 trở lên. Giao diện KOVA hỗ trợ 27 ngôn ngữ; tính tương thích và việc xem xét ngôn ngữ đang diễn ra. Dành cho lứa tuổi 13+, tùy theo yêu cầu của cửa hàng và địa phương. Không có bản phát hành iOS hoặc đồng hồ nào được cung cấp.",
     "aboutKicker": "KOVA là gì?",
-    "aboutTitle": "Ít căng thẳng về tiền bạc hơn. Nhiều chỗ hơn cho kế hoạch của bạn.",
-    "aboutCopy": "KOVA là một ứng dụng Android dành cho tài chính cá nhân hàng ngày. Giữ chi phí, ngân sách và giờ làm việc cùng nhau để bạn có thể xem những gì còn lại sau khi thanh toán và lập kế hoạch cho tháng tới.",
-    "aboutAudience": "Dành cho sinh viên, người đi làm và bất kỳ ai muốn đưa ra quyết định có chủ ý hơn về tiền của mình.",
-    "aboutForWhom": "KOVA mang lại gì cho bạn",
-    "aboutSpendingTitle": "Xem tiền của bạn đi đâu",
-    "aboutSpendingCopy": "Ghi lại chi tiêu hàng ngày và tìm nó theo danh mục. Hiểu chi phí nào tạo ra sự khác biệt lớn nhất trong tháng của bạn.",
-    "aboutGoalsTitle": "Biết những gì còn lại trong ngân sách của bạn",
-    "aboutGoalsCopy": "Đặt giới hạn danh mục và kiểm tra tiến độ khi bạn chi tiêu. Lập kế hoạch mua hàng tiếp theo với cái nhìn rõ ràng hơn về những gì còn lại.",
-    "aboutIncomeTitle": "Lên kế hoạch thay đổi thu nhập",
-    "aboutIncomeCopy": "Pro · Ghi lại số giờ làm việc và tỷ lệ để ước tính thu nhập. Đưa lịch làm việc và ngân sách hàng tháng của bạn vào một kế hoạch.",
+    "aboutTitle": "Ghi chép tài chính hằng ngày.",
+    "aboutCopy": "KOVA là ứng dụng Android để ghi chép thủ công tài chính cá nhân. Sắp xếp giao dịch, tài khoản và ngân sách; sử dụng các công cụ Premium tùy chọn nếu thu nhập của bạn thay đổi.",
+    "aboutAudience": "Dành cho những ai muốn tự ghi chép tài chính, dù thu nhập ổn định hay biến động.",
+    "aboutForWhom": "Chức năng ứng dụng",
+    "aboutSpendingTitle": "Ghi chép chi tiêu",
+    "aboutSpendingCopy": "Thêm khoản chi với số tiền, ngày và danh mục. Xem các giao dịch đã ghi theo danh mục.",
+    "aboutGoalsTitle": "Giới hạn chi tiêu",
+    "aboutGoalsCopy": "Đặt giới hạn cho từng danh mục. Kiểm tra số tiền đã dùng và còn lại trong kỳ hiện tại.",
+    "aboutIncomeTitle": "Ghi chép giờ làm",
+    "aboutIncomeCopy": "Pro · Ghi giờ làm và mức lương để ước tính thu nhập. Số tiền ước tính có thể khác với lương thực tế.",
     "aboutPrivacy": "Dữ liệu tài chính nằm trên thiết bị này. Không cần tài khoản đám mây KOVA, đăng ký hay đồng bộ tài chính lên đám mây. Khôi phục séc mua hàng bằng Google Play. Nó không khôi phục hoặc đồng bộ hóa hồ sơ tài chính. Premium áp dụng trên các cấu hình cục bộ trong quá trình cài đặt này. Việc cài đặt lại và thiết bị khác yêu cầu kiểm tra mua hàng riêng. Thay đổi gói của bạn có sẵn thông qua Google Play.",
-    "aboutAction": "Xem KOVA hoạt động",
+    "aboutAction": "Mở bản xem trước các màn hình",
     "gmailCompose": "Soạn thư trong Gmail",
     "followLaunch": "Đăng ký thử nghiệm",
     "downloadApp": "Tải nó trên Google Play",
     "launchChannel": "contact@kovacompass.app · KOVA Android beta",
-    "workScreenNote": "Giao diện ứng dụng bằng tiếng Anh · Pro · 2026-10-29",
+    "workScreenNote": "Dữ liệu minh họa hư cấu · Pro · 2026-12-02",
     "plansKicker": "Dự kiến phát hành lần đầu",
-    "plansTitle": "Một cơ sở miễn phí. Thêm với Premium.",
-    "plansCopy": "Đây là phiên bản beta. Một số phần của ứng dụng vẫn đang được tinh chỉnh và có thể xảy ra lỗi. Pro chỉ bao gồm các công cụ được liệt kê bên dưới, không bao gồm các tính năng chưa hoàn thiện hoặc hứa hẹn trong tương lai. Kiểm tra các giới hạn trước khi mua. Một số công cụ cần đủ lịch sử tài chính. Tính thuế chỉ áp dụng cho quốc gia và năm thuế được hỗ trợ. Premium không thêm đồng bộ đám mây.",
+    "plansTitle": "Chức năng Free và Premium",
+    "plansCopy": "Bản beta có thể có lỗi. Quyền của người tiêu dùng được bảo đảm. Phân tích cần đủ dữ liệu. Thuế chỉ áp dụng cho quốc gia và năm được hỗ trợ. Không đồng bộ đám mây.",
     "planFreeTitle": "KOVA Free",
-    "planFreeCopy": "Ghi lại hàng ngày và kiểm soát dữ liệu của riêng bạn.",
+    "planFreeCopy": "Ghi lại hàng ngày và kiểm soát dữ liệu của riêng bạn. Khi được cấp quyền tùy chọn truy cập thông báo Android, KOVA nhận diện một số khoản thanh toán ngay trên thiết bị. Bạn tự kiểm tra và xác nhận từng đề xuất.",
     "planFreeOne": "Tài khoản, giao dịch và danh mục",
-    "planFreeTwo": "Ngân sách · Bàn thắng · Thanh toán định kỳ · Ghi chú",
+    "planFreeTwo": "Ngân sách · Bàn thắng · Thanh toán định kỳ · Ghi chú · Các khoản nợ",
     "planFreeThree": "Mã hóa, sao lưu và xuất dữ liệu",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "Đăng ký tùy chọn cho các công cụ cục bộ nâng cao. Tài chính hàng ngày, hồ sơ và bản sao lưu của bạn vẫn miễn phí. Không cần tài khoản KOVA.",
     "planPremiumOne": "Công việc & Thu nhập · Lịch tài chính",
-    "planPremiumTwo": "Báo cáo · OCR biên nhận địa phương · Trung tâm thuế",
-    "planPremiumThree": "Kho tiền · Lập kế hoạch cuộc sống · Lịch sử giá",
+    "planPremiumTwo": "Báo cáo · Dự báo · Điểm KOVA · Giá trị ròng",
+    "planPremiumThree": "OCR biên nhận địa phương · Trung tâm thuế · Kho tiền · Lập kế hoạch cuộc sống · Lịch sử giá",
     "plansNote": "KOVA Premium · Thời gian dùng thử chỉ bắt đầu sau khi bạn xác nhận mua ưu đãi đủ điều kiện trong Google Play. Miễn phí 30 ngày, sau đó giá Google Play hiển thị trước khi mua (Thanh toán hàng tháng / Thanh toán mỗi năm một lần). Tự động gia hạn nếu không hủy trước khi hết dùng thử. Google Play xác định điều kiện áp dụng.",
     "plansDetails": "Đọc bản dự thảo đăng ký",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "KOVA mở đăng ký thử nghiệm kín",
+    "closingTitle": "Đăng ký thử nghiệm kín KOVA",
     "closingCopy": "Hãy gửi từ địa chỉ email dùng cho Google Play hoặc ghi địa chỉ đó trong thư. Không gửi mật khẩu hay thông tin tài chính. Nếu được thêm vào đợt thử nghiệm, bạn sẽ nhận được lời mời riêng. Ứng dụng chưa phát hành công khai.",
     "closingSecondary": "Bạn cũng có thể tìm thấy KOVA trên TikTok.",
     "forecastNote": "Tính năng xuất hiện khi bạn dùng KOVA và thêm dữ liệu cần thiết. Pro cũng vậy: đăng ký không hiển thị phân tích phụ thuộc dữ liệu khi chưa đủ lịch sử phù hợp.",
     "faqDataQ": "Mỗi phân tích cần bao nhiêu dữ liệu?",
-    "faqDataA": "<p>Bạn có thể ghi chi tiêu và ngân sách ngay từ đầu. Báo cáo cơ bản cần 5 giao dịch trong ít nhất 3 ngày khác nhau.</p><ul><li>Ước tính chi tiêu biến đổi: ít nhất 7 ngày quan sát và 2 khoản chi trong 3 tháng gần nhất. Đây là ngưỡng của một thành phần tính toán, không phải toàn bộ Premium.</li><li>Báo cáo nâng cao: ít nhất 60 ngày lịch sử, 75 giao dịch, 20 ngày có giao dịch và ít nhất 1 ngân sách hoặc mục tiêu. Phải đáp ứng tất cả điều kiện.</li><li>Dự báo: ít nhất 90 ngày lịch sử, 100 giao dịch trong 3 tháng khác nhau và thu nhập đều đặn hoặc khoản thanh toán định kỳ (được ghi hoặc phát hiện). Phải đáp ứng tất cả điều kiện.</li></ul><p>Mua Premium không thay thế lịch sử cần thiết. Dữ liệu trong hồ sơ, kể cả dữ liệu được nhập đúng cách, đều được tính; chỉ ngày cài đặt là chưa đủ. Dự báo vẫn là ước tính.</p>"
+    "faqDataA": "<p>Bạn có thể ghi chi tiêu và ngân sách ngay từ đầu. Báo cáo cơ bản cần 5 giao dịch trong ít nhất 3 ngày khác nhau.</p><ul><li>Ước tính chi tiêu biến đổi: ít nhất 7 ngày quan sát và 2 khoản chi trong 3 tháng gần nhất. Đây là ngưỡng của một thành phần tính toán, không phải toàn bộ Premium.</li><li>Báo cáo nâng cao: ít nhất 60 ngày lịch sử, 75 giao dịch, 20 ngày có giao dịch và ít nhất 1 ngân sách hoặc mục tiêu. Phải đáp ứng tất cả điều kiện.</li><li>Dự báo: ít nhất 90 ngày lịch sử, 100 giao dịch trong 3 tháng khác nhau và thu nhập đều đặn hoặc khoản thanh toán định kỳ (được ghi hoặc phát hiện). Phải đáp ứng tất cả điều kiện.</li></ul><p>Mua Premium không thay thế lịch sử cần thiết. Dữ liệu trong hồ sơ, kể cả dữ liệu được nhập đúng cách, đều được tính; chỉ ngày cài đặt là chưa đủ. Dự báo vẫn là ước tính.</p>",
+    "storyGoalTitle": "Mục tiêu thu nhập",
+    "storyGoalCopy": "Đặt mục tiêu thu nhập và theo dõi khoản tiền nhận được trong khoảng thời gian đã chọn. Đây là tính năng riêng; chi tiêu không làm tăng tiến độ mục tiêu này.",
+    "storyDemo": "Dữ liệu minh họa hư cấu · Phiên bản đang phát triển · 2026-12-01 – 2026-12-02",
+    "storyMotion": "Hiệu ứng khi cuộn",
+    "betaVersionLabel": "Phiên bản đang phát triển",
+    "featurePaymentSuggestions": "Đề xuất thanh toán",
+    "featurePaymentSuggestionsCopy": "Khi được cấp quyền tùy chọn truy cập thông báo Android, KOVA nhận diện một số khoản thanh toán ngay trên thiết bị. Bạn tự kiểm tra và xác nhận từng đề xuất.",
+    "featureAccounts": "Tài khoản",
+    "featureAccountsCopy": "Quản lý tài khoản, số dư và hiển thị tài khoản. Bạn có thể ghi số lượng tiền giấy và tiền xu độc lập với số dư.",
+    "galleryHistoricalNote": "Bản xem trước chỉ hiển thị một số màn hình, không cho phép nhập hoặc lưu dữ liệu."
   },
   "slides": [
     {
       "title": "Tài chính của bạn hôm nay",
-      "caption": "Số dư, thu nhập và chi tiêu gần đây",
-      "copy": "Màn hình chính thực của KOVA với các hồ sơ địa phương dành cho Marta, một người dùng hư cấu. Lịch sử tài chính giống nhau được áp dụng cho mọi màn hình trong chuyến tham quan này."
+      "caption": "Bảng điều khiển chính và tổng quan hàng ngày.",
+      "copy": "Dữ liệu tài chính nằm trên thiết bị này. Không cần tài khoản đám mây KOVA, đăng ký hay đồng bộ tài chính lên đám mây."
     },
     {
       "title": "Tài khoản",
-      "caption": "Tài khoản hiện tại, tiền tiết kiệm và tiền mặt",
-      "copy": "Ba tài khoản địa phương tổ chức tài chính hàng ngày. Số dư bao gồm mua hàng, tiền lương và chuyển khoản giữa các tài khoản của bạn. Không có kết nối ngân hàng."
+      "caption": "Quản lý số dư và khả năng hiển thị tài khoản.",
+      "copy": "Quản lý tài khoản, số dư và hiển thị tài khoản. Bạn có thể ghi số lượng tiền giấy và tiền xu độc lập với số dư."
     },
     {
       "title": "Giao dịch",
-      "caption": "Sáu tháng ghi chép hàng ngày",
-      "copy": "Cửa hàng tạp hóa, cà phê, vận chuyển, tiền thuê nhà và tiền lương. Số tiền và ngày tháng khác nhau tạo ra lịch sử thực tế chứ không phải danh sách các giao dịch giống hệt nhau."
+      "caption": "Theo dõi chi tiêu, thu nhập, chuyển khoản và hoàn tiền.",
+      "copy": "Thêm khoản chi với số tiền, ngày và danh mục. Xem các giao dịch đã ghi theo danh mục."
     },
     {
       "title": "Ngân sách và giới hạn",
-      "caption": "Kế hoạch chi tiêu và mức sử dụng hiện tại",
-      "copy": "Giới hạn hàng tháng về thực phẩm, giải trí và di chuyển so sánh kế hoạch với chi tiêu được ghi lại. Số tiền đến từ cùng một hồ sơ demo."
+      "caption": "Đặt giới hạn và theo dõi tiến độ hàng tháng.",
+      "copy": "Đặt giới hạn cho từng danh mục. Kiểm tra số tiền đã dùng và còn lại trong kỳ hiện tại."
     },
     {
       "title": "Thanh toán định kỳ",
-      "caption": "Thuê, internet, điện thoại và đăng ký",
+      "caption": "Theo dõi đăng ký, thuê và lặp lại hóa đơn.",
       "copy": "Hóa đơn định kỳ có ngày đến hạn và lịch sử thanh toán riêng. KOVA sắp xếp hồ sơ; nó không chuyển hoặc thu tiền."
     },
     {
       "title": "Báo cáo · Pro",
-      "caption": "Tóm tắt các mục đã ghi",
-      "copy": "Biểu đồ và tóm tắt được tính bằng KOVA từ các giao dịch địa phương. Dữ liệu là hư cấu nhưng màn hình và tính toán đến từ ứng dụng đang chạy."
+      "caption": "Thu nhập · Chi phí · Dòng tiền ròng",
+      "copy": "Xem báo cáo thu chi và dự báo dựa trên lịch sử đã ghi. Khả năng phân tích phụ thuộc vào lượng dữ liệu."
     },
     {
       "title": "Lịch tài chính · Pro",
@@ -204,7 +214,7 @@
     {
       "title": "Ghi chú",
       "caption": "Kế hoạch, danh sách và chi tiết hàng ngày",
-      "copy": "Kế hoạch quỹ khẩn cấp và ghi chú chuyến đi cuối tuần được lưu trữ tại địa phương cùng với tài chính. Đây là nội dung demo, không phải ghi chú riêng tư của người khác."
+      "copy": "Ghi lại các ghi chú, ý tưởng và bối cảnh tài chính được liên kết."
     }
   ],
   "shell": {
@@ -253,9 +263,9 @@
     },
     "status": {
       "label": "Tình trạng dự án",
-      "title": "Tài chính hàng ngày của bạn. Một bản phát hành đang được tiến hành.",
+      "title": "Đăng ký thử nghiệm kín KOVA",
       "intro": "KOVA mở đăng ký thử nghiệm kín. Nếu được thêm vào đợt thử nghiệm, bạn sẽ nhận được lời mời riêng. Ứng dụng chưa phát hành công khai.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "badge": "2026-12-01 · Phiên bản đang phát triển 1.0.9.0.2.0 (16)",
       "cards": [
         [
           "Bản phát hành đầu tiên mang lại điều gì",
@@ -267,7 +277,7 @@
         ],
         [
           "Tài chính của bạn vẫn ở địa phương",
-          "KOVA lưu trữ hồ sơ tài chính trên điện thoại của bạn. Google Play xử lý riêng các kiểm tra mua, khôi phục và truy cập đăng ký tùy chọn. Không có đồng bộ hóa đám mây tài chính hoặc kết nối ngân hàng được cung cấp."
+          "KOVA lưu trữ hồ sơ tài chính trên điện thoại của bạn. Google Play xử lý riêng các kiểm tra mua, khôi phục và truy cập đăng ký tùy chọn. Không có đồng bộ hóa đám mây tài chính hoặc kết nối ngân hàng được cung cấp. Khi được cấp quyền tùy chọn truy cập thông báo Android, KOVA nhận diện một số khoản thanh toán ngay trên thiết bị. Bạn tự kiểm tra và xác nhận từng đề xuất."
         ],
         [
           "KOVA mở đăng ký thử nghiệm kín",
@@ -296,7 +306,7 @@
     },
     "roadmap": {
       "label": "Lộ trình",
-      "title": "Một bản phát hành đầu tiên hữu ích, có chỗ để phát triển.",
+      "title": "Kế hoạch cho bản phát hành đầu tiên",
       "intro": "Bản phát hành đầu tiên kết hợp cơ sở cục bộ miễn phí và Premium tùy chọn. Đây là những gì chúng tôi đang chuẩn bị trước khi ra mắt, không có thời hạn chưa được xác nhận.",
       "badge": "Bản phát hành đầu tiên · Android",
       "cards": [
@@ -330,7 +340,7 @@
     },
     "security": {
       "label": "Quyền riêng tư và bảo mật",
-      "title": "Quyền riêng tư là ưu tiên hàng đầu của chúng tôi.",
+      "title": "Dữ liệu tài chính trên thiết bị của bạn.",
       "intro": "Chúng tôi nỗ lực làm cho KOVA an toàn nhất có thể. Hồ sơ tài chính vẫn còn trên điện thoại của bạn. Các giao dịch mua tùy chọn trên Play và trang web này có các luồng dữ liệu riêng biệt, được giải thích bên dưới.",
       "badge": "Tài chính địa phương · mua sắm tùy chọn riêng biệt",
       "cards": [
@@ -352,11 +362,15 @@
         ],
         [
           "Trang web này là riêng biệt",
-          "Phân tích trang web và cookie phân tích đã tắt. Trang có thể ghi nhớ ngôn ngữ nhưng không truy cập được hồ sơ tài chính trong ứng dụng."
+          "Phân tích trang web và cookie phân tích đã tắt. Trang có thể ghi nhớ ngôn ngữ nhưng không truy cập được hồ sơ tài chính trong ứng dụng. Nếu bạn tự chọn chế độ sáng hoặc tối, tùy chọn đó được lưu cục bộ trong trình duyệt. Chế độ tự động không lưu tùy chọn giao diện."
         ],
         [
           "Báo cáo an toàn",
           "Liên hệ với contact@kovacompass.app bằng ứng dụng và phiên bản Android cũng như các bước sử dụng dữ liệu mẫu. Không gửi mật khẩu, mua token, sao lưu toàn bộ hoặc hồ sơ tài chính thực."
+        ],
+        [
+          "Đề xuất thanh toán",
+          "Khi được cấp quyền tùy chọn truy cập thông báo Android, KOVA nhận diện một số khoản thanh toán ngay trên thiết bị. Bạn tự kiểm tra và xác nhận từng đề xuất. Chỉ hỗ trợ một số định dạng Google Wallet và ứng dụng ngân hàng được hỗ trợ, không phải SMS, email hay truy cập ngân hàng. Thu chi cần xác nhận. Ghi hoàn tiền và chuyển khoản qua quy trình thủ công thông thường. Sự kiện bị hủy, từ chối, chờ hoặc không rõ không tạo giao dịch. Kiểm tra chiều, số tiền, tiền tệ, tài khoản và danh mục. Đây là hỗ trợ, không phải sao kê ngân hàng. Yêu cầu quyền truy cập thông báo. Bản sao lưu mã hóa bạn xuất có thể chứa các gợi ý. Bạn có thể tắt tính năng trong Cài đặt."
         ]
       ],
       "actions": [
@@ -376,10 +390,14 @@
     },
     "updates": {
       "label": "Cập nhật",
-      "title": "Một cơ sở miễn phí. Tùy chọn Premium. Tài chính địa phương.",
-      "intro": "Thao tác nhanh và bộ chọn ngày dạng lịch tháng đã trở lại màn hình tổng quan. Chạm vào một danh mục chi để xem các giao dịch tương ứng.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "title": "Thay đổi trong ứng dụng",
+      "intro": "Quản lý tài khoản, số dư và hiển thị tài khoản. Bạn có thể ghi số lượng tiền giấy và tiền xu độc lập với số dư. Đặt mục tiêu thu nhập và theo dõi khoản tiền nhận được trong khoảng thời gian đã chọn. Đây là tính năng riêng; chi tiêu không làm tăng tiến độ mục tiêu này.",
+      "badge": "2026-12-01 · Phiên bản đang phát triển 1.0.9.0.2.0 (16)",
       "cards": [
+        [
+          "2026-12-01 · Phiên bản đang phát triển 1.0.9.0.2.0 (16)",
+          "Quản lý số dư và khả năng hiển thị tài khoản. Theo dõi số tờ khi thu chi, độc lập với số dư. Đếm tiền xu độc lập với tiền giấy và số dư. Chỉ tính các giao dịch bạn gán cho mục tiêu hoặc hạn mức này. Tự động tính giao dịch từ mọi tài khoản đã chọn. Tự động tính giao dịch thuộc các danh mục đã chọn và danh mục con của chúng. Khi được cấp quyền tùy chọn truy cập thông báo Android, KOVA nhận diện một số khoản thanh toán ngay trên thiết bị. Bạn tự kiểm tra và xác nhận từng đề xuất."
+        ],
         [
           "2026-11-25 · Android 1.0.9.0.0.1 (13)",
           "KOVA mở đăng ký thử nghiệm kín. Nếu được thêm vào đợt thử nghiệm, bạn sẽ nhận được lời mời riêng. Ứng dụng chưa phát hành công khai."
@@ -427,7 +445,7 @@
     },
     "contact": {
       "label": "Liên hệ",
-      "title": "Hãy nói về KOVA.",
+      "title": "Liên hệ với đội ngũ",
       "intro": "Câu hỏi về ứng dụng, vấn đề hoặc quyền riêng tư? Viết thư cho liên hệ dưới đây. Theo dõi các kênh KOVA hiện có để biết tin tức ra mắt.",
       "badge": "KOVA Development · thương hiệu dự án",
       "cards": [
@@ -527,7 +545,7 @@
   "legal": {
     "language": "Ngôn ngữ",
     "back": "Trang chủ",
-    "source": "Nội dung được ứng dụng KOVA sử dụng",
+    "source": "Bản dự thảo tài liệu trước đây trên trang web",
     "loading": "Đang tải tài liệu…",
     "error": "Không thể tải tài liệu.",
     "privacy": "Quyền riêng tư",
@@ -553,8 +571,8 @@
     },
     "descriptions": {
       "404": "Trang KOVA này không tồn tại. Quay lại phần tổng quan, cập nhật hoặc liên hệ của ứng dụng.",
-      "index": "Lập kế hoạch chi tiêu, ngân sách và thu nhập công việc với KOVA cho Android. Dữ liệu tài chính địa phương, cơ sở miễn phí và Premium tùy chọn. Bản phát hành công khai đầu tiên đang được chuẩn bị.",
-      "status": "KOVA dành cho Android đang chuẩn bị bản phát hành đầu tiên với đế miễn phí và Premium tùy chọn. Xem phạm vi, tiến độ và các kênh khởi chạy. Tải xuống chưa có sẵn.",
+      "index": "KOVA cho Android: ghi thủ công chi tiêu, thu nhập và ngân sách trên thiết bị. Đang nhận đăng ký thử nghiệm beta kín.",
+      "status": "KOVA mở đăng ký thử nghiệm kín. Nếu được thêm vào đợt thử nghiệm, bạn sẽ nhận được lời mời riêng. Ứng dụng chưa phát hành công khai.",
       "roadmap": "Thực hiện theo quá trình chuẩn bị phát hành Android của KOVA: cơ sở cục bộ miễn phí, Premium tùy chọn, kiểm tra lần cuối và Google Play. Không có ngày ra mắt chưa được xác nhận.",
       "updates": "Cập nhật dự án KOVA: tài chính Android ngoại tuyến, màn hình ứng dụng xác thực, xuất dữ liệu và tiến tới bản phát hành công khai đầu tiên.",
       "security": "Dữ liệu tài chính ở lại trên điện thoại của bạn. Tìm hiểu cách KOVA bảo vệ dữ liệu cục bộ. Phân tích website và cookie phân tích đã tắt.",
@@ -573,5 +591,5 @@
     "language": "Ngôn ngữ trang web",
     "pendingDecision": "Đang chờ xác nhận của chủ sở hữu trước khi xuất bản"
   },
-  "cookies": "<section data-doc-lang=\"vi\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Tính năng phân tích đã tắt.</h1><p>Trang web không chạy Google Analytics hoặc cookie phân tích, ngay cả khi bạn đã đồng ý trước đó.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Chúng tôi ghi nhớ ngôn ngữ bạn chọn. Cookie kỹ thuật cũng có thể ghi nhớ rằng tính năng phân tích đã tắt.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Cookie phân tích cũ được xóa vào lần truy cập tiếp theo. Việc này không xóa dữ liệu đã gửi cho Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=vi\" data-shell-label=\"privacy\">Chính sách bảo mật</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"vi\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Tính năng phân tích đã tắt.</h1><p>Trang web không chạy Google Analytics hoặc cookie phân tích, ngay cả khi bạn đã đồng ý trước đó.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Chúng tôi ghi nhớ ngôn ngữ bạn chọn. Cookie kỹ thuật cũng có thể ghi nhớ rằng tính năng phân tích đã tắt.</p><p data-theme-preference-disclosure>Nếu bạn tự chọn chế độ sáng hoặc tối, tùy chọn đó được lưu cục bộ trong trình duyệt. Chế độ tự động không lưu tùy chọn giao diện.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Cookie phân tích cũ được xóa vào lần truy cập tiếp theo. Việc này không xóa dữ liệu đã gửi cho Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=vi\" data-shell-label=\"privacy\">Chính sách bảo mật</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

@@ -1,7 +1,7 @@
 {
   "home": {
     "skip": "Vai al contenuto",
-    "tagline": "Finanze in un unico posto.",
+    "tagline": "Registro delle finanze personali.",
     "language": "Lingua",
     "openMenu": "Apri il menu",
     "close": "Chiudi",
@@ -11,9 +11,9 @@
     "navLegal": "Documenti",
     "navRoadmap": "Tabella di marcia",
     "heroKicker": "KOVA: Money & Budget · Android · Beta",
-    "heroTitle": "Spese. Budget.<br><em>Reddito da lavoro.</em>",
-    "heroCopy": "KOVA ti aiuta a organizzare le finanze quotidiane: registra le spese, pianifica il budget e scopri quanto resta per i tuoi obiettivi. Lavori a ore? Collega le ore lavorate al reddito stimato e ritrova tutto il mese in un unico posto.",
-    "heroPrivacy": "Le tue finanze sono affari tuoi. Sviluppiamo KOVA con l’obiettivo di mantenere i tuoi dati finanziari con te, sul tuo telefono, senza farli arrivare a terzi.",
+    "heroTitle": "Budget e spese<br><em>sul tuo telefono.</em>",
+    "heroCopy": "Registra spese ed entrate, imposta limiti e segui gli obiettivi di entrata. KOVA Premium consente anche di stimare il reddito in base alle ore e ai turni di lavoro.",
+    "heroPrivacy": "I dati finanziari restano sul tuo telefono, senza caricamento automatico nel cloud.",
     "projectStatus": "Check project status",
     "watchVideo": "Vedi l'applicazione",
     "pauseVideo": "Pausa",
@@ -36,12 +36,12 @@
     "featureCalendar": "Calendario",
     "featureCalendarCopy": "Pro · Riunisci scadenze delle bollette, entrate e altri eventi finanziari in un calendario.",
     "featureReports": "Rapporti",
-    "featureReportsCopy": "Pro · Confronta entrate e spese, individua tendenze e consulta previsioni basate sui tuoi dati.",
+    "featureReportsCopy": "Pro · Consulta rapporti su entrate e spese e previsioni basate sullo storico registrato. La disponibilità delle analisi dipende dalla quantità di dati.",
     "featureGoals": "Obiettivi",
-    "featureGoalsCopy": "Scegli un obiettivo di risparmio, indica la cifra necessaria e segui i tuoi progressi.",
+    "featureGoalsCopy": "Tieni traccia dei progressi verso i tuoi obiettivi di reddito.",
     "clarityKicker": "The app",
-    "clarityTitle": "Uno sguardo all'interno di KOVA.",
-    "clarityCopy": "Schermate reali di KOVA con dati di esempio. Scopri come registrare le spese, pianificare un budget e organizzare le finanze quotidiane.",
+    "clarityTitle": "Anteprima dell’app",
+    "clarityCopy": "Schermate reali dell’app con dati fittizi. Nell’anteprima sono possibili solo alcune transizioni e non è possibile salvare dati.",
     "clarityAccounts": "Conti, transazioni e categorie",
     "clarityReports": "Rapporti e previsioni",
     "clarityWork": "Lavoro e reddito",
@@ -54,20 +54,20 @@
     "screenFeatures": "Tema leggero",
     "screenFeaturesCopy": "Stessi dati, aspetto diverso",
     "screenWork": "Local notes",
-    "screenWorkCopy": "Interfaccia dell’app in inglese · 2026-10-29",
+    "screenWorkCopy": "Dati dimostrativi fittizi · 2026-12-02",
     "securityKicker": "Privacy",
-    "securityTitle": "La privacy è la nostra massima priorità.",
-    "securityCopy": "I dati finanziari restano su questo dispositivo. Non servono account cloud KOVA, registrazione o sincronizzazione finanziaria cloud. Gli acquisti vengono controllati tramite Google Play senza un server KOVA. L'accesso può rimanere disponibile offline fino a 48 ore dopo un controllo di connessione. Il riavvio o modifiche significative dell'orologio richiedono un altro controllo. La scadenza esatta dell'abbonamento non è disponibile in questa app; vedere Google Play.",
+    "securityTitle": "Dati finanziari sul tuo dispositivo.",
+    "securityCopy": "I dati finanziari restano su questo dispositivo. Non servono account cloud KOVA, registrazione o sincronizzazione finanziaria cloud. Premium può rimanere disponibile offline fino a 48 ore dopo una verifica tramite Google Play. Un riavvio o una modifica significativa dell’orologio richiede una nuova verifica. I dati finanziari e le funzioni Free di base rimangono disponibili.",
     "securityModel": "Leggi sulla sicurezza",
     "secureLocal": "Crittografia locale",
     "secureOwner": "Isolamento dei dati",
     "secureOwnerCopy": "I record vengono assegnati al relativo proprietario",
     "secureNoBank": "Nessuna password bancaria",
     "secureNoBankCopy": "KOVA non si connette alla tua banca",
-    "secureOnline": "I tuoi dati, la tua scelta",
+    "secureOnline": "Backup ed esportazione",
     "secureOnlineCopy": "Backup ed esportazione manuale",
     "legalKicker": "Documenti",
-    "legalTitle": "KOVA norme.",
+    "legalTitle": "Documenti e regole",
     "legalCopy": "La privacy dell'app e i termini di abbonamento sono bozze in attesa di approvazione finale. Il sito Web dispone di informazioni separate su cookie e analisi.",
     "privacyTitle": "Informativa sulla privacy",
     "privacyCopy": "Finanze locali, Google Play acquisti e supporto.",
@@ -82,7 +82,7 @@
     "cookieSettings": "Impostazioni",
     "navFaq": "Domande frequenti",
     "navStatus": "Progetto",
-    "galleryHint": "Tocca i pulsanti nel telefono. Apri «Altro» per esplorare le altre schermate.",
+    "galleryHint": "Tocca un pulsante attivo sullo schermo o scegli una schermata dall’elenco.",
     "secureLocalCopy": "Database crittografato sul tuo dispositivo",
     "projectKicker": "La prima uscita",
     "projectHeading": "Una base libera. Di più con Premium.",
@@ -91,110 +91,120 @@
     "roadmapLink": "Su cosa stiamo lavorando",
     "updatesLink": "Aggiornamenti recenti",
     "faqKicker": "Buono a sapersi",
-    "faqTitle": "Alcune semplici risposte.",
-    "faqCopy": "Prima di iniziare a utilizzare KOVA.",
+    "faqTitle": "Domande sull’app",
+    "faqCopy": "Informazioni su disponibilità, dati e funzioni.",
     "faqDownloadQ": "Posso già scaricare KOVA?",
     "faqDownloadA": "Sono aperte le candidature al test chiuso di KOVA. Scrivici dall’indirizzo che usi su Google Play oppure indicalo nel messaggio. Non inviare password o dati finanziari. Se verrai aggiunto al test, riceverai un invito separato. L’app non è ancora disponibile al pubblico.",
     "faqOfflineQ": "L'app funziona senza internet?",
     "faqOfflineA": "I registri finanziari e la base libera funzionano a livello locale. L'acquisto, il ripristino e l'aggiornamento dell'accesso Premium opzionali utilizzano Google Play e necessitano di connettività. L'attuale accesso Premium potrebbe richiedere un nuovo controllo della connessione dopo un massimo di 48 ore o il riavvio del telefono. Ciò non elimina i tuoi record né blocca l'utilizzo e l'esportazione di base. Non viene offerta alcuna sincronizzazione cloud finanziaria o connessione bancaria.",
     "faqBankQ": "Devo collegare il mio conto bancario?",
-    "faqBankA": "No. KOVA non richiede le password della tua banca. I conti nell'app aiutano a organizzare le informazioni finanziarie registrate.",
+    "faqBankA": "No. KOVA non richiede le password della tua banca. I conti nell'app aiutano a organizzare le informazioni finanziarie registrate. Con l’accesso facoltativo alle notifiche Android, KOVA riconosce alcuni pagamenti sul dispositivo. Sei tu a verificare e confermare ogni suggerimento.",
     "faqEstimateQ": "Le previsioni e gli importi salariali netti sono garantiti?",
     "faqEstimateA": "No. Sono stime basate sui dati registrati e sulla configurazione. Possono differire dai pagamenti effettivi e non sostituiscono i documenti del datore di lavoro o la consulenza individuale.",
     "faqWebsiteQ": "Questo sito web può accedere alle mie finanze?",
-    "faqWebsiteA": "No. Il sito web presenta il progetto e non si collega al database finanziario del tuo telefono. L'analisi facoltativa del sito web dipende dal tuo consenso.",
-    "altHome": "KOVA: Le tue finanze oggi — dati dimostrativi fittizi. Interfaccia dell’app in inglese",
-    "altProfile": "KOVA: Conti — dati dimostrativi fittizi. Interfaccia dell’app in inglese",
-    "altFeatures": "KOVA: Le tue finanze oggi — dati dimostrativi fittizi. Interfaccia dell’app in inglese",
-    "altWork": "KOVA: Lavoro e reddito · Pro — Interfaccia dell’app in inglese · Pro · 2026-10-29",
+    "faqWebsiteA": "Le analisi del sito e i cookie analitici sono disattivati. Il sito non accede ai dati finanziari dell’app.",
+    "altHome": "KOVA: Le tue finanze oggi — Dati dimostrativi fittizi",
+    "altProfile": "KOVA: Conti — Dati dimostrativi fittizi",
+    "altFeatures": "KOVA: Le tue finanze oggi — Dati dimostrativi fittizi",
+    "altWork": "KOVA: Lavoro e reddito · Pro — Dati dimostrativi fittizi",
     "previous": "Schermata precedente",
     "next": "Schermata successiva",
     "navigation": "Navigazione principale",
     "pageTitle": "KOVA: finanze in un unico posto",
     "faqFreeQ": "KOVA sarà gratuito?",
-    "faqFreeA": "KOVA Premium. Pianificatore di vita · Pro. Storico prezzi · Pro. Vault · Pro. Premium include lavoro e reddito, calendario finanziario, tutti i report, scansione ricevute e centro fiscale. Contabilità di base, note, crittografia, backup, ripristino ed esportazione restano gratuiti. I dati salvati restano accessibili. Le nuove operazioni in questo modulo richiedono Premium. Backup ed esportazione restano gratuiti. La prova inizia solo dopo la conferma dell’acquisto di un’offerta per cui sei idoneo in Google Play. 30 giorni gratis, poi il prezzo mostrato da Google Play prima dell’acquisto (Fatturato ogni mese / Fatturato una volta all'anno). Rinnovo automatico salvo annullamento prima della fine della prova. La disponibilità è determinata da Google Play.",
-    "tourNote": "Schermate reali delle app · dati demo fittizi · non una registrazione video",
+    "faqFreeA": "KOVA Premium · Abbonamento facoltativo per strumenti locali avanzati. La finanza quotidiana, i tuoi record e il backup rimangono gratuiti. Nessun account KOVA richiesto. I tuoi record, le funzionalità di base, il backup e l'esportazione ordinaria rimangono disponibili al termine di Pro.",
+    "tourNote": "Schermate reali dell’app con dati fittizi. Nell’anteprima sono possibili solo alcune transizioni e non è possibile salvare dati.",
     "tourChapters": "Scegli una schermata del tour",
     "factAndroid": "Android 7.0+",
     "factOffline": "Fondo libero",
     "factAccount": "Opzionale Premium",
     "faqBackupQ": "Come posso proteggere i miei dati o cambiare telefono?",
-    "faqBackupA": "Crea un'esportazione manuale protetta da password e archiviala in modo sicuro fuori dal telefono. L'importazione richiede conferma e sostituisce i dati supportati del profilo selezionato. Si tratta di una copia parziale, non di un'immagine completa dell'app: sono incluse le immagini delle note incorporate, ma gli allegati esterni e le foto delle ricevute necessitano di copie separate. L'editore non può ripristinare i dati dal cloud o recuperare la password di backup.",
+    "faqBackupA": "Il backup manuale con password comprende i dati supportati e le note con immagini e file incorporati. Non comprende chiavi di installazione, impostazioni dei widget o casella delle notifiche. Un riferimento a un allegato della cassaforte o a una foto di ricevuta non contiene il file: conserva gli originali. Una nota esportata separatamente (ad es. TXT o ZIP) o una ricevuta PDF non sono protette dalla password del backup. Verifica contenuto, allegati e destinatario. Dopo la conferma, l'importazione sostituisce i dati supportati del profilo selezionato; conservare una copia precedente e controllare il file e il profilo di destinazione.",
     "faqOcrQ": "La scansione delle ricevute funziona offline?",
     "faqOcrA": "OCR utilizza un modello in bundle con l'app. Scatta una foto o scegline una dalla tua galleria tramite il selettore Android. Il riconoscimento può essere errato: controlla l'importo, la valuta e la data prima di salvare. Negare l'accesso alla fotocamera non blocca la selezione del file. Pro: I dati salvati restano accessibili. Le nuove operazioni in questo modulo richiedono Premium. Backup ed esportazione restano gratuiti.",
     "faqDeviceQ": "A quali dispositivi e pubblico è rivolto KOVA?",
     "faqDeviceA": "KOVA è in preparazione per i telefoni Android che eseguono Android 7.0 o versioni successive. L’interfaccia di KOVA supporta 27 lingue; la compatibilità e la revisione della lingua sono in corso. Destinato alle persone dai 13 anni in su, soggetto ai requisiti locali e del negozio. Non viene offerta alcuna versione per iOS o orologi.",
     "aboutKicker": "Cos'è KOVA?",
-    "aboutTitle": "Meno stress da soldi. Più spazio ai tuoi progetti.",
-    "aboutCopy": "KOVA è un'app Android per le finanze personali quotidiane. Tieni insieme spese, budget e ore di lavoro, così puoi vedere cosa resta dopo le fatture e pianificare il mese in anticipo.",
-    "aboutAudience": "Per studenti, lavoratori e chiunque voglia prendere decisioni più consapevoli riguardo al proprio denaro.",
-    "aboutForWhom": "Cosa ti offre KOVA",
-    "aboutSpendingTitle": "Guarda dove vanno i tuoi soldi",
-    "aboutSpendingCopy": "Registra la spesa quotidiana e trovala per categoria. Scopri quali costi fanno la differenza maggiore per il tuo mese.",
-    "aboutGoalsTitle": "Scopri cosa rimane nel tuo budget",
-    "aboutGoalsCopy": "Imposta i limiti delle categorie e controlla i progressi man mano che spendi. Pianifica il prossimo acquisto con una visione più chiara di ciò che resta.",
-    "aboutIncomeTitle": "Pianifica la modifica del reddito",
-    "aboutIncomeCopy": "Pro · Registra le ore di lavoro e le tariffe per stimare i guadagni. Riunisci il tuo programma di lavoro e il budget mensile in un unico piano.",
+    "aboutTitle": "Un registro delle finanze quotidiane.",
+    "aboutCopy": "KOVA è un’app per Android dedicata alla registrazione manuale delle finanze personali. Organizza transazioni, conti e budget e, se il reddito varia, usa gli strumenti facoltativi di Premium.",
+    "aboutAudience": "Per chi vuole tenere traccia delle proprie finanze, con un reddito fisso o variabile.",
+    "aboutForWhom": "Funzioni dell’app",
+    "aboutSpendingTitle": "Registrazione delle spese",
+    "aboutSpendingCopy": "Aggiungi spese con importo, data e categoria. Consulta le transazioni registrate per categoria.",
+    "aboutGoalsTitle": "Limiti di spesa",
+    "aboutGoalsCopy": "Imposta limiti per categoria. Controlla quanto è stato utilizzato e quanto resta nel periodo corrente.",
+    "aboutIncomeTitle": "Registrazione delle ore di lavoro",
+    "aboutIncomeCopy": "Pro · Registra ore e tariffe per stimare il reddito da lavoro. La stima può differire dalla retribuzione effettiva.",
     "aboutPrivacy": "I dati finanziari restano su questo dispositivo. Non servono account cloud KOVA, registrazione o sincronizzazione finanziaria cloud. Ripristina assegni acquistati con Google Play. Non ripristina né sincronizza i record finanziari. Premium si applica ai profili locali su questa installazione. La reinstallazione e un altro dispositivo richiedono un controllo di acquisto separato. La modifica del piano è disponibile tramite Google Play.",
-    "aboutAction": "Guarda KOVA in azione",
+    "aboutAction": "Apri l’anteprima delle schermate",
     "gmailCompose": "Scrivi in Gmail",
     "followLaunch": "Candidati al test",
     "downloadApp": "Ottienilo su Google Play",
     "launchChannel": "contact@kovacompass.app · KOVA Android beta",
-    "workScreenNote": "Interfaccia dell’app in inglese · Pro · 2026-10-29",
+    "workScreenNote": "Dati dimostrativi fittizi · Pro · 2026-12-02",
     "plansKicker": "Previsto per la prima uscita",
-    "plansTitle": "Una base libera. Di più con Premium.",
-    "plansCopy": "Questa è una versione beta. Alcune parti dell'app sono ancora in fase di perfezionamento e potrebbero verificarsi errori. Pro copre solo gli strumenti elencati di seguito, non le funzionalità future incomplete o promesse. Controlla le limitazioni prima di acquistare. Alcuni strumenti richiedono una cronologia finanziaria sufficiente. I calcoli fiscali coprono solo paesi e anni supportati. Premium non aggiunge sincronizzazione cloud.",
+    "plansTitle": "Funzioni Free e Premium",
+    "plansCopy": "Beta: possono verificarsi errori. I diritti dei consumatori restano validi. Le analisi richiedono dati sufficienti. Imposte: solo paesi e anni supportati. Nessuna sincronizzazione cloud.",
     "planFreeTitle": "KOVA Free",
-    "planFreeCopy": "Registrazione e controllo quotidiano dei propri dati.",
+    "planFreeCopy": "Registrazione e controllo quotidiano dei propri dati. Con l’accesso facoltativo alle notifiche Android, KOVA riconosce alcuni pagamenti sul dispositivo. Sei tu a verificare e confermare ogni suggerimento.",
     "planFreeOne": "Conti, transazioni e categorie",
-    "planFreeTwo": "Budget · Obiettivi · Pagamenti ricorrenti · Note",
+    "planFreeTwo": "Budget · Obiettivi · Pagamenti ricorrenti · Note · Debiti",
     "planFreeThree": "Crittografia, backup ed esportazione dei dati",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "Abbonamento facoltativo per strumenti locali avanzati. La finanza quotidiana, i tuoi record e il backup rimangono gratuiti. Nessun account KOVA richiesto.",
     "planPremiumOne": "Lavoro e reddito · Calendario finanziario",
-    "planPremiumTwo": "Rapporti · OCR ricevuta locale · Centro fiscale",
-    "planPremiumThree": "Cassaforte · Pianificatore di vita · Storico prezzi",
+    "planPremiumTwo": "Rapporti · Previsione · Punteggio KOVA · Patrimonio netto",
+    "planPremiumThree": "OCR ricevuta locale · Centro fiscale · Cassaforte · Pianificatore di vita · Storico prezzi",
     "plansNote": "KOVA Premium · La prova inizia solo dopo la conferma dell’acquisto di un’offerta per cui sei idoneo in Google Play. 30 giorni gratis, poi il prezzo mostrato da Google Play prima dell’acquisto (Fatturato ogni mese / Fatturato una volta all'anno). Rinnovo automatico salvo annullamento prima della fine della prova. La disponibilità è determinata da Google Play.",
     "plansDetails": "Leggi la bozza di abbonamento",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "Sono aperte le candidature al test chiuso di KOVA",
+    "closingTitle": "Iscrizione al test chiuso di KOVA",
     "closingCopy": "Scrivici dall’indirizzo che usi su Google Play oppure indicalo nel messaggio. Non inviare password o dati finanziari. Se verrai aggiunto al test, riceverai un invito separato. L’app non è ancora disponibile al pubblico.",
     "closingSecondary": "Puoi trovare KOVA anche su TikTok.",
     "forecastNote": "Le funzioni appaiono usando KOVA e aggiungendo i dati necessari. Vale anche per Pro: un abbonamento non mostra analisi basate sui dati finché non esiste uno storico pertinente sufficiente.",
     "faqDataQ": "Quanti dati servono per ciascuna analisi?",
-    "faqDataA": "<p>Puoi registrare spese e budget fin dall’inizio. I report di base richiedono 5 transazioni in almeno 3 giorni diversi.</p><ul><li>Stima delle spese variabili: almeno 7 giorni di osservazione e 2 spese negli ultimi 3 mesi. È la soglia di un componente del calcolo, non di tutto Premium.</li><li>Report avanzati: almeno 60 giorni di storico, 75 transazioni, 20 giorni con transazioni e almeno 1 budget o obiettivo. Tutte le condizioni devono essere soddisfatte.</li><li>Previsioni: almeno 90 giorni di storico, 100 transazioni in 3 mesi diversi e un reddito regolare o un pagamento ricorrente (registrato o rilevato). Tutte le condizioni devono essere soddisfatte.</li></ul><p>L’acquisto di Premium non sostituisce lo storico necessario. Contano i dati del profilo, anche quelli importati correttamente; la sola data di installazione non basta. Le previsioni restano stime.</p>"
+    "faqDataA": "<p>Puoi registrare spese e budget fin dall’inizio. I report di base richiedono 5 transazioni in almeno 3 giorni diversi.</p><ul><li>Stima delle spese variabili: almeno 7 giorni di osservazione e 2 spese negli ultimi 3 mesi. È la soglia di un componente del calcolo, non di tutto Premium.</li><li>Report avanzati: almeno 60 giorni di storico, 75 transazioni, 20 giorni con transazioni e almeno 1 budget o obiettivo. Tutte le condizioni devono essere soddisfatte.</li><li>Previsioni: almeno 90 giorni di storico, 100 transazioni in 3 mesi diversi e un reddito regolare o un pagamento ricorrente (registrato o rilevato). Tutte le condizioni devono essere soddisfatte.</li></ul><p>L’acquisto di Premium non sostituisce lo storico necessario. Contano i dati del profilo, anche quelli importati correttamente; la sola data di installazione non basta. Le previsioni restano stime.</p>",
+    "storyGoalTitle": "Obiettivo di reddito",
+    "storyGoalCopy": "Imposta un obiettivo di reddito e segui le entrate nel periodo scelto. È una funzione separata: le spese non aumentano i progressi verso questo obiettivo.",
+    "storyDemo": "Dati dimostrativi fittizi · Versione in sviluppo · 2026-12-01 – 2026-12-02",
+    "storyMotion": "Animazioni allo scorrimento",
+    "betaVersionLabel": "Versione in sviluppo",
+    "featurePaymentSuggestions": "Suggerimenti di pagamento",
+    "featurePaymentSuggestionsCopy": "Con l’accesso facoltativo alle notifiche Android, KOVA riconosce alcuni pagamenti sul dispositivo. Sei tu a verificare e confermare ogni suggerimento.",
+    "featureAccounts": "Conti",
+    "featureAccountsCopy": "Gestisci conti, saldi e visibilità dei conti. Puoi registrare il numero di banconote e monete indipendentemente dal saldo.",
+    "galleryHistoricalNote": "L’anteprima mostra alcune schermate senza permettere l’inserimento o il salvataggio dei dati."
   },
   "slides": [
     {
       "title": "Le tue finanze oggi",
-      "caption": "Saldo, reddito e spesa recente",
-      "copy": "La vera schermata iniziale di KOVA con i record locali di Marta, un utente fittizio. La stessa storia finanziaria anima ogni schermo di questo tour."
+      "caption": "Dashboard principale e panoramica giornaliera.",
+      "copy": "I dati finanziari restano su questo dispositivo. Non servono account cloud KOVA, registrazione o sincronizzazione finanziaria cloud."
     },
     {
       "title": "Conti",
-      "caption": "Conto corrente, risparmio e contanti",
-      "copy": "Tre conti locali organizzano le finanze quotidiane. I saldi includono acquisti, salari e trasferimenti tra i tuoi conti. Nessun collegamento bancario."
+      "caption": "Gestisci i saldi e la visibilità del conto.",
+      "copy": "Gestisci conti, saldi e visibilità dei conti. Puoi registrare il numero di banconote e monete indipendentemente dal saldo."
     },
     {
       "title": "Transazioni",
-      "caption": "Sei mesi di registrazioni quotidiane",
-      "copy": "Generi alimentari, caffè, trasporti, affitto e stipendio. Importi e date diversi creano una cronologia realistica, non un elenco di transazioni identiche."
+      "caption": "Tieni traccia di spese, entrate, trasferimenti e rimborsi.",
+      "copy": "Aggiungi spese con importo, data e categoria. Consulta le transazioni registrate per categoria."
     },
     {
       "title": "Budget e limiti",
-      "caption": "Piani di spesa e utilizzo corrente",
-      "copy": "I limiti mensili per cibo, intrattenimento e trasporti confrontano i piani con la spesa registrata. Gli importi provengono dallo stesso profilo demo."
+      "caption": "Imposta limiti e monitora i progressi mensili.",
+      "copy": "Imposta limiti per categoria. Controlla quanto è stato utilizzato e quanto resta nel periodo corrente."
     },
     {
       "title": "Pagamenti ricorrenti",
-      "caption": "Affitto, internet, telefono e abbonamenti",
+      "caption": "Tieni traccia di abbonamenti, affitti e fatture ricorrenti.",
       "copy": "Le fatture ricorrenti hanno le proprie date di scadenza e la cronologia dei pagamenti. KOVA organizza i record; non trasferisce né raccoglie denaro."
     },
     {
       "title": "Rapporti · Pro",
-      "caption": "Riepiloghi delle voci registrate",
-      "copy": "Grafici e riepiloghi vengono calcolati da KOVA dalle transazioni locali. I dati sono fittizi, ma lo schermo e i calcoli provengono dall'app in esecuzione."
+      "caption": "Reddito · Spese · Flusso di cassa netto",
+      "copy": "Consulta rapporti su entrate e spese e previsioni basate sullo storico registrato. La disponibilità delle analisi dipende dalla quantità di dati."
     },
     {
       "title": "Calendario finanziario · Pro",
@@ -204,7 +214,7 @@
     {
       "title": "Note",
       "caption": "Piani, elenchi e dettagli quotidiani",
-      "copy": "Un piano per i fondi di emergenza e appunti di viaggio del fine settimana archiviati localmente insieme alle finanze. Questo è contenuto demo, non note private di un'altra persona."
+      "copy": "Cattura appunti, idee e contesto finanziario collegato."
     }
   ],
   "shell": {
@@ -253,9 +263,9 @@
     },
     "status": {
       "label": "Stato del progetto",
-      "title": "Le tue finanze quotidiane. Una versione in corso.",
+      "title": "Iscrizione al test chiuso di KOVA",
       "intro": "Sono aperte le candidature al test chiuso di KOVA. Se verrai aggiunto al test, riceverai un invito separato. L’app non è ancora disponibile al pubblico.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "badge": "2026-12-01 · Versione in sviluppo 1.0.9.0.2.0 (16)",
       "cards": [
         [
           "Cosa porta la prima versione",
@@ -267,7 +277,7 @@
         ],
         [
           "Le tue finanze rimangono locali",
-          "KOVA memorizza i record finanziari sul tuo telefono. Google Play gestisce separatamente l'acquisto di abbonamenti opzionali, il ripristino e i controlli di accesso. Non viene offerta alcuna sincronizzazione cloud finanziaria o connessione bancaria."
+          "KOVA memorizza i record finanziari sul tuo telefono. Google Play gestisce separatamente l'acquisto di abbonamenti opzionali, il ripristino e i controlli di accesso. Non viene offerta alcuna sincronizzazione cloud finanziaria o connessione bancaria. Con l’accesso facoltativo alle notifiche Android, KOVA riconosce alcuni pagamenti sul dispositivo. Sei tu a verificare e confermare ogni suggerimento."
         ],
         [
           "Sono aperte le candidature al test chiuso di KOVA",
@@ -296,7 +306,7 @@
     },
     "roadmap": {
       "label": "Tabella di marcia",
-      "title": "Una prima uscita utile, con spazio per crescere.",
+      "title": "Piano per la prima versione",
       "intro": "La prima versione combina una base locale gratuita e Premium opzionale. Ecco cosa stiamo preparando prima del lancio, senza una scadenza non confermata.",
       "badge": "Prima versione · Android",
       "cards": [
@@ -330,7 +340,7 @@
     },
     "security": {
       "label": "Privacy e sicurezza",
-      "title": "La privacy è la nostra massima priorità.",
+      "title": "Dati finanziari sul tuo dispositivo.",
       "intro": "Lavoriamo per rendere KOVA il più sicuro possibile. I registri finanziari rimangono sul tuo telefono. Gli acquisti facoltativi su Play e questo sito web hanno flussi di dati separati, spiegati di seguito.",
       "badge": "Finanze locali · acquisti opzionali separati",
       "cards": [
@@ -352,11 +362,15 @@
         ],
         [
           "Questo sito web è separato",
-          "Le analisi del sito e i cookie analitici sono disattivati. Il sito può ricordare la lingua, ma non accede ai dati finanziari dell’app."
+          "Le analisi del sito e i cookie analitici sono disattivati. Il sito può ricordare la lingua, ma non accede ai dati finanziari dell’app. Se scegli manualmente la modalità chiara o scura, la preferenza viene salvata in locale nel browser. La modalità automatica non salva alcuna preferenza di tema."
         ],
         [
           "Segnala in tutta sicurezza",
           "Contatta contact@kovacompass.app con l'app e la versione Android e procedi utilizzando i dati di esempio. Non inviare password, acquistare token, backup completi o registri finanziari reali."
+        ],
+        [
+          "Suggerimenti di pagamento",
+          "Con l’accesso facoltativo alle notifiche Android, KOVA riconosce alcuni pagamenti sul dispositivo. Sei tu a verificare e confermare ogni suggerimento. Supporta solo alcuni formati Google Wallet e app bancarie supportate, non SMS, email o accesso bancario. Entrate e uscite richiedono conferma. Per rimborsi e trasferimenti usa il normale percorso manuale. Eventi annullati, rifiutati, in attesa o ambigui non creano transazioni. Controlla direzione, importo, valuta, conto e categoria. È un aiuto, non un estratto conto. Richiede l'autorizzazione di accesso alle notifiche. Un backup cifrato che esporti può includere i suggerimenti. Puoi disattivare il rilevamento nelle impostazioni."
         ]
       ],
       "actions": [
@@ -376,10 +390,14 @@
     },
     "updates": {
       "label": "Aggiornamenti",
-      "title": "Una base libera. Opzionale Premium. Finanze locali.",
-      "intro": "Nella panoramica tornano le azioni rapide e la scelta delle date sulla griglia mensile. Tocca una categoria di spesa per vederne i movimenti.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "title": "Modifiche nell’app",
+      "intro": "Gestisci conti, saldi e visibilità dei conti. Puoi registrare il numero di banconote e monete indipendentemente dal saldo. Imposta un obiettivo di reddito e segui le entrate nel periodo scelto. È una funzione separata: le spese non aumentano i progressi verso questo obiettivo.",
+      "badge": "2026-12-01 · Versione in sviluppo 1.0.9.0.2.0 (16)",
       "cards": [
+        [
+          "2026-12-01 · Versione in sviluppo 1.0.9.0.2.0 (16)",
+          "Gestisci i saldi e la visibilità del conto. Registra le banconote per spese ed entrate separatamente dal saldo. Registra le monete separatamente da banconote e saldo. Contano solo le operazioni assegnate manualmente a questo obiettivo o limite. Le operazioni di ogni conto selezionato vengono conteggiate automaticamente. Le operazioni delle categorie selezionate e delle relative sottocategorie vengono conteggiate automaticamente. Con l’accesso facoltativo alle notifiche Android, KOVA riconosce alcuni pagamenti sul dispositivo. Sei tu a verificare e confermare ogni suggerimento."
+        ],
         [
           "2026-11-25 · Android 1.0.9.0.0.1 (13)",
           "Sono aperte le candidature al test chiuso di KOVA. Se verrai aggiunto al test, riceverai un invito separato. L’app non è ancora disponibile al pubblico."
@@ -427,7 +445,7 @@
     },
     "contact": {
       "label": "Contatto",
-      "title": "Parliamo di KOVA.",
+      "title": "Contatta il team",
       "intro": "Domande sull'app, un problema o sulla privacy? Scrivi al contatto qui sotto. Segui i canali KOVA esistenti per le notizie sul lancio.",
       "badge": "KOVA Development · marchio del progetto",
       "cards": [
@@ -527,7 +545,7 @@
   "legal": {
     "language": "Lingua",
     "back": "Casa",
-    "source": "Contenuti utilizzati dall'app KOVA",
+    "source": "Bozza precedente del documento sul sito",
     "loading": "Caricamento documento...",
     "error": "Impossibile caricare il documento.",
     "privacy": "Privacy",
@@ -553,8 +571,8 @@
     },
     "descriptions": {
       "404": "Questa pagina KOVA non esiste. Torna alla panoramica dell'app, agli aggiornamenti o ai contatti.",
-      "index": "Pianifica spese, budget e reddito lavorativo con KOVA per Android. Dati finanziari locali, base gratuita e Premium opzionale. Prima versione pubblica in preparazione.",
-      "status": "KOVA per Android sta preparando una prima versione con una base gratuita e Premium opzionale. Visualizza l'ambito, i progressi e i canali di lancio. I download non sono ancora disponibili.",
+      "index": "KOVA per Android: registra manualmente spese, entrate e budget sul tuo dispositivo. Iscrizioni aperte per la beta chiusa.",
+      "status": "Sono aperte le candidature al test chiuso di KOVA. Se verrai aggiunto al test, riceverai un invito separato. L’app non è ancora disponibile al pubblico.",
       "roadmap": "Segui la preparazione della versione Android di KOVA: una base locale gratuita, Premium opzionale, controlli finali e Google Play. Nessuna data di lancio non confermata.",
       "updates": "Aggiornamenti del progetto KOVA: finanze Android offline, schermate autentiche delle app, esportazione dei dati e progressi verso la prima versione pubblica.",
       "security": "I dati finanziari restano sul tuo telefono. Scopri la protezione locale dei dati in KOVA. Le analisi del sito e i cookie analitici sono disattivati.",
@@ -573,5 +591,5 @@
     "language": "Lingua del sito",
     "pendingDecision": "In attesa di conferma del proprietario prima della pubblicazione"
   },
-  "cookies": "<section data-doc-lang=\"it\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Le statistiche sono disattivate.</h1><p>Il sito non avvia Google Analytics né cookie analitici, anche se hai dato il consenso in precedenza.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Ricordiamo la lingua scelta. I cookie tecnici possono anche ricordare che le statistiche sono disattivate.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>I precedenti cookie analitici vengono rimossi alla prossima visita. Questo non elimina i dati già inviati a Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=it\" data-shell-label=\"privacy\">Informativa sulla privacy</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"it\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Le statistiche sono disattivate.</h1><p>Il sito non avvia Google Analytics né cookie analitici, anche se hai dato il consenso in precedenza.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Ricordiamo la lingua scelta. I cookie tecnici possono anche ricordare che le statistiche sono disattivate.</p><p data-theme-preference-disclosure>Se scegli manualmente la modalità chiara o scura, la preferenza viene salvata in locale nel browser. La modalità automatica non salva alcuna preferenza di tema.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>I precedenti cookie analitici vengono rimossi alla prossima visita. Questo non elimina i dati già inviati a Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=it\" data-shell-label=\"privacy\">Informativa sulla privacy</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

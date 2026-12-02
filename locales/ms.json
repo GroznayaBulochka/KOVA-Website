@@ -1,7 +1,7 @@
 {
   "home": {
     "skip": "Langkau ke kandungan",
-    "tagline": "Kewangan di satu tempat.",
+    "tagline": "Rekod kewangan peribadi.",
     "language": "Bahasa",
     "openMenu": "Buka menu",
     "close": "tutup",
@@ -11,9 +11,9 @@
     "navLegal": "Dokumen",
     "navRoadmap": "Pelan hala tuju",
     "heroKicker": "KOVA: Money & Budget · Android · Beta",
-    "heroTitle": "Perbelanjaan. Bajet.<br><em>Pendapatan kerja.</em>",
-    "heroCopy": "KOVA membantu mengurus wang harian: rekod perbelanjaan, rancang belanjawan dan lihat baki untuk matlamat anda. Dibayar mengikut jam? Hubungkan waktu kerja dengan anggaran pendapatan dan lihat seluruh bulan di satu tempat.",
-    "heroPrivacy": "Kewangan anda ialah urusan peribadi anda. Kami membina KOVA dengan teliti supaya data kewangan kekal bersama anda, pada telefon anda, dan tidak sampai kepada pihak ketiga.",
+    "heroTitle": "Bajet dan perbelanjaan<br><em>di telefon anda.</em>",
+    "heroCopy": "Rekod perbelanjaan dan pendapatan, tetapkan had dan pantau sasaran pendapatan. KOVA Premium juga membolehkan anda menganggarkan pendapatan daripada waktu dan jadual kerja.",
+    "heroPrivacy": "Rekod kewangan kekal pada telefon, tanpa muat naik automatik ke awan.",
     "projectStatus": "Semak status projek",
     "watchVideo": "Lihat aplikasinya",
     "pauseVideo": "jeda",
@@ -36,12 +36,12 @@
     "featureCalendar": "Kalendar",
     "featureCalendarCopy": "Pro · Kumpulkan tarikh bil, bayaran masuk dan acara kewangan lain dalam satu kalendar.",
     "featureReports": "Laporan",
-    "featureReportsCopy": "Pro · Bandingkan pendapatan dan perbelanjaan, kenal pasti corak dan lihat ramalan berdasarkan rekod anda.",
+    "featureReportsCopy": "Pro · Semak laporan pendapatan dan perbelanjaan serta ramalan berdasarkan sejarah rekod. Ketersediaan analisis bergantung pada jumlah data.",
     "featureGoals": "Matlamat",
-    "featureGoalsCopy": "Pilih matlamat simpanan, tetapkan jumlah yang diperlukan dan pantau kemajuan.",
+    "featureGoalsCopy": "Jejaki kemajuan ke arah matlamat pendapatan anda.",
     "clarityKicker": "Aplikasi itu",
-    "clarityTitle": "Lihat ke dalam KOVA.",
-    "clarityCopy": "Skrin KOVA sebenar dengan data contoh. Lihat cara merekod perbelanjaan, merancang belanjawan dan mengurus wang harian.",
+    "clarityTitle": "Pratonton aplikasi",
+    "clarityCopy": "Skrin aplikasi sebenar dengan data rekaan. Hanya beberapa peralihan tersedia dalam pratonton, dan data tidak boleh disimpan.",
     "clarityAccounts": "Akaun, urus niaga dan kategori",
     "clarityReports": "Laporan dan ramalan",
     "clarityWork": "Kerja & Pendapatan",
@@ -54,20 +54,20 @@
     "screenFeatures": "Tema ringan",
     "screenFeaturesCopy": "Data yang sama, rupa yang berbeza",
     "screenWork": "Nota tempatan",
-    "screenWorkCopy": "Antara muka aplikasi dalam bahasa Inggeris · 2026-10-29",
+    "screenWorkCopy": "Data demo rekaan · 2026-12-02",
     "securityKicker": "Privasi",
-    "securityTitle": "Privasi ialah keutamaan utama kami.",
-    "securityCopy": "Rekod kewangan kekal pada peranti ini. Akaun awan KOVA, pendaftaran atau penyegerakan kewangan awan tidak diperlukan. Pembelian disemak melalui Google Play tanpa pelayan KOVA. Akses boleh kekal tersedia di luar talian sehingga 48 jam selepas semakan bersambung. But semula atau perubahan jam yang ketara memerlukan pemeriksaan lain. Tamat tempoh langganan yang tepat tidak tersedia dalam apl ini; lihat Google Play.",
+    "securityTitle": "Data kewangan pada peranti anda.",
+    "securityCopy": "Rekod kewangan kekal pada peranti ini. Akaun awan KOVA, pendaftaran atau penyegerakan kewangan awan tidak diperlukan. Premium mungkin kekal tersedia di luar talian sehingga 48 jam selepas semakan Google Play. Mula semula atau perubahan jam yang besar memerlukan semakan semula. Rekod kewangan dan fungsi asas Free kekal tersedia.",
     "securityModel": "Baca tentang keselamatan",
     "secureLocal": "Penyulitan tempatan",
     "secureOwner": "Pengasingan data",
     "secureOwnerCopy": "Rekod diberikan kepada pemiliknya",
     "secureNoBank": "Tiada kata laluan bank",
     "secureNoBankCopy": "KOVA tidak bersambung ke bank anda",
-    "secureOnline": "Data anda, pilihan anda",
+    "secureOnline": "Sandaran dan eksport",
     "secureOnlineCopy": "Sandaran dan eksport manual",
     "legalKicker": "Dokumen",
-    "legalTitle": "Dasar KOVA.",
+    "legalTitle": "Dokumen dan dasar",
     "legalCopy": "Privasi apl dan syarat langganan ialah draf yang menunggu kelulusan akhir. Tapak web mempunyai maklumat kuki dan analitik yang berasingan.",
     "privacyTitle": "Dasar Privasi",
     "privacyCopy": "Kewangan tempatan, pembelian dan sokongan Google Play.",
@@ -82,7 +82,7 @@
     "cookieSettings": "tetapan",
     "navFaq": "Soalan Lazim",
     "navStatus": "Projek",
-    "galleryHint": "Ketik butang dalam telefon. Buka “Lagi” untuk meneroka skrin lain.",
+    "galleryHint": "Ketik butang aktif pada skrin atau pilih skrin daripada senarai.",
     "secureLocalCopy": "Pangkalan data yang disulitkan pada peranti anda",
     "projectKicker": "Keluaran pertama",
     "projectHeading": "Pangkalan percuma. Lagi dengan Premium.",
@@ -91,110 +91,120 @@
     "roadmapLink": "Perkara yang sedang kami usahakan",
     "updatesLink": "Kemas kini terkini",
     "faqKicker": "Senang tahu",
-    "faqTitle": "Beberapa jawapan mudah.",
-    "faqCopy": "Sebelum anda mula menggunakan KOVA.",
+    "faqTitle": "Soalan tentang aplikasi",
+    "faqCopy": "Maklumat tentang ketersediaan, data dan fungsi.",
     "faqDownloadQ": "Bolehkah saya memuat turun KOVA lagi?",
     "faqDownloadA": "Permohonan untuk ujian tertutup KOVA kini dibuka. Tulis daripada alamat e-mel Google Play anda atau sertakannya dalam mesej. Jangan hantar kata laluan atau maklumat kewangan. Jika anda diterima, anda akan mendapat jemputan berasingan. Aplikasi belum tersedia untuk umum.",
     "faqOfflineQ": "Adakah aplikasi berfungsi tanpa internet?",
     "faqOfflineA": "Rekod kewangan dan asas Percuma berfungsi secara tempatan. Pembelian, pemulihan dan akses semula Premium pilihan menggunakan Google Play dan memerlukan sambungan. Akses Premium semasa mungkin memerlukan pemeriksaan bersambung baharu selepas sehingga 48 jam atau telefon dimulakan semula. Ini tidak memadamkan rekod anda atau menyekat penggunaan dan eksport asas. Tiada penyegerakan awan kewangan atau sambungan bank ditawarkan.",
     "faqBankQ": "Adakah saya perlu menyambungkan akaun bank saya?",
-    "faqBankA": "Tidak. KOVA tidak meminta kata laluan bank anda. Akaun dalam apl membantu menyusun maklumat kewangan yang anda rekod.",
+    "faqBankA": "Tidak. KOVA tidak meminta kata laluan bank anda. Akaun dalam apl membantu menyusun maklumat kewangan yang anda rekod. Dengan akses pemberitahuan Android pilihan, KOVA mengesan pembayaran tertentu pada peranti. Anda sendiri menyemak dan mengesahkan setiap cadangan.",
     "faqEstimateQ": "Adakah ramalan dan jumlah gaji bersih dijamin?",
     "faqEstimateA": "Tidak. Ia adalah anggaran berdasarkan data dan konfigurasi yang direkodkan. Mereka mungkin berbeza daripada bayaran sebenar dan tidak menggantikan dokumen majikan atau nasihat individu.",
     "faqWebsiteQ": "Bolehkah laman web ini mengakses kewangan saya?",
-    "faqWebsiteA": "Tidak. Laman web ini memperkenalkan projek dan tidak menyambung ke pangkalan data kewangan pada telefon anda. Analitis tapak web pilihan bergantung pada persetujuan anda.",
-    "altHome": "KOVA: Kewangan anda hari ini — data demo fiksyen. Antara muka aplikasi dalam bahasa Inggeris",
-    "altProfile": "KOVA: Akaun — data demo fiksyen. Antara muka aplikasi dalam bahasa Inggeris",
-    "altFeatures": "KOVA: Kewangan anda hari ini — data demo fiksyen. Antara muka aplikasi dalam bahasa Inggeris",
-    "altWork": "KOVA: Kerja & Pendapatan · Pro — Antara muka aplikasi dalam bahasa Inggeris · Pro · 2026-10-29",
+    "faqWebsiteA": "Analitik laman dan kuki analitik dinyahdayakan. Laman tidak boleh mengakses rekod kewangan aplikasi.",
+    "altHome": "KOVA: Kewangan anda hari ini — Data demo rekaan",
+    "altProfile": "KOVA: Akaun — Data demo rekaan",
+    "altFeatures": "KOVA: Kewangan anda hari ini — Data demo rekaan",
+    "altWork": "KOVA: Kerja & Pendapatan · Pro — Data demo rekaan",
     "previous": "Skrin sebelumnya",
     "next": "Skrin seterusnya",
     "navigation": "Navigasi utama",
     "pageTitle": "KOVA — kewangan di satu tempat",
     "faqFreeQ": "Adakah KOVA akan percuma?",
-    "faqFreeA": "KOVA Premium. Perancang Kehidupan · Pro. Sejarah Harga · Pro. Vault · Pro. Premium merangkumi kerja dan pendapatan, kalendar kewangan, semua laporan, imbasan resit dan pusat cukai. Rekod asas, nota, penyulitan, sandaran, pemulihan dan eksport data kekal percuma. Data tersimpan kekal boleh diakses. Operasi baharu dalam modul ini memerlukan Premium. Sandaran dan eksport kekal percuma. Percubaan hanya bermula selepas anda mengesahkan pembelian tawaran yang layak dalam Google Play. 30 hari percuma, kemudian harga yang dipaparkan oleh Google Play sebelum pembelian (Dibilkan setiap bulan / Dibilkan sekali setahun). Diperbaharui secara automatik kecuali dibatalkan sebelum percubaan tamat. Kelayakan ditentukan oleh Google Play.",
-    "tourNote": "Skrin apl sebenar · data demo fiksyen · bukan rakaman video",
+    "faqFreeA": "KOVA Premium · Langganan pilihan untuk alatan tempatan lanjutan. Kewangan setiap hari, rekod dan sandaran anda kekal percuma. Tiada akaun KOVA diperlukan. Rekod anda, ciri asas, sandaran dan eksport biasa kekal tersedia apabila Pro tamat.",
+    "tourNote": "Skrin aplikasi sebenar dengan data rekaan. Hanya beberapa peralihan tersedia dalam pratonton, dan data tidak boleh disimpan.",
     "tourChapters": "Pilih skrin lawatan",
     "factAndroid": "Android 7.0+",
     "factOffline": "Pangkalan percuma",
     "factAccount": "Pilihan Premium",
     "faqBackupQ": "Bagaimanakah saya melindungi data saya atau menukar telefon?",
-    "faqBackupA": "Buat eksport manual yang dilindungi kata laluan dan simpannya dengan selamat di luar telefon anda. Import memerlukan pengesahan dan menggantikan data yang disokong bagi profil yang dipilih. Ia adalah salinan separa, bukan imej aplikasi penuh: imej nota terbenam disertakan, tetapi lampiran luaran dan foto resit memerlukan salinan berasingan. Penerbit tidak boleh memulihkan data daripada awan atau memulihkan kata laluan sandaran anda.",
+    "faqBackupA": "Sandaran manual berkata laluan merangkumi rekod yang disokong dan nota berserta imej dan fail terbenam. Kunci pemasangan, tetapan widget dan peti pemberitahuan tidak disertakan. Pautan kepada lampiran bilik kebal atau foto resit bukan salinan fail; simpan fail asal secara berasingan. Eksport nota berasingan (misalnya TXT atau ZIP) atau resit PDF tidak dilindungi kata laluan sandaran. Semak kandungan, lampiran dan penerima sebelum berkongsi. Selepas pengesahan, import menggantikan data yang disokong profil yang dipilih; simpan salinan terdahulu dan semak fail dan profil destinasi.",
     "faqOcrQ": "Adakah pengimbasan resit berfungsi di luar talian?",
     "faqOcrA": "OCR menggunakan model yang digabungkan dengan apl. Ambil foto atau pilih satu daripada galeri anda melalui pemilih Android. Pengiktirafan boleh menjadi salah — semak jumlah, mata wang dan tarikh sebelum menyimpan. Menafikan akses kamera tidak menyekat pemilihan fail. Pro: Data tersimpan kekal boleh diakses. Operasi baharu dalam modul ini memerlukan Premium. Sandaran dan eksport kekal percuma.",
     "faqDeviceQ": "Peranti dan khalayak yang KOVA untuk mana?",
     "faqDeviceA": "KOVA sedang disediakan untuk telefon Android yang menjalankan Android 7.0 atau lebih baru. Antara muka KOVA menyokong 27 bahasa; keserasian dan semakan bahasa sedang berjalan. Ditujukan untuk umur 13+, tertakluk kepada keperluan kedai dan tempatan. Tiada keluaran iOS atau jam tangan ditawarkan.",
     "aboutKicker": "Apakah itu KOVA?",
-    "aboutTitle": "Kurang tekanan wang. Lebih banyak ruang untuk rancangan anda.",
-    "aboutCopy": "KOVA ialah aplikasi Android untuk kewangan peribadi setiap hari. Simpan perbelanjaan, belanjawan dan waktu kerja bersama-sama, supaya anda boleh melihat apa yang tinggal selepas bil dan merancang bulan hadapan.",
-    "aboutAudience": "Untuk pelajar, pekerja dan sesiapa sahaja yang ingin membuat keputusan yang lebih disengajakan tentang wang mereka sendiri.",
-    "aboutForWhom": "Manfaat KOVA untuk anda",
-    "aboutSpendingTitle": "Lihat ke mana wang anda pergi",
-    "aboutSpendingCopy": "Catat perbelanjaan harian dan cari mengikut kategori. Fahami kos yang membuat perbezaan terbesar pada bulan anda.",
-    "aboutGoalsTitle": "Ketahui apa yang tinggal dalam belanjawan anda",
-    "aboutGoalsCopy": "Tetapkan had kategori dan semak kemajuan semasa anda berbelanja. Rancang pembelian seterusnya dengan pandangan yang lebih jelas tentang apa yang tinggal.",
-    "aboutIncomeTitle": "Rancang sekitar menukar pendapatan",
-    "aboutIncomeCopy": "Pro · Catatkan waktu kerja dan kadar untuk menganggarkan pendapatan. Bawa jadual kerja dan belanjawan bulanan anda ke dalam satu pelan.",
+    "aboutTitle": "Rekod kewangan harian.",
+    "aboutCopy": "KOVA ialah aplikasi Android untuk merekod kewangan peribadi secara manual. Susun transaksi, akaun dan bajet; gunakan alat Premium pilihan jika pendapatan anda berubah-ubah.",
+    "aboutAudience": "Untuk sesiapa yang ingin menyimpan rekod kewangan sendiri, sama ada berpendapatan tetap atau berubah-ubah.",
+    "aboutForWhom": "Fungsi aplikasi",
+    "aboutSpendingTitle": "Merekod perbelanjaan",
+    "aboutSpendingCopy": "Tambah perbelanjaan dengan jumlah, tarikh dan kategori. Semak transaksi yang direkodkan mengikut kategori.",
+    "aboutGoalsTitle": "Had perbelanjaan",
+    "aboutGoalsCopy": "Tetapkan had bagi kategori. Semak jumlah yang telah digunakan dan baki had dalam tempoh semasa.",
+    "aboutIncomeTitle": "Rekod waktu kerja",
+    "aboutIncomeCopy": "Pro · Rekod waktu dan kadar upah untuk menganggarkan pendapatan kerja. Anggaran mungkin berbeza daripada bayaran sebenar.",
     "aboutPrivacy": "Rekod kewangan kekal pada peranti ini. Akaun awan KOVA, pendaftaran atau penyegerakan kewangan awan tidak diperlukan. Simpan semula cek pembelian dengan Google Play. Ia tidak memulihkan atau menyegerakkan rekod kewangan. Premium terpakai di seluruh profil tempatan pada pemasangan ini. Pemasangan semula dan peranti lain memerlukan semakan pembelian yang berasingan. Menukar pelan anda tersedia melalui Google Play.",
-    "aboutAction": "Lihat KOVA dalam tindakan",
+    "aboutAction": "Buka pratonton skrin",
     "gmailCompose": "Tulis dalam Gmail",
     "followLaunch": "Mohon menyertai ujian",
     "downloadApp": "Dapatkannya di Google Play",
     "launchChannel": "contact@kovacompass.app · KOVA Android beta",
-    "workScreenNote": "Antara muka aplikasi dalam bahasa Inggeris · Pro · 2026-10-29",
+    "workScreenNote": "Data demo rekaan · Pro · 2026-12-02",
     "plansKicker": "Dirancang untuk keluaran pertama",
-    "plansTitle": "Pangkalan percuma. Lagi dengan Premium.",
-    "plansCopy": "Ini adalah versi beta. Sesetengah bahagian apl masih diperhalusi dan ralat mungkin berlaku. Pro hanya merangkumi alatan yang disenaraikan di bawah, bukan ciri masa depan yang belum selesai atau dijanjikan. Semak batasan sebelum membeli. Sesetengah alat memerlukan sejarah kewangan yang mencukupi. Pengiraan cukai hanya meliputi negara dan tahun cukai yang disokong. Premium tidak menambah penyegerakan awan.",
+    "plansTitle": "Fungsi Free dan Premium",
+    "plansCopy": "Beta — ralat mungkin berlaku. Hak pengguna kekal terpelihara. Analisis memerlukan data mencukupi. Cukai hanya untuk negara dan tahun yang disokong. Tiada penyegerakan awan.",
     "planFreeTitle": "KOVA Free",
-    "planFreeCopy": "Merakam dan mengawal data anda sendiri setiap hari.",
+    "planFreeCopy": "Merakam dan mengawal data anda sendiri setiap hari. Dengan akses pemberitahuan Android pilihan, KOVA mengesan pembayaran tertentu pada peranti. Anda sendiri menyemak dan mengesahkan setiap cadangan.",
     "planFreeOne": "Akaun, urus niaga dan kategori",
-    "planFreeTwo": "Belanjawan · Matlamat · Bayaran berulang · Nota",
+    "planFreeTwo": "Belanjawan · Matlamat · Bayaran berulang · Nota · Hutang",
     "planFreeThree": "Penyulitan, sandaran & eksport data",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "Langganan pilihan untuk alatan tempatan lanjutan. Kewangan setiap hari, rekod dan sandaran anda kekal percuma. Tiada akaun KOVA diperlukan.",
     "planPremiumOne": "Kerja & Pendapatan · Kalendar Kewangan",
-    "planPremiumTwo": "Laporan · OCR resit tempatan · Pusat Cukai",
-    "planPremiumThree": "Bilik Kebal · Perancang Kehidupan · Sejarah Harga",
+    "planPremiumTwo": "Laporan · Ramalan · Skor KOVA · Nilai Bersih",
+    "planPremiumThree": "OCR resit tempatan · Pusat Cukai · Bilik Kebal · Perancang Kehidupan · Sejarah Harga",
     "plansNote": "KOVA Premium · Percubaan hanya bermula selepas anda mengesahkan pembelian tawaran yang layak dalam Google Play. 30 hari percuma, kemudian harga yang dipaparkan oleh Google Play sebelum pembelian (Dibilkan setiap bulan / Dibilkan sekali setahun). Diperbaharui secara automatik kecuali dibatalkan sebelum percubaan tamat. Kelayakan ditentukan oleh Google Play.",
     "plansDetails": "Baca draf langganan",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "Permohonan untuk ujian tertutup KOVA kini dibuka",
+    "closingTitle": "Pendaftaran ujian tertutup KOVA",
     "closingCopy": "Tulis daripada alamat e-mel Google Play anda atau sertakannya dalam mesej. Jangan hantar kata laluan atau maklumat kewangan. Jika anda diterima, anda akan mendapat jemputan berasingan. Aplikasi belum tersedia untuk umum.",
     "closingSecondary": "Anda juga boleh mendapatkan KOVA di TikTok.",
     "forecastNote": "Ciri muncul apabila anda menggunakan KOVA dan menambah data yang diperlukan. Ini juga terpakai kepada Pro: langganan tidak memaparkan analisis berasaskan data sebelum sejarah berkaitan mencukupi.",
     "faqDataQ": "Berapa banyak data diperlukan untuk setiap analisis?",
-    "faqDataA": "<p>Anda boleh merekod perbelanjaan dan belanjawan dari awal. Laporan asas memerlukan 5 transaksi pada sekurang-kurangnya 3 hari berbeza.</p><ul><li>Anggaran perbelanjaan berubah: sekurang-kurangnya 7 hari pemerhatian dan 2 perbelanjaan dalam 3 bulan terakhir. Ini ialah ambang satu komponen pengiraan, bukan keseluruhan Premium.</li><li>Laporan lanjutan: sekurang-kurangnya 60 hari sejarah, 75 transaksi, 20 hari dengan transaksi dan sekurang-kurangnya 1 belanjawan atau matlamat. Semua syarat mesti dipenuhi.</li><li>Ramalan: sekurang-kurangnya 90 hari sejarah, 100 transaksi dalam 3 bulan berbeza dan pendapatan tetap atau bayaran berulang (direkod atau dikesan). Semua syarat mesti dipenuhi.</li></ul><p>Pembelian Premium tidak menggantikan sejarah yang diperlukan. Rekod profil termasuk data yang diimport dengan betul dikira; tarikh pemasangan sahaja tidak mencukupi. Ramalan kekal sebagai anggaran.</p>"
+    "faqDataA": "<p>Anda boleh merekod perbelanjaan dan belanjawan dari awal. Laporan asas memerlukan 5 transaksi pada sekurang-kurangnya 3 hari berbeza.</p><ul><li>Anggaran perbelanjaan berubah: sekurang-kurangnya 7 hari pemerhatian dan 2 perbelanjaan dalam 3 bulan terakhir. Ini ialah ambang satu komponen pengiraan, bukan keseluruhan Premium.</li><li>Laporan lanjutan: sekurang-kurangnya 60 hari sejarah, 75 transaksi, 20 hari dengan transaksi dan sekurang-kurangnya 1 belanjawan atau matlamat. Semua syarat mesti dipenuhi.</li><li>Ramalan: sekurang-kurangnya 90 hari sejarah, 100 transaksi dalam 3 bulan berbeza dan pendapatan tetap atau bayaran berulang (direkod atau dikesan). Semua syarat mesti dipenuhi.</li></ul><p>Pembelian Premium tidak menggantikan sejarah yang diperlukan. Rekod profil termasuk data yang diimport dengan betul dikira; tarikh pemasangan sahaja tidak mencukupi. Ramalan kekal sebagai anggaran.</p>",
+    "storyGoalTitle": "Matlamat pendapatan",
+    "storyGoalCopy": "Tetapkan sasaran pendapatan dan jejak wang yang diterima dalam tempoh pilihan. Ini ciri berasingan; perbelanjaan tidak meningkatkan kemajuan matlamat ini.",
+    "storyDemo": "Data demo rekaan · Versi pembangunan · 2026-12-01 – 2026-12-02",
+    "storyMotion": "Animasi tatal",
+    "betaVersionLabel": "Versi pembangunan",
+    "featurePaymentSuggestions": "Cadangan pembayaran",
+    "featurePaymentSuggestionsCopy": "Dengan akses pemberitahuan Android pilihan, KOVA mengesan pembayaran tertentu pada peranti. Anda sendiri menyemak dan mengesahkan setiap cadangan.",
+    "featureAccounts": "Akaun",
+    "featureAccountsCopy": "Urus akaun, baki dan keterlihatan akaun. Anda boleh merekod bilangan wang kertas dan syiling secara berasingan daripada baki.",
+    "galleryHistoricalNote": "Pratonton memaparkan beberapa skrin tanpa membenarkan kemasukan atau penyimpanan data."
   },
   "slides": [
     {
       "title": "Kewangan anda hari ini",
-      "caption": "Baki, pendapatan dan perbelanjaan terkini",
-      "copy": "KOVASkrin utama sebenar dengan rekod tempatan untuk Marta, pengguna fiksyen. Sejarah kewangan yang sama menguatkan setiap skrin dalam lawatan ini."
+      "caption": "Papan pemuka utama dan gambaran keseluruhan harian.",
+      "copy": "Rekod kewangan kekal pada peranti ini. Akaun awan KOVA, pendaftaran atau penyegerakan kewangan awan tidak diperlukan."
     },
     {
       "title": "Akaun",
-      "caption": "Akaun semasa, simpanan dan tunai",
-      "copy": "Tiga akaun tempatan mengatur kewangan harian. Baki termasuk pembelian, gaji dan pemindahan antara akaun anda sendiri. Tiada sambungan bank."
+      "caption": "Urus baki dan keterlihatan akaun.",
+      "copy": "Urus akaun, baki dan keterlihatan akaun. Anda boleh merekod bilangan wang kertas dan syiling secara berasingan daripada baki."
     },
     {
       "title": "Transaksi",
-      "caption": "Enam bulan rekod setiap hari",
-      "copy": "Barangan runcit, kopi, pengangkutan, sewa dan gaji. Jumlah dan tarikh yang berbeza mencipta sejarah yang realistik, bukan senarai urus niaga yang sama."
+      "caption": "Jejaki perbelanjaan, pendapatan, pemindahan dan bayaran balik.",
+      "copy": "Tambah perbelanjaan dengan jumlah, tarikh dan kategori. Semak transaksi yang direkodkan mengikut kategori."
     },
     {
       "title": "Belanjawan dan had",
-      "caption": "Pelan perbelanjaan dan penggunaan semasa",
-      "copy": "Had bulanan untuk makanan, hiburan dan pengangkutan membandingkan rancangan dengan perbelanjaan yang direkodkan. Jumlah datang daripada profil demo yang sama."
+      "caption": "Tetapkan had dan jejak kemajuan bulanan.",
+      "copy": "Tetapkan had bagi kategori. Semak jumlah yang telah digunakan dan baki had dalam tempoh semasa."
     },
     {
       "title": "Bayaran berulang",
-      "caption": "Sewa, internet, telefon dan langganan",
+      "caption": "Jejaki langganan, sewa dan bil berulang.",
       "copy": "Bil berulang mempunyai tarikh akhir dan sejarah pembayarannya sendiri. KOVA menyusun rekod; ia tidak memindahkan atau mengumpul wang."
     },
     {
       "title": "Laporan · Pro",
-      "caption": "Ringkasan catatan yang direkodkan",
-      "copy": "Carta dan ringkasan dikira oleh KOVA daripada urus niaga tempatan. Data tersebut adalah rekaan, tetapi skrin dan pengiraan datang daripada apl yang sedang berjalan."
+      "caption": "Pendapatan · Perbelanjaan · Aliran Tunai Bersih",
+      "copy": "Semak laporan pendapatan dan perbelanjaan serta ramalan berdasarkan sejarah rekod. Ketersediaan analisis bergantung pada jumlah data."
     },
     {
       "title": "Kalendar kewangan · Pro",
@@ -204,7 +214,7 @@
     {
       "title": "Nota",
       "caption": "Pelan, senarai dan butiran harian",
-      "copy": "Pelan dana kecemasan dan nota perjalanan hujung minggu yang disimpan secara tempatan bersama kewangan. Ini adalah kandungan demo, bukan nota peribadi orang lain."
+      "copy": "Tangkap nota, idea dan konteks kewangan terpaut."
     }
   ],
   "shell": {
@@ -253,9 +263,9 @@
     },
     "status": {
       "label": "Status projek",
-      "title": "Kewangan harian anda. Keluaran sedang dijalankan.",
+      "title": "Pendaftaran ujian tertutup KOVA",
       "intro": "Permohonan untuk ujian tertutup KOVA kini dibuka. Jika anda diterima, anda akan mendapat jemputan berasingan. Aplikasi belum tersedia untuk umum.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "badge": "2026-12-01 · Versi pembangunan 1.0.9.0.2.0 (16)",
       "cards": [
         [
           "Apa yang dibawa keluaran pertama",
@@ -267,7 +277,7 @@
         ],
         [
           "Kewangan anda kekal tempatan",
-          "KOVA menyimpan rekod kewangan pada telefon anda. Google Play mengendalikan pembelian langganan pilihan, memulihkan dan mengakses semakan secara berasingan. Tiada penyegerakan awan kewangan atau sambungan bank ditawarkan."
+          "KOVA menyimpan rekod kewangan pada telefon anda. Google Play mengendalikan pembelian langganan pilihan, memulihkan dan mengakses semakan secara berasingan. Tiada penyegerakan awan kewangan atau sambungan bank ditawarkan. Dengan akses pemberitahuan Android pilihan, KOVA mengesan pembayaran tertentu pada peranti. Anda sendiri menyemak dan mengesahkan setiap cadangan."
         ],
         [
           "Permohonan untuk ujian tertutup KOVA kini dibuka",
@@ -296,7 +306,7 @@
     },
     "roadmap": {
       "label": "Pelan hala tuju",
-      "title": "Keluaran pertama yang berguna, dengan ruang untuk berkembang.",
+      "title": "Pelan keluaran pertama",
       "intro": "Keluaran pertama menggabungkan pangkalan tempatan percuma dan pilihan Premium. Inilah yang kami sediakan sebelum pelancaran, tanpa tarikh akhir yang belum disahkan.",
       "badge": "Keluaran pertama · Android",
       "cards": [
@@ -330,7 +340,7 @@
     },
     "security": {
       "label": "Privasi dan keselamatan",
-      "title": "Privasi adalah keutamaan kami.",
+      "title": "Data kewangan pada peranti anda.",
       "intro": "Kami berusaha untuk menjadikan KOVA seaman mungkin. Rekod kewangan kekal pada telefon anda. Pembelian Play Pilihan dan tapak web ini mempunyai aliran data yang berasingan, diterangkan di bawah.",
       "badge": "Kewangan tempatan · pembelian pilihan berasingan",
       "cards": [
@@ -352,11 +362,15 @@
         ],
         [
           "Laman web ini adalah berasingan",
-          "Analitik laman dan kuki analitik dinyahdayakan. Laman boleh mengingati bahasa tetapi tidak boleh mengakses rekod kewangan aplikasi."
+          "Analitik laman dan kuki analitik dinyahdayakan. Laman boleh mengingati bahasa tetapi tidak boleh mengakses rekod kewangan aplikasi. Jika anda memilih mod cerah atau gelap secara manual, pilihan itu disimpan secara setempat dalam pelayar. Mod automatik tidak menyimpan pilihan tema."
         ],
         [
           "Laporkan dengan selamat",
           "Hubungi contact@kovacompass.app dengan apl dan versi Android serta langkah menggunakan data contoh. Jangan hantar kata laluan, beli token, sandaran penuh atau rekod kewangan sebenar."
+        ],
+        [
+          "Cadangan pembayaran",
+          "Dengan akses pemberitahuan Android pilihan, KOVA mengesan pembayaran tertentu pada peranti. Anda sendiri menyemak dan mengesahkan setiap cadangan. Hanya format Google Wallet dan aplikasi bank yang disokong tertentu disokong, bukan SMS, e-mel atau akses bank. Pendapatan dan belanja memerlukan pengesahan. Gunakan aliran manual biasa untuk bayaran balik dan pindahan. Peristiwa dibatalkan, ditolak, tertunda atau tidak jelas tidak mencipta transaksi. Semak arah, amaun, mata wang, akaun dan kategori. Ini bantuan, bukan penyata bank. Memerlukan kebenaran Akses Pemberitahuan. Sandaran disulitkan yang anda eksport boleh mengandungi cadangan. Anda boleh mematikan pengesanan dalam Tetapan."
         ]
       ],
       "actions": [
@@ -376,10 +390,14 @@
     },
     "updates": {
       "label": "Kemas kini",
-      "title": "Pangkalan percuma. Pilihan Premium. Kewangan tempatan.",
-      "intro": "Tindakan pantas dan pemilih tarikh kalendar bulanan kembali pada paparan ringkasan. Ketik kategori perbelanjaan untuk melihat transaksinya.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "title": "Perubahan dalam aplikasi",
+      "intro": "Urus akaun, baki dan keterlihatan akaun. Anda boleh merekod bilangan wang kertas dan syiling secara berasingan daripada baki. Tetapkan sasaran pendapatan dan jejak wang yang diterima dalam tempoh pilihan. Ini ciri berasingan; perbelanjaan tidak meningkatkan kemajuan matlamat ini.",
+      "badge": "2026-12-01 · Versi pembangunan 1.0.9.0.2.0 (16)",
       "cards": [
+        [
+          "2026-12-01 · Versi pembangunan 1.0.9.0.2.0 (16)",
+          "Urus baki dan keterlihatan akaun. Jejak bilangan wang kertas untuk perbelanjaan dan pendapatan secara berasingan daripada baki. Kira syiling berasingan daripada wang kertas dan baki. Hanya transaksi yang anda kaitkan dengan sasaran atau had ini dikira. Transaksi daripada setiap akaun yang dipilih dikira secara automatik. Transaksi dalam kategori dan subkategori yang dipilih dikira secara automatik. Dengan akses pemberitahuan Android pilihan, KOVA mengesan pembayaran tertentu pada peranti. Anda sendiri menyemak dan mengesahkan setiap cadangan."
+        ],
         [
           "2026-11-25 · Android 1.0.9.0.0.1 (13)",
           "Permohonan untuk ujian tertutup KOVA kini dibuka. Jika anda diterima, anda akan mendapat jemputan berasingan. Aplikasi belum tersedia untuk umum."
@@ -427,7 +445,7 @@
     },
     "contact": {
       "label": "Kenalan",
-      "title": "Mari bincang tentang KOVA.",
+      "title": "Hubungi pasukan",
       "intro": "Soalan tentang apl, masalah atau privasi? Tulis kepada kenalan di bawah. Ikuti saluran KOVA sedia ada untuk berita pelancaran.",
       "badge": "KOVA Development · jenama projek",
       "cards": [
@@ -527,7 +545,7 @@
   "legal": {
     "language": "Bahasa",
     "back": "Rumah",
-    "source": "Kandungan yang digunakan oleh apl KOVA",
+    "source": "Draf dokumen terdahulu di laman web",
     "loading": "Memuatkan dokumen…",
     "error": "Dokumen tidak dapat dimuatkan.",
     "privacy": "Privasi",
@@ -553,8 +571,8 @@
     },
     "descriptions": {
       "404": "Halaman KOVA ini tidak wujud. Kembali ke gambaran keseluruhan apl, kemas kini atau kenalan.",
-      "index": "Rancang perbelanjaan, belanjawan dan pendapatan kerja dengan KOVA untuk Android. Data kewangan tempatan, asas percuma dan pilihan Premium. Siaran awam pertama sebagai persediaan.",
-      "status": "KOVA untuk Android sedang menyediakan keluaran pertama dengan asas percuma dan Premium pilihan. Lihat skop, kemajuan dan saluran pelancaran. Muat turun belum tersedia lagi.",
+      "index": "KOVA untuk Android: rekod perbelanjaan, pendapatan dan bajet secara manual pada peranti. Pendaftaran beta tertutup dibuka.",
+      "status": "Permohonan untuk ujian tertutup KOVA kini dibuka. Jika anda diterima, anda akan mendapat jemputan berasingan. Aplikasi belum tersedia untuk umum.",
       "roadmap": "Ikuti penyediaan keluaran Android KOVA: pangkalan tempatan percuma, Premium pilihan, semakan akhir dan Google Play. Tiada tarikh pelancaran yang belum disahkan.",
       "updates": "KOVA kemas kini projek: luar talian Android kewangan, skrin apl tulen, eksport data dan kemajuan ke arah keluaran awam yang pertama.",
       "security": "Data kewangan kekal pada telefon anda. Ketahui perlindungan data setempat dalam KOVA. Analitik laman dan kuki analitik dinyahaktifkan.",
@@ -573,5 +591,5 @@
     "language": "Bahasa tapak",
     "pendingDecision": "Menunggu pengesahan pemilik sebelum diterbitkan"
   },
-  "cookies": "<section data-doc-lang=\"ms\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analitik dihentikan.</h1><p>Laman web tidak menjalankan Google Analytics atau kuki analitik, walaupun anda pernah memberikan persetujuan.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Kami mengingati bahasa pilihan anda. Kuki teknikal juga boleh mengingati bahawa analitik dilumpuhkan.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Kuki analitik terdahulu dipadamkan pada lawatan seterusnya. Ini tidak memadamkan data yang telah dihantar kepada Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=ms\" data-shell-label=\"privacy\">Dasar Privasi</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"ms\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analitik dihentikan.</h1><p>Laman web tidak menjalankan Google Analytics atau kuki analitik, walaupun anda pernah memberikan persetujuan.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Kami mengingati bahasa pilihan anda. Kuki teknikal juga boleh mengingati bahawa analitik dilumpuhkan.</p><p data-theme-preference-disclosure>Jika anda memilih mod cerah atau gelap secara manual, pilihan itu disimpan secara setempat dalam pelayar. Mod automatik tidak menyimpan pilihan tema.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Kuki analitik terdahulu dipadamkan pada lawatan seterusnya. Ini tidak memadamkan data yang telah dihantar kepada Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=ms\" data-shell-label=\"privacy\">Dasar Privasi</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

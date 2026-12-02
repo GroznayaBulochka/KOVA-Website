@@ -4,9 +4,11 @@ import {readFile,copyFile,mkdir,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
-import {websiteLegalDraft} from './current-website-legal.mjs';
+import {websiteLegalDraft,websiteDraftsMayBeMirrored} from './current-website-legal.mjs';
 const root=fileURLToPath(new URL('..',import.meta.url));
 const app=resolve(root,'../KOVA-App');
+const owner=JSON.parse(await readFile(resolve(app,'docs/release/OWNER_CONFIRMED_LEGAL_FACTS.json'),'utf8'));
+if(!websiteDraftsMayBeMirrored(owner))throw Error('Local Android legal drafts are not authorized for website publication. Preserve pinned website drafts; obtain explicit document and publication approval before mirroring.');
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const artifacts=[];
 const copy=async(source,destination,kind,language,documentKind)=>{

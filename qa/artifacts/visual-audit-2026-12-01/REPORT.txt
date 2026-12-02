@@ -1,0 +1,51 @@
+KOVA — audyt treści, wyglądu i działania strony
+Data: 2026-12-01
+
+WYNIK
+Nowa strona jest gotowa do oceny i lokalnego przygotowania publikacji. Poniższe kryteria audytu przeszły w obrębie sprawdzonego środowiska; nie jest to gwarancja bezbłędności ani niezależna ocena estetyczna w skali 10/10.
+Podgląd: http://127.0.0.1:4174/?lang=pl#top
+Artefakt produkcyjny: ec6b03ae5f7c2c579394, 474 pliki publiczne, published:false.
+
+10 OBSZARÓW AUDYTU
+01. Aktualność produktu — PASS. Stan kodu aplikacji 1.0.9.0.2.0 (16), źródło release.properties / f25b9dc4; wyraźnie oznaczony jako wersja rozwojowa, nie jako opublikowana wersja Google Play. Zapisy do zamkniętego testu i mailto/Gmail są zachowane; bez niepotwierdzonej daty premiery, ceny i publicznego pobierania.
+02. Spójność marki — PASS. Paleta pochodzi z bieżących KovaTokens.kt. Ciepła biel #FAFAF8, czerń #0B0C09, złoto #946400 (jasny) i #F8BB45 (ciemny), neutralne powierzchnie, czytelne karty i spójne promienie. Automatyczny motyw i ręczna preferencja działają. Nowa grafika OG/Twitter korzysta z tego samego stylu.
+03. Pierwsze wrażenie — PASS. Jeden duży, prawdziwy ekran telefonu, krótsza obietnica korzyści, czytelny komunikat prywatności, widoczne CTA i status beta. Układ 1280x720 mieści CTA i telefon. Na 390px krótszy nagłówek i przyciski są widoczne przed telefonem.
+04. Prezentacja produktu — PASS. Przywrócono trzy sceny sterowane przewijaniem: formularz wydatku, limit budżetowy, cel przychodu. W obie strony działa naturalny scroll, klawiatura i kotwice. Sceny pokazują niezależne fikcyjne przykłady, nie automatyczną zmianę celu po wydatku. Statyczny wariant na małych ekranach i przy ograniczeniu ruchu.
+05. Funkcjonalność i treść — PASS. 8 kart z konkretnymi opisami, w tym opcjonalne lokalne podpowiedzi płatności z powiadomień Androida (użytkownik sprawdza każdą sugestię), konta/ewidencja gotówki oraz cele przychodowe. Free/Premium, warunki analiz, backup, prywatność i aktualności dopasowano do potwierdzonego źródła. Nie obiecuje się funkcji niezweryfikowanych w publicznej sprzedaży.
+06. Interaktywny telefon — PASS. 13 obrazów aplikacji i menu Więcej (14 widoków); 7 świeższych zrzutów z 15 i 21 listopada. Prawdziwy ekran dodawania wydatku, zakładki celów oraz karta szczegółów, cofanie i dostępne skróty. Zapis danych, obliczenia oraz operacje finansowe nie są symulowane. Usunięto z nawigacji nieaktualne tworzenie celów oszczędnościowych; wcześniejsze źródła i dowody zachowano. Każdy ekran ma datę. Weryfikacja pikseli i SHA w qa/artifacts/phone-refresh-2026-12-01/provenance.json.
+07. Nawigacja i podstrony — PASS. Wspólny nagłówek i stopka na wszystkich stronach, czytelna hierarchia Projekt/Informacje, menu z obsługą fokusu i Escape, automatycznie podświetlana sekcja. Bezpośrednie kotwice po załadowaniu galerii nie przeskakują do sąsiednich sekcji; CTA podglądu zapisuje #screens i przeglądarkowy Wstecz wraca do sceny.
+08. Responsywność i języki — PASS. Browser 360x800, 390x844, 768x1024, 1024x768, 1280x720, 1440x900. Kontrola 27 stron głównych przy szerokości 360px, również ar/pnb/ur/fa RTL, bez poziomego przepełnienia. 18 kontroli dziewięciu polskich podstron w 360 i 1440px. Wybrany język ukraiński zachował się po wejściu na adres główny, następnie przywrócono polski.
+09. Dostępność — PASS w sprawdzonym zakresie. 34 kombinacje kontrastu (minimum 4,51:1), semantyczne nagłówki, statyczne obrazy i 27 języków bez JS, menu mobilne i przejście na inną podstronę bez skryptów, widoczny fokus, przejścia klawiaturowe, Escape/lightbox, 44px skróty demonstracji. Ograniczony ruch w Node VM i ręczny przełącznik w przeglądarce; nie zmieniano globalnego ustawienia Windows.
+10. SEO, wydajność i release — PASS. 41 grup npm test, zero błędów; 898 kontroli SEO, 780 kontroli wersjonowania, 297 wygenerowanych stron w 27 językach, 189 indeksowalnych adresów produkcyjnych, canonical, hreflang, sitemap i OG. Analityka pozostaje wyłączona. Nie dodano zależności runtime, fontów z Internetu, WebGL ani systemu przechwytywania przewijania. Obrazy 360/720 WebP, rozmiary zarezerwowane, animacje poza sekcją nie pracują w stałej pętli. OG 152 484 B zamiast 527 764 B (około 71% mniej). Finalny build publiczny i lokalny audyt indeksowania przechodzą.
+
+PRZEBIEG KONTROLI I POPRAWKI
+- Po audycie zmniejszono nagłówek mobilny i wyeliminowano powtarzające się instrukcje galerii.
+- Zmiana układu po asynchronicznym wczytaniu telefonu wcześniej przesuwała kotwice; poprawiono re-anchoring po pierwszym obrazie, bez nadpisywania interakcji użytkownika i nawigacji wstecz.
+- Poprawiono rozmiar urządzenia przy krótkim oknie; w finalnej kontroli 1440x900 cały obszar ekranu telefonu był w zakresie y=149..862,33.
+- Zastąpiono nakładające się przejścia obrazów krótkim pojedynczym ujawnieniem aktywnego zrzutu; niewidoczne sceny mają visibility:hidden.
+- Wybrano dokładne, nienakładające się obszary kliknięć i dodano niezależne skróty do cofania, widoku głównego i Więcej.
+- Dwa początkowe testy treści/legalnego driftu zostały naprawione: FAQ zawiera nazwę Premium, a test publicznych dokumentów odróżnia zatwierdzony do udostępnienia wcześniejszy projekt od lokalnego projektu aplikacji.
+
+MATERIAŁY I TESTY
+before-hero.jpg — poprzedni wygląd.
+hero-desktop-dark.jpg / hero-desktop-light.jpg — dwa końcowe motywy.
+hero-mobile-light.jpg, hero-mobile-dark.jpg, tablet-story.jpg — responsywność.
+story-spending.jpg, story-budget.jpg, story-goal.jpg, phone-desktop.jpg, phone-mobile.jpg — sekwencja i klikalny telefon.
+status-mobile.jpg, privacy-mobile.jpg, security-desktop.jpg, no-js-story.jpg — kontrola podstron i wariantu statycznego.
+browser-checks.json — faktyczne pomiary i trasy browser, zero zarejestrowanych błędów konsoli.
+tests.log — wynik pełnego zestawu 41 grup testów.
+social-preview.json — pochodzenie i rozmiar nowego obrazu udostępniania.
+
+NAJWAŻNIEJSZE PLIKI
+index.html, product-story.css, product-story.js — nowa prezentacja aplikacji i funkcje.
+theme.css, site-ui.css, site-theme.js, site-shell.js, language-picker.js — wspólny styl, dostępność, nawigacja i języki.
+phone-preview.js, phone-preview-data.js, phone-preview.css — podgląd aplikacji.
+landing.js, project-content.js, locales/*.json, release-config.json — dane i aktualny stan produktu.
+scripts/seo.mjs, scripts/build-site.mjs, scripts/release-data.mjs, site-release.js — statyczny release, SEO i aktualny numer wersji.
+qa/product-story-check.mjs, qa/shared-shell-check.mjs, qa/phone-preview-check.mjs — nowe/wzmocnione testy.
+
+RZECZYWISTE GRANICE AUDYTU
+- 7 odświeżonych zrzutów pochodzi z udokumentowanych wcześniejszych wersji testowych (15 i 21.11), nie z dokładnego buildu z 1.12.2026. Starsze używane zrzuty mają oznaczenie daty. Nie uruchomiono ponownie emulatora ani nie zbudowano nowego APK na potrzeby witryny.
+- 54 dotychczasowe publiczne projekty dokumentów zachowano w aktualnym stanie DRAFT. Nowsze lokalne projekty aplikacji zawierają dane przekazane wyłącznie do użytku lokalnego; ich automatyczna synchronizacja na stronę jest zablokowana do wyraźnej zgody na publiczne dokumenty.
+- Nie wykonywano pomiaru Lighthouse/Core Web Vitals na fizycznym telefonie ani pełnego niezależnego audytu WCAG. Kontrast i zachowanie w przeglądarce zostały sprawdzone w opisanym zakresie.
+- Nie wykonano commita, push ani publikacji. Gotowy lokalny artefakt przeznaczony jest do następnej zweryfikowanej publikacji zgodnie z istniejącym procesem GitHub Pages. Serwer lokalny celowo wysyła noindex; indeksowalność dotyczy artefaktu release, nie lokalnego serwera.

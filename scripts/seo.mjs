@@ -78,14 +78,14 @@ const descriptions={
     "Этой страницы KOVA нет. Вернитесь к обзору приложения, новостям или контактам."
   ],
   "index": [
-    "Zaplanuj wydatki, budżet i dochód z pracy w KOVA na Androida. Lokalne dane finansowe, darmowa baza i opcjonalne Premium. Pierwsze wydanie w przygotowaniu.",
-    "Plan spending, budgets and work income with KOVA for Android. Local financial data, a free base and optional Premium. First public release in preparation.",
-    "Планируйте расходы, бюджеты и доходы от работы с помощью KOVA для Android. Местные финансовые данные, бесплатная база и дополнительный Premium. Первый публичный релиз в стадии подготовки."
+    "KOVA na Androida: ręczne zapisywanie wydatków, przychodów i budżetów na urządzeniu. Trwają zapisy do zamkniętego testu beta.",
+    "KOVA for Android: manually record expenses, income and budgets on your device. Applications are open for the closed beta.",
+    "KOVA для Android: ручной учёт расходов, доходов и бюджетов на устройстве. Идёт набор в закрытый бета-тест."
   ],
   "status": [
-    "KOVA na Androida przygotowuje pierwsze wydanie z darmową bazą i opcjonalnym Premium. Zobacz zakres, postępy i kanały premiery. Pobieranie jeszcze niedostępne.",
-    "KOVA for Android is preparing a first release with a free base and optional Premium. See the scope, progress and launch channels. Downloads are not available yet.",
-    "KOVA для Android готовит первый выпуск со свободной базой и дополнительным Premium. Ознакомьтесь с масштабами, прогрессом и каналами запуска. Загрузки пока недоступны."
+    "Otwieramy zapisy do zamkniętego testu KOVA. Po dodaniu do testu otrzymasz osobne zaproszenie. Aplikacja nie jest jeszcze dostępna publicznie.",
+    "Applications are open for the KOVA closed test. If you are added to the test, you will receive a separate invitation. The app is not publicly available yet.",
+    "Открыт набор в закрытый тест KOVA. Если вас добавят в тест, вы получите отдельное приглашение. Приложение пока недоступно для публичного скачивания."
   ],
   "roadmap": [
     "Śledź przygotowania KOVA na Androida: darmowa baza lokalna, opcjonalne Premium, końcowe sprawdzenia i Google Play. Bez niepotwierdzonej daty premiery.",
@@ -135,7 +135,7 @@ export function metadata(page,lang,origin){
  const title=translations[lang]?.seo.titles[page] || titles[page][index];
  const description=translations[lang]?.seo.descriptions[page] || descriptions[page][index];
  const ogLocale=seoLocales[lang].ogLocale;
- const imageAlt=translations[lang]?.home.altHome || {pl:'KOVA Offline V1: ekran aplikacji z fikcyjnymi finansami',en:'KOVA Offline V1: app screen with fictional demo finances',ru:'KOVA Offline V1: экран приложения с вымышленными финансами'}[lang];
+ const imageAlt=translations[lang]?.home.altHome || {pl:'KOVA: ekran aplikacji z fikcyjnymi danymi demonstracyjnymi',en:'KOVA: app overview screen with fictional demo finances',ru:'KOVA: экран приложения с вымышленными демонстрационными данными'}[lang];
  const website={'@type':'WebSite','@id':origin+'/#website',url:origin+'/',name:'KOVA',inLanguage:languages};
  const schema={'@context':'https://schema.org','@graph':[
    website,
@@ -172,7 +172,7 @@ export async function prepareRenderer(root){
  const landing=await read('landing.js'),projects=await read('project-content.js'),legal=await read('legal-document.js');
  const context={window:{KOVA_TRANSLATIONS:translations}};
  const shell=await read('site-shell.js');
- vm.runInNewContext(shell.slice(shell.indexOf('  const labels'),shell.indexOf('  const page'))+';window.shellLabels=labels;window.socialLinks=socialLinks;window.renderHeader=renderHeader;window.renderContext=renderContext;',context);
+ vm.runInNewContext(shell.slice(shell.indexOf('  const labels'),shell.indexOf('  const page'))+';window.shellLabels=labels;window.renderHeader=renderHeader;window.renderContext=renderContext;window.renderFooter=renderFooter;',context);
  vm.runInNewContext(landing.slice(landing.indexOf('  const dictionaries'),landing.indexOf('  const supported'))+';window.home=dictionaries;window.slides=videoSlides;',context);
  vm.runInNewContext(projects,context);
  vm.runInNewContext(legal.slice(legal.indexOf('  const escapeHtml'),legal.indexOf('  let loadRevision'))+';window.renderMarkdown=renderMarkdown;',context);
@@ -193,7 +193,7 @@ export async function prepareRenderer(root){
    html=html.replace(/<img\b[^>]*data-i18n-alt="([^"]+)"[^>]*>/g,(all,key)=>all.replace(/ alt="[^"]*"/,` alt="${escape(copy[key])}"`));
    const demo=translations[lang]?.extra.demo || {pl:'fikcyjne dane demonstracyjne',en:'fictional demo data',ru:'вымышленные данные'}[lang];
    html=html.replace(/<figure data-screen-index="(\d+)">[\s\S]*?<\/figure>/g,(_,n)=>{
-    const s=content.slides[Number(n)];return `<figure data-screen-index="${n}"><button type="button" data-lightbox="${s.image}" aria-label="${escape(s.title[lang])}"><img src="assets/screenshots/thumbs/${s.image.split('/').pop().replace('.png','-360.webp')}" srcset="assets/screenshots/thumbs/${s.image.split('/').pop().replace('.png','-360.webp')} 360w, assets/screenshots/thumbs/${s.image.split('/').pop().replace('.png','-720.webp')} 720w" sizes="(max-width:600px) 68vw, (max-width:900px) 28vw, 250px" alt="${escape(s.title[lang]+' — KOVA, '+demo)}" loading="lazy" width="1080" height="2400"></button><figcaption><b>${escape(s.title[lang])}</b><span>${escape(s.caption[lang])}</span></figcaption></figure>`;
+    const s=content.slides[Number(n)];return `<figure data-screen-index="${n}"><a href="${s.image}" data-lightbox="${s.image}" aria-label="${escape(s.title[lang])}"><img src="assets/screenshots/thumbs/${s.image.split('/').pop().replace('.png','-360.webp')}" srcset="assets/screenshots/thumbs/${s.image.split('/').pop().replace('.png','-360.webp')} 360w, assets/screenshots/thumbs/${s.image.split('/').pop().replace('.png','-720.webp')} 720w" sizes="(max-width:600px) 68vw, (max-width:900px) 28vw, 250px" alt="${escape(s.title[lang]+' — KOVA, '+demo)}" loading="lazy" width="1080" height="2400"></a><figcaption><b>${escape(s.title[lang])}</b><span>${escape(s.caption[lang])}</span></figcaption></figure>`;
    });
   }else if(content.KOVA_PROJECT_PAGES[page]){
    html=html.replace(/<div data-project-content>[\s\S]*<\/div>\s*<\/main>/,`<div data-project-content>${content.renderProject(content.KOVA_PROJECT_PAGES[page][lang])}</div>\n</main>`);
@@ -208,6 +208,8 @@ export async function prepareRenderer(root){
    html=html.replace(/(<h1[^>]*data-legal-page-heading>)[\s\S]*?<\/h1>/,`$1${h1?.[1]||metadata(page,lang,origin).title}</h1>`);
    html=html.replace(/(<article[^>]*data-legal-content[^>]*>)[\s\S]*?<\/article>/,`$1${document.replace(/<h1[^>]*>[\s\S]*?<\/h1>/,'')}</article>`).replace('aria-busy="true"','aria-busy="false"');
    html=html.replace(/(<summary data-legal-copy="analyticsTitle">)[\s\S]*?<\/summary>/,`$1${escape(content.websiteCopy[lang][0])}</summary>`).replace(/(<p data-legal-copy="analyticsCopy">)[\s\S]*?<\/p>/,`$1${escape(content.websiteCopy[lang][1])}</p>`);
+   const draftSource=translations[lang]?.legal.source || {pl:'Wcześniejszy projekt dokumentu na stronie',en:'Earlier website document draft',ru:'Предыдущий проект документа на сайте'}[lang];
+   html=html.replace(/(<span data-legal-copy="source">)[\s\S]*?<\/span>/,`$1${escape(draftSource)}</span>`);
    const publicUrl=/data-public-document-url="([^"]+)"/.exec(html)?.[1]||'';
    if(publicUrl!==`https://kovacompass.app/${page}.html?lang=en`)throw new Error(`Unapproved public document URL: ${page}`);
    html=html.replace(/(<p[^>]*data-legal-review[^>]*>)[\s\S]*?<\/p>/,`$1${escape(content.reviewCopy[lang])} ${translations[lang]?.extra.publicAddress || {pl:'Publiczny adres EN: ',en:'Public EN address: ',ru:'Публичный адрес EN: '}[lang]}<a data-public-document-link href="${escape(publicUrl)}" target="_blank" rel="noopener noreferrer">${escape(publicUrl)}</a></p>`);
@@ -216,10 +218,16 @@ export async function prepareRenderer(root){
   html=html.replace(/(<select\b[^>]*(?:id="site-language"|data-project-language|data-document-language|data-legal-language)[^>]*>)[\s\S]*?<\/select>/g,(_,start)=>start+languages.map(l=>`<option value="${l}"${l===lang?' selected':''}>${escape(languageNames[l])}</option>`).join('')+'</select>');
   const select=/<select\b[\s\S]*?<\/select>/.exec(html)?.[0];
   html=html.replace(/<header\b[\s\S]*?<\/header>/,content.renderHeader(lang,page,select));
+  // The static document is fully navigable before the optional UI scripts load.
+  html=html.replace(/<main\b[^>]*>/,tag=>/\bid="main"/.test(tag)?tag:tag.replace(/>$/, ' id="main">'));
+  if(!html.includes('class="skip-link"'))html=html.replace(/<body\b[^>]*>/,tag=>`${tag}<a class="skip-link" href="#main" data-shell-label="skip">${escape(shell.skip)}</a>`);
   if(page!=='index') html=html.replace(/<a class="document-back"[^>]*>[\s\S]*?<\/a>/,`<div data-site-context>${content.renderContext(lang,page)}</div>`);
   html=html.replace(/<option value="(pl|en|ru)"(?: selected)?>/g,(_,l)=>`<option value="${l}"${l===lang?' selected':''}>`);
   html=html.replace(/<meta (?:name="(?:robots|description|twitter:[^"]+)"|property="og:[^"]+")[^>]*>/g,'').replace(/<title>[\s\S]*?<\/title>/,'');
+  html=html.replace(/(<meta name="theme-color" content=")[^"]+(" media="\(prefers-color-scheme: (light|dark)\)">)/g,(_,prefix,suffix,mode)=>`${prefix}${mode==='dark'?'#0b0c09':'#fafaf8'}${suffix}`);
   html=html.replace('</head>',seoHead(page,lang,origin,isRelease)+'\n</head>');
+  const footer=content.renderFooter(lang);
+  html=/<footer\b[\s\S]*?<\/footer>/.test(html)?html.replace(/<footer\b[\s\S]*?<\/footer>/,()=>footer):html.replace('</body>',footer+'\n</body>');
   html=html.replace(/href="([^"]+)"/g,(all,href)=>{
    if(!/^(?:[a-z-]+\.html)(?:[?#]|$)/.test(href))return all;
    const url=new URL(href,origin+'/'); const target=url.pathname.slice(1,-5);
@@ -230,9 +238,7 @@ export async function prepareRenderer(root){
    return `href="${urlPath(target,targetLanguage)}${url.search}${url.hash}"`;
   });
   // Crawlable links, also usable with scripts disabled; no hidden keyword content.
-  if (html.includes('</footer>')) html=html.replace('</footer>',content.socialLinks+'</footer>');
-  else html=html.replace('</body>',`<footer class="public-footer">${content.socialLinks}</footer>\n</body>`);
-  const navigation=`<nav class="seo-language-links" aria-label="Language">${languages.map(l=>`<a data-language-link hreflang="${l}" lang="${l}" href="${urlPath(page,l)}${l==='pl'?'?lang=pl':''}">${languageNames[l]}</a>`).join(' · ')}</nav>`;
+  const navigation=`<nav class="seo-language-links" id="site-languages" aria-label="${escape(shell.language)}"><p>${escape(shell.language)}</p><div class="seo-language-list">${languages.map(l=>`<a data-language-link hreflang="${l}" lang="${l}" href="${urlPath(page,l)}${l==='pl'?'?lang=pl':''}"${l===lang?' aria-current="page"':''}>${escape(languageNames[l])}</a>`).join('')}</div></nav>`;
   html=html.replace('</main>',navigation+'\n</main>');
   return html;
  };

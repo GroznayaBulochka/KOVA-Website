@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "data": "FICTIONAL_SYNTHETIC_ONLY",
+  "dataset": "kova-demo-v1",
+  "asOf": "2026-12-01",
+  "accounts": 3,
+  "transactions": 192,
+  "explicitTodayRecords": 3,
+  "occurrences": 25,
+  "budgets": 3,
+  "incomeGoals": 1,
+  "workProfiles": 1,
+  "workShifts": 5,
+  "balanceReconciliation": "PASS",
+  "occurrenceLinks": "PASS",
+  "accountBalancesMinorUnits": {
+    "demo-current": 866205,
+    "demo-savings": 1120000,
+    "demo-cash": 27771
+  },
+  "totalBalanceMinorUnits": 2013976,
+  "matchesMainFixtureOracle": true,
+  "canonicalCategoryContract": "PASS",
+  "canonicalCategoryMappings": 1,
+  "historicFixtureConflict": "Category names must be unique within their type",
+  "premium": "INSTRUMENTATION_ONLY_MOCK_ACTIVE_NOT_PLAY"
+}

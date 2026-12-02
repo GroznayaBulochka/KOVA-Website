@@ -51,7 +51,7 @@ for(const language of languages){
 }
 for(const [page,language] of [['index','pl'],['index','en'],['status','en'],['privacy','en'],['404','pl']]){
  const html=await render(await read(page+'.html'),page,language,config.canonicalOrigin,true);
- await writeFile(new URL(file(page,language),output),html);
+ await writeFile(new URL(file(page,language),output),html.replace(/^[ \t]+$/gm,''));
  check(`${page}/${language}: production sample generated`,()=>{assert.ok(html.includes('rel="canonical"')||page==='404');assert.ok(html.includes('og:image'));assert.ok(!html.includes('OWNER_INPUT_REQUIRED'));});
 }
 await writeFile(new URL('robots.txt',output),robots(config.canonicalOrigin,true));await writeFile(new URL('sitemap.xml',output),sitemap(config.canonicalOrigin));

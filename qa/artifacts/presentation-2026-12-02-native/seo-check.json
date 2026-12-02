@@ -1,0 +1,2100 @@
+{
+  "recordedAt": "2026-12-01T23:22:03.803Z",
+  "result": "PASS",
+  "checks": 898,
+  "localReferences": 30581,
+  "passed": [
+    "index.html: static localized HTML, metadata, reciprocal alternatives",
+    "index.html: visible content exists without JS",
+    "index.html: production indexing policy is explicit",
+    "index-zh.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-zh.html: visible content exists without JS",
+    "index-zh.html: production indexing policy is explicit",
+    "index-yue.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-yue.html: visible content exists without JS",
+    "index-yue.html: production indexing policy is explicit",
+    "index-es.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-es.html: visible content exists without JS",
+    "index-es.html: production indexing policy is explicit",
+    "index-en.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-en.html: visible content exists without JS",
+    "index-en.html: production indexing policy is explicit",
+    "index-ar.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-ar.html: visible content exists without JS",
+    "index-ar.html: production indexing policy is explicit",
+    "index-hi.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-hi.html: visible content exists without JS",
+    "index-hi.html: production indexing policy is explicit",
+    "index-bn.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-bn.html: visible content exists without JS",
+    "index-bn.html: production indexing policy is explicit",
+    "index-pt.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-pt.html: visible content exists without JS",
+    "index-pt.html: production indexing policy is explicit",
+    "index-ru.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-ru.html: visible content exists without JS",
+    "index-ru.html: production indexing policy is explicit",
+    "index-uk.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-uk.html: visible content exists without JS",
+    "index-uk.html: production indexing policy is explicit",
+    "index-ja.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-ja.html: visible content exists without JS",
+    "index-ja.html: production indexing policy is explicit",
+    "index-pnb.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-pnb.html: visible content exists without JS",
+    "index-pnb.html: production indexing policy is explicit",
+    "index-jv.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-jv.html: visible content exists without JS",
+    "index-jv.html: production indexing policy is explicit",
+    "index-ko.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-ko.html: visible content exists without JS",
+    "index-ko.html: production indexing policy is explicit",
+    "index-de.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-de.html: visible content exists without JS",
+    "index-de.html: production indexing policy is explicit",
+    "index-fr.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-fr.html: visible content exists without JS",
+    "index-fr.html: production indexing policy is explicit",
+    "index-te.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-te.html: visible content exists without JS",
+    "index-te.html: production indexing policy is explicit",
+    "index-mr.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-mr.html: visible content exists without JS",
+    "index-mr.html: production indexing policy is explicit",
+    "index-tr.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-tr.html: visible content exists without JS",
+    "index-tr.html: production indexing policy is explicit",
+    "index-ur.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-ur.html: visible content exists without JS",
+    "index-ur.html: production indexing policy is explicit",
+    "index-vi.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-vi.html: visible content exists without JS",
+    "index-vi.html: production indexing policy is explicit",
+    "index-ta.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-ta.html: visible content exists without JS",
+    "index-ta.html: production indexing policy is explicit",
+    "index-it.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-it.html: visible content exists without JS",
+    "index-it.html: production indexing policy is explicit",
+    "index-fa.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-fa.html: visible content exists without JS",
+    "index-fa.html: production indexing policy is explicit",
+    "index-sw.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-sw.html: visible content exists without JS",
+    "index-sw.html: production indexing policy is explicit",
+    "index-ms.html: static localized HTML, metadata, reciprocal alternatives",
+    "index-ms.html: visible content exists without JS",
+    "index-ms.html: production indexing policy is explicit",
+    "status.html: static localized HTML, metadata, reciprocal alternatives",
+    "status.html: visible content exists without JS",
+    "status.html: production indexing policy is explicit",
+    "status-zh.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-zh.html: visible content exists without JS",
+    "status-zh.html: production indexing policy is explicit",
+    "status-yue.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-yue.html: visible content exists without JS",
+    "status-yue.html: production indexing policy is explicit",
+    "status-es.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-es.html: visible content exists without JS",
+    "status-es.html: production indexing policy is explicit",
+    "status-en.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-en.html: visible content exists without JS",
+    "status-en.html: production indexing policy is explicit",
+    "status-ar.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-ar.html: visible content exists without JS",
+    "status-ar.html: production indexing policy is explicit",
+    "status-hi.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-hi.html: visible content exists without JS",
+    "status-hi.html: production indexing policy is explicit",
+    "status-bn.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-bn.html: visible content exists without JS",
+    "status-bn.html: production indexing policy is explicit",
+    "status-pt.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-pt.html: visible content exists without JS",
+    "status-pt.html: production indexing policy is explicit",
+    "status-ru.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-ru.html: visible content exists without JS",
+    "status-ru.html: production indexing policy is explicit",
+    "status-uk.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-uk.html: visible content exists without JS",
+    "status-uk.html: production indexing policy is explicit",
+    "status-ja.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-ja.html: visible content exists without JS",
+    "status-ja.html: production indexing policy is explicit",
+    "status-pnb.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-pnb.html: visible content exists without JS",
+    "status-pnb.html: production indexing policy is explicit",
+    "status-jv.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-jv.html: visible content exists without JS",
+    "status-jv.html: production indexing policy is explicit",
+    "status-ko.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-ko.html: visible content exists without JS",
+    "status-ko.html: production indexing policy is explicit",
+    "status-de.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-de.html: visible content exists without JS",
+    "status-de.html: production indexing policy is explicit",
+    "status-fr.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-fr.html: visible content exists without JS",
+    "status-fr.html: production indexing policy is explicit",
+    "status-te.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-te.html: visible content exists without JS",
+    "status-te.html: production indexing policy is explicit",
+    "status-mr.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-mr.html: visible content exists without JS",
+    "status-mr.html: production indexing policy is explicit",
+    "status-tr.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-tr.html: visible content exists without JS",
+    "status-tr.html: production indexing policy is explicit",
+    "status-ur.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-ur.html: visible content exists without JS",
+    "status-ur.html: production indexing policy is explicit",
+    "status-vi.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-vi.html: visible content exists without JS",
+    "status-vi.html: production indexing policy is explicit",
+    "status-ta.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-ta.html: visible content exists without JS",
+    "status-ta.html: production indexing policy is explicit",
+    "status-it.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-it.html: visible content exists without JS",
+    "status-it.html: production indexing policy is explicit",
+    "status-fa.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-fa.html: visible content exists without JS",
+    "status-fa.html: production indexing policy is explicit",
+    "status-sw.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-sw.html: visible content exists without JS",
+    "status-sw.html: production indexing policy is explicit",
+    "status-ms.html: static localized HTML, metadata, reciprocal alternatives",
+    "status-ms.html: visible content exists without JS",
+    "status-ms.html: production indexing policy is explicit",
+    "roadmap.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap.html: visible content exists without JS",
+    "roadmap.html: production indexing policy is explicit",
+    "roadmap-zh.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-zh.html: visible content exists without JS",
+    "roadmap-zh.html: production indexing policy is explicit",
+    "roadmap-yue.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-yue.html: visible content exists without JS",
+    "roadmap-yue.html: production indexing policy is explicit",
+    "roadmap-es.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-es.html: visible content exists without JS",
+    "roadmap-es.html: production indexing policy is explicit",
+    "roadmap-en.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-en.html: visible content exists without JS",
+    "roadmap-en.html: production indexing policy is explicit",
+    "roadmap-ar.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-ar.html: visible content exists without JS",
+    "roadmap-ar.html: production indexing policy is explicit",
+    "roadmap-hi.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-hi.html: visible content exists without JS",
+    "roadmap-hi.html: production indexing policy is explicit",
+    "roadmap-bn.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-bn.html: visible content exists without JS",
+    "roadmap-bn.html: production indexing policy is explicit",
+    "roadmap-pt.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-pt.html: visible content exists without JS",
+    "roadmap-pt.html: production indexing policy is explicit",
+    "roadmap-ru.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-ru.html: visible content exists without JS",
+    "roadmap-ru.html: production indexing policy is explicit",
+    "roadmap-uk.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-uk.html: visible content exists without JS",
+    "roadmap-uk.html: production indexing policy is explicit",
+    "roadmap-ja.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-ja.html: visible content exists without JS",
+    "roadmap-ja.html: production indexing policy is explicit",
+    "roadmap-pnb.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-pnb.html: visible content exists without JS",
+    "roadmap-pnb.html: production indexing policy is explicit",
+    "roadmap-jv.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-jv.html: visible content exists without JS",
+    "roadmap-jv.html: production indexing policy is explicit",
+    "roadmap-ko.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-ko.html: visible content exists without JS",
+    "roadmap-ko.html: production indexing policy is explicit",
+    "roadmap-de.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-de.html: visible content exists without JS",
+    "roadmap-de.html: production indexing policy is explicit",
+    "roadmap-fr.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-fr.html: visible content exists without JS",
+    "roadmap-fr.html: production indexing policy is explicit",
+    "roadmap-te.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-te.html: visible content exists without JS",
+    "roadmap-te.html: production indexing policy is explicit",
+    "roadmap-mr.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-mr.html: visible content exists without JS",
+    "roadmap-mr.html: production indexing policy is explicit",
+    "roadmap-tr.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-tr.html: visible content exists without JS",
+    "roadmap-tr.html: production indexing policy is explicit",
+    "roadmap-ur.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-ur.html: visible content exists without JS",
+    "roadmap-ur.html: production indexing policy is explicit",
+    "roadmap-vi.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-vi.html: visible content exists without JS",
+    "roadmap-vi.html: production indexing policy is explicit",
+    "roadmap-ta.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-ta.html: visible content exists without JS",
+    "roadmap-ta.html: production indexing policy is explicit",
+    "roadmap-it.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-it.html: visible content exists without JS",
+    "roadmap-it.html: production indexing policy is explicit",
+    "roadmap-fa.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-fa.html: visible content exists without JS",
+    "roadmap-fa.html: production indexing policy is explicit",
+    "roadmap-sw.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-sw.html: visible content exists without JS",
+    "roadmap-sw.html: production indexing policy is explicit",
+    "roadmap-ms.html: static localized HTML, metadata, reciprocal alternatives",
+    "roadmap-ms.html: visible content exists without JS",
+    "roadmap-ms.html: production indexing policy is explicit",
+    "updates.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates.html: visible content exists without JS",
+    "updates.html: production indexing policy is explicit",
+    "updates-zh.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-zh.html: visible content exists without JS",
+    "updates-zh.html: production indexing policy is explicit",
+    "updates-yue.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-yue.html: visible content exists without JS",
+    "updates-yue.html: production indexing policy is explicit",
+    "updates-es.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-es.html: visible content exists without JS",
+    "updates-es.html: production indexing policy is explicit",
+    "updates-en.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-en.html: visible content exists without JS",
+    "updates-en.html: production indexing policy is explicit",
+    "updates-ar.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-ar.html: visible content exists without JS",
+    "updates-ar.html: production indexing policy is explicit",
+    "updates-hi.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-hi.html: visible content exists without JS",
+    "updates-hi.html: production indexing policy is explicit",
+    "updates-bn.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-bn.html: visible content exists without JS",
+    "updates-bn.html: production indexing policy is explicit",
+    "updates-pt.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-pt.html: visible content exists without JS",
+    "updates-pt.html: production indexing policy is explicit",
+    "updates-ru.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-ru.html: visible content exists without JS",
+    "updates-ru.html: production indexing policy is explicit",
+    "updates-uk.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-uk.html: visible content exists without JS",
+    "updates-uk.html: production indexing policy is explicit",
+    "updates-ja.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-ja.html: visible content exists without JS",
+    "updates-ja.html: production indexing policy is explicit",
+    "updates-pnb.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-pnb.html: visible content exists without JS",
+    "updates-pnb.html: production indexing policy is explicit",
+    "updates-jv.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-jv.html: visible content exists without JS",
+    "updates-jv.html: production indexing policy is explicit",
+    "updates-ko.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-ko.html: visible content exists without JS",
+    "updates-ko.html: production indexing policy is explicit",
+    "updates-de.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-de.html: visible content exists without JS",
+    "updates-de.html: production indexing policy is explicit",
+    "updates-fr.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-fr.html: visible content exists without JS",
+    "updates-fr.html: production indexing policy is explicit",
+    "updates-te.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-te.html: visible content exists without JS",
+    "updates-te.html: production indexing policy is explicit",
+    "updates-mr.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-mr.html: visible content exists without JS",
+    "updates-mr.html: production indexing policy is explicit",
+    "updates-tr.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-tr.html: visible content exists without JS",
+    "updates-tr.html: production indexing policy is explicit",
+    "updates-ur.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-ur.html: visible content exists without JS",
+    "updates-ur.html: production indexing policy is explicit",
+    "updates-vi.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-vi.html: visible content exists without JS",
+    "updates-vi.html: production indexing policy is explicit",
+    "updates-ta.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-ta.html: visible content exists without JS",
+    "updates-ta.html: production indexing policy is explicit",
+    "updates-it.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-it.html: visible content exists without JS",
+    "updates-it.html: production indexing policy is explicit",
+    "updates-fa.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-fa.html: visible content exists without JS",
+    "updates-fa.html: production indexing policy is explicit",
+    "updates-sw.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-sw.html: visible content exists without JS",
+    "updates-sw.html: production indexing policy is explicit",
+    "updates-ms.html: static localized HTML, metadata, reciprocal alternatives",
+    "updates-ms.html: visible content exists without JS",
+    "updates-ms.html: production indexing policy is explicit",
+    "security.html: static localized HTML, metadata, reciprocal alternatives",
+    "security.html: visible content exists without JS",
+    "security.html: production indexing policy is explicit",
+    "security-zh.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-zh.html: visible content exists without JS",
+    "security-zh.html: production indexing policy is explicit",
+    "security-yue.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-yue.html: visible content exists without JS",
+    "security-yue.html: production indexing policy is explicit",
+    "security-es.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-es.html: visible content exists without JS",
+    "security-es.html: production indexing policy is explicit",
+    "security-en.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-en.html: visible content exists without JS",
+    "security-en.html: production indexing policy is explicit",
+    "security-ar.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-ar.html: visible content exists without JS",
+    "security-ar.html: production indexing policy is explicit",
+    "security-hi.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-hi.html: visible content exists without JS",
+    "security-hi.html: production indexing policy is explicit",
+    "security-bn.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-bn.html: visible content exists without JS",
+    "security-bn.html: production indexing policy is explicit",
+    "security-pt.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-pt.html: visible content exists without JS",
+    "security-pt.html: production indexing policy is explicit",
+    "security-ru.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-ru.html: visible content exists without JS",
+    "security-ru.html: production indexing policy is explicit",
+    "security-uk.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-uk.html: visible content exists without JS",
+    "security-uk.html: production indexing policy is explicit",
+    "security-ja.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-ja.html: visible content exists without JS",
+    "security-ja.html: production indexing policy is explicit",
+    "security-pnb.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-pnb.html: visible content exists without JS",
+    "security-pnb.html: production indexing policy is explicit",
+    "security-jv.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-jv.html: visible content exists without JS",
+    "security-jv.html: production indexing policy is explicit",
+    "security-ko.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-ko.html: visible content exists without JS",
+    "security-ko.html: production indexing policy is explicit",
+    "security-de.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-de.html: visible content exists without JS",
+    "security-de.html: production indexing policy is explicit",
+    "security-fr.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-fr.html: visible content exists without JS",
+    "security-fr.html: production indexing policy is explicit",
+    "security-te.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-te.html: visible content exists without JS",
+    "security-te.html: production indexing policy is explicit",
+    "security-mr.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-mr.html: visible content exists without JS",
+    "security-mr.html: production indexing policy is explicit",
+    "security-tr.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-tr.html: visible content exists without JS",
+    "security-tr.html: production indexing policy is explicit",
+    "security-ur.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-ur.html: visible content exists without JS",
+    "security-ur.html: production indexing policy is explicit",
+    "security-vi.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-vi.html: visible content exists without JS",
+    "security-vi.html: production indexing policy is explicit",
+    "security-ta.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-ta.html: visible content exists without JS",
+    "security-ta.html: production indexing policy is explicit",
+    "security-it.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-it.html: visible content exists without JS",
+    "security-it.html: production indexing policy is explicit",
+    "security-fa.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-fa.html: visible content exists without JS",
+    "security-fa.html: production indexing policy is explicit",
+    "security-sw.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-sw.html: visible content exists without JS",
+    "security-sw.html: production indexing policy is explicit",
+    "security-ms.html: static localized HTML, metadata, reciprocal alternatives",
+    "security-ms.html: visible content exists without JS",
+    "security-ms.html: production indexing policy is explicit",
+    "contact.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact.html: visible content exists without JS",
+    "contact.html: production indexing policy is explicit",
+    "contact-zh.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-zh.html: visible content exists without JS",
+    "contact-zh.html: production indexing policy is explicit",
+    "contact-yue.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-yue.html: visible content exists without JS",
+    "contact-yue.html: production indexing policy is explicit",
+    "contact-es.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-es.html: visible content exists without JS",
+    "contact-es.html: production indexing policy is explicit",
+    "contact-en.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-en.html: visible content exists without JS",
+    "contact-en.html: production indexing policy is explicit",
+    "contact-ar.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-ar.html: visible content exists without JS",
+    "contact-ar.html: production indexing policy is explicit",
+    "contact-hi.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-hi.html: visible content exists without JS",
+    "contact-hi.html: production indexing policy is explicit",
+    "contact-bn.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-bn.html: visible content exists without JS",
+    "contact-bn.html: production indexing policy is explicit",
+    "contact-pt.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-pt.html: visible content exists without JS",
+    "contact-pt.html: production indexing policy is explicit",
+    "contact-ru.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-ru.html: visible content exists without JS",
+    "contact-ru.html: production indexing policy is explicit",
+    "contact-uk.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-uk.html: visible content exists without JS",
+    "contact-uk.html: production indexing policy is explicit",
+    "contact-ja.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-ja.html: visible content exists without JS",
+    "contact-ja.html: production indexing policy is explicit",
+    "contact-pnb.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-pnb.html: visible content exists without JS",
+    "contact-pnb.html: production indexing policy is explicit",
+    "contact-jv.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-jv.html: visible content exists without JS",
+    "contact-jv.html: production indexing policy is explicit",
+    "contact-ko.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-ko.html: visible content exists without JS",
+    "contact-ko.html: production indexing policy is explicit",
+    "contact-de.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-de.html: visible content exists without JS",
+    "contact-de.html: production indexing policy is explicit",
+    "contact-fr.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-fr.html: visible content exists without JS",
+    "contact-fr.html: production indexing policy is explicit",
+    "contact-te.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-te.html: visible content exists without JS",
+    "contact-te.html: production indexing policy is explicit",
+    "contact-mr.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-mr.html: visible content exists without JS",
+    "contact-mr.html: production indexing policy is explicit",
+    "contact-tr.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-tr.html: visible content exists without JS",
+    "contact-tr.html: production indexing policy is explicit",
+    "contact-ur.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-ur.html: visible content exists without JS",
+    "contact-ur.html: production indexing policy is explicit",
+    "contact-vi.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-vi.html: visible content exists without JS",
+    "contact-vi.html: production indexing policy is explicit",
+    "contact-ta.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-ta.html: visible content exists without JS",
+    "contact-ta.html: production indexing policy is explicit",
+    "contact-it.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-it.html: visible content exists without JS",
+    "contact-it.html: production indexing policy is explicit",
+    "contact-fa.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-fa.html: visible content exists without JS",
+    "contact-fa.html: production indexing policy is explicit",
+    "contact-sw.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-sw.html: visible content exists without JS",
+    "contact-sw.html: production indexing policy is explicit",
+    "contact-ms.html: static localized HTML, metadata, reciprocal alternatives",
+    "contact-ms.html: visible content exists without JS",
+    "contact-ms.html: production indexing policy is explicit",
+    "delete-account.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account.html: visible content exists without JS",
+    "delete-account.html: production indexing policy is explicit",
+    "delete-account-zh.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-zh.html: visible content exists without JS",
+    "delete-account-zh.html: production indexing policy is explicit",
+    "delete-account-yue.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-yue.html: visible content exists without JS",
+    "delete-account-yue.html: production indexing policy is explicit",
+    "delete-account-es.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-es.html: visible content exists without JS",
+    "delete-account-es.html: production indexing policy is explicit",
+    "delete-account-en.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-en.html: visible content exists without JS",
+    "delete-account-en.html: production indexing policy is explicit",
+    "delete-account-ar.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-ar.html: visible content exists without JS",
+    "delete-account-ar.html: production indexing policy is explicit",
+    "delete-account-hi.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-hi.html: visible content exists without JS",
+    "delete-account-hi.html: production indexing policy is explicit",
+    "delete-account-bn.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-bn.html: visible content exists without JS",
+    "delete-account-bn.html: production indexing policy is explicit",
+    "delete-account-pt.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-pt.html: visible content exists without JS",
+    "delete-account-pt.html: production indexing policy is explicit",
+    "delete-account-ru.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-ru.html: visible content exists without JS",
+    "delete-account-ru.html: production indexing policy is explicit",
+    "delete-account-uk.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-uk.html: visible content exists without JS",
+    "delete-account-uk.html: production indexing policy is explicit",
+    "delete-account-ja.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-ja.html: visible content exists without JS",
+    "delete-account-ja.html: production indexing policy is explicit",
+    "delete-account-pnb.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-pnb.html: visible content exists without JS",
+    "delete-account-pnb.html: production indexing policy is explicit",
+    "delete-account-jv.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-jv.html: visible content exists without JS",
+    "delete-account-jv.html: production indexing policy is explicit",
+    "delete-account-ko.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-ko.html: visible content exists without JS",
+    "delete-account-ko.html: production indexing policy is explicit",
+    "delete-account-de.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-de.html: visible content exists without JS",
+    "delete-account-de.html: production indexing policy is explicit",
+    "delete-account-fr.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-fr.html: visible content exists without JS",
+    "delete-account-fr.html: production indexing policy is explicit",
+    "delete-account-te.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-te.html: visible content exists without JS",
+    "delete-account-te.html: production indexing policy is explicit",
+    "delete-account-mr.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-mr.html: visible content exists without JS",
+    "delete-account-mr.html: production indexing policy is explicit",
+    "delete-account-tr.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-tr.html: visible content exists without JS",
+    "delete-account-tr.html: production indexing policy is explicit",
+    "delete-account-ur.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-ur.html: visible content exists without JS",
+    "delete-account-ur.html: production indexing policy is explicit",
+    "delete-account-vi.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-vi.html: visible content exists without JS",
+    "delete-account-vi.html: production indexing policy is explicit",
+    "delete-account-ta.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-ta.html: visible content exists without JS",
+    "delete-account-ta.html: production indexing policy is explicit",
+    "delete-account-it.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-it.html: visible content exists without JS",
+    "delete-account-it.html: production indexing policy is explicit",
+    "delete-account-fa.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-fa.html: visible content exists without JS",
+    "delete-account-fa.html: production indexing policy is explicit",
+    "delete-account-sw.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-sw.html: visible content exists without JS",
+    "delete-account-sw.html: production indexing policy is explicit",
+    "delete-account-ms.html: static localized HTML, metadata, reciprocal alternatives",
+    "delete-account-ms.html: visible content exists without JS",
+    "delete-account-ms.html: production indexing policy is explicit",
+    "privacy.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy.html: visible content exists without JS",
+    "privacy.html: production indexing policy is explicit",
+    "privacy-zh.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-zh.html: visible content exists without JS",
+    "privacy-zh.html: production indexing policy is explicit",
+    "privacy-yue.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-yue.html: visible content exists without JS",
+    "privacy-yue.html: production indexing policy is explicit",
+    "privacy-es.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-es.html: visible content exists without JS",
+    "privacy-es.html: production indexing policy is explicit",
+    "privacy-en.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-en.html: visible content exists without JS",
+    "privacy-en.html: production indexing policy is explicit",
+    "privacy-ar.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-ar.html: visible content exists without JS",
+    "privacy-ar.html: production indexing policy is explicit",
+    "privacy-hi.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-hi.html: visible content exists without JS",
+    "privacy-hi.html: production indexing policy is explicit",
+    "privacy-bn.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-bn.html: visible content exists without JS",
+    "privacy-bn.html: production indexing policy is explicit",
+    "privacy-pt.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-pt.html: visible content exists without JS",
+    "privacy-pt.html: production indexing policy is explicit",
+    "privacy-ru.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-ru.html: visible content exists without JS",
+    "privacy-ru.html: production indexing policy is explicit",
+    "privacy-uk.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-uk.html: visible content exists without JS",
+    "privacy-uk.html: production indexing policy is explicit",
+    "privacy-ja.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-ja.html: visible content exists without JS",
+    "privacy-ja.html: production indexing policy is explicit",
+    "privacy-pnb.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-pnb.html: visible content exists without JS",
+    "privacy-pnb.html: production indexing policy is explicit",
+    "privacy-jv.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-jv.html: visible content exists without JS",
+    "privacy-jv.html: production indexing policy is explicit",
+    "privacy-ko.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-ko.html: visible content exists without JS",
+    "privacy-ko.html: production indexing policy is explicit",
+    "privacy-de.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-de.html: visible content exists without JS",
+    "privacy-de.html: production indexing policy is explicit",
+    "privacy-fr.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-fr.html: visible content exists without JS",
+    "privacy-fr.html: production indexing policy is explicit",
+    "privacy-te.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-te.html: visible content exists without JS",
+    "privacy-te.html: production indexing policy is explicit",
+    "privacy-mr.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-mr.html: visible content exists without JS",
+    "privacy-mr.html: production indexing policy is explicit",
+    "privacy-tr.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-tr.html: visible content exists without JS",
+    "privacy-tr.html: production indexing policy is explicit",
+    "privacy-ur.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-ur.html: visible content exists without JS",
+    "privacy-ur.html: production indexing policy is explicit",
+    "privacy-vi.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-vi.html: visible content exists without JS",
+    "privacy-vi.html: production indexing policy is explicit",
+    "privacy-ta.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-ta.html: visible content exists without JS",
+    "privacy-ta.html: production indexing policy is explicit",
+    "privacy-it.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-it.html: visible content exists without JS",
+    "privacy-it.html: production indexing policy is explicit",
+    "privacy-fa.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-fa.html: visible content exists without JS",
+    "privacy-fa.html: production indexing policy is explicit",
+    "privacy-sw.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-sw.html: visible content exists without JS",
+    "privacy-sw.html: production indexing policy is explicit",
+    "privacy-ms.html: static localized HTML, metadata, reciprocal alternatives",
+    "privacy-ms.html: visible content exists without JS",
+    "privacy-ms.html: production indexing policy is explicit",
+    "terms.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms.html: visible content exists without JS",
+    "terms.html: production indexing policy is explicit",
+    "terms-zh.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-zh.html: visible content exists without JS",
+    "terms-zh.html: production indexing policy is explicit",
+    "terms-yue.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-yue.html: visible content exists without JS",
+    "terms-yue.html: production indexing policy is explicit",
+    "terms-es.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-es.html: visible content exists without JS",
+    "terms-es.html: production indexing policy is explicit",
+    "terms-en.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-en.html: visible content exists without JS",
+    "terms-en.html: production indexing policy is explicit",
+    "terms-ar.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-ar.html: visible content exists without JS",
+    "terms-ar.html: production indexing policy is explicit",
+    "terms-hi.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-hi.html: visible content exists without JS",
+    "terms-hi.html: production indexing policy is explicit",
+    "terms-bn.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-bn.html: visible content exists without JS",
+    "terms-bn.html: production indexing policy is explicit",
+    "terms-pt.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-pt.html: visible content exists without JS",
+    "terms-pt.html: production indexing policy is explicit",
+    "terms-ru.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-ru.html: visible content exists without JS",
+    "terms-ru.html: production indexing policy is explicit",
+    "terms-uk.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-uk.html: visible content exists without JS",
+    "terms-uk.html: production indexing policy is explicit",
+    "terms-ja.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-ja.html: visible content exists without JS",
+    "terms-ja.html: production indexing policy is explicit",
+    "terms-pnb.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-pnb.html: visible content exists without JS",
+    "terms-pnb.html: production indexing policy is explicit",
+    "terms-jv.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-jv.html: visible content exists without JS",
+    "terms-jv.html: production indexing policy is explicit",
+    "terms-ko.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-ko.html: visible content exists without JS",
+    "terms-ko.html: production indexing policy is explicit",
+    "terms-de.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-de.html: visible content exists without JS",
+    "terms-de.html: production indexing policy is explicit",
+    "terms-fr.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-fr.html: visible content exists without JS",
+    "terms-fr.html: production indexing policy is explicit",
+    "terms-te.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-te.html: visible content exists without JS",
+    "terms-te.html: production indexing policy is explicit",
+    "terms-mr.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-mr.html: visible content exists without JS",
+    "terms-mr.html: production indexing policy is explicit",
+    "terms-tr.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-tr.html: visible content exists without JS",
+    "terms-tr.html: production indexing policy is explicit",
+    "terms-ur.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-ur.html: visible content exists without JS",
+    "terms-ur.html: production indexing policy is explicit",
+    "terms-vi.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-vi.html: visible content exists without JS",
+    "terms-vi.html: production indexing policy is explicit",
+    "terms-ta.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-ta.html: visible content exists without JS",
+    "terms-ta.html: production indexing policy is explicit",
+    "terms-it.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-it.html: visible content exists without JS",
+    "terms-it.html: production indexing policy is explicit",
+    "terms-fa.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-fa.html: visible content exists without JS",
+    "terms-fa.html: production indexing policy is explicit",
+    "terms-sw.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-sw.html: visible content exists without JS",
+    "terms-sw.html: production indexing policy is explicit",
+    "terms-ms.html: static localized HTML, metadata, reciprocal alternatives",
+    "terms-ms.html: visible content exists without JS",
+    "terms-ms.html: production indexing policy is explicit",
+    "cookies.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies.html: visible content exists without JS",
+    "cookies.html: production indexing policy is explicit",
+    "cookies-zh.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-zh.html: visible content exists without JS",
+    "cookies-zh.html: production indexing policy is explicit",
+    "cookies-yue.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-yue.html: visible content exists without JS",
+    "cookies-yue.html: production indexing policy is explicit",
+    "cookies-es.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-es.html: visible content exists without JS",
+    "cookies-es.html: production indexing policy is explicit",
+    "cookies-en.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-en.html: visible content exists without JS",
+    "cookies-en.html: production indexing policy is explicit",
+    "cookies-ar.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-ar.html: visible content exists without JS",
+    "cookies-ar.html: production indexing policy is explicit",
+    "cookies-hi.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-hi.html: visible content exists without JS",
+    "cookies-hi.html: production indexing policy is explicit",
+    "cookies-bn.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-bn.html: visible content exists without JS",
+    "cookies-bn.html: production indexing policy is explicit",
+    "cookies-pt.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-pt.html: visible content exists without JS",
+    "cookies-pt.html: production indexing policy is explicit",
+    "cookies-ru.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-ru.html: visible content exists without JS",
+    "cookies-ru.html: production indexing policy is explicit",
+    "cookies-uk.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-uk.html: visible content exists without JS",
+    "cookies-uk.html: production indexing policy is explicit",
+    "cookies-ja.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-ja.html: visible content exists without JS",
+    "cookies-ja.html: production indexing policy is explicit",
+    "cookies-pnb.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-pnb.html: visible content exists without JS",
+    "cookies-pnb.html: production indexing policy is explicit",
+    "cookies-jv.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-jv.html: visible content exists without JS",
+    "cookies-jv.html: production indexing policy is explicit",
+    "cookies-ko.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-ko.html: visible content exists without JS",
+    "cookies-ko.html: production indexing policy is explicit",
+    "cookies-de.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-de.html: visible content exists without JS",
+    "cookies-de.html: production indexing policy is explicit",
+    "cookies-fr.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-fr.html: visible content exists without JS",
+    "cookies-fr.html: production indexing policy is explicit",
+    "cookies-te.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-te.html: visible content exists without JS",
+    "cookies-te.html: production indexing policy is explicit",
+    "cookies-mr.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-mr.html: visible content exists without JS",
+    "cookies-mr.html: production indexing policy is explicit",
+    "cookies-tr.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-tr.html: visible content exists without JS",
+    "cookies-tr.html: production indexing policy is explicit",
+    "cookies-ur.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-ur.html: visible content exists without JS",
+    "cookies-ur.html: production indexing policy is explicit",
+    "cookies-vi.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-vi.html: visible content exists without JS",
+    "cookies-vi.html: production indexing policy is explicit",
+    "cookies-ta.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-ta.html: visible content exists without JS",
+    "cookies-ta.html: production indexing policy is explicit",
+    "cookies-it.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-it.html: visible content exists without JS",
+    "cookies-it.html: production indexing policy is explicit",
+    "cookies-fa.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-fa.html: visible content exists without JS",
+    "cookies-fa.html: production indexing policy is explicit",
+    "cookies-sw.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-sw.html: visible content exists without JS",
+    "cookies-sw.html: production indexing policy is explicit",
+    "cookies-ms.html: static localized HTML, metadata, reciprocal alternatives",
+    "cookies-ms.html: visible content exists without JS",
+    "cookies-ms.html: production indexing policy is explicit",
+    "404.html: static localized HTML, metadata, reciprocal alternatives",
+    "404.html: visible content exists without JS",
+    "404.html: production indexing policy is explicit",
+    "404-zh.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-zh.html: visible content exists without JS",
+    "404-zh.html: production indexing policy is explicit",
+    "404-yue.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-yue.html: visible content exists without JS",
+    "404-yue.html: production indexing policy is explicit",
+    "404-es.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-es.html: visible content exists without JS",
+    "404-es.html: production indexing policy is explicit",
+    "404-en.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-en.html: visible content exists without JS",
+    "404-en.html: production indexing policy is explicit",
+    "404-ar.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-ar.html: visible content exists without JS",
+    "404-ar.html: production indexing policy is explicit",
+    "404-hi.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-hi.html: visible content exists without JS",
+    "404-hi.html: production indexing policy is explicit",
+    "404-bn.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-bn.html: visible content exists without JS",
+    "404-bn.html: production indexing policy is explicit",
+    "404-pt.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-pt.html: visible content exists without JS",
+    "404-pt.html: production indexing policy is explicit",
+    "404-ru.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-ru.html: visible content exists without JS",
+    "404-ru.html: production indexing policy is explicit",
+    "404-uk.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-uk.html: visible content exists without JS",
+    "404-uk.html: production indexing policy is explicit",
+    "404-ja.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-ja.html: visible content exists without JS",
+    "404-ja.html: production indexing policy is explicit",
+    "404-pnb.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-pnb.html: visible content exists without JS",
+    "404-pnb.html: production indexing policy is explicit",
+    "404-jv.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-jv.html: visible content exists without JS",
+    "404-jv.html: production indexing policy is explicit",
+    "404-ko.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-ko.html: visible content exists without JS",
+    "404-ko.html: production indexing policy is explicit",
+    "404-de.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-de.html: visible content exists without JS",
+    "404-de.html: production indexing policy is explicit",
+    "404-fr.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-fr.html: visible content exists without JS",
+    "404-fr.html: production indexing policy is explicit",
+    "404-te.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-te.html: visible content exists without JS",
+    "404-te.html: production indexing policy is explicit",
+    "404-mr.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-mr.html: visible content exists without JS",
+    "404-mr.html: production indexing policy is explicit",
+    "404-tr.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-tr.html: visible content exists without JS",
+    "404-tr.html: production indexing policy is explicit",
+    "404-ur.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-ur.html: visible content exists without JS",
+    "404-ur.html: production indexing policy is explicit",
+    "404-vi.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-vi.html: visible content exists without JS",
+    "404-vi.html: production indexing policy is explicit",
+    "404-ta.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-ta.html: visible content exists without JS",
+    "404-ta.html: production indexing policy is explicit",
+    "404-it.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-it.html: visible content exists without JS",
+    "404-it.html: production indexing policy is explicit",
+    "404-fa.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-fa.html: visible content exists without JS",
+    "404-fa.html: production indexing policy is explicit",
+    "404-sw.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-sw.html: visible content exists without JS",
+    "404-sw.html: production indexing policy is explicit",
+    "404-ms.html: static localized HTML, metadata, reciprocal alternatives",
+    "404-ms.html: visible content exists without JS",
+    "404-ms.html: production indexing policy is explicit",
+    "Search locale mappings use distinct supported language/script tags",
+    "Production sitemap: unique canonical pages for all languages; no drafts/private/query aliases",
+    "Production robots allow crawling and reference the canonical sitemap",
+    "Generated release advertises only canonical indexable pages",
+    "Raw legal draft sources also carry noindex in generated hosting headers",
+    "Social image is an actual 1200 x 630 PNG",
+    "URL grammar: every localized page including numeric 404; no private or unknown routes"
+  ],
+  "inputs": [
+    {
+      "path": "dist/index.html",
+      "sha256": "82838982b4b8e5f5fda6aa511b51b6e2651812eb6ec17106a60ea1b47825b062"
+    },
+    {
+      "path": "dist/index-zh.html",
+      "sha256": "e88e700768b4498b4cf6d19d13ac844ce260a4e9d8b8c5459dd39d2b2ac8491d"
+    },
+    {
+      "path": "dist/index-yue.html",
+      "sha256": "7078dd8bca9fa146c3845f330916c06b68842b12672376c280eff3e75c30fc3b"
+    },
+    {
+      "path": "dist/index-es.html",
+      "sha256": "0d177acb9606493d334493518ef8375349592789252a340a24a66a1232c2e66b"
+    },
+    {
+      "path": "dist/index-en.html",
+      "sha256": "769bcd606064f816de6911c80fdd0cdca90829019a8dd677a2f73538d4843f4d"
+    },
+    {
+      "path": "dist/index-ar.html",
+      "sha256": "5e8038d3ffcbac2cb8f7ef6c054774bfb12dcbf22e005e2d1447ef43c76cba18"
+    },
+    {
+      "path": "dist/index-hi.html",
+      "sha256": "5f6831181d6ae0e642adde2cb3c785c66fa023b47fc9803024dc3e7f8694bfa8"
+    },
+    {
+      "path": "dist/index-bn.html",
+      "sha256": "985bb4c29d07c85d29cd35596dc567cc9f2035c596ab979597527dfec459a10b"
+    },
+    {
+      "path": "dist/index-pt.html",
+      "sha256": "1d6cdc69dae668b1c8d7d8676133cbbba99d824b3883b03173aae0c070bd0a8d"
+    },
+    {
+      "path": "dist/index-ru.html",
+      "sha256": "64388f22ea575e511d8ba823d5ab86d29937241c3bd76e62439b622ccfdbbaf6"
+    },
+    {
+      "path": "dist/index-uk.html",
+      "sha256": "1f9d68ebfcd4e3f56f8422f0cb76af38b993c97c4a4808c47a22fdc45708e8ee"
+    },
+    {
+      "path": "dist/index-ja.html",
+      "sha256": "e3f512a093b3025020a6440888489dee20a819fd375ef665a859f88c0912dec8"
+    },
+    {
+      "path": "dist/index-pnb.html",
+      "sha256": "badc53b45d1111d170b410a99063ab2dd8d8d9ded1151429cf5b123ee8cc37f3"
+    },
+    {
+      "path": "dist/index-jv.html",
+      "sha256": "d33ee87a632aa67eda34d5ccf3beef5beb5919094aad7762a5a982f8ceab986b"
+    },
+    {
+      "path": "dist/index-ko.html",
+      "sha256": "278756a0ad4088ac6166d247ba34bd3c7ed50bb15fa5b62e232f66df45a6a7b5"
+    },
+    {
+      "path": "dist/index-de.html",
+      "sha256": "79080909dd456051a327b66adc2adf9f7c265d4966d1c956b7a67fbba771a1d8"
+    },
+    {
+      "path": "dist/index-fr.html",
+      "sha256": "42afc32a35d62dda71cfc486f0cbdd0f97731780f284fe4cceea23c01e9392cd"
+    },
+    {
+      "path": "dist/index-te.html",
+      "sha256": "78bb72dac1cadd23d904c9e5a820834d796f1faa938d0db418e55020b193aa5d"
+    },
+    {
+      "path": "dist/index-mr.html",
+      "sha256": "ac0dbd99f9d1027c0d6415cf2f871e120d3dc837f5849535f050b0d6f942fdce"
+    },
+    {
+      "path": "dist/index-tr.html",
+      "sha256": "2e6743853d334a6c18b9551fd4f1e3d648055e0a2ba41f4a52fd162b132bfe83"
+    },
+    {
+      "path": "dist/index-ur.html",
+      "sha256": "11ae4cb9cadc84f762ddefdd174d710a269fac632e265a648b6d9d482a0330e5"
+    },
+    {
+      "path": "dist/index-vi.html",
+      "sha256": "d0a19444d18e64d2d8879c8232af82767043cf9b7ca7169663b054090a0a8464"
+    },
+    {
+      "path": "dist/index-ta.html",
+      "sha256": "f226eb31653c3775eaa5174cd51bffd9996f13db55bc9fdf864f857701839017"
+    },
+    {
+      "path": "dist/index-it.html",
+      "sha256": "dde6ca16a5f1566cf665bddf53354e3971ca4a38b29c9fd68cb56fd03d5e9184"
+    },
+    {
+      "path": "dist/index-fa.html",
+      "sha256": "b0732a8fe9004f4baeda5560af6869922419ed918dd6b8d2f1c0be6ce92f02cb"
+    },
+    {
+      "path": "dist/index-sw.html",
+      "sha256": "9e5fa99feb26a52d2a252d6b66b2b297e47ee25a16aa39d9b14171c880aec897"
+    },
+    {
+      "path": "dist/index-ms.html",
+      "sha256": "57b227a49f17373a069af3413970fed635cf8ebd0f28ca7285ef1890c1d9eed7"
+    },
+    {
+      "path": "dist/status.html",
+      "sha256": "0ad8773016fc773445bcb4673adf07593b193eb828c4afaa28379ce212c4a850"
+    },
+    {
+      "path": "dist/status-zh.html",
+      "sha256": "4840600d3e9e2d897d3e719c501cb9f13674d684069e3b897608297fbc1d3ea3"
+    },
+    {
+      "path": "dist/status-yue.html",
+      "sha256": "bc7d4a25a4f951d14ae406ad2b8e31a19a52d1150a9b9c0331dc6108860047ab"
+    },
+    {
+      "path": "dist/status-es.html",
+      "sha256": "42dfdef8499c9e132970024b70f3ef87d45f56e7bc78dad15d3d5b464e7a3b81"
+    },
+    {
+      "path": "dist/status-en.html",
+      "sha256": "1a4a99995409095f45de7887b2112057169d09e516b66153162c30fbd1245678"
+    },
+    {
+      "path": "dist/status-ar.html",
+      "sha256": "1ee9af4c6e3952cc8a2061721033669c9e8d9c6adf5063d09dafc5b87f63fb3b"
+    },
+    {
+      "path": "dist/status-hi.html",
+      "sha256": "bd16fea6b69ecb267833d6e5fd3e93fb2598a1a70456fa6d945d023a56a99732"
+    },
+    {
+      "path": "dist/status-bn.html",
+      "sha256": "6d8016bc9afd7a7adfdd6fcae62121b0624e50ac484d4692555baf58f39cfa1e"
+    },
+    {
+      "path": "dist/status-pt.html",
+      "sha256": "17cf2ec5d339b8f1560e9ae81b865910feaa2023f6f8ad5bfa32746bbe26504e"
+    },
+    {
+      "path": "dist/status-ru.html",
+      "sha256": "7a9279c9a585d97e8be331378da5cba55a3db78339c307d138278d44fada490c"
+    },
+    {
+      "path": "dist/status-uk.html",
+      "sha256": "a29f4e8c529d86c3fdcee1b232dcdc74e09214ebfccdaf7f5c0035832c1183a5"
+    },
+    {
+      "path": "dist/status-ja.html",
+      "sha256": "3ec94df28d16a5394027342f298aefb39d3e6aaa36daa0efdc58b660c9179ec2"
+    },
+    {
+      "path": "dist/status-pnb.html",
+      "sha256": "c99d0e682bfccc9567d2751ddd8c4041c8b504868bffe25d64133888e242c14c"
+    },
+    {
+      "path": "dist/status-jv.html",
+      "sha256": "812bce596d349c308267d4f0bd0c257b456f8150bb01210577e2d94eaf1622b9"
+    },
+    {
+      "path": "dist/status-ko.html",
+      "sha256": "f9d7485c288f21e883af41619b4113425f34dd968aa5e0cb85b2089729d25737"
+    },
+    {
+      "path": "dist/status-de.html",
+      "sha256": "82f8f72c9bcd8d07417350c5a32c1901f0a11f53c6406370bd76403b3fcaa388"
+    },
+    {
+      "path": "dist/status-fr.html",
+      "sha256": "62c06a5be8ed6905200669879d8b03c70ad4772ba0a6ee78d393df0a5648d307"
+    },
+    {
+      "path": "dist/status-te.html",
+      "sha256": "4c33a91c9f25b8d4bd9916b0ae4fab7cf6845e5511ecd2849734873066b77c7a"
+    },
+    {
+      "path": "dist/status-mr.html",
+      "sha256": "dce6324b3dc9c07496d88fc45a1705526e346b8dbaae0c594493b0fc61127594"
+    },
+    {
+      "path": "dist/status-tr.html",
+      "sha256": "fc12674d2af34457c9bb39e4860143d21c106778dc3abc3a0de8be40870277c7"
+    },
+    {
+      "path": "dist/status-ur.html",
+      "sha256": "db9f13604dd3d846f4ed176cf4c7ab78dd44f6cbb6874300779529c6c7e4f1b1"
+    },
+    {
+      "path": "dist/status-vi.html",
+      "sha256": "47e3e43e15fd7fb44536cd778b75ea07a328020acd118a573593b0a77164fe33"
+    },
+    {
+      "path": "dist/status-ta.html",
+      "sha256": "7a5e1f1f4db1f04174e974602928b0013459c8e01a3dd9bf2cacb819bda60b00"
+    },
+    {
+      "path": "dist/status-it.html",
+      "sha256": "fb15b5601d6bf71822f9c55eb5577d166e4dd94e2d97373a6852dae62c94e40b"
+    },
+    {
+      "path": "dist/status-fa.html",
+      "sha256": "8e8281b66b580e4882b0cdfec5bf90210ec3bb013f872649ed26874fb259d1d3"
+    },
+    {
+      "path": "dist/status-sw.html",
+      "sha256": "5bacab5bb3995e4d65b1b026a20f945324d24cf4d54a5b0afd563128c047eb2d"
+    },
+    {
+      "path": "dist/status-ms.html",
+      "sha256": "19b2214cf7a526ca0cdef7ef0e18e2148d9ac40329f207a9b69be84d37f99398"
+    },
+    {
+      "path": "dist/roadmap.html",
+      "sha256": "288d1aa2b8cafc7d346918bcccc61fb8a0c114c96b27481febb63ef7616ee2ab"
+    },
+    {
+      "path": "dist/roadmap-zh.html",
+      "sha256": "c4146732180346104883f51e69805fd48d605d1ed4d0c83158fdbfbad4c219c4"
+    },
+    {
+      "path": "dist/roadmap-yue.html",
+      "sha256": "bab4aaf3f8e8110b30914a963c7679bfc92111dda9232edbf2f9c303f055ca30"
+    },
+    {
+      "path": "dist/roadmap-es.html",
+      "sha256": "1f2404ff1aaf5f4da378795ed26008ebb7d70579ab533449c6058fb3315c3694"
+    },
+    {
+      "path": "dist/roadmap-en.html",
+      "sha256": "aaf78f308254d945ca19af96b14b6a16a2c43ef666272b79c3fe7e747fcd1477"
+    },
+    {
+      "path": "dist/roadmap-ar.html",
+      "sha256": "96fd6ca0e2244440e0a2e37b31dd9fe318980f06ed484a0d23fb5b5d3ab07d33"
+    },
+    {
+      "path": "dist/roadmap-hi.html",
+      "sha256": "413856da792b3b15973de9c9793b8e5168f93bdadb5786a8ef8ea455674b1190"
+    },
+    {
+      "path": "dist/roadmap-bn.html",
+      "sha256": "f26640bd4e76828964c9d9383b393390a84ba02821dd9a4d66d6fac0b108a0fb"
+    },
+    {
+      "path": "dist/roadmap-pt.html",
+      "sha256": "9001039af50e8228cac476450132a72526d522a589399848dfc0bafd116f34e2"
+    },
+    {
+      "path": "dist/roadmap-ru.html",
+      "sha256": "8070a5ed8ed558e30ba8eb8ed8dd740710e4ec1fe3d7e8d474f2ec31d7120642"
+    },
+    {
+      "path": "dist/roadmap-uk.html",
+      "sha256": "b3e1f922265a714c9d10beff8a329de73ff92e2794156fda6972962090bf7af0"
+    },
+    {
+      "path": "dist/roadmap-ja.html",
+      "sha256": "2ccf2a3affc215f58989aeee4b8c3fa7523484fb954397138e1035f7f6cddf4d"
+    },
+    {
+      "path": "dist/roadmap-pnb.html",
+      "sha256": "13ce687443d11d089ac5a793772ca559c718e23056101ad1c89fa6531da45566"
+    },
+    {
+      "path": "dist/roadmap-jv.html",
+      "sha256": "93f30527d5da01bbd1c54e01e38ed714127eed0c3a63ffde28068d8c9e9d0f70"
+    },
+    {
+      "path": "dist/roadmap-ko.html",
+      "sha256": "2d55ce22559c91f0a79270ec8a9ff8eea79389602ccfe88a130cdc8cc20388e6"
+    },
+    {
+      "path": "dist/roadmap-de.html",
+      "sha256": "8a7966b92e8f5123c9895d535b0caa7396221f78063bccbcf09d801f1aff3cc8"
+    },
+    {
+      "path": "dist/roadmap-fr.html",
+      "sha256": "79a0af6521d14610a5cb864c03df235e90f5bbfad40d150f3a0dda02dcb6e1ea"
+    },
+    {
+      "path": "dist/roadmap-te.html",
+      "sha256": "7f27931f2878702fc3095353e40b7601445507fd9591b481d5ded543439bb44e"
+    },
+    {
+      "path": "dist/roadmap-mr.html",
+      "sha256": "8307348262000b763e9ee1d203ad3ca5e30c5a932dade3ec05b79c73287824c1"
+    },
+    {
+      "path": "dist/roadmap-tr.html",
+      "sha256": "ca4fef5cb94cd0a72038dc61defc5387777eeccbc5d9e337537a28aa41836f73"
+    },
+    {
+      "path": "dist/roadmap-ur.html",
+      "sha256": "6bb8b40361ea71718ccebf43a8dca328f105bc84cba24557333e505b9e6288bc"
+    },
+    {
+      "path": "dist/roadmap-vi.html",
+      "sha256": "19c132ad583c12b191a3a418ebb318d01552ec2fa31ea15557838ff427c092ea"
+    },
+    {
+      "path": "dist/roadmap-ta.html",
+      "sha256": "8680e0c4831c7faed6d605aec924035596441059ba82aa738ae6b0af95df4c30"
+    },
+    {
+      "path": "dist/roadmap-it.html",
+      "sha256": "4f8b4362cceeb68cf941195822f42d680ffae8db8282bde3d4a433dc4de3e235"
+    },
+    {
+      "path": "dist/roadmap-fa.html",
+      "sha256": "57899eafbeb31f89883c0a9454f8def12e00f9752714c61c146b90c467883a48"
+    },
+    {
+      "path": "dist/roadmap-sw.html",
+      "sha256": "aede4913ea6caf3e38a5ec6fc67034c7efaee0072421692c1c0cfbac3d0cb85f"
+    },
+    {
+      "path": "dist/roadmap-ms.html",
+      "sha256": "3fb19366679931c531c309d2546f07dcd2750324c92aa69f2c1a39c777134212"
+    },
+    {
+      "path": "dist/updates.html",
+      "sha256": "efbd01e05ada619a5bf3a29be8fda49d1e8e52b4d0e1ea8e7c9fafad991e0d29"
+    },
+    {
+      "path": "dist/updates-zh.html",
+      "sha256": "ec5941a4542011621662d02d7bab7ba9e38466e55b30f4a70cf19f58981916dc"
+    },
+    {
+      "path": "dist/updates-yue.html",
+      "sha256": "63efe86e077cb5c35915f37e731c5827e2d3c7218fe473cc1331be74baaabae1"
+    },
+    {
+      "path": "dist/updates-es.html",
+      "sha256": "84493e3d127e30104f6352586395c5d99a9d0e139d6a10981b3b13f0caaf3461"
+    },
+    {
+      "path": "dist/updates-en.html",
+      "sha256": "83257a540659350c586725e46258d29af00c5dff7811cb62a808273bac0b6f6f"
+    },
+    {
+      "path": "dist/updates-ar.html",
+      "sha256": "ad24a039c1c1bbad4ca05a20428845c91f29360df2b02d21f8ed6e7882eca8fb"
+    },
+    {
+      "path": "dist/updates-hi.html",
+      "sha256": "4ae054d753ee537baf6c76ce1a41d945a1b1a8ee41cadaddfbdedc2d0b5648a4"
+    },
+    {
+      "path": "dist/updates-bn.html",
+      "sha256": "3e7c253dcf2b79f8e277f4ef87d399f65fb2487dd9924eb7c50c8921eb6f67f3"
+    },
+    {
+      "path": "dist/updates-pt.html",
+      "sha256": "11c096e3f885cdc281fb12c0954cc444491bba52c3ef960c2402d547d789f506"
+    },
+    {
+      "path": "dist/updates-ru.html",
+      "sha256": "69ed4bbfcf39d72f83e5922efdf470b3a0135eed03a2c9e905e3290d98faebd4"
+    },
+    {
+      "path": "dist/updates-uk.html",
+      "sha256": "c4e999dfe606234b87e15e0b8e1764c48b0fe64655857d54142018e552720f18"
+    },
+    {
+      "path": "dist/updates-ja.html",
+      "sha256": "34fe858cdee036c0875e848bfaef222ed21524938e4d06d8e285f97344245391"
+    },
+    {
+      "path": "dist/updates-pnb.html",
+      "sha256": "9e3025a4fc7ef808dbb3a1a32250c401b503dc056f43cb5894a2c7e8826f0ac2"
+    },
+    {
+      "path": "dist/updates-jv.html",
+      "sha256": "7cd55a004ea3fb92325523b1b8d10f823b08527316e9ab3fa18d955562ca4ee2"
+    },
+    {
+      "path": "dist/updates-ko.html",
+      "sha256": "f1b8bcbaf41c366071af8bb3728fa11a6980398f05ec18342a1001ab90d11e17"
+    },
+    {
+      "path": "dist/updates-de.html",
+      "sha256": "96d1476f26b9155c6dc9b1a3c3361c5c4ec7ba4d8e683b4a70c6236a3c3ceee4"
+    },
+    {
+      "path": "dist/updates-fr.html",
+      "sha256": "9fbe35728a74680ed98fd683dc5a837fe21841b9ebe2eb794b8ca062a24394fc"
+    },
+    {
+      "path": "dist/updates-te.html",
+      "sha256": "f2f24aadbc8a4e4456b8521c583024c2f12b91fbf4bef14e1fcb71b88055cb55"
+    },
+    {
+      "path": "dist/updates-mr.html",
+      "sha256": "6e43211b9e27ae8dbafef472f68041f90fe36a485e6ce9dea960eb791a78ce08"
+    },
+    {
+      "path": "dist/updates-tr.html",
+      "sha256": "c9d60f589513e2398d7053ad722b2374a96a9ee40911f74d9f9a87b12ab9eff7"
+    },
+    {
+      "path": "dist/updates-ur.html",
+      "sha256": "d5e0d93b75b5f5e5e7eb362af9a063c5745be047ce90a2d21b56c96047f2d678"
+    },
+    {
+      "path": "dist/updates-vi.html",
+      "sha256": "29830942fcdb5bba4a7ed8ee27df4ced315389e25550c74d76886bb6f194b121"
+    },
+    {
+      "path": "dist/updates-ta.html",
+      "sha256": "5f7161403fc4244dee5c8b7da337fb103dffd1a1d5a495417f22f9d96166e459"
+    },
+    {
+      "path": "dist/updates-it.html",
+      "sha256": "93f1c58aac10c5c90ed197aeab485944d02b96e9cedb0d024fda38be08f951ad"
+    },
+    {
+      "path": "dist/updates-fa.html",
+      "sha256": "1f111a040bf980774dc0524cdbcb35cc90636cc6e0098bc95006a24fb2c13dc3"
+    },
+    {
+      "path": "dist/updates-sw.html",
+      "sha256": "804a1b9e7c28c816b1b6aee11d71663cb83d26e1d757978e773f7f17cb678d5a"
+    },
+    {
+      "path": "dist/updates-ms.html",
+      "sha256": "e9812dba057a0d9f413705e5086118438288d1b0a40e2e8c14b456a1c160d356"
+    },
+    {
+      "path": "dist/security.html",
+      "sha256": "db18d54d151ce1f2e5b57e5a885a76c79634d64273bfa13afa79fe0dc9dbe707"
+    },
+    {
+      "path": "dist/security-zh.html",
+      "sha256": "f6d552bac5ad7e154d5d94a3409716ca94ec1707dd54613b7f8b8a14f4691c3d"
+    },
+    {
+      "path": "dist/security-yue.html",
+      "sha256": "cf41e4e4aba01f919c816272bdb7aba8ee5baafc3f526893d68421c3f3655001"
+    },
+    {
+      "path": "dist/security-es.html",
+      "sha256": "e8a43a5c1138317d53baa40a9320f8daaad968bba19a6e0353720927fb67444f"
+    },
+    {
+      "path": "dist/security-en.html",
+      "sha256": "b23a2d7012409294324f7821e5ddeb7315e8040f8efe21666858c00d64843309"
+    },
+    {
+      "path": "dist/security-ar.html",
+      "sha256": "7a2fabf2dc6970387dc769f9c8807dfca1d0cdfe25c7292b16a20de3023bab2d"
+    },
+    {
+      "path": "dist/security-hi.html",
+      "sha256": "12b31a9007860aa5bb6a0231923b0fe0d9f90c4faa0719db849332166509df3e"
+    },
+    {
+      "path": "dist/security-bn.html",
+      "sha256": "41eae09b239a650f970d8189817966447fe65c37241e81ed0a3d127d89fe0c4d"
+    },
+    {
+      "path": "dist/security-pt.html",
+      "sha256": "44817336560b477774083ee2cbe1cf9c23e3289de528518fd7d1140d4ca293c7"
+    },
+    {
+      "path": "dist/security-ru.html",
+      "sha256": "040140c52cdf525e270e603ddde252a56385ca2fcf826cf44456340dae477f8d"
+    },
+    {
+      "path": "dist/security-uk.html",
+      "sha256": "69904cc6bd0b61fc9b62cf2833d9be7f32b162f4248121a9f39be040c027e477"
+    },
+    {
+      "path": "dist/security-ja.html",
+      "sha256": "14529030dc10c29f557c1e1015604b3f4b56941734d7bf6d0fc04762bdeca469"
+    },
+    {
+      "path": "dist/security-pnb.html",
+      "sha256": "3b400b9d4d02644652d54a7238b2d61759169bcdd173e10afc235b68626ba5db"
+    },
+    {
+      "path": "dist/security-jv.html",
+      "sha256": "5e51cbf443451e081def4804051687fe2064d89400c49c5df2fe3a5fff0c52f6"
+    },
+    {
+      "path": "dist/security-ko.html",
+      "sha256": "8262f2d9db63b8cc3b2b78a21da44cf6195be425f83d3767e020fb96c4c1333f"
+    },
+    {
+      "path": "dist/security-de.html",
+      "sha256": "d0afd9fc9f71dc4360ed415a330d79a10a9b74b76cc1ba226090df1912051a9d"
+    },
+    {
+      "path": "dist/security-fr.html",
+      "sha256": "8890708addbe619e54bb9c379b75c4d8cd740b9926650cac171a77ce7fc2ff37"
+    },
+    {
+      "path": "dist/security-te.html",
+      "sha256": "e31b55b14b9ae398dae33341980d25de8e88c984c6f12d9fe4d4a3485afac6c0"
+    },
+    {
+      "path": "dist/security-mr.html",
+      "sha256": "1b58335b3370095ac34a3c049f8c47250160cbb7a0bfa95c595f465f9f615287"
+    },
+    {
+      "path": "dist/security-tr.html",
+      "sha256": "07374fc93d7633ce0dc36d46a3057ef8ab54289d0dfcc44ba2ccdb731728406a"
+    },
+    {
+      "path": "dist/security-ur.html",
+      "sha256": "9e2f03a64cbd66c8ea8c3acb108524db5a98b22d72647e163e7e80a4ddc7a25e"
+    },
+    {
+      "path": "dist/security-vi.html",
+      "sha256": "39421150d04f17a6ff29bf6a0349ee44507fc0c665ead208c0f1991a301ff1a8"
+    },
+    {
+      "path": "dist/security-ta.html",
+      "sha256": "607290c5a15bf0de017a0a57833b60ad64f09822f3477794501be034b91aae15"
+    },
+    {
+      "path": "dist/security-it.html",
+      "sha256": "149a413922d4e9f745101e9688e65851e1b5cba859bfe38e9c68ec663c1512b1"
+    },
+    {
+      "path": "dist/security-fa.html",
+      "sha256": "321553c0eec28182124c295e7c961a9c7923b5c4ddacd088bed7d1691ed993ec"
+    },
+    {
+      "path": "dist/security-sw.html",
+      "sha256": "0cfaa6743312f227c8db28550557e60915ae97ae8702c11317a3deccf5f9526f"
+    },
+    {
+      "path": "dist/security-ms.html",
+      "sha256": "8c539f4694460d295135536db13c369e70e566623ea036ccd227a4b325c11aff"
+    },
+    {
+      "path": "dist/contact.html",
+      "sha256": "dc5f204905593447b539da98725eead34f8535c840e78b04fead085270af789b"
+    },
+    {
+      "path": "dist/contact-zh.html",
+      "sha256": "390585b5210019a84adb7f61aed6bf152dba2ece1c997a984dd6bf56474c2f23"
+    },
+    {
+      "path": "dist/contact-yue.html",
+      "sha256": "5eaec3c90e17b90b01acc6eb52e2dfd8667b480ac025acf00855ba7a3de62f8a"
+    },
+    {
+      "path": "dist/contact-es.html",
+      "sha256": "7a90b305740108cc0bc24d0dad1d8f234501ae1a79abaabd178d698509470d9c"
+    },
+    {
+      "path": "dist/contact-en.html",
+      "sha256": "0bee74f6f20468ca99ec2e3ecaa4bdf1f6ba2ff236079df051058b9e34d763f7"
+    },
+    {
+      "path": "dist/contact-ar.html",
+      "sha256": "d8eade6c3f77aeb6a83a5a49ef32be4c6a722f90910d86cd9e2cbb609340f956"
+    },
+    {
+      "path": "dist/contact-hi.html",
+      "sha256": "6422a4a4834311889e277b8fbc9eb1ef297cc1a034a904fa800747e0c5c8b2ec"
+    },
+    {
+      "path": "dist/contact-bn.html",
+      "sha256": "fdb96a19349a5d493048e817b032cf99649424db51144972d8f9c100b72f5cfe"
+    },
+    {
+      "path": "dist/contact-pt.html",
+      "sha256": "8dd09e5bacb1308418714aa13c0a531a2ebdaca9634913b3915ad68fdb5ad59e"
+    },
+    {
+      "path": "dist/contact-ru.html",
+      "sha256": "09b830b0d399ce999be9290da05c0f4ab34e244340659dec804199eb2c8bffa2"
+    },
+    {
+      "path": "dist/contact-uk.html",
+      "sha256": "83deb05fe504db39e103f9238b717469e2fe2f13df189ccffa47c6a1fdae18db"
+    },
+    {
+      "path": "dist/contact-ja.html",
+      "sha256": "ff372ec640a548e087dc8b375d65c04ff4ebe60cd11fc84abbaff3e2a157806c"
+    },
+    {
+      "path": "dist/contact-pnb.html",
+      "sha256": "bcdc076b445faca9305b29fdd144884b2423b05feb75fc6994cd4edc1aadc644"
+    },
+    {
+      "path": "dist/contact-jv.html",
+      "sha256": "37cbd248ce445ddd677496f190ac07c6016a6736601fb95812aeef473f85f1d3"
+    },
+    {
+      "path": "dist/contact-ko.html",
+      "sha256": "6c9387d3c9237f931d646b001f1d1758c5c6aa22635d064eae0948af17d94e65"
+    },
+    {
+      "path": "dist/contact-de.html",
+      "sha256": "93ae9ab455be049be3bcf429f08fcf3207345413ea3a6dad7439f5eeffe393d5"
+    },
+    {
+      "path": "dist/contact-fr.html",
+      "sha256": "487be7435c065f9d1cedbfe8a699a0b128be76484949eff585278aa30a1fa3b4"
+    },
+    {
+      "path": "dist/contact-te.html",
+      "sha256": "c55472fecc350e341a2374c5177a50f12abc996122bcaa958aa2fe0d4efec2a2"
+    },
+    {
+      "path": "dist/contact-mr.html",
+      "sha256": "fb7479a6cd341344058e0849f536926a751f5ace6611c84c235666dae1f39954"
+    },
+    {
+      "path": "dist/contact-tr.html",
+      "sha256": "0a87fc65835a4017bbb7c457ad1b65088e2b7f501259fec3bf68e7e4a72c25b2"
+    },
+    {
+      "path": "dist/contact-ur.html",
+      "sha256": "a736ea034fb12755e2951329d96513aa60145eed7f1cc011448094878b28cd99"
+    },
+    {
+      "path": "dist/contact-vi.html",
+      "sha256": "3582c4060e4b33fd94c5a11c240d842ad4fd7e8abefcc4f7527934dcb6d63ff3"
+    },
+    {
+      "path": "dist/contact-ta.html",
+      "sha256": "6028a04d837f5ee31b80903696e76e9e76255010664ff426ec94582660ea0cb0"
+    },
+    {
+      "path": "dist/contact-it.html",
+      "sha256": "18d829f5ddfc6762af7dd707004838060194cb4f7b3878dacd39fc5f011fb789"
+    },
+    {
+      "path": "dist/contact-fa.html",
+      "sha256": "0164b345694d315bdb285e276d11bacf72c4f138dd065d2f4dce6bf64af00349"
+    },
+    {
+      "path": "dist/contact-sw.html",
+      "sha256": "b51afd682377780896b739462a71d536d1302ac7d10f93d02de8f09fd9c03bb3"
+    },
+    {
+      "path": "dist/contact-ms.html",
+      "sha256": "12918f21597fb0d3351ea74e0df157a7bff4317afd059297be0f6185c487e076"
+    },
+    {
+      "path": "dist/delete-account.html",
+      "sha256": "95770bf497cd5bbe19bc4ff9822f0a44bcd95a0eb414c5b5211f9462c5ded472"
+    },
+    {
+      "path": "dist/delete-account-zh.html",
+      "sha256": "76e12b3071f786e504c36e1ef8d4e4b59dd63d1083fb0562118117adfb9c44bc"
+    },
+    {
+      "path": "dist/delete-account-yue.html",
+      "sha256": "d29c7ec4b9f9070f9e4125b65d4efb6155d93c9057a129e998710b614c3712fe"
+    },
+    {
+      "path": "dist/delete-account-es.html",
+      "sha256": "d54cc9cc4f36f36dbde00d967a6dc1c8c167c546a04b496f50903972547ad690"
+    },
+    {
+      "path": "dist/delete-account-en.html",
+      "sha256": "738707deb37ae545d9236bc02cb6a2729306736f2f547853bab78c236c759489"
+    },
+    {
+      "path": "dist/delete-account-ar.html",
+      "sha256": "7f671ceb11a99b5ca6885214eafd1757cdfdb9d1c9714db37da94e97b58cf82e"
+    },
+    {
+      "path": "dist/delete-account-hi.html",
+      "sha256": "1fb5d5f9934552b94caedcf514bb4c692db993446e819acd6487b6725182e776"
+    },
+    {
+      "path": "dist/delete-account-bn.html",
+      "sha256": "2699b3e322e91c33b78ce57fc8aa6b55f0d777ef8bffdd0d79ecf73a9507bc5d"
+    },
+    {
+      "path": "dist/delete-account-pt.html",
+      "sha256": "bd05d85e816a711fe8947a1a724a538f046b06618a2004d42d160e82c15763b8"
+    },
+    {
+      "path": "dist/delete-account-ru.html",
+      "sha256": "3405228d2caab0b362317cf96b4803a094ac4607e0a0aae48284779a070a86d3"
+    },
+    {
+      "path": "dist/delete-account-uk.html",
+      "sha256": "8e0c697ae54aacf72ebf491eefbbfcd1598b8fd01d25348ee7732cbf2d322106"
+    },
+    {
+      "path": "dist/delete-account-ja.html",
+      "sha256": "d67a76544a883c4906143be80584a643f959d3e2e08c834c933276f942fda44d"
+    },
+    {
+      "path": "dist/delete-account-pnb.html",
+      "sha256": "2cb8bece19f53c39d81069a09153497a8434ff9d9ded9c2f3731b5e69bf6d56e"
+    },
+    {
+      "path": "dist/delete-account-jv.html",
+      "sha256": "766eb3b4c37e1a21479db0828ccf564f5a88be9582c7996dd21fb8b359e58e3b"
+    },
+    {
+      "path": "dist/delete-account-ko.html",
+      "sha256": "bfe2701574d37e0b435289b292dc42a5f209f19dc3051ae9795283a74dcf7405"
+    },
+    {
+      "path": "dist/delete-account-de.html",
+      "sha256": "f3387f89ab5986c591839b0b66286b5f3c7ac34baf7106801d57bde88fa62617"
+    },
+    {
+      "path": "dist/delete-account-fr.html",
+      "sha256": "b84e3cd45990f87919561efab4958528cd1f51c2e50cad32d2f47a40315aae6f"
+    },
+    {
+      "path": "dist/delete-account-te.html",
+      "sha256": "48d0242fa64fa881bb5e97581b0f6c978e211c4dff8409c755845734f591ba63"
+    },
+    {
+      "path": "dist/delete-account-mr.html",
+      "sha256": "5c24469eb14f58ac1ea3314a585ba75c5b8ce6841fc1ede44de12d67ce4b899f"
+    },
+    {
+      "path": "dist/delete-account-tr.html",
+      "sha256": "6249f0de75b1f4922db73ce8e2a023ef90f7b608345036e0a19a9c40f89501ea"
+    },
+    {
+      "path": "dist/delete-account-ur.html",
+      "sha256": "b993b67bd5bdea79d59020f62bf942367aeaf01c3f336680d2c7547abc45324c"
+    },
+    {
+      "path": "dist/delete-account-vi.html",
+      "sha256": "97349c8e54c36f9d6a073d6ad9b8a5f2b808f746e3c47b29cd43511cbcf11f9f"
+    },
+    {
+      "path": "dist/delete-account-ta.html",
+      "sha256": "aee485ad6137b9f0c35d51e718825e486df55ffaf6f79e2c0ecaf07bfc5cc8da"
+    },
+    {
+      "path": "dist/delete-account-it.html",
+      "sha256": "7a00cac1d0ef69610a3565cf3f67522953723afa62be4edc54063b40535f8cff"
+    },
+    {
+      "path": "dist/delete-account-fa.html",
+      "sha256": "cb6f0c0b0451c0002d49e4cb1396b7ecc2d68d5047625d961abe503bc6efac8b"
+    },
+    {
+      "path": "dist/delete-account-sw.html",
+      "sha256": "d12e176f3a5e0b82cfdf7ecf0c5f49710045d77e1f3647f1c63cf3af3d860ad1"
+    },
+    {
+      "path": "dist/delete-account-ms.html",
+      "sha256": "8b2e3f9b4fdd27319e6807e8d6f7563f9c792170f240439ce66aa5401a7c882f"
+    },
+    {
+      "path": "dist/privacy.html",
+      "sha256": "585a58641f074e0a813da0e98d656b2200112b895169bebfa89874d8b7887c56"
+    },
+    {
+      "path": "dist/privacy-zh.html",
+      "sha256": "aa266718da54a08d00c614d2eb26d361a6f544f5a3d385f14eb34d9b501080d2"
+    },
+    {
+      "path": "dist/privacy-yue.html",
+      "sha256": "02855db65785cc4ebc297f0c9f9a329758b96038fd50ef7c6b9e2992b012a632"
+    },
+    {
+      "path": "dist/privacy-es.html",
+      "sha256": "1b0472f0fc1ad8da7c47f5165cc8a9978663e930025f3b1a9413361b7a0e173b"
+    },
+    {
+      "path": "dist/privacy-en.html",
+      "sha256": "85393e4a8ed7d1a39b7c9bcc092d461d0bc4d8f2ed987747bb3a02db1afd863f"
+    },
+    {
+      "path": "dist/privacy-ar.html",
+      "sha256": "bb5b6027198c769cacad8285053c5e03b32b02fc6ea6badff06ee301ceb92af6"
+    },
+    {
+      "path": "dist/privacy-hi.html",
+      "sha256": "f89acd585bdbacec0ca17ba43a0878bcf9ce28a619e3732f75d9c30773ea4f4d"
+    },
+    {
+      "path": "dist/privacy-bn.html",
+      "sha256": "e3e83ccc151184013eef26d7849e9aa652beaf5341d8386df7b57c607b15c6e2"
+    },
+    {
+      "path": "dist/privacy-pt.html",
+      "sha256": "814ef60bad0a71138a548c68646a9978f038d7964636f85db880821061ac0478"
+    },
+    {
+      "path": "dist/privacy-ru.html",
+      "sha256": "914be9de355f12905c9bca972bb5c6eab3f507f962a54781187780835243948e"
+    },
+    {
+      "path": "dist/privacy-uk.html",
+      "sha256": "886e5db40461e8a889cfa81768ec1cb471fbdf5029ebd8ce156abe774ae5da1b"
+    },
+    {
+      "path": "dist/privacy-ja.html",
+      "sha256": "e51c524f4c66acd679cb5ebe6af4964e4070e14154bca07f10de94a716d58b27"
+    },
+    {
+      "path": "dist/privacy-pnb.html",
+      "sha256": "ce4473574d01e912c66567eee7c828d97a820759ced098b3bb51a78bf031b5fb"
+    },
+    {
+      "path": "dist/privacy-jv.html",
+      "sha256": "e53ab5f4c124c260ecbf958168d904bf588b209bd839c1003e399ef10920423e"
+    },
+    {
+      "path": "dist/privacy-ko.html",
+      "sha256": "2bac399390beddb9a67af9d85f9ad447c7854e4bb0af21484a6cec86e2ba954a"
+    },
+    {
+      "path": "dist/privacy-de.html",
+      "sha256": "afe147808a8747bb533ccddc26833a6b5f2d200165122b2ecb4d4a2194812df4"
+    },
+    {
+      "path": "dist/privacy-fr.html",
+      "sha256": "8aa2ed2bc092c9f942df378381edb376255cb99b2799e4f3556b8752797ef871"
+    },
+    {
+      "path": "dist/privacy-te.html",
+      "sha256": "9d0be70504d813d94ffa9a69b41593b4f75542741e84d3455daad68c0d5dd629"
+    },
+    {
+      "path": "dist/privacy-mr.html",
+      "sha256": "4792be3d69ce14396df318b3b7fd47239de6859bb72a6e3edb19049079fb7b35"
+    },
+    {
+      "path": "dist/privacy-tr.html",
+      "sha256": "bfe0b8b1ab99cbb1e33102ba9f139d2270463a31d62853835020aced78c8da98"
+    },
+    {
+      "path": "dist/privacy-ur.html",
+      "sha256": "451a56293954672dcf0c6d3e9bb9e5ea901de5a523894625c238d6db1ed4c479"
+    },
+    {
+      "path": "dist/privacy-vi.html",
+      "sha256": "a6af7845bebe699783ebe26f382fd352e0a65448cdb63aed0d11a8dc112d2591"
+    },
+    {
+      "path": "dist/privacy-ta.html",
+      "sha256": "06f4910d18db8e65bb5940419b1b837942d8a6d2c929cc21866942caec57e20a"
+    },
+    {
+      "path": "dist/privacy-it.html",
+      "sha256": "8a4442155b55f7230bb4da114a70fa6e8074de4ca72de4d632c317be5918d637"
+    },
+    {
+      "path": "dist/privacy-fa.html",
+      "sha256": "11d68166e1922561e385358a9cda3cd7e7e46a1ab41d7b85c807784a42891e58"
+    },
+    {
+      "path": "dist/privacy-sw.html",
+      "sha256": "71241b6ab5d96cbba7d85a83ba5f50b8ded0eb44ea47dd683ecf6ca35391c5cc"
+    },
+    {
+      "path": "dist/privacy-ms.html",
+      "sha256": "3a6dfcd12d3bba99b7d5b9bdb8250c5dfa98b49c10e90bdb8dd29ff491d747fc"
+    },
+    {
+      "path": "dist/terms.html",
+      "sha256": "fc2794fc0742daa8f8de1e30c4104bef7d2bbf90aeca9c907adc145801272a82"
+    },
+    {
+      "path": "dist/terms-zh.html",
+      "sha256": "73e613e240c7cf3718bf81ecd16163a90850060a87224358230983ea86adb782"
+    },
+    {
+      "path": "dist/terms-yue.html",
+      "sha256": "8954fa14d4c6f8a659886651e9fd39db95b5f13b82cd874078f5c3d2f19f4aed"
+    },
+    {
+      "path": "dist/terms-es.html",
+      "sha256": "ac61bddfe11b4089eff98b14c46c47da894dcbb2fd6f6cad0365f0f5c14dc9f0"
+    },
+    {
+      "path": "dist/terms-en.html",
+      "sha256": "24c6b267eb9d9861b8594414750904d2ec35ea42124f41c2dbf66fb17f4c2b5e"
+    },
+    {
+      "path": "dist/terms-ar.html",
+      "sha256": "fa15382bff27bc19da743ed30b05cb3e4fe039b741c5d4b0eb8693067a5c1389"
+    },
+    {
+      "path": "dist/terms-hi.html",
+      "sha256": "c2af3c46857c0feb47006cfb680b2dccf1d9675e6ad402b99f5f5cf22a25088b"
+    },
+    {
+      "path": "dist/terms-bn.html",
+      "sha256": "45ccc4fc79aa6b0e03fbc1eab8988618c5ffcab39cd13ccd00581e43ab9b05ab"
+    },
+    {
+      "path": "dist/terms-pt.html",
+      "sha256": "21f9f8570e769b875ed758bdf9826e41c9edb0ab5cab95a4d8b7c076cfcfcde3"
+    },
+    {
+      "path": "dist/terms-ru.html",
+      "sha256": "72812ef497f5d883bee0d677208196be9e2f85aa6bb8c7cf36d2506731ab07ff"
+    },
+    {
+      "path": "dist/terms-uk.html",
+      "sha256": "416301e7eaf5841240c10bc00ba5c947f541d0262498bed494dee572ba2e1adc"
+    },
+    {
+      "path": "dist/terms-ja.html",
+      "sha256": "d52657284ed0818c03df1e1f1dcb995b7d161e702eb1113ae8cb9f1b04f37488"
+    },
+    {
+      "path": "dist/terms-pnb.html",
+      "sha256": "dc6b644d491be22318ec61f7f3767e5c41b3fc0f6b4f57028043e96ac3336c96"
+    },
+    {
+      "path": "dist/terms-jv.html",
+      "sha256": "e0b8954377938ed7bc02f726ad2936f13a5635ad3e53a61a1f9e6d58e9ab2c22"
+    },
+    {
+      "path": "dist/terms-ko.html",
+      "sha256": "8980a3cedf4854fffa59fac26bb30edde9dc06918e5d03944b0a649124a9bfc2"
+    },
+    {
+      "path": "dist/terms-de.html",
+      "sha256": "c19702cf6335c389a14d0ce1956494e631822f16c9877a77836fa949358c9050"
+    },
+    {
+      "path": "dist/terms-fr.html",
+      "sha256": "7c2ca78c9ab8e79a5064ce421d39c1fca1608e814e5bb2766cceac8aeab919c0"
+    },
+    {
+      "path": "dist/terms-te.html",
+      "sha256": "dc432103d78a7245202842880b4eeaf4d03c66cef17e7622f74dc72a04416777"
+    },
+    {
+      "path": "dist/terms-mr.html",
+      "sha256": "51bb831e168fb4c32b0bb9bc15ddc252776a18558687b9ca36929e1e2f336428"
+    },
+    {
+      "path": "dist/terms-tr.html",
+      "sha256": "9b9ace1cfd987e961e0dad973a7d57eb79d8a53ddac7a35db1c76280049674cd"
+    },
+    {
+      "path": "dist/terms-ur.html",
+      "sha256": "8cf07e6f1d9d16a248db245dceb232fdc5b7c7b2770717915fcb0b8a96aaf02e"
+    },
+    {
+      "path": "dist/terms-vi.html",
+      "sha256": "314dd4c972640e628f37b533fe990c3f27f17c4841695e60309d20ca6968a88b"
+    },
+    {
+      "path": "dist/terms-ta.html",
+      "sha256": "0057c2645c5b801d294c84a3c6fd6dc866b94331a1bcba8f48ded7b89dd00069"
+    },
+    {
+      "path": "dist/terms-it.html",
+      "sha256": "bb3f1f39a501f555e84e9f50897e583f43d9cee8c83b5f1fa8742b55482bf224"
+    },
+    {
+      "path": "dist/terms-fa.html",
+      "sha256": "bd2929056c5c53d560d88cf966c352e373ea0995ec8787b203fd545ebf232bbf"
+    },
+    {
+      "path": "dist/terms-sw.html",
+      "sha256": "af56f892131b254b2373d5eed92363082995df04e60c1a1b7ac3cf5da962e38c"
+    },
+    {
+      "path": "dist/terms-ms.html",
+      "sha256": "935edeb8a274e0f5eae210158382e82963d3915f9fbcd6f08628148f672caa88"
+    },
+    {
+      "path": "dist/cookies.html",
+      "sha256": "214c7ac931a4c348686e430ef5f0845c0fea71884f76b8aa4dd3c08be465f435"
+    },
+    {
+      "path": "dist/cookies-zh.html",
+      "sha256": "59e786efc9c396b6e988f77a57c413f09db2a8c68c3d76727263a8c758fd1d45"
+    },
+    {
+      "path": "dist/cookies-yue.html",
+      "sha256": "8773c7bda312f2603ce4c312dfd3ac50916a752ac05915415f52718d8870c0da"
+    },
+    {
+      "path": "dist/cookies-es.html",
+      "sha256": "2f206ea4519434028db2f56ff7de4a3b762b72bb93cf8864750372f4e2a0f09f"
+    },
+    {
+      "path": "dist/cookies-en.html",
+      "sha256": "a95fb3fc23d8a558309838e57c0fbba3b675f786913309de9e5d1cd16894a1d2"
+    },
+    {
+      "path": "dist/cookies-ar.html",
+      "sha256": "3a3b494fab09a0d0b4e986bee09620b98a0d74bd428a8a816606040d6c7c4a73"
+    },
+    {
+      "path": "dist/cookies-hi.html",
+      "sha256": "3a8582e828473d40cda0d7a3f0d123ab1e9d86b0d4bea469bb745274c9005a74"
+    },
+    {
+      "path": "dist/cookies-bn.html",
+      "sha256": "57792bcaff9999ae8a5a3cab7577dbd226d79c24d09401f4af68046cf6f92f71"
+    },
+    {
+      "path": "dist/cookies-pt.html",
+      "sha256": "9ad31fd322a9c233f9e410c43a010cc8182fb57ad1feb94c15dffa22265e258d"
+    },
+    {
+      "path": "dist/cookies-ru.html",
+      "sha256": "9a2df2e564b50bad2882cf88e11ceeb1c13fd749810683fd19f4519a07e90f6c"
+    },
+    {
+      "path": "dist/cookies-uk.html",
+      "sha256": "43a27d659f709fabe700fa029b8446ca9a7f0f6f07cce3adf4a2ad526576f65e"
+    },
+    {
+      "path": "dist/cookies-ja.html",
+      "sha256": "cf1a410349e2d68f009f0a65961e57d9af21536cecab0d539b86f36f3dbdb0a2"
+    },
+    {
+      "path": "dist/cookies-pnb.html",
+      "sha256": "08920294829d1e9eeefe4db63af07eb15f2537486a82f9c796bc15ecb9c02ef3"
+    },
+    {
+      "path": "dist/cookies-jv.html",
+      "sha256": "fc7aefab1bbbc813902e2ab2507c31b9bb68b1df100ac402db78a32a55c3b6b3"
+    },
+    {
+      "path": "dist/cookies-ko.html",
+      "sha256": "b04142a69806da6e69e14650c957097ba1d85b49c7668b5a9d9a581e9fc072e7"
+    },
+    {
+      "path": "dist/cookies-de.html",
+      "sha256": "14ad8db15ae94e010fb1c7468527c4da81bca19018739c30ffa7c907ab0ed4b5"
+    },
+    {
+      "path": "dist/cookies-fr.html",
+      "sha256": "7668e9339f056cd687a395489b4d0e11135d63f42057ed4ee52a4023b18ce1b3"
+    },
+    {
+      "path": "dist/cookies-te.html",
+      "sha256": "6d023dff9e1310804b58457d972b0b5c117e31dd07a46810a08888ac2ba6b651"
+    },
+    {
+      "path": "dist/cookies-mr.html",
+      "sha256": "028e4fd2da59d0bc4d626da195fb13baca1a91a6e9b7f8ea06d038f5232057e4"
+    },
+    {
+      "path": "dist/cookies-tr.html",
+      "sha256": "7bdf7d8a67807323a0a77b1cfdce9db229a1b9108d62e2a27dfa0a12ac569b13"
+    },
+    {
+      "path": "dist/cookies-ur.html",
+      "sha256": "7f0a549ad7138e23569e1480fccf894f1e720b70009c6188d77395d67be3587f"
+    },
+    {
+      "path": "dist/cookies-vi.html",
+      "sha256": "650b4bea730f411d75823321b142c2f97aee3e1491845dd44d96d2ebb3d24621"
+    },
+    {
+      "path": "dist/cookies-ta.html",
+      "sha256": "689df0449b836c061213901fec960e7336790de0d415721484ffe94452df5376"
+    },
+    {
+      "path": "dist/cookies-it.html",
+      "sha256": "fa346e7cefbc1b617288659ec210d3335e87c3629853e8d47235c0d99eb9f2e0"
+    },
+    {
+      "path": "dist/cookies-fa.html",
+      "sha256": "154f4c814abf6a6ce62753d1b4dfc0d113e93bbc552e30a9f3127473e8bf13f3"
+    },
+    {
+      "path": "dist/cookies-sw.html",
+      "sha256": "e5e551001fdd49fc908b744d99b1d9eb50658333ffb0455bc80e158f3453a27e"
+    },
+    {
+      "path": "dist/cookies-ms.html",
+      "sha256": "ecb7e1e742eb3a2615bfb6cc089c0305cab221dd0490926f5bd9ff56deb611d7"
+    },
+    {
+      "path": "dist/404.html",
+      "sha256": "6328fbc8159ccc2e2a38c94e7b1f0e4e8fe4583061632a0d1d688d692b67ba15"
+    },
+    {
+      "path": "dist/404-zh.html",
+      "sha256": "da199eadb3f86790f4353aa3c3b2af099e62c18161a4d989f820dbc0f5c67631"
+    },
+    {
+      "path": "dist/404-yue.html",
+      "sha256": "51d8767fbd026c926120446b355227a9868ab7e8b46b35b36a4d66deb5796acc"
+    },
+    {
+      "path": "dist/404-es.html",
+      "sha256": "869c60f256535b94db054a8e880a9089e06d97002eb9d915bfe41225c6dfeab1"
+    },
+    {
+      "path": "dist/404-en.html",
+      "sha256": "9aa68ee12a861b21e55f39b6251bd2d08ff64893d4af3a496e71dfbe3153f3c1"
+    },
+    {
+      "path": "dist/404-ar.html",
+      "sha256": "445cd5e889b85730b3e35108548420ff770114a96975a234eb4818ce1f8cc64c"
+    },
+    {
+      "path": "dist/404-hi.html",
+      "sha256": "19fab2f99ede5c797f264fafab6f97f4d3af5410b40f519b8cfaf0ca146ba984"
+    },
+    {
+      "path": "dist/404-bn.html",
+      "sha256": "6ed3663ad500f087d3cdcf4798765b46b780ad04ea04da3a75fd1dda30a6e975"
+    },
+    {
+      "path": "dist/404-pt.html",
+      "sha256": "5b1086042a89d604dd353c498f7c1985793d2cdc938f75e350c1cda99ca1690d"
+    },
+    {
+      "path": "dist/404-ru.html",
+      "sha256": "21f8ef7bfb7db9fad757ef4ff65909b16b5fe78b5385e59becf8ec542475aa1b"
+    },
+    {
+      "path": "dist/404-uk.html",
+      "sha256": "9b4a334891617a948081c4496236399bfc492bf8cda15ee252bfc2de0382eda6"
+    },
+    {
+      "path": "dist/404-ja.html",
+      "sha256": "889ccfddfc79c8f2d3eea53661129efef2c0dc944b4286036a8b97676c1a6868"
+    },
+    {
+      "path": "dist/404-pnb.html",
+      "sha256": "b0ff97e5bb13a30924fee6097613d48b9efef875fc3f8ae16d660bdaa131b44b"
+    },
+    {
+      "path": "dist/404-jv.html",
+      "sha256": "7967a541a3e1a64e7c6ac1145496b07565fbf9934112f4a968338e1cc69e40fa"
+    },
+    {
+      "path": "dist/404-ko.html",
+      "sha256": "594d1b1e72fcd6454a16341a69bf8e8bc12250a9e94b51b5cb28ef3580d55d8e"
+    },
+    {
+      "path": "dist/404-de.html",
+      "sha256": "38f0c0c245595e1c8b38a8c8dfc0b69bd77aa6c076106c56f0c4c335714d1506"
+    },
+    {
+      "path": "dist/404-fr.html",
+      "sha256": "4fd674cf5fcc4556de38322556e9afa18e61edd0473f57a54e4725fdd3faf65d"
+    },
+    {
+      "path": "dist/404-te.html",
+      "sha256": "5a4a09f680a50db1dfe89e954ccaf195c5cdf02d0f763c0153c9c3c7391a45a8"
+    },
+    {
+      "path": "dist/404-mr.html",
+      "sha256": "70293e00e3d3dcef4f0dd058938579d66a2ec9c8b61859882e9b454035f86adb"
+    },
+    {
+      "path": "dist/404-tr.html",
+      "sha256": "883fdad620d6d736dc2fb9de28abc65d11995e72742e7fae7458d98038100e46"
+    },
+    {
+      "path": "dist/404-ur.html",
+      "sha256": "6c23365b6cf67de47f83398d22a3f6f01c7d7c443f709d9a1c879eea8f7d45e7"
+    },
+    {
+      "path": "dist/404-vi.html",
+      "sha256": "81fa857ae11aeea53d85ff4745f30dea67c88ead0efee3a40bf264263b27deb3"
+    },
+    {
+      "path": "dist/404-ta.html",
+      "sha256": "a01d862deb5955e67aeec8518b44c1ac3f7d86ee887d7234e25f2fcb9b3cda49"
+    },
+    {
+      "path": "dist/404-it.html",
+      "sha256": "58dc59186d356cb8c8d13f36e4329c05dd24ca029436f498bf7f9128e272bc60"
+    },
+    {
+      "path": "dist/404-fa.html",
+      "sha256": "3055de3e2d38a13a48d67f0d852682e3c56e3eb112a8e1420815d04b55fd47aa"
+    },
+    {
+      "path": "dist/404-sw.html",
+      "sha256": "fb71267cf87120e6e6ee4e1938b658c58fc98473567dad5dd16408a5d96effbc"
+    },
+    {
+      "path": "dist/404-ms.html",
+      "sha256": "f7b1cf10e2699a05eecf123bf5e8316d45a1b02b5e9247a618287e9e6a881afb"
+    }
+  ],
+  "published": false,
+  "productionRendering": "GENERATED_RELEASE_AND_IN_MEMORY",
+  "searchConsole": "NOT_RUN",
+  "liveIndexing": "NOT_VERIFIED"
+}

@@ -1,7 +1,7 @@
 {
   "home": {
     "skip": "Ruka hadi yaliyomo",
-    "tagline": "Fedha katika sehemu moja.",
+    "tagline": "Rekodi za fedha binafsi.",
     "language": "Lugha",
     "openMenu": "Fungua menyu",
     "close": "Funga",
@@ -11,9 +11,9 @@
     "navLegal": "Nyaraka",
     "navRoadmap": "Ramani ya barabara",
     "heroKicker": "KOVA: Money & Budget · Android · Beta",
-    "heroTitle": "Matumizi. Bajeti.<br><em>Mapato ya kazi.</em>",
-    "heroCopy": "KOVA hukusaidia kupanga fedha za kila siku: rekodi matumizi, panga bajeti na uone kinachobaki kwa malengo yako. Unalipwa kwa saa? Unganisha saa za kazi na makadirio ya mapato, uone mwezi mzima sehemu moja.",
-    "heroPrivacy": "Fedha zako ni jambo lako binafsi. Tunatengeneza KOVA kwa uangalifu ili taarifa zako za fedha zibaki kwako, kwenye simu yako, na zisiwafikie wahusika wengine.",
+    "heroTitle": "Bajeti na matumizi<br><em>kwenye simu yako.</em>",
+    "heroCopy": "Rekodi matumizi na mapato, weka vikomo na fuatilia malengo ya mapato. KOVA Premium pia hukuwezesha kukadiria mapato kutokana na saa na ratiba za kazi.",
+    "heroPrivacy": "Rekodi za fedha hubaki kwenye simu yako, bila kupakiwa kiotomatiki kwenye wingu.",
     "projectStatus": "Angalia hali ya mradi",
     "watchVideo": "Tazama programu",
     "pauseVideo": "Sitisha",
@@ -36,12 +36,12 @@
     "featureCalendar": "Kalenda",
     "featureCalendarCopy": "Pro · Kusanya tarehe za bili, malipo yanayoingia na matukio mengine ya fedha katika kalenda moja.",
     "featureReports": "Ripoti",
-    "featureReportsCopy": "Pro · Linganisha mapato na matumizi, tambua mwenendo na uone makadirio yanayotokana na rekodi zako.",
+    "featureReportsCopy": "Pro · Kagua ripoti za mapato na matumizi na makadirio yanayotokana na rekodi za awali. Upatikanaji wa uchambuzi hutegemea kiasi cha data.",
     "featureGoals": "Malengo",
-    "featureGoalsCopy": "Chagua lengo la kuweka akiba, weka kiasi unachohitaji na fuatilia maendeleo.",
+    "featureGoalsCopy": "Fuatilia maendeleo kuelekea malengo yako ya mapato.",
     "clarityKicker": "programu",
-    "clarityTitle": "Mtazamo ndani ya KOVA.",
-    "clarityCopy": "Skrini halisi za KOVA zenye data ya mfano. Ona jinsi ya kurekodi matumizi, kupanga bajeti na kupanga fedha za kila siku.",
+    "clarityTitle": "Onyesho la programu",
+    "clarityCopy": "Skrini halisi za programu zenye data ya kubuniwa. Ni baadhi tu ya mabadiliko ya skrini yanayopatikana; data haiwezi kuhifadhiwa.",
     "clarityAccounts": "Akaunti, shughuli na kategoria",
     "clarityReports": "Ripoti na utabiri",
     "clarityWork": "Kazi & Mapato",
@@ -54,20 +54,20 @@
     "screenFeatures": "Mandhari nyepesi",
     "screenFeaturesCopy": "Takwimu sawa, sura tofauti",
     "screenWork": "Vidokezo vya ndani",
-    "screenWorkCopy": "Kiolesura cha programu kiko kwa Kiingereza · 2026-10-29",
+    "screenWorkCopy": "Data ya majaribio iliyobuniwa · 2026-12-02",
     "securityKicker": "Faragha",
-    "securityTitle": "Faragha ndiyo kipaumbele chetu kikuu.",
-    "securityCopy": "Rekodi zako za fedha hubaki kwenye kifaa hiki. Hakuna haja ya akaunti ya wingu ya KOVA, usajili au usawazishaji wa fedha kwenye wingu. Ununuzi huangaliwa kupitia Google Play bila seva ya KOVA. Ufikiaji unaweza kubaki unapatikana nje ya mtandao hadi saa za 48 baada ya ukaguzi uliounganishwa. Washa upya au mabadiliko makubwa ya saa yanahitaji ukaguzi mwingine. Muda kamili wa muda wa usajili haupatikani katika programu hii; tazama Google Play.",
+    "securityTitle": "Data za fedha kwenye kifaa chako.",
+    "securityCopy": "Rekodi zako za fedha hubaki kwenye kifaa hiki. Hakuna haja ya akaunti ya wingu ya KOVA, usajili au usawazishaji wa fedha kwenye wingu. Premium inaweza kupatikana bila intaneti kwa hadi saa 48 baada ya ukaguzi wa Google Play. Kuwasha upya au kubadilisha saa kwa kiwango kikubwa kunahitaji ukaguzi mwingine. Rekodi za fedha na vipengele vya msingi vya Free vinabaki kupatikana.",
     "securityModel": "Soma kuhusu usalama",
     "secureLocal": "Usimbaji fiche wa ndani",
     "secureOwner": "Kutengwa kwa data",
     "secureOwnerCopy": "Rekodi hupewa mmiliki wao",
     "secureNoBank": "Hakuna nywila za benki",
     "secureNoBankCopy": "KOVA haiunganishi na benki yako",
-    "secureOnline": "Data yako, chaguo lako",
+    "secureOnline": "Nakala rudufu na uhamishaji",
     "secureOnlineCopy": "Hifadhi nakala rudufu na usafirishaji mwenyewe",
     "legalKicker": "Nyaraka",
-    "legalTitle": "KOVA sera.",
+    "legalTitle": "Hati na sera",
     "legalCopy": "Masharti ya faragha ya programu na usajili ni rasimu zinazongoja uidhinishaji wa mwisho. Tovuti ina maelezo tofauti ya vidakuzi na uchanganuzi.",
     "privacyTitle": "Sera ya Faragha",
     "privacyCopy": "Fedha za ndani, ununuzi na usaidizi wa Google Play.",
@@ -82,7 +82,7 @@
     "cookieSettings": "Mipangilio",
     "navFaq": "Maswali Yanayoulizwa Mara kwa Mara",
     "navStatus": "Mradi",
-    "galleryHint": "Gusa vitufe ndani ya simu. Fungua “Zaidi” ili kuona skrini nyingine.",
+    "galleryHint": "Gusa kitufe kinachofanya kazi kwenye skrini au chagua skrini kutoka kwenye orodha.",
     "secureLocalCopy": "Hifadhidata iliyosimbwa kwa njia fiche kwenye kifaa chako",
     "projectKicker": "Toleo la kwanza",
     "projectHeading": "Msingi wa bure. Zaidi kwa Premium.",
@@ -91,110 +91,120 @@
     "roadmapLink": "Tunachofanyia kazi",
     "updatesLink": "Sasisho za hivi majuzi",
     "faqKicker": "Vizuri kujua",
-    "faqTitle": "Majibu machache rahisi.",
-    "faqCopy": "Kabla ya kuanza kutumia KOVA.",
+    "faqTitle": "Maswali kuhusu programu",
+    "faqCopy": "Maelezo kuhusu upatikanaji, data na vipengele.",
     "faqDownloadQ": "Je, ninaweza kupakua KOVA bado?",
     "faqDownloadA": "Maombi ya jaribio la KOVA kwa mwaliko yamefunguliwa. Tuandikie kutoka anwani ya barua pepe unayotumia kwenye Google Play au itaje kwenye ujumbe. Usitume nenosiri au taarifa za kifedha. Ukiongezwa kwenye jaribio utapokea mwaliko tofauti. Programu bado haipatikani kwa umma.",
     "faqOfflineQ": "Je, programu inafanya kazi bila mtandao?",
     "faqOfflineA": "Rekodi za fedha na Msingi wa Bure hufanya kazi ndani ya nchi. Premium ya hiari ya kununua, kurejesha na kufikia onyesha upya tumia Google Play na unahitaji muunganisho. Ufikiaji wa sasa wa Premium unaweza kuhitaji ukaguzi mpya uliounganishwa baada ya hadi saa 48 au kuwasha tena simu. Hii haifuti rekodi zako au kuzuia matumizi ya kimsingi na usafirishaji. Hakuna usawazishaji wa wingu wa kifedha au muunganisho wa benki unaotolewa.",
     "faqBankQ": "Je, ninahitaji kuunganisha akaunti yangu ya benki?",
-    "faqBankA": "Hapana. KOVA haiulizi manenosiri ya benki yako. Akaunti katika programu husaidia kupanga maelezo ya fedha unayorekodi.",
+    "faqBankA": "Hapana. KOVA haiulizi manenosiri ya benki yako. Akaunti katika programu husaidia kupanga maelezo ya fedha unayorekodi. Kwa ruhusa ya hiari ya arifa za Android, KOVA hutambua malipo fulani kwenye kifaa. Wewe mwenyewe hukagua na kuthibitisha kila pendekezo.",
     "faqEstimateQ": "Je, utabiri na kiasi cha malipo halisi kimehakikishwa?",
     "faqEstimateA": "Hapana. Ni makadirio kulingana na data iliyorekodiwa na usanidi. Zinaweza kutofautiana na malipo halisi na hazibadilishi hati za mwajiri au ushauri wa mtu binafsi.",
     "faqWebsiteQ": "Je, tovuti hii inaweza kufikia fedha zangu?",
-    "faqWebsiteA": "Hapana. Tovuti inatanguliza mradi na haiunganishi kwenye hifadhidata ya fedha kwenye simu yako. Uchanganuzi wa hiari wa tovuti unategemea idhini yako.",
-    "altHome": "KOVA: Fedha zako leo — data ya demo ya kubuni. Kiolesura cha programu kiko kwa Kiingereza",
-    "altProfile": "KOVA: Hesabu — data ya demo ya kubuni. Kiolesura cha programu kiko kwa Kiingereza",
-    "altFeatures": "KOVA: Fedha zako leo — data ya demo ya kubuni. Kiolesura cha programu kiko kwa Kiingereza",
-    "altWork": "KOVA: Kazi & Mapato · Pro — Kiolesura cha programu kiko kwa Kiingereza · Pro · 2026-10-29",
+    "faqWebsiteA": "Uchanganuzi wa tovuti na vidakuzi vya uchanganuzi vimezimwa. Tovuti haiwezi kufikia rekodi za fedha za programu.",
+    "altHome": "KOVA: Fedha zako leo — Data ya majaribio iliyobuniwa",
+    "altProfile": "KOVA: Hesabu — Data ya majaribio iliyobuniwa",
+    "altFeatures": "KOVA: Fedha zako leo — Data ya majaribio iliyobuniwa",
+    "altWork": "KOVA: Kazi & Mapato · Pro — Data ya majaribio iliyobuniwa",
     "previous": "Skrini iliyotangulia",
     "next": "Skrini inayofuata",
     "navigation": "Urambazaji mkuu",
     "pageTitle": "KOVA — fedha katika sehemu moja",
     "faqFreeQ": "Je, KOVA itakuwa bure?",
-    "faqFreeA": "KOVA Premium. Mpangaji Maisha · Pro. Historia ya Bei · Pro. Vault · Pro. Premium inajumuisha kazi na mapato, kalenda ya fedha, ripoti zote, kuchanganua risiti na kituo cha kodi. Uwekaji kumbukumbu wa msingi, madokezo, usimbaji fiche, nakala rudufu, urejeshaji na uhamishaji wa data hubaki bure. Data iliyohifadhiwa hubaki kupatikana. Operesheni mpya katika moduli hii zinahitaji Premium. Nakala rudufu na uhamishaji hubaki bure. Jaribio huanza tu baada ya kuthibitisha ununuzi wa ofa unayostahiki katika Google Play. Siku 30 bure, kisha bei iliyoonyeshwa na Google Play kabla ya kununua (Hutozwa kila mwezi / Hutozwa mara moja kwa mwaka). Husasishwa kiotomatiki isipokuwa ughairi kabla ya jaribio kuisha. Google Play huamua ustahiki.",
-    "tourNote": "Skrini za programu halisi · data ya mfano ya kubuni · si rekodi ya video",
+    "faqFreeA": "KOVA Premium · Usajili wa hiari wa zana za kina za ndani. Fedha za kila siku, rekodi zako na chelezo husalia bila malipo. Hakuna akaunti ya KOVA inayohitajika. Rekodi zako, vipengele vya msingi, nakala rudufu na usafirishaji wa kawaida hubakia kupatikana Pro inapoisha.",
+    "tourNote": "Skrini halisi za programu zenye data ya kubuniwa. Ni baadhi tu ya mabadiliko ya skrini yanayopatikana; data haiwezi kuhifadhiwa.",
     "tourChapters": "Chagua skrini ya ziara",
     "factAndroid": "Android 7.0+",
     "factOffline": "Msingi wa bure",
     "factAccount": "Chaguo Premium",
     "faqBackupQ": "Je, ninawezaje kulinda data yangu au kubadilisha simu?",
-    "faqBackupA": "Unda uhamishaji unaolindwa na nenosiri na uihifadhi kwa usalama nje ya simu yako. Kuagiza kunahitaji uthibitisho na kuchukua nafasi ya data inayotumika ya wasifu uliochaguliwa. Ni nakala kiasi, si picha kamili ya programu: picha zilizopachikwa za dokezo zimejumuishwa, lakini viambatisho vya nje na picha za stakabadhi zinahitaji nakala tofauti. Mchapishaji hawezi kurejesha data kutoka kwa wingu au kurejesha nenosiri lako la kuhifadhi.",
+    "faqBackupA": "Nakala ya akiba ya mkono yenye nenosiri inajumuisha rekodi zinazotumika na madokezo yenye picha au faili zilizopachikwa. Haijumuishi funguo za usakinishaji, mipangilio ya wijeti wala kisanduku cha arifa. Kiungo cha kiambatisho au picha ya risiti si faili yenyewe; tunza chanzo kando. Dokezo linalohamishwa kando (k.m. TXT au ZIP) au risiti ya PDF hailindwi kwa nenosiri la nakala ya akiba. Kagua yaliyomo, viambatisho na mpokeaji kabla ya kutuma. Baada ya uthibitisho, uingizaji hubadilisha data inayotumika ya wasifu uliochaguliwa; weka nakala ya awali na uangalie faili na wasifu lengwa.",
     "faqOcrQ": "Je, kuchanganua risiti hufanya kazi nje ya mtandao?",
     "faqOcrA": "OCR hutumia muundo uliounganishwa na programu. Piga picha au chagua moja kutoka kwenye ghala yako kupitia kiteua Android. Utambuzi unaweza kuwa mbaya - angalia kiasi, sarafu na tarehe kabla ya kuhifadhi. Kunyima ufikiaji wa kamera hakuzuii uteuzi wa faili. Pro: Data iliyohifadhiwa hubaki kupatikana. Operesheni mpya katika moduli hii zinahitaji Premium. Nakala rudufu na uhamishaji hubaki bure.",
     "faqDeviceQ": "KOVA ni vifaa na hadhira gani?",
     "faqDeviceA": "KOVA inatayarishwa kwa simu za Android zinazotumia Android 7.0 au matoleo mapya zaidi. Kiolesura cha KOVA kinaunga mkono lugha 27; utangamano na uhakiki wa lugha unaendelea. Inakusudiwa watu walio na umri wa miaka 13+, kulingana na mahitaji ya duka na ya ndani. Hakuna iOS au toleo la saa linalotolewa.",
     "aboutKicker": "KOVA ni nini?",
-    "aboutTitle": "Shinikizo la pesa kidogo. Nafasi zaidi ya mipango yako.",
-    "aboutCopy": "KOVA ni programu ya Android kwa ajili ya fedha za kibinafsi za kila siku. Weka gharama, bajeti na saa za kazi pamoja, ili uweze kuona kitakachosalia baada ya bili na upange mwezi ujao.",
-    "aboutAudience": "Kwa wanafunzi, watu wanaofanya kazi na mtu yeyote ambaye anataka kufanya maamuzi ya makusudi kuhusu pesa zao wenyewe.",
-    "aboutForWhom": "Unachopata kwa KOVA",
-    "aboutSpendingTitle": "Angalia pesa zako zinakwenda wapi",
-    "aboutSpendingCopy": "Rekodi matumizi ya kila siku na uyapate kwa kategoria. Elewa ni gharama zipi zinazoleta tofauti kubwa kwa mwezi wako.",
-    "aboutGoalsTitle": "Jua kilichobaki katika bajeti yako",
-    "aboutGoalsCopy": "Weka vikomo vya kategoria na uangalie maendeleo kadri unavyotumia. Panga ununuzi unaofuata kwa mtazamo wazi zaidi wa kile kinachosalia.",
-    "aboutIncomeTitle": "Panga kubadilisha mapato",
-    "aboutIncomeCopy": "Pro · Rekodi saa za kazi na viwango ili kukadiria mapato. Weka ratiba yako ya kazi na bajeti ya kila mwezi katika mpango mmoja.",
+    "aboutTitle": "Rekodi ya fedha za kila siku.",
+    "aboutCopy": "KOVA ni programu ya Android ya kurekodi fedha binafsi mwenyewe. Panga miamala, akaunti na bajeti; tumia zana za hiari za Premium ikiwa mapato yako yanabadilika.",
+    "aboutAudience": "Kwa yeyote anayetaka kutunza rekodi zake za fedha, iwe ana mapato ya kudumu au yanayobadilika.",
+    "aboutForWhom": "Vipengele vya programu",
+    "aboutSpendingTitle": "Kurekodi matumizi",
+    "aboutSpendingCopy": "Ongeza matumizi kwa kiasi, tarehe na aina. Kagua miamala iliyorekodiwa kulingana na aina.",
+    "aboutGoalsTitle": "Vikomo vya matumizi",
+    "aboutGoalsCopy": "Weka vikomo vya kila aina. Angalia kiasi ulichotumia na kilichosalia katika kipindi cha sasa.",
+    "aboutIncomeTitle": "Kurekodi saa za kazi",
+    "aboutIncomeCopy": "Pro · Rekodi saa na viwango vya malipo ili kukadiria mapato ya kazi. Makadirio yanaweza kutofautiana na malipo halisi.",
     "aboutPrivacy": "Rekodi zako za fedha hubaki kwenye kifaa hiki. Hakuna haja ya akaunti ya wingu ya KOVA, usajili au usawazishaji wa fedha kwenye wingu. Rejesha ununuzi wa hundi kwa Google Play. Hairejeshi au kusawazisha rekodi za kifedha. Premium inatumika katika wasifu wa ndani kwenye usakinishaji huu. Kusakinisha upya na kifaa kingine kunahitaji ukaguzi tofauti wa ununuzi. Kubadilisha mpango wako kunapatikana kupitia Google Play.",
-    "aboutAction": "Tazama KOVA katika hatua",
+    "aboutAction": "Fungua onyesho la skrini",
     "gmailCompose": "Andika katika Gmail",
     "followLaunch": "Omba kujiunga na jaribio",
     "downloadApp": "Ipate kwenye Google Play",
     "launchChannel": "contact@kovacompass.app · KOVA Android beta",
-    "workScreenNote": "Kiolesura cha programu kiko kwa Kiingereza · Pro · 2026-10-29",
+    "workScreenNote": "Data ya majaribio iliyobuniwa · Pro · 2026-12-02",
     "plansKicker": "Imepangwa kwa toleo la kwanza",
-    "plansTitle": "Msingi wa bure. Zaidi kwa Premium.",
-    "plansCopy": "Hili ni toleo la beta. Baadhi ya sehemu za programu bado zinaboreshwa na hitilafu zinaweza kutokea. Pro inashughulikia tu zana zilizoorodheshwa hapa chini, sio vipengele ambavyo havijakamilika au vilivyoahidiwa vya siku zijazo. Angalia mapungufu kabla ya kununua. Baadhi ya zana zinahitaji historia ya kutosha ya fedha. Mahesabu ya kodi yanahusu nchi na miaka ya kodi inayotumika pekee. Premium haiongezi usawazishaji wa wingu.",
+    "plansTitle": "Vipengele vya Free na Premium",
+    "plansCopy": "Beta — hitilafu zinaweza kutokea. Haki za watumiaji zinabaki. Uchambuzi unahitaji data ya kutosha. Kodi ni kwa nchi na miaka inayotumika tu. Hakuna usawazishaji wa wingu.",
     "planFreeTitle": "KOVA Free",
-    "planFreeCopy": "Kurekodi kila siku na udhibiti wa data yako mwenyewe.",
+    "planFreeCopy": "Kurekodi kila siku na udhibiti wa data yako mwenyewe. Kwa ruhusa ya hiari ya arifa za Android, KOVA hutambua malipo fulani kwenye kifaa. Wewe mwenyewe hukagua na kuthibitisha kila pendekezo.",
     "planFreeOne": "Akaunti, shughuli na kategoria",
-    "planFreeTwo": "Bajeti · Malengo · Malipo ya mara kwa mara · Vidokezo",
+    "planFreeTwo": "Bajeti · Malengo · Malipo ya mara kwa mara · Vidokezo · Madeni",
     "planFreeThree": "Usimbaji, kuhifadhi nakala na usafirishaji wa data",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "Usajili wa hiari wa zana za kina za ndani. Fedha za kila siku, rekodi zako na chelezo husalia bila malipo. Hakuna akaunti ya KOVA inayohitajika.",
     "planPremiumOne": "Kazi na Mapato · Kalenda ya Fedha",
-    "planPremiumTwo": "Ripoti · OCR ya risiti ya ndani · Kituo cha Ushuru",
-    "planPremiumThree": "Vault · Mpangaji Maisha · Historia ya Bei",
+    "planPremiumTwo": "Ripoti · Utabiri · Alama ya KOVA · Net Worth",
+    "planPremiumThree": "OCR ya risiti ya ndani · Kituo cha Ushuru · Vault · Mpangaji Maisha · Historia ya Bei",
     "plansNote": "KOVA Premium · Jaribio huanza tu baada ya kuthibitisha ununuzi wa ofa unayostahiki katika Google Play. Siku 30 bure, kisha bei iliyoonyeshwa na Google Play kabla ya kununua (Hutozwa kila mwezi / Hutozwa mara moja kwa mwaka). Husasishwa kiotomatiki isipokuwa ughairi kabla ya jaribio kuisha. Google Play huamua ustahiki.",
     "plansDetails": "Soma rasimu ya usajili",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "Maombi ya jaribio la KOVA kwa mwaliko yamefunguliwa",
+    "closingTitle": "Usajili wa jaribio funge la KOVA",
     "closingCopy": "Tuandikie kutoka anwani ya barua pepe unayotumia kwenye Google Play au itaje kwenye ujumbe. Usitume nenosiri au taarifa za kifedha. Ukiongezwa kwenye jaribio utapokea mwaliko tofauti. Programu bado haipatikani kwa umma.",
     "closingSecondary": "Unaweza pia kupata KOVA kwenye TikTok.",
     "forecastNote": "Vipengele huonekana unapotumia KOVA na kuongeza data inayohitajika. Hii inahusu Pro pia: usajili hauonyeshi uchanganuzi unaotegemea data kabla ya kuwa na historia husika ya kutosha.",
     "faqDataQ": "Kila uchanganuzi unahitaji data kiasi gani?",
-    "faqDataA": "<p>Unaweza kurekodi matumizi na bajeti tangu mwanzo. Ripoti za msingi zinahitaji miamala 5 katika angalau siku 3 tofauti.</p><ul><li>Makadirio ya matumizi yanayobadilika: angalau siku 7 za uchunguzi na matumizi 2 katika miezi 3 iliyopita. Hiki ni kiwango cha sehemu moja ya hesabu, si cha Premium yote.</li><li>Ripoti za kina: angalau siku 60 za historia, miamala 75, siku 20 zenye miamala na angalau bajeti au lengo 1. Masharti yote lazima yatimizwe.</li><li>Utabiri: angalau siku 90 za historia, miamala 100 katika miezi 3 tofauti na mapato ya kawaida au malipo yanayojirudia (yaliyorekodiwa au kutambuliwa). Masharti yote lazima yatimizwe.</li></ul><p>Kununua Premium hakuchukui nafasi ya historia inayohitajika. Rekodi za wasifu, pamoja na data iliyoingizwa kwa usahihi, zinahesabiwa; tarehe ya usakinishaji pekee haitoshi. Utabiri unabaki kuwa makadirio.</p>"
+    "faqDataA": "<p>Unaweza kurekodi matumizi na bajeti tangu mwanzo. Ripoti za msingi zinahitaji miamala 5 katika angalau siku 3 tofauti.</p><ul><li>Makadirio ya matumizi yanayobadilika: angalau siku 7 za uchunguzi na matumizi 2 katika miezi 3 iliyopita. Hiki ni kiwango cha sehemu moja ya hesabu, si cha Premium yote.</li><li>Ripoti za kina: angalau siku 60 za historia, miamala 75, siku 20 zenye miamala na angalau bajeti au lengo 1. Masharti yote lazima yatimizwe.</li><li>Utabiri: angalau siku 90 za historia, miamala 100 katika miezi 3 tofauti na mapato ya kawaida au malipo yanayojirudia (yaliyorekodiwa au kutambuliwa). Masharti yote lazima yatimizwe.</li></ul><p>Kununua Premium hakuchukui nafasi ya historia inayohitajika. Rekodi za wasifu, pamoja na data iliyoingizwa kwa usahihi, zinahesabiwa; tarehe ya usakinishaji pekee haitoshi. Utabiri unabaki kuwa makadirio.</p>",
+    "storyGoalTitle": "Lengo la mapato",
+    "storyGoalCopy": "Weka lengo la mapato na ufuatilie fedha zinazoingia katika kipindi ulichochagua. Hiki ni kipengele tofauti; matumizi hayaongezi maendeleo ya lengo hili.",
+    "storyDemo": "Data ya majaribio iliyobuniwa · Toleo linalotengenezwa · 2026-12-01 – 2026-12-02",
+    "storyMotion": "Uhuishaji wa kusogeza",
+    "betaVersionLabel": "Toleo linalotengenezwa",
+    "featurePaymentSuggestions": "Mapendekezo ya malipo",
+    "featurePaymentSuggestionsCopy": "Kwa ruhusa ya hiari ya arifa za Android, KOVA hutambua malipo fulani kwenye kifaa. Wewe mwenyewe hukagua na kuthibitisha kila pendekezo.",
+    "featureAccounts": "Akaunti",
+    "featureAccountsCopy": "Dhibiti akaunti, salio na mwonekano wa akaunti. Unaweza kurekodi idadi ya noti na sarafu bila kutegemea salio.",
+    "galleryHistoricalNote": "Onyesho linaonyesha skrini zilizochaguliwa bila kuruhusu kuingiza au kuhifadhi data."
   },
   "slides": [
     {
       "title": "Fedha zako leo",
-      "caption": "Mizani, mapato na matumizi ya hivi karibuni",
-      "copy": "KOVA skrini halisi ya nyumbani iliyo na rekodi za ndani za Marta, mtumiaji wa kubuni. Historia ile ile ya fedha inawezesha kila skrini katika ziara hii."
+      "caption": "Dashibodi kuu na muhtasari wa kila siku.",
+      "copy": "Rekodi zako za fedha hubaki kwenye kifaa hiki. Hakuna haja ya akaunti ya wingu ya KOVA, usajili au usawazishaji wa fedha kwenye wingu."
     },
     {
       "title": "Hesabu",
-      "caption": "Akaunti ya sasa, akiba na pesa taslimu",
-      "copy": "Akaunti tatu za ndani hupanga fedha za kila siku. Salio ni pamoja na ununuzi, mshahara na uhamisho kati ya akaunti yako mwenyewe. Hakuna muunganisho wa benki."
+      "caption": "Dhibiti salio na mwonekano wa akaunti.",
+      "copy": "Dhibiti akaunti, salio na mwonekano wa akaunti. Unaweza kurekodi idadi ya noti na sarafu bila kutegemea salio."
     },
     {
       "title": "Shughuli",
-      "caption": "Miezi sita ya rekodi za kila siku",
-      "copy": "Vyakula, kahawa, usafiri, kodi ya nyumba na mshahara. Kiasi na tarehe tofauti huunda historia halisi, sio orodha ya miamala inayofanana."
+      "caption": "Fuatilia matumizi, mapato, uhamisho na kurejesha pesa.",
+      "copy": "Ongeza matumizi kwa kiasi, tarehe na aina. Kagua miamala iliyorekodiwa kulingana na aina."
     },
     {
       "title": "Bajeti na mipaka",
-      "caption": "Mipango ya matumizi na matumizi ya sasa",
-      "copy": "Vizuizi vya kila mwezi vya chakula, burudani na usafiri vinalinganisha mipango na matumizi yaliyorekodiwa. Kiasi hutoka kwa wasifu sawa wa onyesho."
+      "caption": "Weka vikomo na ufuatilie maendeleo ya kila mwezi.",
+      "copy": "Weka vikomo vya kila aina. Angalia kiasi ulichotumia na kilichosalia katika kipindi cha sasa."
     },
     {
       "title": "Malipo ya mara kwa mara",
-      "caption": "Kodi, mtandao, simu na usajili",
+      "caption": "Fuatilia usajili, bili za kukodisha na kurudia.",
       "copy": "Bili zinazorudiwa zina tarehe zake za kukamilisha na historia ya malipo. KOVA hupanga rekodi; haihamishi wala kukusanya pesa."
     },
     {
       "title": "Ripoti · Pro",
-      "caption": "Muhtasari wa maingizo yaliyorekodiwa",
-      "copy": "Chati na muhtasari huhesabiwa kwa KOVA kutoka kwa shughuli za ndani. Data ni ya kubuni, lakini skrini na mahesabu hutoka kwa programu inayoendesha."
+      "caption": "Mapato · Gharama · Mtiririko wa Pesa Halisi",
+      "copy": "Kagua ripoti za mapato na matumizi na makadirio yanayotokana na rekodi za awali. Upatikanaji wa uchambuzi hutegemea kiasi cha data."
     },
     {
       "title": "Kalenda ya kifedha · Pro",
@@ -204,7 +214,7 @@
     {
       "title": "Vidokezo",
       "caption": "Mipango, orodha na maelezo ya kila siku",
-      "copy": "Mpango wa hazina ya dharura na madokezo ya safari ya wikendi yaliyohifadhiwa ndani pamoja na fedha. Haya ni maudhui ya onyesho, si madokezo ya faragha ya mtu mwingine."
+      "copy": "Nasa madokezo, mawazo na muktadha wa fedha uliounganishwa."
     }
   ],
   "shell": {
@@ -253,9 +263,9 @@
     },
     "status": {
       "label": "Hali ya mradi",
-      "title": "Fedha zako za kila siku. Toleo linaendelea.",
+      "title": "Usajili wa jaribio funge la KOVA",
       "intro": "Maombi ya jaribio la KOVA kwa mwaliko yamefunguliwa. Ukiongezwa kwenye jaribio utapokea mwaliko tofauti. Programu bado haipatikani kwa umma.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "badge": "2026-12-01 · Toleo linalotengenezwa 1.0.9.0.2.0 (16)",
       "cards": [
         [
           "Nini kutolewa kwanza huleta",
@@ -267,7 +277,7 @@
         ],
         [
           "Fedha zako zibaki za ndani",
-          "KOVA huhifadhi rekodi za fedha kwenye simu yako. Google Play hushughulikia ununuzi wa hiari wa usajili, kurejesha na kufikia ukaguzi kando. Hakuna usawazishaji wa wingu wa kifedha au muunganisho wa benki unaotolewa."
+          "KOVA huhifadhi rekodi za fedha kwenye simu yako. Google Play hushughulikia ununuzi wa hiari wa usajili, kurejesha na kufikia ukaguzi kando. Hakuna usawazishaji wa wingu wa kifedha au muunganisho wa benki unaotolewa. Kwa ruhusa ya hiari ya arifa za Android, KOVA hutambua malipo fulani kwenye kifaa. Wewe mwenyewe hukagua na kuthibitisha kila pendekezo."
         ],
         [
           "Maombi ya jaribio la KOVA kwa mwaliko yamefunguliwa",
@@ -296,7 +306,7 @@
     },
     "roadmap": {
       "label": "Ramani ya barabara",
-      "title": "Toleo muhimu la kwanza, lenye nafasi ya kukua.",
+      "title": "Mpango wa toleo la kwanza",
       "intro": "Toleo la kwanza linachanganya msingi wa ndani usiolipishwa na Premium ya hiari. Haya ndiyo tunayotayarisha kabla ya uzinduzi, bila tarehe ya mwisho ambayo haijathibitishwa.",
       "badge": "Toleo la kwanza · Android",
       "cards": [
@@ -330,7 +340,7 @@
     },
     "security": {
       "label": "Faragha na usalama",
-      "title": "Faragha ndiyo kipaumbele chetu kikuu.",
+      "title": "Data za fedha kwenye kifaa chako.",
       "intro": "Tunajitahidi kufanya KOVA kuwa salama iwezekanavyo. Rekodi za fedha hukaa kwenye simu yako. Ununuzi wa hiari wa Play na tovuti hii ina mtiririko tofauti wa data, uliofafanuliwa hapa chini.",
       "badge": "Fedha za ndani · tenga ununuzi wa hiari",
       "cards": [
@@ -352,11 +362,15 @@
         ],
         [
           "Tovuti hii ni tofauti",
-          "Uchanganuzi wa tovuti na vidakuzi vya uchanganuzi vimezimwa. Tovuti inaweza kukumbuka lugha lakini haiwezi kufikia rekodi za fedha za programu."
+          "Uchanganuzi wa tovuti na vidakuzi vya uchanganuzi vimezimwa. Tovuti inaweza kukumbuka lugha lakini haiwezi kufikia rekodi za fedha za programu. Ukichagua mwenyewe hali ya mwanga au giza, chaguo lako huhifadhiwa ndani ya kivinjari. Hali ya kiotomatiki haihifadhi chaguo la mandhari."
         ],
         [
           "Ripoti salama",
           "Wasiliana na contact@kovacompass.app ukitumia programu na toleo la Android na hatua kwa kutumia data ya mfano. Usitume manenosiri, tokeni za ununuzi, chelezo kamili au rekodi halisi za kifedha."
+        ],
+        [
+          "Mapendekezo ya malipo",
+          "Kwa ruhusa ya hiari ya arifa za Android, KOVA hutambua malipo fulani kwenye kifaa. Wewe mwenyewe hukagua na kuthibitisha kila pendekezo. Miundo fulani ya Google Wallet na programu za benki zinazotumika pekee ndiyo inatumika, si SMS, barua pepe au ufikiaji wa benki. Mapato na matumizi yanahitaji uthibitisho wako. Marejesho na uhamisho yatumie njia ya kawaida ya mkono. Matukio yaliyofutwa, kukataliwa, yanayosubiri au yasiyo wazi hayatengenezi miamala. Hakiki mwelekeo, kiasi, sarafu, akaunti na kategoria. Hiki ni kisaidizi, si taarifa ya benki. Inahitaji ruhusa ya Kufikia Arifa. Nakala rudufu iliyosimbwa unayohamisha inaweza kuwa na mapendekezo hayo. Unaweza kuzima utambuzi kwenye Mipangilio."
         ]
       ],
       "actions": [
@@ -376,10 +390,14 @@
     },
     "updates": {
       "label": "Sasisho",
-      "title": "Msingi wa bure. Chaguo Premium. Fedha za ndani.",
-      "intro": "Vitendo vya haraka na kalenda ya mwezi ya kuchagua tarehe vimerudi kwenye muhtasari. Gusa aina ya matumizi ili kuona miamala yake.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "title": "Mabadiliko katika programu",
+      "intro": "Dhibiti akaunti, salio na mwonekano wa akaunti. Unaweza kurekodi idadi ya noti na sarafu bila kutegemea salio. Weka lengo la mapato na ufuatilie fedha zinazoingia katika kipindi ulichochagua. Hiki ni kipengele tofauti; matumizi hayaongezi maendeleo ya lengo hili.",
+      "badge": "2026-12-01 · Toleo linalotengenezwa 1.0.9.0.2.0 (16)",
       "cards": [
+        [
+          "2026-12-01 · Toleo linalotengenezwa 1.0.9.0.2.0 (16)",
+          "Dhibiti salio na mwonekano wa akaunti. Fuatilia noti za matumizi na mapato kando na salio. Hesabu sarafu kando na noti na salio. Miamala unayohusisha na lengo au kikomo hiki pekee ndiyo huhesabiwa. Miamala ya kila akaunti iliyochaguliwa huhesabiwa kiotomatiki. Miamala katika kategoria zilizochaguliwa na kategoria zake ndogo huhesabiwa kiotomatiki. Kwa ruhusa ya hiari ya arifa za Android, KOVA hutambua malipo fulani kwenye kifaa. Wewe mwenyewe hukagua na kuthibitisha kila pendekezo."
+        ],
         [
           "2026-11-25 · Android 1.0.9.0.0.1 (13)",
           "Maombi ya jaribio la KOVA kwa mwaliko yamefunguliwa. Ukiongezwa kwenye jaribio utapokea mwaliko tofauti. Programu bado haipatikani kwa umma."
@@ -427,7 +445,7 @@
     },
     "contact": {
       "label": "Wasiliana",
-      "title": "Wacha tuzungumze kuhusu KOVA.",
+      "title": "Wasiliana na timu",
       "intro": "Je, una maswali kuhusu programu, tatizo au faragha? Andika kwa mwasiliani hapo chini. Fuata chaneli zilizopo KOVA kwa habari za uzinduzi.",
       "badge": "KOVA Development · chapa ya mradi",
       "cards": [
@@ -527,7 +545,7 @@
   "legal": {
     "language": "Lugha",
     "back": "Nyumbani",
-    "source": "Maudhui yanayotumiwa na programu ya KOVA",
+    "source": "Rasimu ya awali ya hati kwenye tovuti",
     "loading": "Inapakia hati...",
     "error": "Hati haikuweza kupakiwa.",
     "privacy": "Faragha",
@@ -553,8 +571,8 @@
     },
     "descriptions": {
       "404": "Ukurasa huu wa KOVA haupo. Rudi kwa muhtasari wa programu, masasisho au anwani.",
-      "index": "Panga matumizi, bajeti na mapato ya kazi na KOVA kwa Android. Data ya ndani ya kifedha, msingi usiolipishwa na Premium ya hiari. Toleo la kwanza la umma katika maandalizi.",
-      "status": "KOVA ya Android inatayarisha toleo la kwanza lenye msingi usiolipishwa na Premium ya hiari. Angalia upeo, maendeleo na uzinduzi wa vituo. Vipakuliwa bado havipatikani.",
+      "index": "KOVA ya Android: rekodi matumizi, mapato na bajeti mwenyewe kwenye kifaa chako. Usajili wa beta funge umefunguliwa.",
+      "status": "Maombi ya jaribio la KOVA kwa mwaliko yamefunguliwa. Ukiongezwa kwenye jaribio utapokea mwaliko tofauti. Programu bado haipatikani kwa umma.",
       "roadmap": "Fuata utayarishaji wa toleo la KOVA la Android: msingi wa ndani usiolipishwa, Premium ya hiari, ukaguzi wa mwisho na Google Play. Hakuna tarehe ya uzinduzi ambayo haijathibitishwa.",
       "updates": "KOVA masasisho ya mradi: nje ya mtandao Android fedha, skrini halisi za programu, uhamishaji wa data na maendeleo kuelekea toleo la kwanza la umma.",
       "security": "Data za fedha zinabaki kwenye simu yako. Jifunze kuhusu ulinzi wa data za ndani katika KOVA. Uchanganuzi wa tovuti na vidakuzi vyake vimezimwa.",
@@ -573,5 +591,5 @@
     "language": "Lugha ya tovuti",
     "pendingDecision": "Inasubiri uthibitisho wa mmiliki kabla ya kuchapishwa"
   },
-  "cookies": "<section data-doc-lang=\"sw\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Uchanganuzi umezimwa.</h1><p>Tovuti haiendeshi Google Analytics wala vidakuzi vya uchanganuzi, hata kama ulitoa idhini hapo awali.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Tunakumbuka lugha uliyochagua. Vidakuzi vya kiufundi vinaweza pia kukumbuka kuwa uchanganuzi umezimwa.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Vidakuzi vya zamani vya uchanganuzi vinaondolewa utakapotembelea tena. Hii haifuti data iliyokwisha kutumwa kwa Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=sw\" data-shell-label=\"privacy\">Sera ya Faragha</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"sw\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Uchanganuzi umezimwa.</h1><p>Tovuti haiendeshi Google Analytics wala vidakuzi vya uchanganuzi, hata kama ulitoa idhini hapo awali.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Tunakumbuka lugha uliyochagua. Vidakuzi vya kiufundi vinaweza pia kukumbuka kuwa uchanganuzi umezimwa.</p><p data-theme-preference-disclosure>Ukichagua mwenyewe hali ya mwanga au giza, chaguo lako huhifadhiwa ndani ya kivinjari. Hali ya kiotomatiki haihifadhi chaguo la mandhari.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Vidakuzi vya zamani vya uchanganuzi vinaondolewa utakapotembelea tena. Hii haifuti data iliyokwisha kutumwa kwa Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=sw\" data-shell-label=\"privacy\">Sera ya Faragha</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

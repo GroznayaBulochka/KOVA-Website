@@ -1,0 +1,47 @@
+{
+  "screensReached": [
+    "home",
+    "more",
+    "search-accounts",
+    "accounts",
+    "accounts-record-visible",
+    "search-transactions",
+    "transactions",
+    "search-budgets",
+    "budgets",
+    "search-recurring",
+    "recurring",
+    "search-work",
+    "work",
+    "search-calendar",
+    "calendar",
+    "search-reports",
+    "reports",
+    "notes",
+    "search-settings",
+    "settings",
+    "add-expense",
+    "search-budgets-revisited",
+    "budgets-revisited",
+    "income-goal",
+    "income-detail"
+  ],
+  "activityStarts": [
+    {
+      "action": "android.intent.action.MAIN",
+      "component": "com.kova.budget.offlinequalification\/com.kova.budget.MainActivity"
+    },
+    {
+      "action": "android.intent.action.MAIN",
+      "component": "com.kova.budget.offlinequalification.test\/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity"
+    }
+  ],
+  "scope": "Actual ordinary navigation; owner\/session synthetic. JUnit result separate. Not all Binder IPC, process death, CRUD or human accessibility.",
+  "premiumMode": "MOCK_ACTIVE",
+  "licenceSource": "INSTRUMENTATION_ONLY_MOCK_NOT_PLAY",
+  "activityLaunchPolicy": "UNCHANGED_ACTIVITY_SCENARIO",
+  "fontScale": 1,
+  "language": "pl",
+  "theme": "DARK",
+  "presentationSystemUiRecoveries": 0
+}

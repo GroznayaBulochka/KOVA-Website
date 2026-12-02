@@ -3,20 +3,34 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
 import vm from 'node:vm';
+import {metadata,noindexPages} from '../scripts/seo.mjs';
 const root = fileURLToPath(new URL('..', import.meta.url));
 const read = name => readFile(resolve(root,name),'utf8');
 const release = JSON.parse(await read('release-config.json'));
 const context = {window:{}};
 vm.runInNewContext(await read('project-content.js'),context);
 const esc = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Keep preview/source titles and excerpts consistent with the production SEO
+// contract. Indexing directives, canonicals and alternates remain build-owned.
+const syncMetadata=(html,page)=>{
+  const {title,description}=metadata(page,'pl',release.canonicalOrigin);
+  const upsert=(source, pattern, markup)=>pattern.test(source)
+    ? source.replace(pattern,()=>markup)
+    : source.replace('</head>',`  ${markup}\n</head>`);
+  html=upsert(html,/<title>[^<]*<\/title>/i,`<title>${esc(title)}</title>`);
+  html=upsert(html,/<meta name="description" content="[^"]*"\s*\/?>/i,`<meta name="description" content="${esc(description)}">`);
+  if(!noindexPages.has(page)||html.includes('property="og:title"')) {
+    html=upsert(html,/<meta property="og:title" content="[^"]*"\s*\/?>/i,`<meta property="og:title" content="${esc(title)}">`);
+    html=upsert(html,/<meta property="og:description" content="[^"]*"\s*\/?>/i,`<meta property="og:description" content="${esc(description)}">`);
+  }
+  return html;
+};
 const render = data => `<section class="document-hero"><p class="workspace-kicker">${esc(data.label)}</p><h1>${esc(data.title)}</h1><p>${esc(data.intro)}</p>${data.badge ? `<div class="document-meta"><span class="document-chip warning">${esc(data.badge)}</span></div>` : ''}</section><div class="document-grid-main">${data.cards.map(([title,body])=>`<article class="document-card"><h2>${esc(title)}</h2><p>${esc(body)}</p></article>`).join('')}</div>${data.note ? `<p class="document-notice">${esc(data.note)}</p>` : ''}<div class="document-actions">${data.actions.map(([title,href])=>`<a href="${esc(href)}">${esc(title)}<svg class="icon" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg></a>`).join('')}</div>`;
 for (const [page,locales] of Object.entries(context.window.KOVA_PROJECT_PAGES)) {
   let html;
   try { html = await read(page+'.html'); }
   catch { html = (await read('status.html')).replace('data-project-page="status"',`data-project-page="${page}"`); }
-  html = html.replace(/<div data-project-content>[\s\S]*<\/div>\s*<\/main>/,`<div data-project-content>${render(locales.pl)}</div>\n  </main>`)
-    .replace(/<title>[^<]*<\/title>/,`<title>${esc(locales.pl.label)} — KOVA</title>`)
-    .replace(/<meta name="description" content="[^"]*">/,`<meta name="description" content="${esc(locales.pl.intro)}">`);
+  html = html.replace(/<div data-project-content>[\s\S]*<\/div>\s*<\/main>/,`<div data-project-content>${render(locales.pl)}</div>\n  </main>`);
   await writeFile(resolve(root,page+'.html'),html);
 }
 const landing = await read('landing.js');
@@ -31,7 +45,6 @@ home = home.replace(/<([a-z][a-z0-9]*)\b([^>]*\bdata-i18n(?:-html)?="([^"]+)"[^>
   return value === undefined ? all : `<${tag}${attrs}>${attrs.includes('data-i18n-html') ? value : esc(value)}</${tag}>`;
 });
 home = home.replace(/<img\b[^>]*data-i18n-alt="([^"]+)"[^>]*>/g,(all,key)=>all.replace(/ alt="[^"]*"/,` alt="${esc(context.window.copy.pl[key])}"`));
-home = home.replace(/<meta (name="description"|property="og:description") content="[^"]*" \/>/g,(_,attr)=>`<meta ${attr} content="${esc(context.window.copy.pl.heroCopy)}" />`);
 await writeFile(resolve(root,'index.html'),home);
 console.log('Synchronized public Polish fallbacks and metadata.');
 for (const page of ['index','status','roadmap','updates','security','contact','delete-account','privacy','terms','cookies','404']) {
@@ -46,5 +59,6 @@ for (const page of ['index','status','roadmap','updates','security','contact','d
   if (!html.includes('src="language-picker.js"')) {
     html = html.replace(/(<script src="site-shell.js"(?: defer)?><\/script>)/,'$1\n    <script src="language-picker.js" defer></script>');
   }
+  html=syncMetadata(html,page);
   await writeFile(path,html);
 }

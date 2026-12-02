@@ -4,7 +4,7 @@ import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import {publicationBlockers} from '../scripts/publication-policy.mjs';
-import {websiteLegalDraft} from '../scripts/current-website-legal.mjs';
+import {websiteLegalDraft,websiteDraftsMayBeMirrored} from '../scripts/current-website-legal.mjs';
 const root=fileURLToPath(new URL('..',import.meta.url));
 const read=name=>readFile(resolve(root,name),'utf8');
 const config=JSON.parse(await read('release-config.json'));
@@ -52,12 +52,28 @@ for(const image of capture.screenshots){
  check(image.asset+': authentic dated screenshot bytes',()=>{assert.equal(hash(actual),hash(original));assert.equal(hash(actual),image.sha256);});
  provenance.push({...image,capture:'Android emulator',data:'synthetic'});
 }
-for(const kind of ['privacy-policy','terms-of-service'])for(const lang of ['pl','en','ru']){
+const owner=JSON.parse(await readFile(resolve(app,'docs/release/OWNER_CONFIRMED_LEGAL_FACTS.json'),'utf8'));
+const mayMirror=websiteDraftsMayBeMirrored(owner);
+const legalPins=JSON.parse(await read('qa/artifacts/content-refresh-2026-10-29/app-source-pins.json')).artifacts;
+for(const kind of ['privacy-policy','terms-of-service'])for(const lang of Object.keys(JSON.parse(await read('language-registry.json')))){
  const name=kind+'-'+lang+'.md';
  const actual=await readFile(resolve(root,'dist/legal',name));
- const source=await readFile(resolve(app,'docs/release/local-freemium-legal',name));
- const expected=Buffer.from(await websiteLegalDraft(kind,lang,source.toString()));
- check(name+': app-based draft with explicit current package scope',()=>{assert.equal(hash(actual),hash(expected));assert.match(actual.toString(),/DRAFT|SZKIC|ЧЕРНОВИК/i);});
+ check(name+': approved public draft scope and privacy',()=>{
+   if(mayMirror){
+     // Newer local source may be mirrored only after owner approves it.
+     assert.ok(legalPins.some(pin=>pin.destination==='legal/'+name),'Known reviewed public document');
+   }else{
+     const pin=legalPins.find(pin=>pin.destination==='legal/'+name);
+     assert.ok(pin);assert.equal(hash(actual),pin.sha256);
+     assert.ok(actual.toString().includes('OWNER_INPUT_REQUIRED'));
+     if(owner.publisher?.postalAddress)assert.ok(!actual.toString().includes(owner.publisher.postalAddress));
+   }
+ });
+ if(mayMirror){
+   const source=await readFile(resolve(app,'docs/release/local-freemium-legal',name));
+   const expected=Buffer.from(await websiteLegalDraft(kind,lang,source.toString()));
+   check(name+': current authorized app-based draft',()=>assert.equal(hash(actual),hash(expected)));
+ }
 }
 // Verify the served artifact, including direct requests that bypass all browser UI.
 for(const path of ['/workspace.html','/workspace.js','/workspace-access.js','/.git/config','/qa/public-contract-check.mjs','/scripts/build-site.mjs','/.well-known/security.txt','/assets/screenshots/kova-profile.png','/assets/screenshots/free-v1-intro.png']){
@@ -67,5 +83,6 @@ for(const path of ['/workspace.html','/workspace.js','/workspace-access.js','/.g
 const served=await fetch(origin+'/');
 check('Public preview has security headers',()=>{assert.equal(served.status,200);assert.equal(served.headers.get('x-content-type-options'),'nosniff');assert.ok(served.headers.get('content-security-policy').includes("frame-ancestors 'none'"));});
 const report={recordedAt:new Date().toISOString(),result:'PASS',checks:passed.length,passed,negativeReleaseExitCode:negative.status,provenance,published:false};
-await writeFile(resolve(root,'qa/artifacts/content-refresh-2026-10-29/release-check.json'),JSON.stringify(report,null,2));
+const reportFile=config.presentationEvidence.endsWith('-native/provenance.json')?config.presentationEvidence.replace('provenance.json','release-check.json'):'qa/artifacts/content-refresh-2026-10-29/release-check.json';
+await writeFile(resolve(root,reportFile),JSON.stringify(report,null,2));
 console.log(JSON.stringify({result:'PASS',checks:passed.length,negativeReleaseExitCode:negative.status}));

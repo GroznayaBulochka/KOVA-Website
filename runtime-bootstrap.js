@@ -29,7 +29,11 @@
   const select=event.target;
   if(!select.matches('#site-language,[data-project-language],[data-document-language],[data-legal-language]'))return;
   const revision=++changeRevision,code=select.value;
-  if(loaded(code))return;
+  if(loaded(code)){
+   select.removeAttribute('aria-busy');
+   document.querySelector('[data-locale-error]')?.remove();
+   return;
+  }
   event.stopImmediatePropagation();
   const previous=document.documentElement.lang;
   select.value=previous;select.setAttribute('aria-busy','true');
@@ -39,7 +43,7 @@
    select.value=code;select.dispatchEvent(new Event('change',{bubbles:true}));
   }catch{
    if(revision===changeRevision){select.value=previous;showError();}
-  }finally{select.removeAttribute('aria-busy');}
+  }finally{if(revision===changeRevision)select.removeAttribute('aria-busy');}
  },true);
  function showError(){
   let note=document.querySelector('[data-locale-error]');

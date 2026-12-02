@@ -37,4 +37,7 @@ for(const lang of ['pl','en','ru'])html=html.replace(new RegExp(`<section data-d
 await writeFile('cookies.html',html);
 for(const lang of Object.keys(copy).filter(l=>!['pl','en','ru'].includes(l))){const path=`locales/${lang}.json`,data=JSON.parse(await readFile(path,'utf8'));data.cookies=section(lang);data.seo.titles.cookies=`KOVA — ${copy[lang][0]}`;data.seo.descriptions.cookies=`KOVA: ${copy[lang][1]}`;await writeFile(path,JSON.stringify(data,null,2)+'\n');}
 const sourcePath='qa/artifacts/localization/source.json';const source=JSON.parse(await readFile(sourcePath,'utf8'));source.cookies=section('en');source.seo.titles.cookies=`KOVA — ${copy.en[0]}`;source.seo.descriptions.cookies=`KOVA: ${copy.en[1]}`;await writeFile(sourcePath,JSON.stringify(source,null,2)+'\n');
+// Reapplying the historic analytics pause wording must not remove the newer
+// disclosure of a locally remembered manual light/dark theme.
+await import('../scripts/update-theme-disclosure.mjs');
 console.log(JSON.stringify({result:'PASS',languages:Object.keys(copy).length,scope:'Cookie disclosure only; no approval of app legal documents'}));

@@ -1,0 +1,135 @@
+KOVA — aktualne ekrany, treść, wygląd i scenariusze użytkowników
+Audyt zakończony: 2026-12-02 (Europe/Warsaw)
+
+WYNIK: 10/10 W ZDEFINIOWANYM ZAKRESIE AUDYTU LOKALNEGO
+Każde z dziesięciu poniższych kryteriów zostało zweryfikowane i spełnione.
+Nie jest to niezależna ocena estetyczna ani gwarancja bezbłędności aplikacji,
+certyfikat WCAG czy potwierdzenie indeksacji przez Google.
+
+Podgląd: http://127.0.0.1:4174/?lang=pl#top
+Demonstracja: http://127.0.0.1:4174/?lang=pl#screens
+Artefakt produkcyjny: c3798e34a8d0dcbe4118, 453 pliki, published:false.
+
+01. Aktualność i autentyczność ekranów — PASS
+14 nowych PNG 1080 × 2400 z rzeczywistej aplikacji Android, wersja rozwojowa
+1.0.9.0.2.0 (16), dokładna rewizja f25b9dc484ca96368107fdd3b6195874384133e5.
+Dwa ukierunkowane testy prezentacji na tym samym pakiecie APK: PASS.
+11 ekranów z 1.12 oraz odświeżone Raporty, formularz Dodaj wydatek i rozwinięty
+Profil pracy z 2.12.2026. Te same fikcyjne dane z datą referencyjną 1.12:
+3 konta, 192 transakcje, 25 powiązań płatności cyklicznych, 3 budżety,
+1 cel przychodowy, 1 profil pracy, 5 zmian. Salda i powiązania uzgodniono
+niezależnie z rzeczywistą bazą testową. Normalny StartupCoordinator zakończył
+się sukcesem w obu sesjach. Brak danych realnych, transakcji testowych z udziałem
+pieniędzy i zakupu Google Play. Dostęp Pro jest fiksturą wyłącznie testową.
+Nie retuszowano pikseli aplikacji. 28 miniatur WebP zachowuje proporcje.
+
+02. Jasność i skromność treści — PASS
+Pierwszy ekran od razu mówi, czym jest KOVA, jak pomaga w budżecie i wydatkach,
+oraz że zapis finansów pozostaje lokalny bez automatycznego uploadu do chmury.
+Wyraźna informacja o zamkniętym teście i wersji rozwojowej; brak obietnicy
+publicznego pobrania, niezweryfikowanej ceny czy terminu premiery. Zwięzłe
+nagłówki scenariuszy, podstron, metadanych i opisów funkcji w 27 językach.
+
+03. Rzetelność funkcji i planów — PASS
+Zakres Free/Premium zgodny z aktualnym kontraktem aplikacji: m.in. długi Free,
+lokalne narzędzia Pro, raporty/prognoza, wynik KOVA i majątek netto. Wyjaśniono
+warunki analiz (5/3, 7/2, 60/75/20/budżet lub cel, 90/100/3/regularny dochód
+lub płatność). Dostęp Premium offline do 48 h po sprawdzeniu w Google Play
+jest odróżniony od dalszego dostępu Free. Dobrowolne podpowiedzi płatności
+są lokalne, użytkownik sam zatwierdza wpis; brak połączenia bankowego.
+
+04. Interaktywna demonstracja — PASS
+14 rzeczywistych widoków, w tym natywne menu Więcej, nie odtwarzane w HTML.
+50 rzeczywistych aktywnych obszarów z potwierdzonymi etykietami i bounds XML.
+Obszary nie nachodzą na siebie. Przejścia ograniczono do obsługiwanych ekranów;
+pozostałe dostępne przez wyraźnie oddzieloną listę podglądu witryny.
+44 sprawdzone przejścia w przeglądarce (kolejne iteracje) oraz wszystkie 14
+widoków w wydaniu po odświeżeniu; poprawne zagnieżdżone cofanie, Escape,
+ponowne otwarcie od Home i wyświetlenie pełnej rozdzielczości osobno.
+Żadnego zapisu, edycji ani symulowanego zakupu.
+
+05. Scenariusze odwiedzających i nawigacja — PASS
+Pierwszy odwiedzający: opis, prywatność, CTA do zamkniętego testu.
+Osoba eksplorująca: scenariusze Wydatki/Budżety/Cele, podgląd telefonu.
+Tester: stan projektu, plan pierwszego wydania, powrót przeglądarką.
+Osoba szukająca zasad: FAQ, bezpieczne linki do dokumentów i kontaktu.
+Menu mobilne zamyka się i przenosi fokus do wybranej sekcji.
+Linki do TikToka i Instagrama oraz mailto pozostają prawidłowe; nie wysłano
+wiadomości i nie wykonywano działań na zewnętrznych kontach.
+
+06. Responsywność i spójność wizualna — PASS
+Szerokości 320, 360, 390, 768, 1024 i 1440 px, 27 języków na 320 px
+(ponowiona kontrola finalnego buildu), 27 podstron PL/TA/AR na 320 px,
+18 podstron PL/AR na desktopie podczas wcześniejszej iteracji. Usunięto
+min-width:320 powodujące poziome przewijanie przy scrollbarze, naprawiono
+łamanie długich tamilskich etykiet, jedną kolumnę kart prywatności na
+najwęższym ekranie i położenie demonstracji telefonu pod nagłówkiem.
+Na 390 × 844 pełny ekran telefonu mieścił się od y=100.4 do y=762.2.
+Wersje jasna i ciemna mają wspólną, zgodną z aplikacją paletę.
+
+07. Języki i preferencje — PASS
+27 wersji językowych, 9744 ciągi lokalizacji, 81 testów wyboru języka.
+RTL (ar, pnb, ur, fa) sprawdzone. Ręczny wybór ukraińskiego przetrwał
+przejście na podstronę i powrót na główną; automatyczny motyw odpowiada
+ustawieniu systemu, a ręczny jasny/ciemny utrzymuje się między stronami.
+16 testów zachowania motywu oraz 27 zgodnych opisów jego pamięci lokalnej.
+
+08. Dostępność i niezawodność interakcji — PASS
+Semantyczne nagłówki, dostępne nazwy, widoczny fokus, klawiaturowe cofanie
+zagnieżdżonych ekranów. 34 sprawdzone pary kolorów, minimum kontrastu 4.51.
+Okno powiększenia ma nazwę, unikalną kolejność 11 zdjęć, następny ekran
+klawiaturą i przywracanie fokusu po Escape. Linki do obrazów działają bez JS.
+Trzy statyczne sceny zamiast animacji przy małym oknie lub reduced motion;
+przełącznik animacji nie udaje dostępnej funkcji na wąskim ekranie.
+Pełny audyt czytnikiem ekranowym i certyfikację WCAG należy wykonać osobno,
+jeśli są wymagane.
+
+09. Prywatność i odporność na błędy — PASS
+GA4/analityczne cookies pozostają wyłączone. W aktualnie obserwowanym
+widoku przeglądarki wykazano 26 zasobów, wszystkie lokalne; nie jest to
+pełny pomiar całego ruchu sieciowego. 24 testy analityki wstrzymanej.
+Przy błędzie ponowne ładowanie języka usuwa komunikat; równoległe żądania
+nie nadpisują nowszego wyboru. Nieudany obraz nie niszczy nawigacji telefonu.
+Dowody QA i lokalne dane nie są częścią publicznego folderu dist, a starych
+zrzutów nie używa nowa wersja. 54 publiczne projekty prawne pozostają w formie
+zatwierdzonych do udostępnienia wcześniejszych szkiców, bez kopiowania
+nowszych lokalnych prywatnych danych.
+
+10. Build i SEO — PASS
+npm test: 42 grupy PASS zarówno dla preview, jak i dla release.
+381 kontroli gotowości witryny prelaunch, 898 kontroli SEO, 759 kontroli
+wersjonowania i integralności. Wygenerowano 297 stron (27 języków),
+189 poprawnych indeksowalnych adresów w sitemap.xml, canonical, hreflang,
+Open Graph/Twitter, metadane bez JS i prawidłowe robots/noindex szkiców.
+Zero błędów w lokalnym audycie indeksowalności; brak zarejestrowanych
+błędów/ostrzeżeń konsoli podczas końcowych scenariuszy. Finalny build
+c3798e34a8d0dcbe4118 zawiera 453 publiczne pliki. Lokalny serwer podglądu
+ma odrębne zabezpieczenia przed indeksacją — publikować należy release.
+
+DOWODY
+provenance.json — dokładna tożsamość obu ukończonych sesji, PNG, XML, SHA-256,
+  fikstura i miniatury. runs/main oraz runs/refined mają oryginalne wyniki
+  i kopie źródła testu, pozwalające odtworzyć pochodzenie każdego zdjęcia.
+routes.json — 50 zweryfikowanych rzeczywistych obszarów klikalnych.
+native-screens.jpg — przegląd wszystkich 14 oryginalnych ekranów.
+site-hero-desktop.jpg, site-hero-dark.jpg, site-demo-desktop.jpg,
+  site-phone-mobile.jpg, site-report-mobile.jpg — dowody wyglądu.
+browser-checks.json — testy przejść, języków, układu, FAQ, projektu i motywu.
+tests.log, tests-release.log, release-check.json, seo-check.json,
+  indexing-audit.json, release-build-manifest.json — wyniki buildu i audytu.
+social-preview.json — pochodzenie nowej grafiki udostępniania z rzeczywistego
+  aktualnego ekranu aplikacji.
+
+GRANICE I NASTĘPNA PUBLIKACJA
+Nie zmieniono produkcyjnego kodu Android, jedynie testową fiksturę i runner.
+Pełny AndroidTest ma trzy istniejące, niezależne błędy kompilacji; dwa
+ukierunkowane testy prezentacji ukończono z PASS. Nie jest to pełna
+kwalifikacja aplikacji ani potwierdzenie sprzedaży w Google Play.
+Nie wykonano pomiaru na fizycznym telefonie, Lighthouse ani niezależnego
+przeglądu językowego przez rodzimych użytkowników każdego języka.
+Nie wykonano komitu, push ani wdrożenia na kovacompass.app. Nie zweryfikowano
+Search Console ani faktycznego pokrycia indeksu Google po publikacji.
+Dokumenty i wymagania publicznego wydania/sprzedaży są nadal odrębnymi
+warunkami właściciela, nie zostały automatycznie zatwierdzone.
+Zwolniono miejsce usuwając tylko odtwarzalny plik RAM migawki nieaktywnego
+emulatora (4 GB); dane użytkownika, kod i historyczne dowody zostały zachowane.

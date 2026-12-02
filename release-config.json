@@ -1,9 +1,21 @@
 {
   "contract": "KOVA_PHONE_LOCAL_FREEMIUM_V1",
-  "verifiedOn": "2026-11-25",
+  "verifiedOn": "2026-12-01",
+  "verificationScope": "CURRENT_LOCAL_SOURCE_FACTS_NOT_RELEASE_QUALIFICATION",
   "appStage": "BETA_PRE_RELEASE",
-  "appVersionName": "1.0.9.0.0.1",
-  "appVersionCode": 13,
+  "appVersionName": "1.0.9.0.2.0",
+  "appVersionCode": 16,
+  "appVersionScope": "DEVELOPMENT_SOURCE_NOT_PUBLIC_PLAY",
+  "appVersionSource": "../KOVA-App/release.properties",
+  "appVersionSourceRevision": "f25b9dc4",
+  "lastDocumentedReleaseCandidate": {
+    "date": "2026-11-29",
+    "versionCode": 14,
+    "versionName": "1.0.9.0.0.1",
+    "signed": false,
+    "published": false,
+    "evidence": "../KOVA-App/docs/release/PREMIUM_HANDOFF.md"
+  },
   "closedTest": {
     "applicationsOpened": "2026-11-25",
     "emailSubject": "KOVA Android beta"
@@ -94,12 +106,15 @@
   },
   "freeFeatures": [
     "Accounts",
+    "Optional independent banknote and coin counts in cash accounts",
     "Transactions",
     "Categories",
     "Budgets",
     "Recurring payments",
     "Debts",
     "Goals",
+    "Income goals and spending limits with selectable tracking scope",
+    "Optional on-device payment notification suggestions requiring user confirmation",
     "Notes",
     "Local profiles and encryption",
     "Manual encrypted backup and restore",
@@ -113,8 +128,8 @@
   "factSource": "../KOVA-App/docs/release/KOVA_LOCAL_FREEMIUM_V1_READINESS.json",
   "publisherFactSource": "../KOVA-App/docs/release/OWNER_CONFIRMED_LEGAL_FACTS.json",
   "legalDocumentSource": "../KOVA-App/docs/release/local-freemium-legal",
-  "presentationEvidence": "qa/artifacts/presentation-2026-10-29-source54/provenance.json",
-  "presentationLanguage": "en",
-  "presentationScreens": 9,
-  "presentationSource": 54
+  "presentationEvidence": "qa/artifacts/presentation-2026-12-02-native/provenance.json",
+  "presentationLanguage": "pl",
+  "presentationScreens": 14,
+  "presentationSource": "f25b9dc484ca96368107fdd3b6195874384133e5"
 }

@@ -1,7 +1,7 @@
 {
   "home": {
     "skip": "콘텐츠로 건너뛰기",
-    "tagline": "재정을 한곳에서.",
+    "tagline": "개인 재정 기록.",
     "language": "언어",
     "openMenu": "메뉴 열기",
     "close": "닫기",
@@ -11,9 +11,9 @@
     "navLegal": "문서",
     "navRoadmap": "로드맵",
     "heroKicker": "KOVA: Money & Budget · Android · Beta",
-    "heroTitle": "지출과 예산.<br><em>일해서 번 소득.</em>",
-    "heroCopy": "KOVA로 일상의 돈 관리를 정리하세요. 지출을 기록하고 예산을 세우며 목표를 위해 얼마가 남는지 확인할 수 있습니다. 시급으로 일하시나요? 근무 시간과 예상 소득을 연결해 한 달의 흐름을 한곳에서 살펴보세요.",
-    "heroPrivacy": "내 돈에 관한 정보는 나의 것입니다. 금융 데이터가 내 휴대전화에 머물고 제3자에게 전달되지 않도록 세심하게 KOVA를 만듭니다.",
+    "heroTitle": "예산과 지출<br><em>휴대전화에서.</em>",
+    "heroCopy": "지출과 수입을 기록하고 한도를 설정하며 수입 목표를 확인하세요. KOVA Premium은 근무 시간과 일정에 따라 수입을 추정할 수도 있습니다.",
+    "heroPrivacy": "금융 기록은 휴대전화에 저장되며 클라우드에 자동으로 업로드되지 않습니다.",
     "projectStatus": "프로젝트 상태 확인",
     "watchVideo": "앱 보기",
     "pauseVideo": "일시중지",
@@ -36,12 +36,12 @@
     "featureCalendar": "달력",
     "featureCalendarCopy": "Pro · 청구서 납부일, 입금일과 그 밖의 금융 일정을 한 달력에 모으세요.",
     "featureReports": "보고서",
-    "featureReportsCopy": "Pro · 수입과 지출을 비교하고 추세와 기록에 근거한 예측을 확인하세요.",
+    "featureReportsCopy": "Pro · 수입 및 지출 보고서와 기록 내역을 바탕으로 한 예측을 확인하세요. 분석 이용 가능 여부는 데이터 양에 따라 달라집니다.",
     "featureGoals": "목표",
-    "featureGoalsCopy": "저축 목표와 필요한 금액을 정하고 진행 상황을 확인하세요.",
+    "featureGoalsCopy": "소득 목표에 대한 진행 상황을 추적하세요.",
     "clarityKicker": "앱",
-    "clarityTitle": "KOVA 내부를 살펴보세요.",
-    "clarityCopy": "예시 데이터가 담긴 실제 KOVA 화면입니다. 지출 기록, 예산 계획과 일상적인 돈 관리 방법을 살펴보세요.",
+    "clarityTitle": "앱 미리보기",
+    "clarityCopy": "실제 앱 화면을 가상의 데이터로 보여 줍니다. 미리보기에서는 일부 화면으로만 이동할 수 있으며 데이터는 저장되지 않습니다.",
     "clarityAccounts": "계정, 거래 및 카테고리",
     "clarityReports": "보고 및 예측",
     "clarityWork": "일과 소득",
@@ -54,20 +54,20 @@
     "screenFeatures": "밝은 테마",
     "screenFeaturesCopy": "같은 데이터, 다른 모습",
     "screenWork": "지역 메모",
-    "screenWorkCopy": "앱 화면은 영어입니다 · 2026-10-29",
+    "screenWorkCopy": "가상의 데모 데이터 · 2026-12-02",
     "securityKicker": "개인 정보 보호",
-    "securityTitle": "개인 정보 보호는 우리의 최우선 사항입니다.",
-    "securityCopy": "금융 기록은 이 기기에 보관됩니다. KOVA 클라우드 계정, 가입 또는 금융 클라우드 동기화가 필요하지 않습니다. 구매 내역은 KOVA 서버 없이 Google Play를 통해 확인됩니다. 연결된 확인 후 최대 48 시간 동안 오프라인으로 액세스를 사용할 수 있습니다. 재부팅하거나 시계가 크게 변경되면 다시 확인해야 합니다. 이 앱에서는 정확한 구독 만료를 확인할 수 없습니다. Google Play를 참조하세요.",
+    "securityTitle": "금융 데이터는 내 기기에.",
+    "securityCopy": "금융 기록은 이 기기에 보관됩니다. KOVA 클라우드 계정, 가입 또는 금융 클라우드 동기화가 필요하지 않습니다. Google Play 확인 후 Premium을 최대 48시간 오프라인으로 이용할 수 있습니다. 기기를 다시 시작하거나 시간이 크게 변경되면 재확인이 필요합니다. 금융 기록과 기본 Free 기능은 계속 이용할 수 있습니다.",
     "securityModel": "보안에 대해 읽어보세요",
     "secureLocal": "로컬 암호화",
     "secureOwner": "데이터 격리",
     "secureOwnerCopy": "레코드가 소유자에게 할당됩니다.",
     "secureNoBank": "은행 비밀번호 없음",
     "secureNoBankCopy": "KOVA이(가) 은행에 연결되지 않습니다",
-    "secureOnline": "귀하의 데이터, 귀하의 선택",
+    "secureOnline": "백업 및 내보내기",
     "secureOnlineCopy": "수동 백업 및 내보내기",
     "legalKicker": "문서",
-    "legalTitle": "KOVA 정책.",
+    "legalTitle": "문서 및 정책",
     "legalCopy": "앱 개인 정보 보호 및 구독 조건은 최종 승인을 기다리는 초안입니다. 웹사이트에는 별도의 쿠키 및 분석 정보가 있습니다.",
     "privacyTitle": "개인 정보 보호 정책",
     "privacyCopy": "지역 재정, Google Play 구매 및 지원.",
@@ -82,7 +82,7 @@
     "cookieSettings": "설정",
     "navFaq": "FAQ",
     "navStatus": "프로젝트",
-    "galleryHint": "휴대폰 안의 버튼을 눌러 보세요. “더보기”를 열면 다른 화면을 볼 수 있습니다.",
+    "galleryHint": "화면의 활성 버튼을 누르거나 목록에서 화면을 선택하세요.",
     "secureLocalCopy": "장치의 암호화된 데이터베이스",
     "projectKicker": "첫 번째 릴리스",
     "projectHeading": "무료 베이스. Premium로 더 많은 정보를 얻으세요.",
@@ -91,110 +91,120 @@
     "roadmapLink": "현재 진행 중인 작업",
     "updatesLink": "최근 업데이트",
     "faqKicker": "알아두면 좋은 점",
-    "faqTitle": "몇 가지 간단한 답변입니다.",
-    "faqCopy": "KOVA 사용을 시작하기 전.",
+    "faqTitle": "앱에 관한 질문",
+    "faqCopy": "이용 가능 여부, 데이터 및 기능에 관한 정보.",
     "faqDownloadQ": "KOVA을 아직 다운로드할 수 있나요?",
     "faqDownloadA": "KOVA 비공개 테스트 참가자를 모집합니다. Google Play에서 사용하는 이메일로 보내거나 메시지에 해당 주소를 적어 주세요. 비밀번호나 금융 정보는 보내지 마세요. 테스트에 추가되면 별도로 초대장을 보내 드립니다. 앱은 아직 일반 공개되지 않았습니다.",
     "faqOfflineQ": "인터넷 없이도 앱이 작동하나요?",
     "faqOfflineA": "재무 기록과 무료 기반은 로컬에서 작동합니다. 선택적 Premium 구매, 복원 및 액세스 새로 고침은 Google Play를 사용하고 연결이 필요합니다. 현재 Premium 액세스에는 최대 48시간 후 또는 전화를 다시 시작한 후 새로운 연결 확인이 필요할 수 있습니다. 이는 귀하의 기록을 삭제하거나 기본적인 사용 및 내보내기를 차단하지 않습니다. 금융 클라우드 동기화나 은행 연결은 제공되지 않습니다.",
     "faqBankQ": "은행계좌를 연결해야 하나요?",
-    "faqBankA": "아니요. KOVA에서는 은행 비밀번호를 묻지 않습니다. 앱의 계정은 귀하가 기록하는 금융 정보를 정리하는 데 도움이 됩니다.",
+    "faqBankA": "아니요. KOVA에서는 은행 비밀번호를 묻지 않습니다. 앱의 계정은 귀하가 기록하는 금융 정보를 정리하는 데 도움이 됩니다. 선택 사항인 Android 알림 접근을 허용하면 KOVA가 일부 결제를 기기에서 인식합니다. 각 제안은 직접 확인하고 승인합니다.",
     "faqEstimateQ": "예측과 순 급여 금액이 보장됩니까?",
     "faqEstimateA": "아니요. 기록된 데이터와 구성을 기반으로 한 추정치입니다. 이는 실제 지급액과 다를 수 있으며 고용주 문서나 개별 조언을 대체하지 않습니다.",
     "faqWebsiteQ": "이 웹사이트가 내 재정에 접근할 수 있나요?",
-    "faqWebsiteA": "아니요. 웹사이트에서는 프로젝트를 소개하고 휴대폰의 금융 데이터베이스에 연결하지 않습니다. 선택적 웹사이트 분석은 귀하의 동의에 따라 달라집니다.",
-    "altHome": "KOVA: 오늘의 재정 — 가상의 데모 데이터. 앱 화면은 영어입니다",
-    "altProfile": "KOVA: 계정 — 가상의 데모 데이터. 앱 화면은 영어입니다",
-    "altFeatures": "KOVA: 오늘의 재정 — 가상의 데모 데이터. 앱 화면은 영어입니다",
-    "altWork": "KOVA: 일과 소득 · Pro — 앱 화면은 영어입니다 · Pro · 2026-10-29",
+    "faqWebsiteA": "웹사이트 분석과 분석 쿠키는 비활성화되어 있습니다. 사이트는 앱의 금융 기록에 접근할 수 없습니다.",
+    "altHome": "KOVA: 오늘의 재정 — 가상의 데모 데이터",
+    "altProfile": "KOVA: 계정 — 가상의 데모 데이터",
+    "altFeatures": "KOVA: 오늘의 재정 — 가상의 데모 데이터",
+    "altWork": "KOVA: 일과 소득 · Pro — 가상의 데모 데이터",
     "previous": "이전 화면",
     "next": "다음 화면",
     "navigation": "메인 네비게이션",
     "pageTitle": "KOVA — 한곳에서 재정 관리",
     "faqFreeQ": "KOVA은 무료인가요?",
-    "faqFreeA": "KOVA Premium. 라이프플래너 · Pro. 가격 내역 · Pro. Vault · Pro. Premium에는 업무 및 소득, 재무 캘린더, 모든 보고서, 영수증 스캔, 세금 센터가 포함됩니다. 기본 기록, 메모, 암호화, 백업, 복원, 데이터 내보내기는 무료입니다. 저장된 데이터는 계속 이용할 수 있습니다. 이 모듈에서 새 작업을 하려면 Premium이 필요합니다. 백업과 내보내기는 무료입니다. 체험은 Google Play에서 이용 가능한 적격 혜택의 구매를 확인한 후에만 시작됩니다. 30일 무료, 이후 구매 전 Google Play에 표시된 가격 (매달 과금됨 / 연 1회 청구). 체험 종료 전에 취소하지 않으면 자동 갱신됩니다. 이용 자격은 Google Play에서 결정합니다.",
-    "tourNote": "실제 앱 화면 · 가상의 데모 데이터 · 비디오 녹화가 아님",
+    "faqFreeA": "KOVA Premium · 고급 로컬 도구에 대한 선택적 구독입니다. 일상적인 금융, 기록, 백업은 무료로 유지됩니다. KOVA 계정이 필요하지 않습니다. Pro가 종료되어도 기록, 기본 기능, 백업 및 일반 내보내기는 계속 사용할 수 있습니다.",
+    "tourNote": "실제 앱 화면을 가상의 데이터로 보여 줍니다. 미리보기에서는 일부 화면으로만 이동할 수 있으며 데이터는 저장되지 않습니다.",
     "tourChapters": "둘러보기 화면을 선택하세요",
     "factAndroid": "Android 7.0+",
     "factOffline": "무료 베이스",
     "factAccount": "선택적 Premium",
     "faqBackupQ": "데이터를 보호하거나 휴대폰을 바꾸려면 어떻게 해야 하나요?",
-    "faqBackupA": "비밀번호로 보호된 수동 내보내기를 생성하고 휴대폰 외부에 안전하게 보관하세요. 가져오기를 수행하려면 확인이 필요하며 선택한 프로필의 지원되는 데이터를 바꿉니다. 전체 앱 이미지가 아닌 부분 복사본입니다. 삽입된 노트 이미지는 포함되어 있지만 외부 첨부 파일과 영수증 사진은 별도의 복사본이 필요합니다. 게시자는 클라우드에서 데이터를 복원하거나 백업 비밀번호를 복구할 수 없습니다.",
+    "faqBackupA": "수동 암호 백업에는 지원되는 기록과 메모에 삽입한 이미지·파일이 포함됩니다. 설치 키, 위젯 설정, 알림 보관함은 포함되지 않습니다. 보관함 첨부 파일이나 영수증 사진 링크에는 원본 파일이 없으므로 원본을 별도로 보관하세요. 별도로 내보낸 메모(예: TXT, ZIP)나 영수증 PDF는 백업 암호로 보호되지 않습니다. 공유 전에 내용, 첨부 파일, 받을 사람을 확인하세요. 확인 후 가져오기는 선택한 프로필의 지원되는 데이터를 대체합니다.",
     "faqOcrQ": "영수증 스캔은 오프라인에서 작동하나요?",
     "faqOcrA": "OCR은 앱과 함께 번들로 제공되는 모델을 사용합니다. 사진을 찍거나 Android 선택기를 통해 갤러리에서 사진을 선택하세요. 인식이 잘못될 수 있습니다. 금액, 통화, 날짜를 확인하신 후 저장하세요. 카메라 액세스를 거부해도 파일 선택이 차단되지는 않습니다. Pro: 저장된 데이터는 계속 이용할 수 있습니다. 이 모듈에서 새 작업을 하려면 Premium이 필요합니다. 백업과 내보내기는 무료입니다.",
     "faqDeviceQ": "KOVA는 어떤 기기와 대상을 대상으로 하나요?",
     "faqDeviceA": "KOVA는 Android 7.0 이상을 실행하는 Android 전화기용으로 준비 중입니다. KOVA 인터페이스는 27개 언어를 지원합니다. 호환성 및 언어 검토가 진행 중입니다. 13세 이상을 대상으로 하며 매장 및 지역 요구 사항에 따라 달라질 수 있습니다. iOS 또는 시계 릴리스는 제공되지 않습니다.",
     "aboutKicker": "KOVA은 무엇인가요?",
-    "aboutTitle": "돈 스트레스가 적습니다. 귀하의 계획을 위한 더 많은 공간이 있습니다.",
-    "aboutCopy": "KOVA는 일상적인 개인 금융을 위한 Android 앱입니다. 비용, 예산, 근무 시간을 함께 관리하면 청구서 뒤에 남은 금액을 확인하고 한 달 앞으로의 계획을 세울 수 있습니다.",
-    "aboutAudience": "학생, 직장인, 자신의 돈에 대해 좀 더 의도적인 결정을 내리려는 모든 사람을 위한 제품입니다.",
-    "aboutForWhom": "KOVA가 제공하는 가치",
-    "aboutSpendingTitle": "돈이 어디로 가는지 확인하세요",
-    "aboutSpendingCopy": "매일의 지출을 기록하고 카테고리별로 찾아보세요. 한 달에 가장 큰 변화를 가져오는 비용이 무엇인지 이해하세요.",
-    "aboutGoalsTitle": "예산에 남은 금액을 파악하세요",
-    "aboutGoalsCopy": "카테고리 한도를 설정하고 지출 진행 상황을 확인하세요. 남은 항목을 보다 명확하게 파악하여 다음 구매를 계획하세요.",
-    "aboutIncomeTitle": "소득 변화에 대한 계획",
-    "aboutIncomeCopy": "Pro · 근무 시간과 요율을 기록하여 수입을 추정하세요. 업무 일정과 월예산을 하나의 계획으로 통합하세요.",
+    "aboutTitle": "일상 재정 기록.",
+    "aboutCopy": "KOVA는 개인 재정을 수동으로 기록하는 Android 앱입니다. 거래, 계좌, 예산을 정리하고 수입이 달라지는 경우 선택 사항인 Premium 도구를 이용하세요.",
+    "aboutAudience": "수입이 일정하든 변동되든 자신의 재정을 직접 기록하려는 분을 위한 앱입니다.",
+    "aboutForWhom": "앱 기능",
+    "aboutSpendingTitle": "지출 기록",
+    "aboutSpendingCopy": "금액, 날짜, 카테고리를 지정해 지출을 추가하세요. 기록된 거래를 카테고리별로 확인할 수 있습니다.",
+    "aboutGoalsTitle": "지출 한도",
+    "aboutGoalsCopy": "카테고리별 한도를 정하세요. 현재 기간에 사용한 금액과 남은 금액을 확인할 수 있습니다.",
+    "aboutIncomeTitle": "근무 시간 기록",
+    "aboutIncomeCopy": "Pro · 근무 시간과 급여 단가를 기록해 근로 소득을 추정하세요. 추정치는 실제 급여와 다를 수 있습니다.",
     "aboutPrivacy": "금융 기록은 이 기기에 보관됩니다. KOVA 클라우드 계정, 가입 또는 금융 클라우드 동기화가 필요하지 않습니다. Google Play로 구매한 복원 수표를 확인하세요. 재무 기록을 복원하거나 동기화하지 않습니다. Premium는 이 설치의 로컬 프로필 전체에 적용됩니다. 재설치 및 기타 기기의 경우 별도 구매 확인이 필요합니다. 요금제 변경은 Google Play를 통해 가능합니다.",
-    "aboutAction": "KOVA 작동 모습 보기",
+    "aboutAction": "화면 미리보기 열기",
     "gmailCompose": "Gmail에서 작성",
     "followLaunch": "테스트 신청하기",
     "downloadApp": "Google Play에서 구매하세요",
     "launchChannel": "contact@kovacompass.app · KOVA Android beta",
-    "workScreenNote": "앱 화면은 영어입니다 · Pro · 2026-10-29",
+    "workScreenNote": "가상의 데모 데이터 · Pro · 2026-12-02",
     "plansKicker": "첫 출시 예정",
-    "plansTitle": "무료 베이스. Premium로 더 많은 정보를 얻으세요.",
-    "plansCopy": "베타 버전입니다. 앱의 일부 부분은 아직 개선 중이므로 오류가 발생할 수 있습니다. Pro는 아래 나열된 도구만 ​​다루며 미완성되거나 약속된 미래 기능은 포함하지 않습니다. 구매하기 전에 제한 사항을 확인하세요. 일부 도구에는 충분한 재무 기록이 필요합니다. 세금 계산은 지원되는 국가와 과세 연도에만 해당합니다. Premium은 클라우드 동기화를 제공하지 않습니다.",
+    "plansTitle": "Free 및 Premium 기능",
+    "plansCopy": "베타 버전으로 오류가 발생할 수 있습니다. 소비자 권리는 유지됩니다. 분석에는 충분한 데이터가 필요합니다. 세금은 지원 국가와 연도에만 적용됩니다. 클라우드 동기화는 없습니다.",
     "planFreeTitle": "KOVA Free",
-    "planFreeCopy": "매일 자신의 데이터를 기록하고 제어합니다.",
+    "planFreeCopy": "매일 자신의 데이터를 기록하고 제어합니다. 선택 사항인 Android 알림 접근을 허용하면 KOVA가 일부 결제를 기기에서 인식합니다. 각 제안은 직접 확인하고 승인합니다.",
     "planFreeOne": "계정, 거래 및 카테고리",
-    "planFreeTwo": "예산 · 목표 · 반복 결제 · 메모",
+    "planFreeTwo": "예산 · 목표 · 반복 결제 · 메모 · 부채",
     "planFreeThree": "암호화, 백업 및 데이터 내보내기",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "고급 로컬 도구에 대한 선택적 구독입니다. 일상적인 금융, 기록, 백업은 무료로 유지됩니다. KOVA 계정이 필요하지 않습니다.",
     "planPremiumOne": "일과 소득 · 금융캘린더",
-    "planPremiumTwo": "보고서 · 현지 영수증 OCR · 세무센터",
-    "planPremiumThree": "금고 · 라이프플래너 · 가격 내역",
+    "planPremiumTwo": "보고서 · 예보 · KOVA 점수 · 순자산",
+    "planPremiumThree": "현지 영수증 OCR · 세무센터 · 금고 · 라이프플래너 · 가격 내역",
     "plansNote": "KOVA Premium · 체험은 Google Play에서 이용 가능한 적격 혜택의 구매를 확인한 후에만 시작됩니다. 30일 무료, 이후 구매 전 Google Play에 표시된 가격 (매달 과금됨 / 연 1회 청구). 체험 종료 전에 취소하지 않으면 자동 갱신됩니다. 이용 자격은 Google Play에서 결정합니다.",
     "plansDetails": "구독 초안 읽기",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "KOVA 비공개 테스트 참가자를 모집합니다",
+    "closingTitle": "KOVA 비공개 테스트 신청",
     "closingCopy": "Google Play에서 사용하는 이메일로 보내거나 메시지에 해당 주소를 적어 주세요. 비밀번호나 금융 정보는 보내지 마세요. 테스트에 추가되면 별도로 초대장을 보내 드립니다. 앱은 아직 일반 공개되지 않았습니다.",
     "closingSecondary": "TikTok에서도 KOVA를 찾을 수 있습니다.",
     "forecastNote": "KOVA를 사용하고 필요한 데이터를 추가하면 기능이 나타납니다. Pro도 같습니다. 관련 이력이 충분하지 않으면 구독해도 데이터 기반 분석이 표시되지 않습니다.",
     "faqDataQ": "각 분석에 얼마나 많은 데이터가 필요한가요?",
-    "faqDataA": "<p>처음부터 지출과 예산을 기록할 수 있습니다. 기본 보고서에는 최소 3개의 서로 다른 날짜에 걸친 거래 5건이 필요합니다.</p><ul><li>변동 지출 추정: 최소 7일의 관찰 기간과 최근 3개월의 지출 2건이 필요합니다. 이는 계산의 한 구성 요소에 대한 기준이며 Premium 전체의 기준이 아닙니다.</li><li>고급 보고서: 최소 60일의 기록, 거래 75건, 거래가 있는 날 20일, 예산 또는 목표 1개 이상이 필요합니다. 모든 조건을 충족해야 합니다.</li><li>예측: 최소 90일의 기록, 서로 다른 3개월에 걸친 거래 100건, 정기 소득 또는 반복 결제(기록되거나 감지된 항목)가 필요합니다. 모든 조건을 충족해야 합니다.</li></ul><p>Premium 구매가 필요한 기록을 대신하지는 않습니다. 올바르게 가져온 데이터를 포함한 프로필 기록이 계산에 반영됩니다. 설치 날짜만으로는 부족합니다. 예측은 추정치입니다.</p>"
+    "faqDataA": "<p>처음부터 지출과 예산을 기록할 수 있습니다. 기본 보고서에는 최소 3개의 서로 다른 날짜에 걸친 거래 5건이 필요합니다.</p><ul><li>변동 지출 추정: 최소 7일의 관찰 기간과 최근 3개월의 지출 2건이 필요합니다. 이는 계산의 한 구성 요소에 대한 기준이며 Premium 전체의 기준이 아닙니다.</li><li>고급 보고서: 최소 60일의 기록, 거래 75건, 거래가 있는 날 20일, 예산 또는 목표 1개 이상이 필요합니다. 모든 조건을 충족해야 합니다.</li><li>예측: 최소 90일의 기록, 서로 다른 3개월에 걸친 거래 100건, 정기 소득 또는 반복 결제(기록되거나 감지된 항목)가 필요합니다. 모든 조건을 충족해야 합니다.</li></ul><p>Premium 구매가 필요한 기록을 대신하지는 않습니다. 올바르게 가져온 데이터를 포함한 프로필 기록이 계산에 반영됩니다. 설치 날짜만으로는 부족합니다. 예측은 추정치입니다.</p>",
+    "storyGoalTitle": "소득목표",
+    "storyGoalCopy": "소득 목표를 설정하고 선택한 기간의 수입을 추적하세요. 별도의 기능이므로 지출이 이 목표의 진행률을 높이지는 않습니다.",
+    "storyDemo": "가상의 데모 데이터 · 개발 중인 버전 · 2026-12-01 – 2026-12-02",
+    "storyMotion": "스크롤 애니메이션",
+    "betaVersionLabel": "개발 중인 버전",
+    "featurePaymentSuggestions": "결제 제안",
+    "featurePaymentSuggestionsCopy": "선택 사항인 Android 알림 접근을 허용하면 KOVA가 일부 결제를 기기에서 인식합니다. 각 제안은 직접 확인하고 승인합니다.",
+    "featureAccounts": "계정",
+    "featureAccountsCopy": "계좌, 잔액, 계좌 표시 여부를 관리하세요. 지폐와 동전의 개수를 잔액과 별도로 기록할 수 있습니다.",
+    "galleryHistoricalNote": "미리보기에서는 일부 화면만 볼 수 있으며 데이터를 입력하거나 저장할 수 없습니다."
   },
   "slides": [
     {
       "title": "오늘의 재정",
-      "caption": "잔액, 수입 및 최근 지출",
-      "copy": "가상의 사용자인 Marta에 대한 로컬 기록이 표시된 KOVA의 실제 홈 화면입니다. 동일한 금융 이력이 이 투어의 ​​모든 화면에 적용됩니다."
+      "caption": "메인 대시보드 및 일일 개요입니다.",
+      "copy": "금융 기록은 이 기기에 보관됩니다. KOVA 클라우드 계정, 가입 또는 금융 클라우드 동기화가 필요하지 않습니다."
     },
     {
       "title": "계정",
-      "caption": "당좌예금, 저축 및 현금",
-      "copy": "세 개의 로컬 계정이 일상적인 재정을 관리합니다. 잔액에는 구매, 급여 및 자신의 계정 간 이체가 포함됩니다. 은행 연결이 없습니다."
+      "caption": "잔액 및 계정 가시성을 관리합니다.",
+      "copy": "계좌, 잔액, 계좌 표시 여부를 관리하세요. 지폐와 동전의 개수를 잔액과 별도로 기록할 수 있습니다."
     },
     {
       "title": "거래",
-      "caption": "6개월 간의 일상 기록",
-      "copy": "식료품, 커피, 교통비, 임대료 및 급여. 다양한 금액과 날짜는 동일한 거래 목록이 아닌 현실적인 내역을 생성합니다."
+      "caption": "지출, 수입, 이전 및 환불을 추적합니다.",
+      "copy": "금액, 날짜, 카테고리를 지정해 지출을 추가하세요. 기록된 거래를 카테고리별로 확인할 수 있습니다."
     },
     {
       "title": "예산 및 한도",
-      "caption": "지출 계획 및 현재 사용량",
-      "copy": "음식, 오락 및 교통에 대한 월별 한도는 기록된 지출과 계획을 비교합니다. 금액은 동일한 데모 프로필에서 나옵니다."
+      "caption": "한도를 설정하고 월별 진행 상황을 추적하세요.",
+      "copy": "카테고리별 한도를 정하세요. 현재 기간에 사용한 금액과 남은 금액을 확인할 수 있습니다."
     },
     {
       "title": "반복 결제",
-      "caption": "임대, 인터넷, 전화 및 구독",
+      "caption": "구독, 임대 및 반복 청구서를 추적합니다.",
       "copy": "반복 청구서에는 고유한 만기일과 지불 내역이 있습니다. KOVA 기록을 정리합니다. 돈을 이체하거나 징수하지 않습니다."
     },
     {
       "title": "보고서 · Pro",
-      "caption": "기록된 항목 요약",
-      "copy": "차트와 요약은 로컬 트랜잭션에서 KOVA로 계산됩니다. 데이터는 허구이지만 화면과 계산은 실행중인 앱에서 나옵니다."
+      "caption": "소득 · 비용 · 순현금흐름",
+      "copy": "수입 및 지출 보고서와 기록 내역을 바탕으로 한 예측을 확인하세요. 분석 이용 가능 여부는 데이터 양에 따라 달라집니다."
     },
     {
       "title": "재무 캘린더 · Pro",
@@ -204,7 +214,7 @@
     {
       "title": "메모",
       "caption": "계획, 목록 및 일상적인 세부정보",
-      "copy": "비상 자금 계획과 주말 여행 메모가 재정과 함께 로컬에 저장됩니다. 이것은 다른 사람의 비공개 메모가 아닌 데모 콘텐츠입니다."
+      "copy": "메모, 아이디어 및 연결된 재무 컨텍스트를 캡처합니다."
     }
   ],
   "shell": {
@@ -253,9 +263,9 @@
     },
     "status": {
       "label": "프로젝트 현황",
-      "title": "일상적인 재정. 출시가 진행 중입니다.",
+      "title": "KOVA 비공개 테스트 신청",
       "intro": "KOVA 비공개 테스트 참가자를 모집합니다. 테스트에 추가되면 별도로 초대장을 보내 드립니다. 앱은 아직 일반 공개되지 않았습니다.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "badge": "2026-12-01 · 개발 중인 버전 1.0.9.0.2.0 (16)",
       "cards": [
         [
           "첫 번째 릴리스가 가져오는 것",
@@ -267,7 +277,7 @@
         ],
         [
           "귀하의 재정은 현지에 유지됩니다",
-          "KOVA는 금융 기록을 휴대폰에 저장합니다. Google Play는 선택적 구독 구매, 복원 및 액세스 확인을 별도로 처리합니다. 금융 클라우드 동기화나 은행 연결은 제공되지 않습니다."
+          "KOVA는 금융 기록을 휴대폰에 저장합니다. Google Play는 선택적 구독 구매, 복원 및 액세스 확인을 별도로 처리합니다. 금융 클라우드 동기화나 은행 연결은 제공되지 않습니다. 선택 사항인 Android 알림 접근을 허용하면 KOVA가 일부 결제를 기기에서 인식합니다. 각 제안은 직접 확인하고 승인합니다."
         ],
         [
           "KOVA 비공개 테스트 참가자를 모집합니다",
@@ -296,7 +306,7 @@
     },
     "roadmap": {
       "label": "로드맵",
-      "title": "성장할 여지가 있는 유용한 첫 번째 릴리스입니다.",
+      "title": "첫 출시 계획",
       "intro": "첫 번째 릴리스는 무료 로컬 기반과 선택적 Premium를 결합합니다. 확정되지 않은 기한 없이 출시 전에 준비하고 있는 내용은 다음과 같습니다.",
       "badge": "첫 번째 출시 · Android",
       "cards": [
@@ -330,7 +340,7 @@
     },
     "security": {
       "label": "개인 정보 보호 및 보안",
-      "title": "개인 정보 보호는 우리의 최우선 사항입니다.",
+      "title": "금융 데이터는 내 기기에.",
       "intro": "우리는 KOVA를 최대한 안전하게 만들기 위해 노력하고 있습니다. 재무 기록은 휴대전화에 보관됩니다. 선택적 Play 구매와 이 웹사이트에는 아래에 설명된 별도의 데이터 흐름이 있습니다.",
       "badge": "지역 재정 · 별도 선택 구매",
       "cards": [
@@ -352,11 +362,15 @@
         ],
         [
           "이 홈페이지는 별도입니다",
-          "웹사이트 분석과 분석 쿠키는 비활성화되어 있습니다. 사이트는 언어 설정을 저장할 수 있지만 앱의 금융 기록에는 접근할 수 없습니다."
+          "웹사이트 분석과 분석 쿠키는 비활성화되어 있습니다. 사이트는 언어 설정을 저장할 수 있지만 앱의 금융 기록에는 접근할 수 없습니다. 밝은 모드나 어두운 모드를 직접 선택하면 해당 설정이 브라우저에 로컬로 저장됩니다. 자동 모드에서는 테마 설정을 저장하지 않습니다."
         ],
         [
           "안전하게 신고하세요",
           "앱과 Android 버전 및 예시 데이터를 사용한 단계로 contact@kovacompass.app에 문의하세요. 비밀번호, 구매 토큰, 전체 백업 또는 실제 금융 기록을 보내지 마십시오."
+        ],
+        [
+          "결제 제안",
+          "선택 사항인 Android 알림 접근을 허용하면 KOVA가 일부 결제를 기기에서 인식합니다. 각 제안은 직접 확인하고 승인합니다. 일부 Google Wallet 및 지원 은행 앱 형식만 지원하며 SMS, 이메일 또는 은행 접근은 아닙니다. 수입과 지출은 확인이 필요합니다. 환불과 이체는 일반 수동 절차로 기록하세요. 취소·거절·대기·불명확한 이벤트는 거래를 만들지 않습니다. 방향, 금액, 통화, 계좌, 분류를 확인하세요. 보조 기능이며 은행 명세서가 아닙니다. 알림 접근 권한이 필요합니다. 내보낸 암호화 백업에는 제안이 포함될 수 있습니다. 설정에서 감지를 끌 수 있습니다."
         ]
       ],
       "actions": [
@@ -376,10 +390,14 @@
     },
     "updates": {
       "label": "업데이트",
-      "title": "무료 베이스. 선택적 Premium. 지역 재정.",
-      "intro": "요약 화면에 빠른 작업과 월간 달력 날짜 선택기가 돌아왔습니다. 지출 카테고리를 누르면 해당 거래가 표시됩니다.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "title": "앱 변경 사항",
+      "intro": "계좌, 잔액, 계좌 표시 여부를 관리하세요. 지폐와 동전의 개수를 잔액과 별도로 기록할 수 있습니다. 소득 목표를 설정하고 선택한 기간의 수입을 추적하세요. 별도의 기능이므로 지출이 이 목표의 진행률을 높이지는 않습니다.",
+      "badge": "2026-12-01 · 개발 중인 버전 1.0.9.0.2.0 (16)",
       "cards": [
+        [
+          "2026-12-01 · 개발 중인 버전 1.0.9.0.2.0 (16)",
+          "잔액 및 계정 가시성을 관리합니다. 잔액과 별도로 수입 및 지출 시 지폐 수를 기록합니다. 동전은 지폐와 잔액과 별도로 집계합니다. 이 목표나 한도에 직접 지정한 거래만 집계합니다. 선택한 모든 계좌의 거래를 자동으로 집계합니다. 선택한 카테고리와 하위 카테고리의 거래를 자동으로 집계합니다. 선택 사항인 Android 알림 접근을 허용하면 KOVA가 일부 결제를 기기에서 인식합니다. 각 제안은 직접 확인하고 승인합니다."
+        ],
         [
           "2026-11-25 · Android 1.0.9.0.0.1 (13)",
           "KOVA 비공개 테스트 참가자를 모집합니다. 테스트에 추가되면 별도로 초대장을 보내 드립니다. 앱은 아직 일반 공개되지 않았습니다."
@@ -427,7 +445,7 @@
     },
     "contact": {
       "label": "연락처",
-      "title": "KOVA에 대해 이야기해 보겠습니다.",
+      "title": "팀에 문의하기",
       "intro": "앱, 문제 또는 개인정보 보호에 대해 질문이 있으신가요? 아래 연락처로 편지를 보내주세요. 출시 소식을 보려면 기존 KOVA 채널을 팔로우하세요.",
       "badge": "KOVA Development · 프로젝트 브랜드",
       "cards": [
@@ -527,7 +545,7 @@
   "legal": {
     "language": "언어",
     "back": "홈",
-    "source": "KOVA 앱에서 사용하는 콘텐츠",
+    "source": "웹사이트의 이전 문서 초안",
     "loading": "문서 로드 중…",
     "error": "문서를 로드할 수 없습니다.",
     "privacy": "개인 정보 보호",
@@ -553,8 +571,8 @@
     },
     "descriptions": {
       "404": "이 KOVA 페이지가 존재하지 않습니다. 앱 개요, 업데이트 또는 연락처로 돌아갑니다.",
-      "index": "Android용 KOVA를 사용하여 지출, 예산 및 근로 소득을 계획하세요. 지역 금융 데이터, 무료 기반 및 선택적 Premium. 첫 번째 공개 준비 중입니다.",
-      "status": "Android용 KOVA는 무료 기본 및 선택적 Premium가 포함된 첫 번째 릴리스를 준비하고 있습니다. 범위, 진행 상황 및 출시 채널을 확인하세요. 아직 다운로드할 수 없습니다.",
+      "index": "Android용 KOVA: 기기에서 지출, 수입, 예산을 수동으로 기록하세요. 비공개 베타 테스트 참가 신청 중입니다.",
+      "status": "KOVA 비공개 테스트 참가자를 모집합니다. 테스트에 추가되면 별도로 초대장을 보내 드립니다. 앱은 아직 일반 공개되지 않았습니다.",
       "roadmap": "KOVA의 Android 릴리스 준비를 따르십시오: 무료 로컬 베이스, 선택적 Premium, 최종 확인 및 Google Play. 미확인된 출시일은 없습니다.",
       "updates": "KOVA 프로젝트 업데이트: 오프라인 Android 재정, 실제 앱 화면, 데이터 내보내기 및 첫 번째 공개 출시를 향한 진행 상황.",
       "security": "금융 데이터는 휴대폰에 보관됩니다. KOVA의 로컬 데이터 보호에 대해 알아보세요. 웹사이트 분석과 분석용 쿠키는 비활성화되어 있습니다.",
@@ -573,5 +591,5 @@
     "language": "사이트 언어",
     "pendingDecision": "게시 전 소유자 확인 대기 중"
   },
-  "cookies": "<section data-doc-lang=\"ko\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>분석이 중지되었습니다.</h1><p>이전에 동의했더라도 웹사이트는 Google Analytics나 분석 쿠키를 사용하지 않습니다.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>선택한 언어를 기억합니다. 기술적 쿠키는 분석이 비활성화된 상태도 기억할 수 있습니다.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>이전 분석 쿠키는 다음 방문 시 삭제됩니다. 이미 Google에 전송된 데이터는 삭제되지 않습니다.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=ko\" data-shell-label=\"privacy\">개인 정보 보호 정책</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"ko\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>분석이 중지되었습니다.</h1><p>이전에 동의했더라도 웹사이트는 Google Analytics나 분석 쿠키를 사용하지 않습니다.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>선택한 언어를 기억합니다. 기술적 쿠키는 분석이 비활성화된 상태도 기억할 수 있습니다.</p><p data-theme-preference-disclosure>밝은 모드나 어두운 모드를 직접 선택하면 해당 설정이 브라우저에 로컬로 저장됩니다. 자동 모드에서는 테마 설정을 저장하지 않습니다.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>이전 분석 쿠키는 다음 방문 시 삭제됩니다. 이미 Google에 전송된 데이터는 삭제되지 않습니다.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=ko\" data-shell-label=\"privacy\">개인 정보 보호 정책</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

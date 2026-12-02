@@ -1,0 +1,624 @@
+{
+  "registeredAt": "2026-12-01",
+  "data": "FICTIONAL_SYNTHETIC_ONLY",
+  "captureScope": "Historical real Android screenshots from QA700 (2026-11-21) and QA585 (2026-11-15). Not the exact December shipping version.",
+  "fixture": "Nov21: Daily account/Savings, 15,678.15 PLN total; 6,500 PLN received; 856.30 PLN monthly expenses; within 1,500 PLN limit. Nov15 independent example: income goal target 5,000 PLN, recorded 6,500 PLN. No real financial data or purchases.",
+  "screenshots": [
+    {
+      "id": "home",
+      "asset": "assets/screenshots/beta-nov21-home.png",
+      "original": "qa/artifacts/phone-refresh-2026-12-01/raw/beta-nov21-home.png",
+      "capturedAt": "2026-11-21",
+      "sourceFile": "../KOVA-App/docs/release/ui-remediation-20261102/native/native-dark-api25-20261121-519/home-00.png",
+      "sourceProof": [
+        {
+          "path": "runs/native-dark-api25-20261121-519/result.json",
+          "sha256": "25f2b21b4e009c82846950d46ba47c7e1553a7c96ac9d21c7ac1107a3108de44"
+        },
+        {
+          "path": "runs/native-dark-api25-20261121-519/installed-identity.json",
+          "sha256": "c9c6f256d921c3279498b7c0a325d17d8c480525da28965abc9566f9337ff587"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-519/manual-ready.json",
+          "sha256": "1334ad6d217784011981f5c9c066a345200340ae3154f755c99f92207291757c"
+        },
+        {
+          "path": "pass2-208-verification.json",
+          "sha256": "e9c5480dde5f83e982bac49c55ac3af278f436bbe5101e30ffaedf4c5362df86"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-519/inventory.json",
+          "sha256": "ffb472d5188bce1b7a9b3085c9464eb3f30e24a6a0e82575d8af7af4f99fbf2a"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-519/capture-methods.txt",
+          "sha256": "d1fd9b7025f506fd5b5bd8a0a9f5baa09bcae29d27a40236ccb0ceeefa837ebe"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-519/home-00.xml",
+          "sha256": "d0b64818e5979ac693867439ca44ead86efabca21fafece2eb753ff4125304b4"
+        }
+      ],
+      "rawSha256": "e19895338db4bbe45686390803fe3d012df0773660e67251798b7508cab62f3b",
+      "sha256": "c39e00cd67a92a2a2c382b858c560a31f0dd8944f011b511d49a237da7a80e70",
+      "rawWidth": 1020,
+      "rawHeight": 1920,
+      "width": 864,
+      "height": 1920,
+      "crop": {
+        "left": 78,
+        "top": 0,
+        "width": 864,
+        "height": 1920
+      },
+      "removedPixels": "Opaque black side bars only; every retained pixel verified byte-identical after RGBA decoding",
+      "identity": {
+        "testApkSha256": "8c02f9fed7b3b9d27933bbd4d3b839e460cd1747fd9e44229c24b8fee4987c11",
+        "api": 25,
+        "build": "build-700",
+        "atUtc": "2026-11-21T11:40:55.4429816Z",
+        "appSha256": "f6cfdb1a653323c8837377cd7feee659c96fe38a3c54dd7b8810d98e3fd62645"
+      },
+      "run": {
+        "apkSha256": "f6cfdb1a653323c8837377cd7feee659c96fe38a3c54dd7b8810d98e3fd62645",
+        "api": 25,
+        "adbExit": 0,
+        "status": "CAPTURE_HARNESS_COMPLETED_NOT_RELEASE_PASS",
+        "pageSize": 4096,
+        "finishedAtUtc": "2026-11-21T11:47:00.9393720Z",
+        "payments": 0,
+        "screens": "home,more",
+        "premium": "INSTRUMENTATION_ONLY_MOCK_ACTIVE_NOT_A_PLAY_PURCHASE",
+        "publicAppUpdated": false,
+        "startedAtUtc": "2026-11-21T11:40:55.4697934Z",
+        "syntheticOwnerOnly": true,
+        "theme": "dark"
+      },
+      "scope": "Earlier-version genuine Android QA example, synthetic owner; not current shipping UI or Play entitlement evidence"
+    },
+    {
+      "id": "accounts",
+      "asset": "assets/screenshots/beta-nov21-accounts.png",
+      "original": "qa/artifacts/phone-refresh-2026-12-01/raw/beta-nov21-accounts.png",
+      "capturedAt": "2026-11-21",
+      "sourceFile": "../KOVA-App/docs/release/ui-remediation-20261102/native/native-dark-api25-20261121-521/accounts-00.png",
+      "sourceProof": [
+        {
+          "path": "runs/native-dark-api25-20261121-521/result.json",
+          "sha256": "31ae2edb47d990cbff9e2ed360d7ede6fe28e0f48ec00cb72339d1849ba2f995"
+        },
+        {
+          "path": "runs/native-dark-api25-20261121-521/installed-identity.json",
+          "sha256": "4b850d8cbb633767866b894330a953695481ecab45fa73c305c5e7ad1394cd5f"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-521/manual-ready.json",
+          "sha256": "1334ad6d217784011981f5c9c066a345200340ae3154f755c99f92207291757c"
+        },
+        {
+          "path": "pass2-209-verification.json",
+          "sha256": "c5974070caa023bed546cecaf20b5009fa9b11b8f583d0fbe689e55977d39ebc"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-521/inventory.json",
+          "sha256": "83f6e74d1f869cc777d7fa48824f8f10cfba24a363121588f0a22ad391ec0a12"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-521/capture-methods.txt",
+          "sha256": "a843f8d9053e16e43b9fd8966b6f2a369a0425d672b6f7df42d4a5837136683a"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-521/accounts-00.xml",
+          "sha256": "d7ff3b2d087142f8bc276120b6cd7ddfa521233cf9a356d9f1b940b7125e19b1"
+        }
+      ],
+      "rawSha256": "783c4f6358a311bc74fe027a223957d89cf2679f18990a08310ab8f2e34abe85",
+      "sha256": "48fce37233a6dd30c762ceb33f4c75fe63e5218bd3841ef961a59105c9fbd247",
+      "rawWidth": 1020,
+      "rawHeight": 1920,
+      "width": 864,
+      "height": 1920,
+      "crop": {
+        "left": 78,
+        "top": 0,
+        "width": 864,
+        "height": 1920
+      },
+      "removedPixels": "Opaque black side bars only; every retained pixel verified byte-identical after RGBA decoding",
+      "identity": {
+        "appSha256": "f6cfdb1a653323c8837377cd7feee659c96fe38a3c54dd7b8810d98e3fd62645",
+        "testApkSha256": "8c02f9fed7b3b9d27933bbd4d3b839e460cd1747fd9e44229c24b8fee4987c11",
+        "atUtc": "2026-11-21T11:50:36.0297269Z",
+        "api": 25,
+        "build": "build-700"
+      },
+      "run": {
+        "adbExit": 0,
+        "screens": "accounts",
+        "syntheticOwnerOnly": true,
+        "status": "CAPTURE_HARNESS_COMPLETED_NOT_RELEASE_PASS",
+        "publicAppUpdated": false,
+        "finishedAtUtc": "2026-11-21T12:02:31.7183986Z",
+        "premium": "INSTRUMENTATION_ONLY_MOCK_ACTIVE_NOT_A_PLAY_PURCHASE",
+        "payments": 0,
+        "theme": "dark",
+        "apkSha256": "f6cfdb1a653323c8837377cd7feee659c96fe38a3c54dd7b8810d98e3fd62645",
+        "pageSize": 4096,
+        "api": 25,
+        "startedAtUtc": "2026-11-21T11:50:36.0630414Z"
+      },
+      "scope": "Earlier-version genuine Android QA example, synthetic owner; not current shipping UI or Play entitlement evidence"
+    },
+    {
+      "id": "transactions",
+      "asset": "assets/screenshots/beta-nov21-transactions.png",
+      "original": "qa/artifacts/phone-refresh-2026-12-01/raw/beta-nov21-transactions.png",
+      "capturedAt": "2026-11-21",
+      "sourceFile": "../KOVA-App/docs/release/ui-remediation-20261102/native/native-dark-api25-20261121-523/transactions-00.png",
+      "sourceProof": [
+        {
+          "path": "runs/native-dark-api25-20261121-523/result.json",
+          "sha256": "3f47fca14259fb0f35a3bafb68eca9def643c4ff279a70c64caf812055876bd1"
+        },
+        {
+          "path": "runs/native-dark-api25-20261121-523/installed-identity.json",
+          "sha256": "b30f591f248992703770f6a6d2688b5d3e66215d6ec027e2ea09d879794c13c9"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-523/manual-ready.json",
+          "sha256": "1334ad6d217784011981f5c9c066a345200340ae3154f755c99f92207291757c"
+        },
+        {
+          "path": "pass2-211-verification.json",
+          "sha256": "6cfbe4fa83a12c89a5bebe0e671a4035a135995f23fb56fc9ceddb84cc4077aa"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-523/inventory.json",
+          "sha256": "431be9c5295e9ef3c7fdcef7cf3c4c80f9b623ed3a3145a29e39a9d8f3cc1abf"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-523/capture-methods.txt",
+          "sha256": "11d05ebc54eaa825068cac956879b8389d4f67a716bc0a0f11cfb407e20e1460"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-523/transactions-00.xml",
+          "sha256": "d49d1978ac74a287481db3c547a84ef4d5e8afff24f0fde18f93ce51fd4ff27d"
+        }
+      ],
+      "rawSha256": "a423f4447b27f30a4c3357dd98eae03e785b6e240843407d04ea96ab8256848d",
+      "sha256": "8c8f929d162060968104b8d0f5a5509b6515bc0e8c5770e1f6c5aad2aa4bd3fa",
+      "rawWidth": 1020,
+      "rawHeight": 1920,
+      "width": 864,
+      "height": 1920,
+      "crop": {
+        "left": 78,
+        "top": 0,
+        "width": 864,
+        "height": 1920
+      },
+      "removedPixels": "Opaque black side bars only; every retained pixel verified byte-identical after RGBA decoding",
+      "identity": {
+        "build": "build-700",
+        "api": 25,
+        "appSha256": "f6cfdb1a653323c8837377cd7feee659c96fe38a3c54dd7b8810d98e3fd62645",
+        "atUtc": "2026-11-21T18:19:20.8241557Z",
+        "testApkSha256": "8c02f9fed7b3b9d27933bbd4d3b839e460cd1747fd9e44229c24b8fee4987c11"
+      },
+      "run": {
+        "screens": "transactions",
+        "adbExit": 0,
+        "payments": 0,
+        "premium": "INSTRUMENTATION_ONLY_MOCK_ACTIVE_NOT_A_PLAY_PURCHASE",
+        "theme": "dark",
+        "status": "CAPTURE_HARNESS_COMPLETED_NOT_RELEASE_PASS",
+        "finishedAtUtc": "2026-11-21T18:32:03.5310297Z",
+        "api": 25,
+        "publicAppUpdated": false,
+        "apkSha256": "f6cfdb1a653323c8837377cd7feee659c96fe38a3c54dd7b8810d98e3fd62645",
+        "startedAtUtc": "2026-11-21T18:19:20.8566042Z",
+        "pageSize": 4096,
+        "syntheticOwnerOnly": true
+      },
+      "scope": "Earlier-version genuine Android QA example, synthetic owner; not current shipping UI or Play entitlement evidence"
+    },
+    {
+      "id": "budgets",
+      "asset": "assets/screenshots/beta-nov21-budgets.png",
+      "original": "qa/artifacts/phone-refresh-2026-12-01/raw/beta-nov21-budgets.png",
+      "capturedAt": "2026-11-21",
+      "sourceFile": "../KOVA-App/docs/release/ui-remediation-20261102/native/native-dark-api25-20261121-525/goals-expenses-00.png",
+      "sourceProof": [
+        {
+          "path": "runs/native-dark-api25-20261121-525/result.json",
+          "sha256": "fcfb89a7bbb8920ea7900b9c9b1efa53626702a91e3d5bfb2a520f5799ff8610"
+        },
+        {
+          "path": "runs/native-dark-api25-20261121-525/installed-identity.json",
+          "sha256": "949536372d860ccdb7746bd680b12adde8eb7db27fd8ecffce05687a7995f39c"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-525/manual-ready.json",
+          "sha256": "1334ad6d217784011981f5c9c066a345200340ae3154f755c99f92207291757c"
+        },
+        {
+          "path": "pass2-212-verification.json",
+          "sha256": "5e987c6931293a35afd111120d9148892bcedadd2a4b82b174b2f88c9f3764e1"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-525/inventory.json",
+          "sha256": "9beeb96d444b9ad4aeddbc278ff351a991dda03e133bcbf222c47bb6eb8f6128"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-525/capture-methods.txt",
+          "sha256": "677383dca3d69fb8e0bbb396647b29fe8f21898e83909e055dba38d014f9d13a"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-525/goals-expenses-00.xml",
+          "sha256": "514c0c15cfd84fffc944d2454daf403e59f468cb1e07653cc30335cd675a4919"
+        }
+      ],
+      "rawSha256": "741d114b29d4b8dc7e02557bb02f279b15da3370a6adcc0fa91198e24da12560",
+      "sha256": "5a7d55e2c4c9d2c495692bb33372a64fc112511c3e6f2565572de05b80ef823d",
+      "rawWidth": 1020,
+      "rawHeight": 1920,
+      "width": 864,
+      "height": 1920,
+      "crop": {
+        "left": 78,
+        "top": 0,
+        "width": 864,
+        "height": 1920
+      },
+      "removedPixels": "Opaque black side bars only; every retained pixel verified byte-identical after RGBA decoding",
+      "identity": {
+        "appSha256": "f6cfdb1a653323c8837377cd7feee659c96fe38a3c54dd7b8810d98e3fd62645",
+        "atUtc": "2026-11-21T18:50:33.1797581Z",
+        "build": "build-700",
+        "api": 25,
+        "testApkSha256": "8c02f9fed7b3b9d27933bbd4d3b839e460cd1747fd9e44229c24b8fee4987c11"
+      },
+      "run": {
+        "premium": "INSTRUMENTATION_ONLY_MOCK_ACTIVE_NOT_A_PLAY_PURCHASE",
+        "startedAtUtc": "2026-11-21T18:50:33.2119271Z",
+        "publicAppUpdated": false,
+        "payments": 0,
+        "status": "CAPTURE_HARNESS_COMPLETED_NOT_RELEASE_PASS",
+        "adbExit": 0,
+        "api": 25,
+        "theme": "dark",
+        "screens": "goals-expenses",
+        "syntheticOwnerOnly": true,
+        "finishedAtUtc": "2026-11-21T18:55:32.0994961Z",
+        "apkSha256": "f6cfdb1a653323c8837377cd7feee659c96fe38a3c54dd7b8810d98e3fd62645",
+        "pageSize": 4096
+      },
+      "scope": "Earlier-version genuine Android QA example, synthetic owner; not current shipping UI or Play entitlement evidence"
+    },
+    {
+      "id": "add-expense",
+      "asset": "assets/screenshots/beta-nov21-add-expense.png",
+      "original": "qa/artifacts/phone-refresh-2026-12-01/raw/beta-nov21-add-expense.png",
+      "capturedAt": "2026-11-21",
+      "sourceFile": "../KOVA-App/docs/release/ui-remediation-20261102/captures/pass2-523-31-add-form/screen.png",
+      "sourceProof": [
+        {
+          "path": "runs/native-dark-api25-20261121-523/result.json",
+          "sha256": "3f47fca14259fb0f35a3bafb68eca9def643c4ff279a70c64caf812055876bd1"
+        },
+        {
+          "path": "runs/native-dark-api25-20261121-523/installed-identity.json",
+          "sha256": "b30f591f248992703770f6a6d2688b5d3e66215d6ec027e2ea09d879794c13c9"
+        },
+        {
+          "path": "native/native-dark-api25-20261121-523/manual-ready.json",
+          "sha256": "1334ad6d217784011981f5c9c066a345200340ae3154f755c99f92207291757c"
+        },
+        {
+          "path": "pass2-211-verification.json",
+          "sha256": "6cfbe4fa83a12c89a5bebe0e671a4035a135995f23fb56fc9ceddb84cc4077aa"
+        },
+        {
+          "path": "captures/pass2-523-31-add-form/capture.json",
+          "sha256": "8653b9fcb3e9989bf8759aa03dd50d399e34d2d7a43d8aa5a6b6547d04bd00ae"
+        }
+      ],
+      "rawSha256": "8097c4c4318f6d8d07cf36b05af04e3a28086829d5b790015ab40bc900fa31b0",
+      "sha256": "948adf310397e6fb75c26282aaa890b8ee8518888c33ef18cd30400b09576726",
+      "rawWidth": 1020,
+      "rawHeight": 1920,
+      "width": 864,
+      "height": 1920,
+      "crop": {
+        "left": 78,
+        "top": 0,
+        "width": 864,
+        "height": 1920
+      },
+      "removedPixels": "Opaque black side bars only; every retained pixel verified byte-identical after RGBA decoding",
+      "identity": {
+        "build": "build-700",
+        "api": 25,
+        "appSha256": "f6cfdb1a653323c8837377cd7feee659c96fe38a3c54dd7b8810d98e3fd62645",
+        "atUtc": "2026-11-21T18:19:20.8241557Z",
+        "testApkSha256": "8c02f9fed7b3b9d27933bbd4d3b839e460cd1747fd9e44229c24b8fee4987c11"
+      },
+      "run": {
+        "screens": "transactions",
+        "adbExit": 0,
+        "payments": 0,
+        "premium": "INSTRUMENTATION_ONLY_MOCK_ACTIVE_NOT_A_PLAY_PURCHASE",
+        "theme": "dark",
+        "status": "CAPTURE_HARNESS_COMPLETED_NOT_RELEASE_PASS",
+        "finishedAtUtc": "2026-11-21T18:32:03.5310297Z",
+        "api": 25,
+        "publicAppUpdated": false,
+        "apkSha256": "f6cfdb1a653323c8837377cd7feee659c96fe38a3c54dd7b8810d98e3fd62645",
+        "startedAtUtc": "2026-11-21T18:19:20.8566042Z",
+        "pageSize": 4096,
+        "syntheticOwnerOnly": true
+      },
+      "scope": "Earlier-version genuine Android QA example, synthetic owner; not current shipping UI or Play entitlement evidence"
+    },
+    {
+      "id": "income-goal",
+      "asset": "assets/screenshots/beta-nov15-income.png",
+      "original": "qa/artifacts/phone-refresh-2026-12-01/raw/beta-nov15-income.png",
+      "capturedAt": "2026-11-15",
+      "sourceFile": "../KOVA-App/docs/release/ui-remediation-20261102/captures/privacy438-22-income-revealed/screen.png",
+      "sourceProof": [
+        {
+          "path": "runs/native-dark-api25-20261115-438/result.json",
+          "sha256": "e34b5cb08ebac778847286e8c5bd0a06639bec5af01ade4f3a32adccf5825010"
+        },
+        {
+          "path": "runs/native-dark-api25-20261115-438/installed-identity.json",
+          "sha256": "d59686cd5003f216678a447df4142b99aecbd7976a25f8f20ee65dd28d0e0ef7"
+        },
+        {
+          "path": "native/native-dark-api25-20261115-438/manual-ready.json",
+          "sha256": "1334ad6d217784011981f5c9c066a345200340ae3154f755c99f92207291757c"
+        },
+        {
+          "path": "goals183-native-verification.json",
+          "sha256": "0b50bf7965db5789be71152c670051cb9c53d1d3dbf0319e88f93a7cc336b1d1"
+        },
+        {
+          "path": "captures/privacy438-22-income-revealed/capture.json",
+          "sha256": "02925f5bfb03c6a6b5f122dbb91688fb09312d327f93d3cf20687d777dff3811"
+        }
+      ],
+      "rawSha256": "2a3ab821ada4373cb5b578dfd9431e7531a4d57f29671cb738554bbb905d7836",
+      "sha256": "0106529f3751e9f2ad3d913ed2524064c1f6412a47aff06182c28561dc393a2f",
+      "rawWidth": 1020,
+      "rawHeight": 1920,
+      "width": 864,
+      "height": 1920,
+      "crop": {
+        "left": 78,
+        "top": 0,
+        "width": 864,
+        "height": 1920
+      },
+      "removedPixels": "Opaque black side bars only; every retained pixel verified byte-identical after RGBA decoding",
+      "identity": {
+        "appSha256": "df137f621eb5175212902a1a5b0310be3ee9ffbea3e1335d3f4e230cc94d4272",
+        "testApkSha256": "12b61641603c77de38da187ecff47d1d132b20fa81611952fa7748d13e9f8dd5",
+        "atUtc": "2026-11-15T17:15:18.0055080Z",
+        "build": "build-585",
+        "api": 25
+      },
+      "run": {
+        "api": 25,
+        "adbExit": 0,
+        "theme": "dark",
+        "publicAppUpdated": false,
+        "screens": "income-progress",
+        "pageSize": 4096,
+        "finishedAtUtc": "2026-11-15T17:29:59.4647447Z",
+        "status": "CAPTURE_HARNESS_COMPLETED_NOT_RELEASE_PASS",
+        "apkSha256": "df137f621eb5175212902a1a5b0310be3ee9ffbea3e1335d3f4e230cc94d4272",
+        "startedAtUtc": "2026-11-15T17:15:18.0116327Z",
+        "payments": 0,
+        "syntheticOwnerOnly": true,
+        "premium": "INSTRUMENTATION_ONLY_MOCK_ACTIVE_NOT_A_PLAY_PURCHASE"
+      },
+      "scope": "Earlier-version genuine Android QA example, synthetic owner; not current shipping UI or Play entitlement evidence"
+    },
+    {
+      "id": "income-detail",
+      "asset": "assets/screenshots/beta-nov15-income-detail.png",
+      "original": "qa/artifacts/phone-refresh-2026-12-01/raw/beta-nov15-income-detail.png",
+      "capturedAt": "2026-11-15",
+      "sourceFile": "../KOVA-App/docs/release/ui-remediation-20261102/captures/privacy438-23-income-detail-revealed/screen.png",
+      "sourceProof": [
+        {
+          "path": "runs/native-dark-api25-20261115-438/result.json",
+          "sha256": "e34b5cb08ebac778847286e8c5bd0a06639bec5af01ade4f3a32adccf5825010"
+        },
+        {
+          "path": "runs/native-dark-api25-20261115-438/installed-identity.json",
+          "sha256": "d59686cd5003f216678a447df4142b99aecbd7976a25f8f20ee65dd28d0e0ef7"
+        },
+        {
+          "path": "native/native-dark-api25-20261115-438/manual-ready.json",
+          "sha256": "1334ad6d217784011981f5c9c066a345200340ae3154f755c99f92207291757c"
+        },
+        {
+          "path": "goals183-native-verification.json",
+          "sha256": "0b50bf7965db5789be71152c670051cb9c53d1d3dbf0319e88f93a7cc336b1d1"
+        },
+        {
+          "path": "captures/privacy438-23-income-detail-revealed/capture.json",
+          "sha256": "ebb7489ba8bb1af2039912639fab846b0da38976ffdebf1599597156642bd5ce"
+        }
+      ],
+      "rawSha256": "c1b009dea161cecb6d4fb0a234f9b2e73d379db9576b59e5acf76a4458f4d321",
+      "sha256": "7e9ed2c738a9ac89a698a7f501a6dc1f15038e659b9402d4fe04d72bc1f13c84",
+      "rawWidth": 1020,
+      "rawHeight": 1920,
+      "width": 864,
+      "height": 1920,
+      "crop": {
+        "left": 78,
+        "top": 0,
+        "width": 864,
+        "height": 1920
+      },
+      "removedPixels": "Opaque black side bars only; every retained pixel verified byte-identical after RGBA decoding",
+      "identity": {
+        "appSha256": "df137f621eb5175212902a1a5b0310be3ee9ffbea3e1335d3f4e230cc94d4272",
+        "testApkSha256": "12b61641603c77de38da187ecff47d1d132b20fa81611952fa7748d13e9f8dd5",
+        "atUtc": "2026-11-15T17:15:18.0055080Z",
+        "build": "build-585",
+        "api": 25
+      },
+      "run": {
+        "api": 25,
+        "adbExit": 0,
+        "theme": "dark",
+        "publicAppUpdated": false,
+        "screens": "income-progress",
+        "pageSize": 4096,
+        "finishedAtUtc": "2026-11-15T17:29:59.4647447Z",
+        "status": "CAPTURE_HARNESS_COMPLETED_NOT_RELEASE_PASS",
+        "apkSha256": "df137f621eb5175212902a1a5b0310be3ee9ffbea3e1335d3f4e230cc94d4272",
+        "startedAtUtc": "2026-11-15T17:15:18.0116327Z",
+        "payments": 0,
+        "syntheticOwnerOnly": true,
+        "premium": "INSTRUMENTATION_ONLY_MOCK_ACTIVE_NOT_A_PLAY_PURCHASE"
+      },
+      "scope": "Earlier-version genuine Android QA example, synthetic owner; not current shipping UI or Play entitlement evidence"
+    }
+  ],
+  "derivatives": [
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov21-home-360.webp",
+      "sourceSha256": "c39e00cd67a92a2a2c382b858c560a31f0dd8944f011b511d49a237da7a80e70",
+      "sha256": "a86935f452e32fffad74ced29c6c25be636f767c27ebdbd0b4f521015eb8c4a0",
+      "width": 360,
+      "height": 800,
+      "bytes": 15950,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov21-home-720.webp",
+      "sourceSha256": "c39e00cd67a92a2a2c382b858c560a31f0dd8944f011b511d49a237da7a80e70",
+      "sha256": "ec8961cef7e29d5462d2c93bfc4b0832d46a3e36a9d3004192c1411e14718abe",
+      "width": 720,
+      "height": 1600,
+      "bytes": 35782,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov21-accounts-360.webp",
+      "sourceSha256": "48fce37233a6dd30c762ceb33f4c75fe63e5218bd3841ef961a59105c9fbd247",
+      "sha256": "25920fffdb60b997a45228236476ebc41a267c6a335154decddbb593fee0b89a",
+      "width": 360,
+      "height": 800,
+      "bytes": 23080,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov21-accounts-720.webp",
+      "sourceSha256": "48fce37233a6dd30c762ceb33f4c75fe63e5218bd3841ef961a59105c9fbd247",
+      "sha256": "0de710fa9a5f73f834102af627f80c739d67ea14ecf4846627cae402d8afe539",
+      "width": 720,
+      "height": 1600,
+      "bytes": 52252,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov21-transactions-360.webp",
+      "sourceSha256": "8c8f929d162060968104b8d0f5a5509b6515bc0e8c5770e1f6c5aad2aa4bd3fa",
+      "sha256": "58ecdab62321fba6f6367884f7ad4182ade8ab330d06ccd13f863afcc500c9ec",
+      "width": 360,
+      "height": 800,
+      "bytes": 22170,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov21-transactions-720.webp",
+      "sourceSha256": "8c8f929d162060968104b8d0f5a5509b6515bc0e8c5770e1f6c5aad2aa4bd3fa",
+      "sha256": "9d0e479d052714f7dae566438514310f0a14fce70df054237ba3ae812ea67afb",
+      "width": 720,
+      "height": 1600,
+      "bytes": 47862,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov21-budgets-360.webp",
+      "sourceSha256": "5a7d55e2c4c9d2c495692bb33372a64fc112511c3e6f2565572de05b80ef823d",
+      "sha256": "a9707788234022a0049775b4d68d0c567b2622c23bf4b25fe345016770f3e0e9",
+      "width": 360,
+      "height": 800,
+      "bytes": 21396,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov21-budgets-720.webp",
+      "sourceSha256": "5a7d55e2c4c9d2c495692bb33372a64fc112511c3e6f2565572de05b80ef823d",
+      "sha256": "7d04f17509dd3d0ae1461c85c43e1a715683edb562d92dfbc66ebe2de1451348",
+      "width": 720,
+      "height": 1600,
+      "bytes": 48356,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov21-add-expense-360.webp",
+      "sourceSha256": "948adf310397e6fb75c26282aaa890b8ee8518888c33ef18cd30400b09576726",
+      "sha256": "bbb9b9e5e1bca68d42c697015eaf19a1c35dee21cfcb14aba917ca2e3012bb34",
+      "width": 360,
+      "height": 800,
+      "bytes": 14966,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov21-add-expense-720.webp",
+      "sourceSha256": "948adf310397e6fb75c26282aaa890b8ee8518888c33ef18cd30400b09576726",
+      "sha256": "b835d6f09054fdb835d4d47f0e8421476294d7f779dc198a0797af1586b9994a",
+      "width": 720,
+      "height": 1600,
+      "bytes": 33354,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov15-income-360.webp",
+      "sourceSha256": "0106529f3751e9f2ad3d913ed2524064c1f6412a47aff06182c28561dc393a2f",
+      "sha256": "4323046d135ffb08b78d3ff3587c572fe19d15fd2325c2bf36e183528c77f426",
+      "width": 360,
+      "height": 800,
+      "bytes": 21982,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov15-income-720.webp",
+      "sourceSha256": "0106529f3751e9f2ad3d913ed2524064c1f6412a47aff06182c28561dc393a2f",
+      "sha256": "80017fa982f4130e6e3691ada7ae492b00d7d60c7e1400af4b06dc12a64d84b8",
+      "width": 720,
+      "height": 1600,
+      "bytes": 50238,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov15-income-detail-360.webp",
+      "sourceSha256": "7e9ed2c738a9ac89a698a7f501a6dc1f15038e659b9402d4fe04d72bc1f13c84",
+      "sha256": "b6350181a06d891e9fef24765abf8cf549be999d346158a6fb27286fdb2ed060",
+      "width": 360,
+      "height": 800,
+      "bytes": 20810,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/beta-nov15-income-detail-720.webp",
+      "sourceSha256": "7e9ed2c738a9ac89a698a7f501a6dc1f15038e659b9402d4fe04d72bc1f13c84",
+      "sha256": "fbb2e5707df3f2b3f824e458964c37de0e5f9d76238201d53f8b3b1948d13299",
+      "width": 720,
+      "height": 1600,
+      "bytes": 46510,
+      "transformation": "Aspect-preserving resize and WebP encoding; no UI modification"
+    }
+  ],
+  "published": false
+}

@@ -64,7 +64,7 @@
     // the browser preference differs. Restore their own palettes in auto mode.
     for(const tag of document.querySelectorAll('meta[name="theme-color"]')){
       const dark=choice==='auto'?tag.media.includes('dark'):choice==='dark';
-      tag.content=dark?'#101611':'#f7f5ef';
+      tag.content=dark?'#0b0c09':'#fafaf8';
     }
     syncControls();
   }

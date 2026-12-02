@@ -1,5 +1,5 @@
-// Navigation labels from app resources; captures have independent provenance in qa/artifacts.
-window.KOVA_PHONE_DATA = {
+// Captured screen coordinates and localized preview labels.
+window.KOVA_PHONE_DATA = Object.freeze({
   "ui": {
     "pl": {
       "more": "Więcej",
@@ -13,7 +13,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Cele oraz limity budżetu",
       "details": "Szczegóły",
       "income_goal_description": "Śledź postęp realizacji celów przychodów.",
-      "savings_goal_description": "Ten cel oszczędnościowy śledzi zaksięgowane przychody kategorii. Nie przedstawia salda osobnego konta oszczędnościowego."
+      "savings_goal_description": "Ten cel oszczędnościowy śledzi zaksięgowane przychody kategorii. Nie przedstawia salda osobnego konta oszczędnościowego.",
+      "add_expense": "Dodaj wydatek"
     },
     "en": {
       "more": "More",
@@ -27,7 +28,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Targets and budget limits",
       "details": "Details",
       "income_goal_description": "Track progress toward your income goals.",
-      "savings_goal_description": "This savings goal tracks booked income in its category. It does not represent a separate savings account balance."
+      "savings_goal_description": "This savings goal tracks booked income in its category. It does not represent a separate savings account balance.",
+      "add_expense": "Add expense"
     },
     "ru": {
       "more": "Ещё",
@@ -41,7 +43,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Цели и бюджетные лимиты",
       "details": "Подробнее",
       "income_goal_description": "Отслеживайте прогресс целей по доходам.",
-      "savings_goal_description": "Эта цель учитывает проведённые доходы категории, а не баланс отдельного накопительного счёта."
+      "savings_goal_description": "Эта цель учитывает проведённые доходы категории, а не баланс отдельного накопительного счёта.",
+      "add_expense": "Добавить расход"
     },
     "uk": {
       "more": "Більше",
@@ -55,7 +58,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Цілі та бюджетні обмеження",
       "details": "Докладніше",
       "income_goal_description": "Відстежуйте прогрес у досягненні цілей доходу.",
-      "savings_goal_description": "Ця ціль заощаджень відстежує облікований дохід у своїй категорії. Він не є окремим балансом ощадного рахунку."
+      "savings_goal_description": "Ця ціль заощаджень відстежує облікований дохід у своїй категорії. Він не є окремим балансом ощадного рахунку.",
+      "add_expense": "Додати витрати"
     },
     "zh": {
       "more": "更多",
@@ -69,7 +73,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "目标和预算限制",
       "details": "详情",
       "income_goal_description": "追踪收入目标的进度。",
-      "savings_goal_description": "此储蓄目标跟踪类别中的已入账收入，并非独立储蓄账户余额。"
+      "savings_goal_description": "此储蓄目标跟踪类别中的已入账收入，并非独立储蓄账户余额。",
+      "add_expense": "添加支出"
     },
     "yue": {
       "more": "更多",
@@ -83,7 +88,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "目標同預算限制",
       "details": "詳情",
       "income_goal_description": "追蹤你嘅收入目標進度。",
-      "savings_goal_description": "呢個儲蓄目標會追蹤佢嘅類別入面嘅預訂收入。佢唔代表一個獨立嘅儲蓄戶口餘額。"
+      "savings_goal_description": "呢個儲蓄目標會追蹤佢嘅類別入面嘅預訂收入。佢唔代表一個獨立嘅儲蓄戶口餘額。",
+      "add_expense": "加開支"
     },
     "es": {
       "more": "Más",
@@ -97,7 +103,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Objetivos y límites de presupuesto",
       "details": "Detalles",
       "income_goal_description": "Sigue el progreso de tus metas de ingresos.",
-      "savings_goal_description": "Esta meta registra ingresos contabilizados en su categoría. No es el saldo de una cuenta de ahorro independiente."
+      "savings_goal_description": "Esta meta registra ingresos contabilizados en su categoría. No es el saldo de una cuenta de ahorro independiente.",
+      "add_expense": "Añadir gasto"
     },
     "ar": {
       "more": "المزيد",
@@ -111,7 +118,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "الأهداف وحدود الميزانية",
       "details": "التفاصيل",
       "income_goal_description": "تتبع التقدم نحو أهداف الدخل الخاصة بك.",
-      "savings_goal_description": "يتتبع هدف التوفير هذا الدخل المحجوز في فئته. ولا يمثل رصيد حساب توفير منفصل."
+      "savings_goal_description": "يتتبع هدف التوفير هذا الدخل المحجوز في فئته. ولا يمثل رصيد حساب توفير منفصل.",
+      "add_expense": "أضف المصاريف"
     },
     "hi": {
       "more": "अधिक",
@@ -125,7 +133,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "लक्ष्य और बजट सीमाएँ",
       "details": "विवरण",
       "income_goal_description": "अपने आय लक्ष्यों की दिशा में प्रगति को ट्रैक करें।",
-      "savings_goal_description": "यह बचत लक्ष्य अपनी श्रेणी में बुक की गई आय को ट्रैक करता है। यह एक अलग बचत खाते की शेष राशि का प्रतिनिधित्व नहीं करता है।"
+      "savings_goal_description": "यह बचत लक्ष्य अपनी श्रेणी में बुक की गई आय को ट्रैक करता है। यह एक अलग बचत खाते की शेष राशि का प्रतिनिधित्व नहीं करता है।",
+      "add_expense": "व्यय जोड़ें"
     },
     "bn": {
       "more": "আরও",
@@ -139,7 +148,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "লক্ষ্য এবং বাজেট সীমা",
       "details": "বিস্তারিত",
       "income_goal_description": "আপনার আয় লক্ষ্যের দিকে অগ্রগতি ট্র্যাক করুন।",
-      "savings_goal_description": "এই সঞ্চয় লক্ষ্য ট্র্যাক তার বিভাগে আয় বুক করা. এটি একটি পৃথক সেভিংস অ্যাকাউন্ট ব্যালেন্স প্রতিনিধিত্ব করে না।"
+      "savings_goal_description": "এই সঞ্চয় লক্ষ্য ট্র্যাক তার বিভাগে আয় বুক করা. এটি একটি পৃথক সেভিংস অ্যাকাউন্ট ব্যালেন্স প্রতিনিধিত্ব করে না।",
+      "add_expense": "খরচ যোগ করুন"
     },
     "pt": {
       "more": "Mais",
@@ -153,7 +163,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Metas e limites orçamentários",
       "details": "Detalhes",
       "income_goal_description": "Acompanhe o progresso em direção às suas metas de renda.",
-      "savings_goal_description": "Essa meta de poupança acompanha a receita contabilizada em sua categoria. Não representa um saldo de conta poupança separado."
+      "savings_goal_description": "Essa meta de poupança acompanha a receita contabilizada em sua categoria. Não representa um saldo de conta poupança separado.",
+      "add_expense": "Adicionar despesa"
     },
     "ja": {
       "more": "詳細",
@@ -167,7 +178,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "目標と予算制限",
       "details": "詳細",
       "income_goal_description": "収入目標に向けた進捗状況を追跡します。",
-      "savings_goal_description": "この貯蓄目標は、そのカテゴリで計上された収入を追跡します。これは、個別の普通預金口座の残高を表すものではありません。"
+      "savings_goal_description": "この貯蓄目標は、そのカテゴリで計上された収入を追跡します。これは、個別の普通預金口座の残高を表すものではありません。",
+      "add_expense": "経費の追加"
     },
     "pnb": {
       "more": "ہور",
@@ -181,7 +193,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "اہداف تے بجٹ دی حداں",
       "details": "تفصیل",
       "income_goal_description": "اپنڑی آمدنی دے اہداف دی طرف پیش رفت نو ٹریک کرو۔",
-      "savings_goal_description": "ایہ بچت دا مقصد اپنڑی زمرے چ بک کیتی گئی آمدنی نو ٹریک کردا اے۔ ایہ اک وکھرے بچت اکاؤنٹ دے بیلنس دی نمائندگی نئیں کردا۔"
+      "savings_goal_description": "ایہ بچت دا مقصد اپنڑی زمرے چ بک کیتی گئی آمدنی نو ٹریک کردا اے۔ ایہ اک وکھرے بچت اکاؤنٹ دے بیلنس دی نمائندگی نئیں کردا۔",
+      "add_expense": "خرچہ شامل کرو"
     },
     "jv": {
       "more": "Liyane",
@@ -195,7 +208,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Target lan watesan budget",
       "details": "Rincian",
       "income_goal_description": "Lacak kemajuan menyang target penghasilan sampeyan.",
-      "savings_goal_description": "goal tabungan iki nglacak income dipesen ing kategori sawijining. Iku ora makili imbangan akun tabungan kapisah."
+      "savings_goal_description": "goal tabungan iki nglacak income dipesen ing kategori sawijining. Iku ora makili imbangan akun tabungan kapisah.",
+      "add_expense": "Tambah biaya"
     },
     "ko": {
       "more": "더보기",
@@ -209,7 +223,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "목표 및 예산 한도",
       "details": "자세히",
       "income_goal_description": "소득 목표에 대한 진행 상황을 추적하세요.",
-      "savings_goal_description": "이 저축 목표는 해당 카테고리에서 예약된 수입을 추적합니다. 별도의 저축계좌 잔액을 나타내지 않습니다."
+      "savings_goal_description": "이 저축 목표는 해당 카테고리에서 예약된 수입을 추적합니다. 별도의 저축계좌 잔액을 나타내지 않습니다.",
+      "add_expense": "비용추가"
     },
     "de": {
       "more": "Mehr",
@@ -223,7 +238,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Ziele und Budgetgrenzen",
       "details": "Details",
       "income_goal_description": "Verfolgen Sie den Fortschritt bei der Erreichung Ihrer Einkommensziele.",
-      "savings_goal_description": "Dieses Sparziel erfasst die gebuchten Einnahmen in seiner Kategorie. Es handelt sich nicht um einen separaten Sparkontostand."
+      "savings_goal_description": "Dieses Sparziel erfasst die gebuchten Einnahmen in seiner Kategorie. Es handelt sich nicht um einen separaten Sparkontostand.",
+      "add_expense": "Kosten hinzufügen"
     },
     "fr": {
       "more": "Plus",
@@ -237,7 +253,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Objectifs et limites budgétaires",
       "details": "Détails",
       "income_goal_description": "Suivez les progrès vers vos objectifs de revenus.",
-      "savings_goal_description": "Cet objectif d'épargne suit les revenus comptabilisés dans sa catégorie. Il ne représente pas un solde de compte d’épargne distinct."
+      "savings_goal_description": "Cet objectif d'épargne suit les revenus comptabilisés dans sa catégorie. Il ne représente pas un solde de compte d’épargne distinct.",
+      "add_expense": "Ajouter une dépense"
     },
     "te": {
       "more": "మరిన్ని",
@@ -251,7 +268,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "లక్ష్యాలు మరియు బడ్జెట్ పరిమితులు",
       "details": "వివరాలు",
       "income_goal_description": "మీ ఆదాయ లక్ష్యాల వైపు పురోగతిని ట్రాక్ చేయండి.",
-      "savings_goal_description": "ఈ పొదుపు లక్ష్యం దాని వర్గంలో బుక్ చేసిన ఆదాయాన్ని ట్రాక్ చేస్తుంది. ఇది ప్రత్యేక పొదుపు ఖాతా బ్యాలెన్స్‌ను సూచించదు."
+      "savings_goal_description": "ఈ పొదుపు లక్ష్యం దాని వర్గంలో బుక్ చేసిన ఆదాయాన్ని ట్రాక్ చేస్తుంది. ఇది ప్రత్యేక పొదుపు ఖాతా బ్యాలెన్స్‌ను సూచించదు.",
+      "add_expense": "ఖర్చును జోడించండి"
     },
     "mr": {
       "more": "अधिक",
@@ -265,7 +283,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "लक्ष्य आणि बजेट मर्यादा",
       "details": "तपशील",
       "income_goal_description": "तुमच्या उत्पन्नाच्या उद्दिष्टांच्या दिशेने प्रगतीचा मागोवा घ्या.",
-      "savings_goal_description": "हे बचत लक्ष्य त्याच्या श्रेणीमध्ये बुक केलेल्या उत्पन्नाचा मागोवा घेते. ते वेगळ्या बचत खात्यातील शिल्लक दर्शवत नाही."
+      "savings_goal_description": "हे बचत लक्ष्य त्याच्या श्रेणीमध्ये बुक केलेल्या उत्पन्नाचा मागोवा घेते. ते वेगळ्या बचत खात्यातील शिल्लक दर्शवत नाही.",
+      "add_expense": "खर्च जोडा"
     },
     "tr": {
       "more": "Daha Fazla",
@@ -279,7 +298,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Hedefler ve bütçe sınırları",
       "details": "Ayrıntılar",
       "income_goal_description": "Gelir hedeflerinize doğru ilerlemeyi takip edin.",
-      "savings_goal_description": "Bu tasarruf hedefi, kendi kategorisinde kaydedilen geliri izler. Ayrı bir tasarruf hesabı bakiyesini temsil etmez."
+      "savings_goal_description": "Bu tasarruf hedefi, kendi kategorisinde kaydedilen geliri izler. Ayrı bir tasarruf hesabı bakiyesini temsil etmez.",
+      "add_expense": "Gider ekle"
     },
     "ur": {
       "more": "مزید",
@@ -293,7 +313,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "اہداف اور بجٹ کی حدود",
       "details": "تفصیلات",
       "income_goal_description": "اپنے آمدنی کے اہداف کی طرف پیشرفت کو ٹریک کریں۔",
-      "savings_goal_description": "یہ بچت کا مقصد اپنے زمرے میں بک کی گئی آمدنی کو ٹریک کرتا ہے۔ یہ علیحدہ بچت اکاؤنٹ بیلنس کی نمائندگی نہیں کرتا ہے۔"
+      "savings_goal_description": "یہ بچت کا مقصد اپنے زمرے میں بک کی گئی آمدنی کو ٹریک کرتا ہے۔ یہ علیحدہ بچت اکاؤنٹ بیلنس کی نمائندگی نہیں کرتا ہے۔",
+      "add_expense": "اخراجات شامل کریں۔\nلین دین میں ترمیم کریں۔\nلین دین کو حذف کریں۔\nبیلنس دکھائیں۔"
     },
     "vi": {
       "more": "Thêm",
@@ -307,7 +328,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Mục tiêu và giới hạn ngân sách",
       "details": "Chi tiết",
       "income_goal_description": "Theo dõi tiến độ hướng tới mục tiêu thu nhập của bạn.",
-      "savings_goal_description": "Mục tiêu tiết kiệm này theo dõi thu nhập đã đặt trong danh mục của nó. Nó không đại diện cho số dư tài khoản tiết kiệm riêng biệt."
+      "savings_goal_description": "Mục tiêu tiết kiệm này theo dõi thu nhập đã đặt trong danh mục của nó. Nó không đại diện cho số dư tài khoản tiết kiệm riêng biệt.",
+      "add_expense": "Thêm chi phí"
     },
     "ta": {
       "more": "மேலும்",
@@ -321,7 +343,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "இலக்குகள் மற்றும் பட்ஜெட் வரம்புகள்",
       "details": "விவரங்கள்",
       "income_goal_description": "உங்கள் வருமான இலக்குகளை நோக்கி முன்னேற்றத்தைக் கண்காணிக்கவும்.",
-      "savings_goal_description": "இந்த சேமிப்பு இலக்கு அதன் பிரிவில் பதிவு செய்யப்பட்ட வருமானத்தைக் கண்காணிக்கிறது. இது ஒரு தனி சேமிப்புக் கணக்கு இருப்பைக் குறிக்காது."
+      "savings_goal_description": "இந்த சேமிப்பு இலக்கு அதன் பிரிவில் பதிவு செய்யப்பட்ட வருமானத்தைக் கண்காணிக்கிறது. இது ஒரு தனி சேமிப்புக் கணக்கு இருப்பைக் குறிக்காது.",
+      "add_expense": "செலவைச் சேர்க்கவும்"
     },
     "it": {
       "more": "Altro",
@@ -335,7 +358,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Obiettivi e limiti di budget",
       "details": "Dettagli",
       "income_goal_description": "Tieni traccia dei progressi verso i tuoi obiettivi di reddito.",
-      "savings_goal_description": "Questo obiettivo di risparmio tiene traccia del reddito prenotato nella sua categoria. Non rappresenta un saldo del conto di risparmio separato."
+      "savings_goal_description": "Questo obiettivo di risparmio tiene traccia del reddito prenotato nella sua categoria. Non rappresenta un saldo del conto di risparmio separato.",
+      "add_expense": "Aggiungi spesa"
     },
     "fa": {
       "more": "بیشتر",
@@ -349,7 +373,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "اهداف و محدودیت های بودجه\n\nپشتیبان گیری از سیستم",
       "details": "جزئیات",
       "income_goal_description": "پیشرفت را به سمت اهداف درآمدی خود دنبال کنید.",
-      "savings_goal_description": "این هدف پس‌انداز، درآمد رزرو شده را در دسته خود دنبال می‌کند. این موجودی حساب پس انداز جداگانه ای را نشان نمی دهد."
+      "savings_goal_description": "این هدف پس‌انداز، درآمد رزرو شده را در دسته خود دنبال می‌کند. این موجودی حساب پس انداز جداگانه ای را نشان نمی دهد.",
+      "add_expense": "اضافه کردن هزینه"
     },
     "sw": {
       "more": "Zaidi",
@@ -363,7 +388,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Malengo na mipaka ya bajeti",
       "details": "Maelezo",
       "income_goal_description": "Fuatilia maendeleo kuelekea malengo yako ya mapato.",
-      "savings_goal_description": "Lengo hili la kuweka akiba hufuatilia mapato yaliyowekwa katika kategoria yake. Haiwakilishi salio tofauti la akaunti ya akiba."
+      "savings_goal_description": "Lengo hili la kuweka akiba hufuatilia mapato yaliyowekwa katika kategoria yake. Haiwakilishi salio tofauti la akaunti ya akiba.",
+      "add_expense": "Ongeza gharama"
     },
     "ms": {
       "more": "Lagi",
@@ -377,7 +403,8 @@ window.KOVA_PHONE_DATA = {
       "goals_limits_subtitle": "Sasaran dan had belanjawan",
       "details": "Butiran",
       "income_goal_description": "Jejaki kemajuan ke arah matlamat pendapatan anda.",
-      "savings_goal_description": "Matlamat simpanan ini menjejaki pendapatan yang ditempah dalam kategorinya. Ia tidak mewakili baki akaun simpanan yang berasingan."
+      "savings_goal_description": "Matlamat simpanan ini menjejaki pendapatan yang ditempah dalam kategorinya. Ia tidak mewakili baki akaun simpanan yang berasingan.",
+      "add_expense": "Tambah perbelanjaan"
     }
   },
   "screens": [
@@ -385,161 +412,107 @@ window.KOVA_PHONE_DATA = {
       "id": "income-goal",
       "titleKey": "income_goal_tab",
       "captionKey": "income_goal_description",
-      "image": "assets/screenshots/preview-income-goal.png",
       "icon": "chart",
+      "image": "assets/screenshots/current-20261201-income-goal.png",
+      "captureDate": "2026-12-01",
+      "width": 1080,
+      "height": 2400,
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            32,
-            80,
-            155,
-            155
-          ]
-        },
-        {
-          "target": "home",
-          "bounds": [
-            60,
-            2145,
-            300,
-            160
-          ]
-        },
-        {
-          "target": "notes",
-          "bounds": [
-            390,
-            2145,
-            300,
-            160
-          ]
-        },
-        {
-          "target": "more",
-          "bounds": [
-            720,
-            2145,
-            300,
-            160
-          ]
+            37,
+            84,
+            126,
+            126
+          ],
+          "sourceBounds": [
+            37,
+            84,
+            163,
+            210
+          ],
+          "uiLabel": "Wstecz"
         },
         {
           "target": "budgets",
           "bounds": [
-            45,
-            225,
-            320,
-            125
-          ]
-        },
-        {
-          "target": "income-goal",
-          "bounds": [
-            380,
-            225,
-            320,
-            125
-          ]
-        },
-        {
-          "target": "savings-goal",
-          "bounds": [
-            715,
-            225,
-            320,
-            125
-          ]
+            42,
+            236,
+            490,
+            126
+          ],
+          "sourceBounds": [
+            42,
+            236,
+            532,
+            362
+          ],
+          "uiLabel": "Limit wydatków"
         },
         {
           "target": "income-detail",
           "bounds": [
-            45,
-            1140,
-            990,
-            140
-          ]
-        }
-      ]
-    },
-    {
-      "id": "savings-goal",
-      "titleKey": "savings_goal_tab",
-      "captionKey": "savings_goal_description",
-      "image": "assets/screenshots/preview-savings-goal.png",
-      "icon": "target",
-      "hotspots": [
-        {
-          "target": "back",
-          "bounds": [
-            32,
-            80,
-            155,
-            155
-          ]
+            42,
+            1158,
+            996,
+            223
+          ],
+          "sourceBounds": [
+            42,
+            1158,
+            1038,
+            1381
+          ],
+          "uiLabel": "Wynagrodzenie"
         },
         {
           "target": "home",
           "bounds": [
-            60,
-            2145,
-            300,
-            160
-          ]
+            63,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            63,
+            2169,
+            301,
+            2295
+          ],
+          "uiLabel": "Home"
         },
         {
           "target": "notes",
           "bounds": [
-            390,
-            2145,
-            300,
-            160
-          ]
+            301,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            301,
+            2169,
+            539,
+            2295
+          ],
+          "uiLabel": "Notatki"
         },
         {
           "target": "more",
           "bounds": [
-            720,
-            2145,
-            300,
-            160
-          ]
-        },
-        {
-          "target": "budgets",
-          "bounds": [
-            45,
-            225,
-            320,
-            125
-          ]
-        },
-        {
-          "target": "income-goal",
-          "bounds": [
-            380,
-            225,
-            320,
-            125
-          ]
-        },
-        {
-          "target": "savings-goal",
-          "bounds": [
-            715,
-            225,
-            320,
-            125
-          ]
-        },
-        {
-          "target": "savings-detail",
-          "bounds": [
-            45,
-            1240,
-            990,
-            140
-          ]
+            778,
+            2169,
+            239,
+            126
+          ],
+          "sourceBounds": [
+            778,
+            2169,
+            1017,
+            2295
+          ],
+          "uiLabel": "Więcej"
         }
       ]
     },
@@ -547,46 +520,77 @@ window.KOVA_PHONE_DATA = {
       "id": "settings",
       "titleKey": "settings",
       "captionKey": "settings_subtitle",
-      "image": "assets/screenshots/preview-settings.png",
+      "image": "assets/screenshots/current-20261201-settings.png",
       "icon": "workspace",
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            32,
-            80,
-            155,
-            155
-          ]
+            42,
+            84,
+            126,
+            126
+          ],
+          "sourceBounds": [
+            42,
+            84,
+            168,
+            210
+          ],
+          "uiLabel": "Wstecz"
         },
         {
           "target": "home",
           "bounds": [
-            60,
-            2145,
-            300,
-            160
-          ]
+            63,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            63,
+            2169,
+            301,
+            2295
+          ],
+          "uiLabel": "Home"
         },
         {
           "target": "notes",
           "bounds": [
-            390,
-            2145,
-            300,
-            160
-          ]
+            301,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            301,
+            2169,
+            539,
+            2295
+          ],
+          "uiLabel": "Notatki"
         },
         {
           "target": "more",
           "bounds": [
-            720,
-            2145,
-            300,
-            160
-          ]
+            778,
+            2169,
+            239,
+            126
+          ],
+          "sourceBounds": [
+            778,
+            2169,
+            1017,
+            2295
+          ],
+          "uiLabel": "Więcej"
         }
-      ]
+      ],
+      "captureDate": "2026-12-01",
+      "width": 1080,
+      "height": 2400
     },
     {
       "id": "income-detail",
@@ -594,79 +598,748 @@ window.KOVA_PHONE_DATA = {
       "titleSuffixKey": "details",
       "captionKey": "income_goal_description",
       "catalog": false,
-      "image": "assets/screenshots/preview-income-detail.png",
       "icon": "chart",
+      "image": "assets/screenshots/current-20261201-income-detail.png",
+      "captureDate": "2026-12-01",
+      "width": 1080,
+      "height": 2400,
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            0,
-            0,
-            1080,
-            1720
-          ]
-        },
-        {
-          "target": "back",
-          "bounds": [
-            420,
-            1740,
-            240,
-            95
-          ]
+            933,
+            1334,
+            126,
+            126
+          ],
+          "sourceBounds": [
+            933,
+            1334,
+            1059,
+            1460
+          ],
+          "uiLabel": "Zamknij"
         }
       ]
     },
     {
-      "id": "savings-detail",
-      "titleKey": "savings_goal_tab",
-      "titleSuffixKey": "details",
-      "captionKey": "savings_goal_description",
+      "id": "add-expense",
+      "titleKey": "add_expense",
+      "captionCopyKey": "featureExpensesCopy",
       "catalog": false,
-      "image": "assets/screenshots/preview-savings-detail.png",
-      "icon": "target",
+      "icon": "wallet",
+      "image": "assets/screenshots/current-20261202-add-expense.png",
+      "captureDate": "2026-12-02",
+      "width": 1080,
+      "height": 2400,
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            0,
-            0,
-            1080,
-            1720
-          ]
-        },
-        {
-          "target": "back",
-          "bounds": [
-            420,
-            1740,
-            240,
-            95
-          ]
+            42,
+            105,
+            126,
+            126
+          ],
+          "sourceBounds": [
+            42,
+            105,
+            168,
+            231
+          ],
+          "uiLabel": "Wstecz"
         }
       ]
     }
   ],
-  "links": {
-    "budgets": [
-      {
-        "target": "income-goal",
-        "bounds": [
-          380,
-          225,
-          320,
-          125
-        ]
-      },
-      {
-        "target": "savings-goal",
-        "bounds": [
-          715,
-          225,
-          320,
-          125
-        ]
-      }
-    ]
+  "overrides": {
+    "home": {
+      "image": "assets/screenshots/current-20261201-home.png",
+      "captureDate": "2026-12-01",
+      "width": 1080,
+      "height": 2400,
+      "hotspots": [
+        {
+          "target": "add-expense",
+          "bounds": [
+            796,
+            1822,
+            242,
+            242
+          ],
+          "sourceBounds": [
+            796,
+            1822,
+            1038,
+            2064
+          ],
+          "uiLabel": "Dodaj transakcję"
+        },
+        {
+          "target": "notes",
+          "bounds": [
+            301,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            301,
+            2169,
+            539,
+            2295
+          ],
+          "uiLabel": "Notatki"
+        },
+        {
+          "target": "more",
+          "bounds": [
+            778,
+            2169,
+            239,
+            126
+          ],
+          "sourceBounds": [
+            778,
+            2169,
+            1017,
+            2295
+          ],
+          "uiLabel": "Więcej"
+        }
+      ]
+    },
+    "accounts": {
+      "image": "assets/screenshots/current-20261201-accounts.png",
+      "captureDate": "2026-12-01",
+      "width": 1080,
+      "height": 2400,
+      "hotspots": [
+        {
+          "target": "back",
+          "bounds": [
+            42,
+            99,
+            126,
+            126
+          ],
+          "sourceBounds": [
+            42,
+            99,
+            168,
+            225
+          ],
+          "uiLabel": "Wstecz"
+        },
+        {
+          "target": "home",
+          "bounds": [
+            63,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            63,
+            2169,
+            301,
+            2295
+          ],
+          "uiLabel": "Home"
+        },
+        {
+          "target": "notes",
+          "bounds": [
+            301,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            301,
+            2169,
+            539,
+            2295
+          ],
+          "uiLabel": "Notatki"
+        },
+        {
+          "target": "more",
+          "bounds": [
+            778,
+            2169,
+            239,
+            126
+          ],
+          "sourceBounds": [
+            778,
+            2169,
+            1017,
+            2295
+          ],
+          "uiLabel": "Więcej"
+        }
+      ]
+    },
+    "transactions": {
+      "image": "assets/screenshots/current-20261201-transactions.png",
+      "captureDate": "2026-12-01",
+      "width": 1080,
+      "height": 2400,
+      "hotspots": [
+        {
+          "target": "back",
+          "bounds": [
+            63,
+            105,
+            126,
+            126
+          ],
+          "sourceBounds": [
+            63,
+            105,
+            189,
+            231
+          ],
+          "uiLabel": "Wstecz"
+        },
+        {
+          "target": "add-expense",
+          "bounds": [
+            760,
+            942,
+            257,
+            126
+          ],
+          "sourceBounds": [
+            760,
+            942,
+            1017,
+            1068
+          ],
+          "uiLabel": "Dodaj"
+        },
+        {
+          "target": "home",
+          "bounds": [
+            63,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            63,
+            2169,
+            301,
+            2295
+          ],
+          "uiLabel": "Home"
+        },
+        {
+          "target": "notes",
+          "bounds": [
+            301,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            301,
+            2169,
+            539,
+            2295
+          ],
+          "uiLabel": "Notatki"
+        },
+        {
+          "target": "more",
+          "bounds": [
+            778,
+            2169,
+            239,
+            126
+          ],
+          "sourceBounds": [
+            778,
+            2169,
+            1017,
+            2295
+          ],
+          "uiLabel": "Więcej"
+        }
+      ]
+    },
+    "budgets": {
+      "image": "assets/screenshots/current-20261201-budgets.png",
+      "captureDate": "2026-12-01",
+      "width": 1080,
+      "height": 2400,
+      "hotspots": [
+        {
+          "target": "back",
+          "bounds": [
+            37,
+            84,
+            126,
+            126
+          ],
+          "sourceBounds": [
+            37,
+            84,
+            163,
+            210
+          ],
+          "uiLabel": "Wstecz"
+        },
+        {
+          "target": "income-goal",
+          "bounds": [
+            548,
+            236,
+            490,
+            126
+          ],
+          "sourceBounds": [
+            548,
+            236,
+            1038,
+            362
+          ],
+          "uiLabel": "Cel przychodu"
+        },
+        {
+          "target": "home",
+          "bounds": [
+            63,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            63,
+            2169,
+            301,
+            2295
+          ],
+          "uiLabel": "Home"
+        },
+        {
+          "target": "notes",
+          "bounds": [
+            301,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            301,
+            2169,
+            539,
+            2295
+          ],
+          "uiLabel": "Notatki"
+        },
+        {
+          "target": "more",
+          "bounds": [
+            778,
+            2169,
+            239,
+            126
+          ],
+          "sourceBounds": [
+            778,
+            2169,
+            1017,
+            2295
+          ],
+          "uiLabel": "Więcej"
+        }
+      ]
+    },
+    "recurring": {
+      "image": "assets/screenshots/current-20261201-recurring.png",
+      "captureDate": "2026-12-01",
+      "width": 1080,
+      "height": 2400,
+      "hotspots": [
+        {
+          "target": "back",
+          "bounds": [
+            37,
+            84,
+            126,
+            126
+          ],
+          "sourceBounds": [
+            37,
+            84,
+            163,
+            210
+          ],
+          "uiLabel": "Wstecz"
+        },
+        {
+          "target": "home",
+          "bounds": [
+            63,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            63,
+            2169,
+            301,
+            2295
+          ],
+          "uiLabel": "Home"
+        },
+        {
+          "target": "notes",
+          "bounds": [
+            301,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            301,
+            2169,
+            539,
+            2295
+          ],
+          "uiLabel": "Notatki"
+        },
+        {
+          "target": "more",
+          "bounds": [
+            778,
+            2169,
+            239,
+            126
+          ],
+          "sourceBounds": [
+            778,
+            2169,
+            1017,
+            2295
+          ],
+          "uiLabel": "Więcej"
+        }
+      ]
+    },
+    "reports": {
+      "image": "assets/screenshots/current-20261202-reports.png",
+      "captureDate": "2026-12-02",
+      "width": 1080,
+      "height": 2400,
+      "hotspots": [
+        {
+          "target": "back",
+          "bounds": [
+            42,
+            109,
+            126,
+            126
+          ],
+          "sourceBounds": [
+            42,
+            109,
+            168,
+            235
+          ],
+          "uiLabel": "Wstecz"
+        },
+        {
+          "target": "home",
+          "bounds": [
+            63,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            63,
+            2169,
+            301,
+            2295
+          ],
+          "uiLabel": "Home"
+        },
+        {
+          "target": "notes",
+          "bounds": [
+            301,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            301,
+            2169,
+            539,
+            2295
+          ],
+          "uiLabel": "Notatki"
+        },
+        {
+          "target": "more",
+          "bounds": [
+            778,
+            2169,
+            239,
+            126
+          ],
+          "sourceBounds": [
+            778,
+            2169,
+            1017,
+            2295
+          ],
+          "uiLabel": "Więcej"
+        }
+      ]
+    },
+    "calendar": {
+      "image": "assets/screenshots/current-20261201-calendar.png",
+      "captureDate": "2026-12-01",
+      "width": 1080,
+      "height": 2400,
+      "hotspots": [
+        {
+          "target": "back",
+          "bounds": [
+            37,
+            87,
+            126,
+            126
+          ],
+          "sourceBounds": [
+            37,
+            87,
+            163,
+            213
+          ],
+          "uiLabel": "Wstecz"
+        },
+        {
+          "target": "home",
+          "bounds": [
+            63,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            63,
+            2169,
+            301,
+            2295
+          ],
+          "uiLabel": "Home"
+        },
+        {
+          "target": "notes",
+          "bounds": [
+            301,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            301,
+            2169,
+            539,
+            2295
+          ],
+          "uiLabel": "Notatki"
+        },
+        {
+          "target": "more",
+          "bounds": [
+            778,
+            2169,
+            239,
+            126
+          ],
+          "sourceBounds": [
+            778,
+            2169,
+            1017,
+            2295
+          ],
+          "uiLabel": "Więcej"
+        }
+      ]
+    },
+    "notes": {
+      "image": "assets/screenshots/current-20261201-notes.png",
+      "captureDate": "2026-12-01",
+      "width": 1080,
+      "height": 2400,
+      "hotspots": [
+        {
+          "target": "home",
+          "bounds": [
+            63,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            63,
+            2169,
+            301,
+            2295
+          ],
+          "uiLabel": "Home"
+        },
+        {
+          "target": "more",
+          "bounds": [
+            778,
+            2169,
+            239,
+            126
+          ],
+          "sourceBounds": [
+            778,
+            2169,
+            1017,
+            2295
+          ],
+          "uiLabel": "Więcej"
+        }
+      ]
+    },
+    "work": {
+      "image": "assets/screenshots/current-20261202-work.png",
+      "captureDate": "2026-12-02",
+      "width": 1080,
+      "height": 2400,
+      "hotspots": [
+        {
+          "target": "back",
+          "bounds": [
+            32,
+            84,
+            126,
+            126
+          ],
+          "sourceBounds": [
+            32,
+            84,
+            158,
+            210
+          ],
+          "uiLabel": "Wstecz"
+        }
+      ]
+    },
+    "more": {
+      "image": "assets/screenshots/current-20261201-more.png",
+      "captureDate": "2026-12-01",
+      "width": 1080,
+      "height": 2400,
+      "hotspots": [
+        {
+          "target": "work",
+          "bounds": [
+            42,
+            580,
+            996,
+            240
+          ],
+          "sourceBounds": [
+            42,
+            580,
+            1038,
+            820
+          ],
+          "uiLabel": "Praca i dochód"
+        },
+        {
+          "target": "accounts",
+          "bounds": [
+            42,
+            852,
+            996,
+            241
+          ],
+          "sourceBounds": [
+            42,
+            852,
+            1038,
+            1093
+          ],
+          "uiLabel": "Konta"
+        },
+        {
+          "target": "reports",
+          "bounds": [
+            42,
+            1397,
+            996,
+            293
+          ],
+          "sourceBounds": [
+            42,
+            1397,
+            1038,
+            1690
+          ],
+          "uiLabel": "Raporty"
+        },
+        {
+          "target": "calendar",
+          "bounds": [
+            42,
+            1722,
+            996,
+            240
+          ],
+          "sourceBounds": [
+            42,
+            1722,
+            1038,
+            1962
+          ],
+          "uiLabel": "Kalendarz finansowy"
+        },
+        {
+          "target": "home",
+          "bounds": [
+            63,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            63,
+            2169,
+            301,
+            2295
+          ],
+          "uiLabel": "Home"
+        },
+        {
+          "target": "notes",
+          "bounds": [
+            301,
+            2169,
+            238,
+            126
+          ],
+          "sourceBounds": [
+            301,
+            2169,
+            539,
+            2295
+          ],
+          "uiLabel": "Notatki"
+        }
+      ]
+    }
   }
-};
+});

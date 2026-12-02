@@ -1,0 +1,29 @@
+{
+  "screensReached": [
+    "search-reports-initial-diagnostic",
+    "reports-initial-diagnostic",
+    "reports",
+    "add-expense",
+    "search-work-collapsed-diagnostic",
+    "work-collapsed-diagnostic",
+    "work"
+  ],
+  "activityStarts": [
+    {
+      "action": "android.intent.action.MAIN",
+      "component": "com.kova.budget.offlinequalification\/com.kova.budget.MainActivity"
+    },
+    {
+      "action": "android.intent.action.MAIN",
+      "component": "com.kova.budget.offlinequalification.test\/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity"
+    }
+  ],
+  "scope": "Actual ordinary navigation; owner\/session synthetic. JUnit result separate. Not all Binder IPC, process death, CRUD or human accessibility.",
+  "premiumMode": "MOCK_ACTIVE",
+  "licenceSource": "INSTRUMENTATION_ONLY_MOCK_NOT_PLAY",
+  "activityLaunchPolicy": "UNCHANGED_ACTIVITY_SCENARIO",
+  "fontScale": 1,
+  "language": "pl",
+  "theme": "DARK",
+  "presentationSystemUiRecoveries": 0
+}

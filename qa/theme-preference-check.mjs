@@ -15,7 +15,7 @@ for(const dark of [false,true]){
   for(const saved of [null,'auto','invalid','light','dark']){
     const app=start(saved,{dark}),manual=['light','dark'].includes(saved);
     assert.equal(app.attributes.get('data-theme'),manual?saved:undefined);
-    assert.deepEqual(app.metas.map(m=>m.content),manual?[1,2].map(()=>saved==='dark'?'#101611':'#f7f5ef'):['#f7f5ef','#101611']);
+    assert.deepEqual(app.metas.map(m=>m.content),manual?[1,2].map(()=>saved==='dark'?'#0b0c09':'#fafaf8'):['#fafaf8','#0b0c09']);
     app.mediaListeners.change();
     assert.equal(app.attributes.get('data-theme'),manual?saved:undefined,'OS change must not override a manual choice');checks++;
   }
@@ -31,4 +31,20 @@ assert.equal(tab.attributes.has('data-theme'),false);checks++;
 tab.storage.set('kova_site_theme','dark');tab.listeners.storage({key:'unrelated'});
 assert.equal(tab.attributes.has('data-theme'),false);checks++;
 tab.listeners.storage({key:null});assert.equal(tab.attributes.get('data-theme'),'dark');checks++;
-console.log(JSON.stringify({result:'PASS',checks,scope:'First paint preference, invalid/blocked storage, browser changes and cross-tab synchronization. Actual selection/persistence is tested in the browser.'}));
+const registry=JSON.parse(await readFile('language-registry.json','utf8')),cookies=await readFile('cookies.html','utf8'),projects={window:{}};
+vm.runInNewContext(await readFile('project-content.js','utf8'),projects);
+let disclosures=0;
+for(const language of Object.keys(registry)){
+  const base=['pl','en','ru'].includes(language);
+  const pack=base?null:JSON.parse(await readFile(`locales/${language}.json`,'utf8'));
+  const cookieCopy=base?cookies.match(new RegExp(`<section data-doc-lang="${language}"[^>]*>[\\s\\S]*?<\\/section>`))?.[0]:pack.cookies;
+  assert.ok(cookieCopy,`${language}: cookies disclosure`);
+  const notice=cookieCopy.match(/<p data-theme-preference-disclosure>([^<]+)<\/p>/)?.[1];
+  assert.ok(notice?.length>20,`${language}: localized theme explanation`);
+  assert.equal((cookieCopy.match(/<code>kova_site_theme<\/code>/g)||[]).length,1,`${language}: local storage key disclosed`);
+  const security=base?projects.window.KOVA_PROJECT_PAGES.security[language]:pack.projects.security;
+  assert.ok(security.cards[4][1].includes(notice),`${language}: consistent disclosure on security page`);
+  disclosures++;
+}
+assert.equal(disclosures,27);
+console.log(JSON.stringify({result:'PASS',checks,disclosures,scope:'First paint preference, invalid/blocked storage, browser changes and cross-tab synchronization; all 27 cookie/security disclosures. Actual selection/persistence is tested in the browser.'}));

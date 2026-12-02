@@ -7,5 +7,6 @@ export function publicRelease(config) {
  if(config.publicDownloadAvailable&&(!validStore||config.storeListingVerified!==true))throw Error('Downloads require a verified official Google Play listing');
  if(config.supportEmail!=='contact@kovacompass.app'||config.closedTest?.emailSubject!=='KOVA Android beta')throw Error('Review the closed-test application mailbox');
  const applicationUrl='mailto:'+config.supportEmail+'?subject='+encodeURIComponent(config.closedTest.emailSubject);
- return {available:config.publicDownloadAvailable===true&&validStore&&config.storeListingVerified===true,storeUrl:validStore?config.storeUrl:null,followUrl,applicationUrl};
+ if(config.appVersionScope!=='DEVELOPMENT_SOURCE_NOT_PUBLIC_PLAY'||!/^\d+(?:\.\d+)+$/.test(config.appVersionName)||!Number.isSafeInteger(config.appVersionCode)||config.appVersionCode<1)throw Error('Development version must be explicitly distinguished from the Play listing');
+ return {available:config.publicDownloadAvailable===true&&validStore&&config.storeListingVerified===true,storeUrl:validStore?config.storeUrl:null,followUrl,applicationUrl,developmentVersion:config.appVersionName,developmentVersionCode:config.appVersionCode};
 }

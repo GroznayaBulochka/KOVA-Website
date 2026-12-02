@@ -8,6 +8,9 @@ import {pages,languages,file,urlPath,prepareRenderer,sitemap,robots,noindexPages
 const root=fileURLToPath(new URL('..',import.meta.url));
 const read=name=>readFile(resolve(root,name),'utf8');
 const origin=JSON.parse(await read('release-config.json')).canonicalOrigin;
+const build=JSON.parse(await read('dist/build-manifest.json'));
+assert.ok(['preview','release'].includes(build.mode),'Known generated build mode');
+const isRelease=build.mode==='release';
 const output=resolve(root,'qa/artifacts/seo-2026-10-22');await mkdir(output,{recursive:true});
 const results=[],pins=[];let localReferences=0;
 const check=(name,fn)=>{fn();results.push(name);};
@@ -28,7 +31,7 @@ for(const page of pages)for(const lang of languages){
   assert.ok(title.length>4&&title.length<=200);assert.ok(description.length>10&&description.length<=500);
   assert.ok(!titles.has(lang+title));titles.add(lang+title);assert.ok(!descriptions.has(lang+description));descriptions.add(lang+description);
   assert.equal((html.match(/<title>/g)||[]).length,1);assert.equal((html.match(/meta name="description"/g)||[]).length,1);
-  assert.match(html,/<meta name="robots" content="noindex,follow">/);
+  assert.ok(html.includes(`<meta name="robots" content="${!isRelease||noindexPages.has(page)?'noindex,follow':'index,follow,max-image-preview:large'}">`),'Index policy for generated '+build.mode+' build');
   if(page!=='404'){
    assert.ok(html.includes(`<link rel="canonical" href="${origin+urlPath(page,lang)}">`));
    for(const l of languages)assert.ok(html.includes(`hreflang="${hreflang(l)}" href="${origin+urlPath(page,l)}"`));
@@ -98,7 +101,10 @@ check('Production sitemap: unique canonical pages for all languages; no drafts/p
 });
 check('Production robots allow crawling and reference the canonical sitemap',()=>{assert.ok(robots(origin,true).includes('Allow: /'));assert.ok(robots(origin,true).includes('Sitemap: '+origin+'/sitemap.xml'));});
 const previewXml=await read('dist/sitemap.xml'),previewRobots=await read('dist/robots.txt'),headers=await read('dist/_headers');
-check('Preview stays non-indexable and does not advertise draft pages',()=>{assert.ok(!previewXml.includes('<loc>'));assert.ok(previewRobots.includes('Disallow: /'));});
+check(isRelease?'Generated release advertises only canonical indexable pages':'Preview stays non-indexable and does not advertise draft pages',()=>{
+ if(isRelease){assert.equal(previewXml,xml);assert.equal(previewRobots,robots(origin,true));assert.ok(!/X-Robots-Tag: noindex/.test(headers.split('/legal/*')[0]));}
+ else{assert.ok(!previewXml.includes('<loc>'));assert.ok(previewRobots.includes('Disallow: /'));}
+});
 check('Raw legal draft sources also carry noindex in generated hosting headers',()=>{assert.match( /* exact server rule, not an HTML-only directive */ headers, /\/legal\/\*\s+X-Robots-Tag: noindex, nofollow/);});
 const png=await readFile(resolve(root,'dist/assets/social/kova.png'));
 check('Social image is an actual 1200 x 630 PNG',()=>{assert.equal(png.toString('hex',0,8),'89504e470d0a1a0a');assert.equal(png.readUInt32BE(16),1200);assert.equal(png.readUInt32BE(20),630);});
@@ -116,5 +122,5 @@ check('URL grammar: every localized page including numeric 404; no private or un
 });
 // Pin an inspection-only production sitemap outside deployable output.
 await writeFile(resolve(output,'production-sitemap-example.xml'),xml);
-await writeFile(resolve(output,'checks.json'),JSON.stringify({recordedAt:new Date().toISOString(),result:'PASS',checks:results.length,localReferences,passed:results,inputs:pins,published:false,productionRendering:'IN_MEMORY_ONLY',searchConsole:'NOT_RUN',liveIndexing:'NOT_VERIFIED'},null,2));
+await writeFile(resolve(output,'checks.json'),JSON.stringify({recordedAt:new Date().toISOString(),result:'PASS',checks:results.length,localReferences,passed:results,inputs:pins,published:false,productionRendering:isRelease?'GENERATED_RELEASE_AND_IN_MEMORY':'IN_MEMORY_ONLY',searchConsole:'NOT_RUN',liveIndexing:'NOT_VERIFIED'},null,2));
 console.log(JSON.stringify({result:'PASS',checks:results.length,localReferences,localizedPages:pages.length*languages.length,indexableProductionUrls:pages.filter(p=>!noindexPages.has(p)).length*languages.length,report:resolve(output,'checks.json')}));

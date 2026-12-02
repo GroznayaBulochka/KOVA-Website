@@ -1,0 +1,25 @@
+{
+  "result": "PASS_CODE_NATIVE_COMPOSITE",
+  "asset": "assets/social/kova.png",
+  "width": 1200,
+  "height": 630,
+  "bytes": 152484,
+  "sha256": "401f29174db106c56a16b57c8f9b3a0b1cbea6c627a54de59fca39eb4b290181",
+  "sourceScreenshot": "assets/screenshots/beta-nov21-home.png",
+  "sourceSha256": "c39e00cd67a92a2a2c382b858c560a31f0dd8944f011b511d49a237da7a80e70",
+  "sourceDate": "2026-11-21",
+  "sourceEvidence": "qa/artifacts/phone-refresh-2026-12-01/provenance.json",
+  "sourceAppPixelsUnchanged": true,
+  "composition": "Aspect-preserving resized screenshot, with only outer device-corner mask; real vector logo; local text and vector decoration",
+  "palette": {
+    "paper": "#0B0C09",
+    "ink": "#F8F4EC",
+    "muted": "#C5BAA8",
+    "accent": "#F8BB45",
+    "tint": "#34290F",
+    "surface": "#16160F",
+    "line": "#343126",
+    "lineStrong": "#504638"
+  },
+  "published": false
+}

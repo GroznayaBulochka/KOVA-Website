@@ -1,5 +1,5 @@
 // Public output is an allowlist. Never deploy the repository root.
-import { readFile, writeFile, mkdir, copyFile, readdir } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, copyFile, readdir, unlink, lstat } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve, dirname } from 'node:path';
 import { createHash } from 'node:crypto';
@@ -16,16 +16,31 @@ if (process.argv.includes('--release')) {
 }
 const isRelease=process.argv.includes('--release');
 const renderSeo=await prepareRenderer(new URL('../',import.meta.url));
-const files=[
-  ...pages.map(p=>p+'.html'),
-  'phone-preview.css','landing.css','site-ui.css','theme.css','styles.css','workspace.css',
-  'phone-preview-data.js','phone-preview.js','site-theme.js','language-config.js','language-options.js','translations.js','landing.js','site-shell.js','site-consent.js','site-seo.js','language-picker.js','project-content.js','project-pages.js','legal-document.js','document-language.js','runtime-bootstrap.js','release-public.js','site-release.js',
-  'site.webmanifest','CNAME','assets/logo.svg','assets/icons.svg','assets/hero-visual.webp','assets/social/kova.png',
+const legacyScreens=[
   ...['home','accounts','transactions','budgets','recurring','reports','calendar','notes'].map(id=>`assets/screenshots/offline-demo-${id}.png`),
   'assets/screenshots/kova-work-income.png',
+  ...['beta-nov21-home','beta-nov21-accounts','beta-nov21-transactions','beta-nov21-budgets','beta-nov21-add-expense','beta-nov15-income','beta-nov15-income-detail'].flatMap(id=>[`assets/screenshots/${id}.png`,...[360,720].map(width=>`assets/screenshots/thumbs/${id}-${width}.webp`)]),
   ...['income-goal','savings-goal','settings','income-detail','savings-detail'].map(id=>`assets/screenshots/preview-${id}.png`),
   ...['income-goal','savings-goal','settings','income-detail','savings-detail'].flatMap(id=>[360,720].map(width=>`assets/screenshots/thumbs/preview-${id}-${width}.webp`)),
-  ...['offline-demo-home','offline-demo-accounts','offline-demo-transactions','offline-demo-budgets','offline-demo-recurring','offline-demo-reports','offline-demo-calendar','offline-demo-notes','kova-work-income'].flatMap(id=>[360,720].map(width=>`assets/screenshots/thumbs/${id}-${width}.webp`)),
+  ...['offline-demo-home','offline-demo-accounts','offline-demo-transactions','offline-demo-budgets','offline-demo-recurring','offline-demo-reports','offline-demo-calendar','offline-demo-notes','kova-work-income'].flatMap(id=>[360,720].map(width=>`assets/screenshots/thumbs/${id}-${width}.webp`))
+];
+let publicScreens=legacyScreens;
+const nativeScreenPath=/^assets\/screenshots\/(?:current-\d{8}-[a-z0-9-]+\.png|thumbs\/current-\d{8}-[a-z0-9-]+-(?:360|720)\.webp)$/;
+const nativeCapture=/^qa\/artifacts\/presentation-\d{4}-\d{2}-\d{2}-native\/provenance\.json$/.test(config.presentationEvidence);
+if(nativeCapture){
+  const capture=JSON.parse(await readFile(resolve(root,config.presentationEvidence),'utf8'));
+  if(capture.appVersionName!==config.appVersionName||Number(capture.appVersionCode)!==config.appVersionCode||!capture.sourceCommit?.startsWith(config.appVersionSourceRevision)||capture.data!=='FICTIONAL_SYNTHETIC_ONLY'||!capture.status?.startsWith('PASS'))
+    throw Error('Native presentation must have verified synthetic data and match current development version.');
+  publicScreens=[...capture.screenshots,...capture.derivatives].map(pin=>pin.asset);
+  if(publicScreens.length!==new Set(publicScreens).size||publicScreens.some(path=>!nativeScreenPath.test(path)))
+    throw Error('Unexpected public native screenshot path.');
+}
+const files=[
+  ...pages.map(p=>p+'.html'),
+  'product-story.css','product-story.js','phone-preview.css','landing.css','site-ui.css','theme.css','styles.css','workspace.css',
+  'phone-preview-data.js','phone-preview.js','site-theme.js','language-config.js','language-options.js','translations.js','landing.js','site-shell.js','site-consent.js','site-seo.js','language-picker.js','project-content.js','project-pages.js','legal-document.js','document-language.js','runtime-bootstrap.js','release-public.js','site-release.js',
+  'site.webmanifest','CNAME','assets/logo.svg','assets/icons.svg','assets/hero-visual.webp','assets/social/kova.png',
+  ...publicScreens,
   ...languages.filter(l=>!['pl','en','ru'].includes(l)).map(l=>`locales/${l}.json`),
   ...['privacy-policy','terms-of-service'].flatMap(k=>languages.map(l=>`legal/${k}-${l}.md`))
 ];
@@ -46,6 +61,22 @@ async function list(dir,prefix='') {
   }
   return result;
 }
+const existing=await list(out);
+// Retire only old generated screenshot files whose bytes match the prior
+// public manifest. Originals and source evidence are never removed.
+if(nativeCapture){
+  const obsolete=existing.filter(name=>(legacyScreens.includes(name)||nativeScreenPath.test(name))&&!permitted.has(name));
+  if(obsolete.length){
+    const previous=JSON.parse(await readFile(resolve(out,'build-manifest.json'),'utf8'));
+    const pins=new Map(previous.files.map(pin=>[pin.path,pin.sha256]));
+    for(const name of obsolete){
+      const path=resolve(out,name);
+      if(!(await lstat(path)).isFile()||sha256(await readFile(path))!==pins.get(name))
+        throw Error('Old output screenshot does not match previous manifest: '+name);
+    }
+    for(const name of obsolete)await unlink(resolve(out,name));
+  }
+}
 for(const name of await list(out)) if(!permitted.has(name))throw new Error('Unexpected output file; inspect before rebuilding: '+name);
 await mkdir(out,{recursive:true});
 const pins=[];
@@ -58,7 +89,7 @@ for(const name of files) {
     const page=name.slice(0,-5);
     for(const language of languages){
       const target=file(page,language);
-      const rendered=await renderSeo(html,page,language,config.canonicalOrigin,isRelease);
+      const rendered=(await renderSeo(html,page,language,config.canonicalOrigin,isRelease)).replace(/(<code data-development-version>)[^<]*(<\/code>)/g,(_,start,end)=>start+config.appVersionName+end);
       const scripts=[];
       let optimized=rendered.replace(/<script\b[^>]*src="([^"]+)"[^>]*\bdefer[^>]*><\/script>/g,(tag,src)=>{if(src!=='translations.js')scripts.push(src);return '';});
       optimized=optimized.replace('</body>',`<script type="application/json" id="kova-runtime-scripts">${JSON.stringify(scripts)}</script><script src="runtime-bootstrap.js" defer></script>\n</body>`);

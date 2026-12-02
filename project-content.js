@@ -53,9 +53,9 @@ window.KOVA_PROJECT_PAGES = {
   "status": {
     "pl": {
       "label": "Stan projektu",
-      "title": "Codzienne finanse. Wydanie w przygotowaniu.",
+      "title": "Zapisy do zamkniętego testu KOVA",
       "intro": "Otwieramy zapisy do zamkniętego testu KOVA. Po dodaniu do testu otrzymasz osobne zaproszenie. Aplikacja nie jest jeszcze dostępna publicznie.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "badge": "2026-12-01 · Wersja rozwojowa 1.0.9.0.2.0 (16)",
       "cards": [
         [
           "Co przyniesie pierwsze wydanie",
@@ -67,7 +67,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Finanse zostają lokalnie",
-          "KOVA przechowuje dane finansowe na telefonie. Opcjonalny zakup subskrypcji, przywracanie i sprawdzanie dostępu obsługuje oddzielnie Google Play. Nie oferujemy synchronizacji finansów w chmurze ani połączenia z bankiem."
+          "KOVA przechowuje dane finansowe na telefonie. Opcjonalny zakup subskrypcji, przywracanie i sprawdzanie dostępu obsługuje oddzielnie Google Play. Nie oferujemy synchronizacji finansów w chmurze ani połączenia z bankiem. Po dobrowolnym włączeniu dostępu do powiadomień Androida KOVA lokalnie rozpoznaje wybrane płatności. Każdą sugestię sprawdzasz i zatwierdzasz samodzielnie."
         ],
         [
           "Otwieramy zapisy do zamkniętego testu KOVA",
@@ -96,9 +96,9 @@ window.KOVA_PROJECT_PAGES = {
     },
     "en": {
       "label": "Project status",
-      "title": "Your everyday finances. A release in progress.",
+      "title": "KOVA closed test registration",
       "intro": "Applications are open for the KOVA closed test. If you are added to the test, you will receive a separate invitation. The app is not publicly available yet.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "badge": "2026-12-01 · Development version 1.0.9.0.2.0 (16)",
       "cards": [
         [
           "What the first release brings",
@@ -110,7 +110,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Your finances stay local",
-          "KOVA stores financial records on your phone. Google Play handles optional subscription purchase, restore and access checks separately. No financial cloud sync or bank connection is offered."
+          "KOVA stores financial records on your phone. Google Play handles optional subscription purchase, restore and access checks separately. No financial cloud sync or bank connection is offered. With optional Android notification access, KOVA recognises selected payments locally. You review and confirm each suggestion yourself."
         ],
         [
           "Applications are open for the KOVA closed test",
@@ -139,9 +139,9 @@ window.KOVA_PROJECT_PAGES = {
     },
     "ru": {
       "label": "Статус проекта",
-      "title": "Повседневные финансы. Готовимся к выпуску.",
+      "title": "Запись на закрытое тестирование KOVA",
       "intro": "Открыт набор в закрытый тест KOVA. Если вас добавят в тест, вы получите отдельное приглашение. Приложение пока недоступно для публичного скачивания.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "badge": "2026-12-01 · Версия в разработке 1.0.9.0.2.0 (16)",
       "cards": [
         [
           "Что будет в первом выпуске",
@@ -153,7 +153,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Финансы остаются на телефоне",
-          "KOVA хранит финансовые данные на устройстве. Покупку, восстановление и проверку доступа Premium отдельно обрабатывает Google Play. Синхронизации финансов с облаком и подключения к банкам нет."
+          "KOVA хранит финансовые данные на устройстве. Покупку, восстановление и проверку доступа Premium отдельно обрабатывает Google Play. Синхронизации финансов с облаком и подключения к банкам нет. При добровольном доступе к уведомлениям Android KOVA распознаёт отдельные платежи на устройстве. Каждую подсказку проверяете и подтверждаете вы сами."
         ],
         [
           "Открыт набор в закрытый тест KOVA",
@@ -184,7 +184,7 @@ window.KOVA_PROJECT_PAGES = {
   "roadmap": {
     "pl": {
       "label": "Plan rozwoju",
-      "title": "Przydatne pierwsze wydanie. Miejsce na rozwój.",
+      "title": "Plan pierwszego wydania",
       "intro": "Pierwsze wydanie łączy darmową bazę lokalną z opcjonalnym Premium. Oto, co przygotowujemy przed premierą, bez niepotwierdzonego terminu.",
       "badge": "Pierwsze wydanie · Android",
       "cards": [
@@ -218,7 +218,7 @@ window.KOVA_PROJECT_PAGES = {
     },
     "en": {
       "label": "Roadmap",
-      "title": "A useful first release, with room to grow.",
+      "title": "Plan for the first release",
       "intro": "The first release combines a free local base and optional Premium. Here is what we are preparing before launch, without an unconfirmed deadline.",
       "badge": "First release · Android",
       "cards": [
@@ -252,7 +252,7 @@ window.KOVA_PROJECT_PAGES = {
     },
     "ru": {
       "label": "План развития",
-      "title": "Полезный первый выпуск. Возможности для развития.",
+      "title": "План первого выпуска",
       "intro": "Готовим бесплатные основные функции и необязательный Premium. Ниже — задачи перед выпуском; подтверждённой даты пока нет.",
       "badge": "Первый выпуск · Android",
       "cards": [
@@ -288,7 +288,7 @@ window.KOVA_PROJECT_PAGES = {
   "security": {
     "pl": {
       "label": "Prywatność i bezpieczeństwo",
-      "title": "Prywatność jest dla nas najważniejsza.",
+      "title": "Dane finansowe na urządzeniu.",
       "intro": "Staramy się tworzyć KOVA jak najbezpieczniej. Dane finansowe zostają na telefonie. Opcjonalne zakupy Play i ta strona mają oddzielne przepływy danych opisane poniżej.",
       "badge": "Lokalne finanse · oddzielne opcjonalne zakupy",
       "cards": [
@@ -310,11 +310,15 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Strona jest osobną usługą",
-          "Analityka strony i analityczne cookies są wyłączone. Witryna może zapamiętać język, ale nie ma dostępu do finansów w aplikacji."
+          "Analityka strony i analityczne cookies są wyłączone. Witryna może zapamiętać język, ale nie ma dostępu do finansów w aplikacji. Ręcznie wybrany jasny lub ciemny motyw jest zapisywany lokalnie w przeglądarce. Tryb automatyczny nie zapisuje tej preferencji."
         ],
         [
           "Bezpieczne zgłoszenie",
           "Napisz na contact@kovacompass.app: podaj wersję aplikacji i Androida oraz kroki z przykładowymi danymi. Nie wysyłaj haseł, tokenów zakupów, pełnych kopii ani rzeczywistych finansów."
+        ],
+        [
+          "Podpowiedzi płatności",
+          "Po dobrowolnym włączeniu dostępu do powiadomień Androida KOVA lokalnie rozpoznaje wybrane płatności. Każdą sugestię sprawdzasz i zatwierdzasz samodzielnie. KOVA obsługuje wybrane powiadomienia Google Wallet i aplikacji bankowych. Nie odczytuje SMS-ów ani e-maili i nie ma dostępu do banku. Jednoznaczny wpływ z podanym nadawcą może pojawić się jako podpowiedź przychodu. Każdy zapis wymaga potwierdzenia. Zwroty, przelewy między własnymi kontami i inne nieobsługiwane przelewy zapisuj ręcznie. Oczekujące, cofnięte, odrzucone i niejednoznaczne zdarzenia nie tworzą transakcji. Przed zapisem sprawdź kierunek, kwotę, walutę, konto i kategorię. To nie jest wyciąg bankowy. Otwórz Ustawienia → Doświadczenie. Włącz wykrywanie płatności, zapoznaj się z informacją o danych i wyraź zgodę przed przyznaniem dostępu do powiadomień w Androidzie. Alerty bankowe włączysz osobno. Sugestie mogą trafić do zaszyfrowanej kopii, którą wyeksportujesz. Wykrywanie możesz wyłączyć w Ustawieniach."
         ]
       ],
       "actions": [
@@ -334,7 +338,7 @@ window.KOVA_PROJECT_PAGES = {
     },
     "en": {
       "label": "Privacy and security",
-      "title": "Privacy is our top priority.",
+      "title": "Financial data on your device.",
       "intro": "We work to make KOVA as secure as possible. Financial records stay on your phone. Optional Play purchases and this website have separate data flows, explained below.",
       "badge": "Local finances · separate optional purchases",
       "cards": [
@@ -356,11 +360,15 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "This website is separate",
-          "Website analytics and analytics cookies are disabled. The site may remember your language but cannot access financial records in the app."
+          "Website analytics and analytics cookies are disabled. The site may remember your language but cannot access financial records in the app. If you choose light or dark mode manually, your preference is stored locally in the browser. Automatic mode does not store a theme preference."
         ],
         [
           "Report safely",
           "Contact contact@kovacompass.app with the app and Android version and steps using example data. Do not send passwords, purchase tokens, full backups or real financial records."
+        ],
+        [
+          "Payment suggestions",
+          "With optional Android notification access, KOVA recognises selected payments locally. You review and confirm each suggestion yourself. Supports selected Google Wallet and supported bank app notifications, not SMS, email or access to your bank. Clear incoming bank credits with a sender can be suggested as income. All suggestions need your confirmation. Record refunds, transfers between your accounts and other unsupported transfers manually. Pending, reversed, rejected or ambiguous events do not create transactions. Check the direction, amount, currency, account and category before saving. This is not a bank statement. Go to Settings → Experience. Turn on payment detection, review the notice and agree before granting Android notification access. Enable bank alerts separately. An encrypted backup you export can include suggestions. You can turn detection off in Settings."
         ]
       ],
       "actions": [
@@ -380,7 +388,7 @@ window.KOVA_PROJECT_PAGES = {
     },
     "ru": {
       "label": "Конфиденциальность и безопасность",
-      "title": "Приватность для нас важнее всего.",
+      "title": "Финансовые данные на вашем устройстве.",
       "intro": "Мы стараемся сделать KOVA максимально безопасной. Финансовые данные остаются на телефоне. Покупки через Google Play и использование этого сайта обрабатываются отдельно — подробнее ниже.",
       "badge": "Финансы на телефоне · отдельные необязательные покупки",
       "cards": [
@@ -402,11 +410,15 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Этот сайт работает отдельно",
-          "Аналитика сайта и аналитические cookies отключены. Сайт может запомнить язык, но не имеет доступа к финансовым записям приложения."
+          "Аналитика сайта и аналитические cookies отключены. Сайт может запомнить язык, но не имеет доступа к финансовым записям приложения. Выбранная вручную светлая или тёмная тема сохраняется локально в браузере. Автоматический режим не сохраняет настройку темы."
         ],
         [
           "Как безопасно сообщить о проблеме",
           "Напишите на contact@kovacompass.app: укажите версии приложения и Android, опишите шаги на примере вымышленных данных. Не отправляйте пароли, токены покупок, полные резервные копии или реальные финансовые данные."
+        ],
+        [
+          "Подсказки о платежах",
+          "При добровольном доступе к уведомлениям Android KOVA распознаёт отдельные платежи на устройстве. Каждую подсказку проверяете и подтверждаете вы сами. KOVA поддерживает отдельные уведомления Google Wallet и банковских приложений. SMS и электронная почта не читаются, доступа к банку нет. Однозначное зачисление с указанным отправителем может быть предложено как доход. Каждую запись нужно подтвердить. Возвраты, переводы между своими счетами и другие неподдерживаемые переводы записывайте вручную. Ожидающие, отменённые, отклонённые и неоднозначные события не создают операций. Проверьте направление, сумму, валюту, счёт и категорию. Это не банковская выписка. Откройте Настройки → Использование. Включите распознавание платежей, прочитайте сообщение и дайте согласие, затем разрешите доступ к уведомлениям в Android. Банковские уведомления включаются отдельно. Подсказки могут попасть в зашифрованную резервную копию, которую вы экспортируете. Распознавание можно отключить в настройках."
         ]
       ],
       "actions": [
@@ -428,10 +440,14 @@ window.KOVA_PROJECT_PAGES = {
   "updates": {
     "pl": {
       "label": "Aktualności",
-      "title": "Darmowa baza. Opcjonalne Premium. Lokalne finanse.",
-      "intro": "Na ekranie głównym wróciły szybkie akcje i miesięczny widok wyboru dat. Z podsumowania wydatków możesz przejść prosto do transakcji wybranej kategorii.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "title": "Zmiany w aplikacji",
+      "intro": "Zarządzaj kontami, saldami i widocznością kont. Liczbę banknotów i monet możesz ewidencjonować niezależnie od salda. Ustal cel przychodu i śledź wpływy w wybranym okresie. To osobna funkcja — wydatki nie zwiększają realizacji tego celu.",
+      "badge": "2026-12-01 · Wersja rozwojowa 1.0.9.0.2.0 (16)",
       "cards": [
+        [
+          "2026-12-01 · Wersja rozwojowa 1.0.9.0.2.0 (16)",
+          "Zarządzaj saldami i widocznością kont. Śledź liczbę banknotów przy wydatkach i przychodach, niezależnie od salda. Śledź monety niezależnie od banknotów i salda. Liczą się tylko transakcje, które przypiszesz do tego celu lub limitu. Automatycznie liczą się transakcje z każdego zaznaczonego konta. Automatycznie liczą się transakcje z wybranych kategorii i ich podkategorii. Po dobrowolnym włączeniu dostępu do powiadomień Androida KOVA lokalnie rozpoznaje wybrane płatności. Każdą sugestię sprawdzasz i zatwierdzasz samodzielnie."
+        ],
         [
           "2026-11-25 · Android 1.0.9.0.0.1 (13)",
           "Otwieramy zapisy do zamkniętego testu KOVA. Po dodaniu do testu otrzymasz osobne zaproszenie. Aplikacja nie jest jeszcze dostępna publicznie."
@@ -479,10 +495,14 @@ window.KOVA_PROJECT_PAGES = {
     },
     "en": {
       "label": "Updates",
-      "title": "A free base. Optional Premium. Local finances.",
-      "intro": "Quick actions and the month-grid date picker are back on Overview. Tap a spending category to see its transactions.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "title": "Changes in the app",
+      "intro": "Manage accounts, balances and account visibility. You can record counts of notes and coins independently of the balance. Set an income target and track incoming funds over your chosen period. This is separate from spending: expenses do not increase its progress.",
+      "badge": "2026-12-01 · Development version 1.0.9.0.2.0 (16)",
       "cards": [
+        [
+          "2026-12-01 · Development version 1.0.9.0.2.0 (16)",
+          "Manage balances and account visibility. Track notes with expenses and income, separately from the balance. Count coins separately from banknotes and the balance. Only transactions you assign to this goal or limit count. Transactions from any selected account count automatically. Transactions in any selected category or its subcategories count automatically. With optional Android notification access, KOVA recognises selected payments locally. You review and confirm each suggestion yourself."
+        ],
         [
           "2026-11-25 · Android 1.0.9.0.0.1 (13)",
           "Applications are open for the KOVA closed test. If you are added to the test, you will receive a separate invitation. The app is not publicly available yet."
@@ -530,10 +550,14 @@ window.KOVA_PROJECT_PAGES = {
     },
     "ru": {
       "label": "Обновления",
-      "title": "Бесплатная база. Необязательный Premium. Местные финансы.",
-      "intro": "На главном экране вернулись быстрые действия и выбор дат в сетке месяца. Нажмите на категорию расходов, чтобы увидеть её операции.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "title": "Изменения в приложении",
+      "intro": "Управляйте счетами, остатками и видимостью счетов. Количество банкнот и монет можно учитывать независимо от остатка. Установите цель по доходу и отслеживайте поступления за выбранный период. Это отдельная функция: расходы не приближают достижение цели.",
+      "badge": "2026-12-01 · Версия в разработке 1.0.9.0.2.0 (16)",
       "cards": [
+        [
+          "2026-12-01 · Версия в разработке 1.0.9.0.2.0 (16)",
+          "Управление балансами и видимостью счетов. Учитывайте купюры при расходах и доходах отдельно от баланса. Учитывайте монеты отдельно от купюр и баланса. Учитываются только операции, которые вы сами привязали к цели или лимиту. Автоматически учитываются операции с любого выбранного счёта. Автоматически учитываются операции из выбранных категорий и их подкатегорий. При добровольном доступе к уведомлениям Android KOVA распознаёт отдельные платежи на устройстве. Каждую подсказку проверяете и подтверждаете вы сами."
+        ],
         [
           "2026-11-25 · Android 1.0.9.0.0.1 (13)",
           "Открыт набор в закрытый тест KOVA. Если вас добавят в тест, вы получите отдельное приглашение. Приложение пока недоступно для публичного скачивания."
@@ -583,7 +607,7 @@ window.KOVA_PROJECT_PAGES = {
   "contact": {
     "pl": {
       "label": "Kontakt",
-      "title": "Porozmawiajmy o KOVA.",
+      "title": "Kontakt z zespołem",
       "intro": "Pytania o aplikację, problem lub prywatność? Napisz na kontakt poniżej. Wieści o premierze znajdziesz w istniejących kanałach KOVA.",
       "badge": "KOVA Development · marka projektu",
       "cards": [
@@ -626,7 +650,7 @@ window.KOVA_PROJECT_PAGES = {
     },
     "en": {
       "label": "Contact",
-      "title": "Let’s talk about KOVA.",
+      "title": "Contact the team",
       "intro": "Questions about the app, a problem or privacy? Write to the contact below. Follow the existing KOVA channels for launch news.",
       "badge": "KOVA Development · project brand",
       "cards": [
@@ -669,7 +693,7 @@ window.KOVA_PROJECT_PAGES = {
     },
     "ru": {
       "label": "Контакт",
-      "title": "Давайте поговорим о KOVA.",
+      "title": "Связь с командой",
       "intro": "Есть вопрос о приложении, проблеме или приватности? Напишите нам по адресу ниже. Новости о выпуске публикуем в каналах KOVA.",
       "badge": "KOVA Development · бренд проекта",
       "cards": [

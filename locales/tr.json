@@ -1,7 +1,7 @@
 {
   "home": {
     "skip": "İçeriğe atla",
-    "tagline": "Finans tek bir yerde.",
+    "tagline": "Kişisel finans kayıtları.",
     "language": "Dil",
     "openMenu": "Menüyü aç",
     "close": "Kapat",
@@ -11,9 +11,9 @@
     "navLegal": "Belgeler",
     "navRoadmap": "Yol Haritası",
     "heroKicker": "KOVA: Money & Budget · Android · Beta",
-    "heroTitle": "Harcamalar. Bütçe.<br><em>Çalışma geliri.</em>",
-    "heroCopy": "KOVA günlük paranızı düzenlemenize yardımcı olur: giderleri kaydedin, bütçe planlayın ve hedeflerinize ne kadar kaldığını görün. Saatlik mi çalışıyorsunuz? Çalışma saatlerini tahmini gelirle birleştirip tüm ayı tek yerde görün.",
-    "heroPrivacy": "Mali bilgileriniz size özeldir. Finansal verilerinizin sizde, telefonunuzda kalması ve üçüncü taraflara ulaşmaması için KOVA’yı özenle geliştiriyoruz.",
+    "heroTitle": "Bütçeler ve harcamalar<br><em>telefonunuzda.</em>",
+    "heroCopy": "Harcamaları ve gelirleri kaydedin, limitler belirleyin ve gelir hedeflerini takip edin. KOVA Premium ayrıca çalışma saatleri ve vardiya planlarına göre gelirinizi tahmin etmenizi sağlar.",
+    "heroPrivacy": "Finans kayıtlarınız telefonunuzda kalır, buluta otomatik yükleme yapılmaz.",
     "projectStatus": "Proje durumunu kontrol edin",
     "watchVideo": "Uygulamayı görün",
     "pauseVideo": "Duraklat",
@@ -36,12 +36,12 @@
     "featureCalendar": "Takvim",
     "featureCalendarCopy": "Pro · Fatura tarihlerini, gelecek ödemeleri ve diğer mali olayları tek takvimde toplayın.",
     "featureReports": "Raporlar",
-    "featureReportsCopy": "Pro · Gelir ve giderleri karşılaştırın, eğilimleri ve kayıtlarınıza dayanan tahminleri görün.",
+    "featureReportsCopy": "Pro · Gelir ve harcama raporlarını ve kayıt geçmişine dayalı tahminleri inceleyin. Analizlerin kullanılabilirliği veri miktarına bağlıdır.",
     "featureGoals": "Hedefler",
-    "featureGoalsCopy": "Bir tasarruf hedefi seçin, gereken tutarı belirleyin ve ilerlemenizi takip edin.",
+    "featureGoalsCopy": "Gelir hedeflerinize doğru ilerlemeyi takip edin.",
     "clarityKicker": "Uygulama",
-    "clarityTitle": "KOVA içine bir bakış.",
-    "clarityCopy": "Örnek verilerle gerçek KOVA ekranları. Giderleri kaydetmeyi, bütçe planlamayı ve günlük paranızı düzenlemeyi keşfedin.",
+    "clarityTitle": "Uygulama önizlemesi",
+    "clarityCopy": "Hayalî veriler içeren gerçek uygulama ekranları. Önizlemede yalnızca belirli geçişler mümkündür; veriler kaydedilemez.",
     "clarityAccounts": "Hesaplar, işlemler ve kategoriler",
     "clarityReports": "Raporlar ve tahminler",
     "clarityWork": "İş ve Gelir",
@@ -54,20 +54,20 @@
     "screenFeatures": "Işık teması",
     "screenFeaturesCopy": "Aynı veriler, farklı bir görünüm",
     "screenWork": "Yerel notlar",
-    "screenWorkCopy": "Uygulama arayüzü İngilizcedir · 2026-10-29",
+    "screenWorkCopy": "Hayalî demo verileri · 2026-12-02",
     "securityKicker": "Gizlilik",
-    "securityTitle": "Gizlilik en büyük önceliğimizdir.",
-    "securityCopy": "Finans kayıtlarınız bu cihazda kalır. KOVA bulut hesabı, kayıt veya finansal bulut eşitlemesi gerekmez. Satın alma işlemleri KOVA sunucusu olmadan Google Play aracılığıyla kontrol edilir. Erişim, bağlantı kontrol edildikten sonra 48 saate kadar çevrimdışı olarak kullanılabilir durumda kalabilir. Yeniden başlatma veya önemli saat değişiklikleri başka bir kontrol gerektirir. Bu uygulamada tam abonelik sona erme tarihi mevcut değildir; bkz. Google Play.",
+    "securityTitle": "Finans verileriniz cihazınızda.",
+    "securityCopy": "Finans kayıtlarınız bu cihazda kalır. KOVA bulut hesabı, kayıt veya finansal bulut eşitlemesi gerekmez. Premium, Google Play kontrolünün ardından en fazla 48 saat çevrimdışı kullanılabilir. Yeniden başlatma veya saatin önemli ölçüde değişmesi yeni bir kontrol gerektirir. Finans kayıtları ve temel Free işlevleri kullanılabilir kalır.",
     "securityModel": "Güvenlik hakkında bilgi edinin",
     "secureLocal": "Yerel şifreleme",
     "secureOwner": "Veri izolasyonu",
     "secureOwnerCopy": "Kayıtlar sahiplerine devredilir",
     "secureNoBank": "Banka şifresi yok",
     "secureNoBankCopy": "KOVA bankanıza bağlanmıyor",
-    "secureOnline": "Sizin verileriniz, sizin seçiminiz",
+    "secureOnline": "Yedekleme ve dışa aktarma",
     "secureOnlineCopy": "Manuel yedekleme ve dışa aktarma",
     "legalKicker": "Belgeler",
-    "legalTitle": "KOVA politikaları.",
+    "legalTitle": "Belgeler ve politikalar",
     "legalCopy": "Uygulama gizliliği ve abonelik koşulları, nihai onayı bekleyen taslaklardır. Web sitesinde ayrı çerez ve analiz bilgileri bulunmaktadır.",
     "privacyTitle": "Gizlilik Politikası",
     "privacyCopy": "Yerel finans, Google Play satın almalar ve destek.",
@@ -82,7 +82,7 @@
     "cookieSettings": "Ayarlar",
     "navFaq": "SSS",
     "navStatus": "Proje",
-    "galleryHint": "Telefondaki düğmelere dokunun. Diğer ekranları keşfetmek için “Daha fazla”yı açın.",
+    "galleryHint": "Ekrandaki etkin bir düğmeye dokunun veya listeden bir ekran seçin.",
     "secureLocalCopy": "Cihazınızdaki şifreli veritabanı",
     "projectKicker": "İlk sürüm",
     "projectHeading": "Ücretsiz bir üs. Premium ile daha fazlası.",
@@ -91,110 +91,120 @@
     "roadmapLink": "Ne üzerinde çalışıyoruz?",
     "updatesLink": "Son güncellemeler",
     "faqKicker": "bilmek güzel",
-    "faqTitle": "Birkaç basit cevap.",
-    "faqCopy": "KOVA kullanmaya başlamadan önce.",
+    "faqTitle": "Uygulamayla ilgili sorular",
+    "faqCopy": "Erişilebilirlik, veriler ve işlevler hakkında bilgiler.",
     "faqDownloadQ": "Henüz KOVA dosyasını indirebilir miyim?",
     "faqDownloadA": "KOVA kapalı testi için başvurular açıldı. Google Play e-posta adresinizden yazın veya bu adresi mesajınıza ekleyin. Şifre ya da mali bilgi göndermeyin. Teste eklenirseniz ayrıca davet alırsınız. Uygulama henüz herkese açık değil.",
     "faqOfflineQ": "Uygulama internet olmadan çalışıyor mu?",
     "faqOfflineA": "Mali kayıtlar ve Serbest taban yerel olarak çalışır. İsteğe bağlı Premium satın alma, geri yükleme ve yenilemeye erişme, Google Play kullanın ve bağlantıya ihtiyaç duyar. Mevcut Premium erişimi, 48 saate kadar yeni bir bağlantı kontrolü veya telefonun yeniden başlatılmasını gerektirebilir. Bu, kayıtlarınızı silmez veya temel kullanımı ve dışa aktarmayı engellemez. Hiçbir finansal bulut senkronizasyonu veya banka bağlantısı sunulmaz.",
     "faqBankQ": "Banka hesabımı bağlamam gerekiyor mu?",
-    "faqBankA": "Hayır. KOVA banka şifrelerinizi istemez. Uygulamadaki hesaplar, kaydettiğiniz finansal bilgilerin düzenlenmesine yardımcı olur.",
+    "faqBankA": "Hayır. KOVA banka şifrelerinizi istemez. Uygulamadaki hesaplar, kaydettiğiniz finansal bilgilerin düzenlenmesine yardımcı olur. İsteğe bağlı Android bildirim erişimiyle KOVA belirli ödemeleri cihazda algılar. Her öneriyi siz kontrol eder ve onaylarsınız.",
     "faqEstimateQ": "Tahminler ve net ücret tutarları garanti ediliyor mu?",
     "faqEstimateA": "Hayır. Bunlar kayıtlı verilere ve konfigürasyona dayalı tahminlerdir. Bunlar gerçek ödemelerden farklı olabilir ve işveren belgelerinin veya bireysel tavsiyelerin yerine geçmez.",
     "faqWebsiteQ": "Bu web sitesi mali durumuma erişebilir mi?",
-    "faqWebsiteA": "Hayır. Web sitesi projeyi tanıtır ve telefonunuzdaki mali veritabanına bağlanmaz. İsteğe bağlı web sitesi analizleri onayınıza bağlıdır.",
-    "altHome": "KOVA: Bugünkü mali durumunuz — kurgusal demo verileri. Uygulama arayüzü İngilizcedir",
-    "altProfile": "KOVA: Hesaplar — kurgusal demo verileri. Uygulama arayüzü İngilizcedir",
-    "altFeatures": "KOVA: Bugünkü mali durumunuz — kurgusal demo verileri. Uygulama arayüzü İngilizcedir",
-    "altWork": "KOVA: İş ve Gelir · Pro — Uygulama arayüzü İngilizcedir · Pro · 2026-10-29",
+    "faqWebsiteA": "Web sitesi analizi ve analiz çerezleri devre dışıdır. Site uygulamadaki finansal kayıtlara erişemez.",
+    "altHome": "KOVA: Bugünkü mali durumunuz — Hayalî demo verileri",
+    "altProfile": "KOVA: Hesaplar — Hayalî demo verileri",
+    "altFeatures": "KOVA: Bugünkü mali durumunuz — Hayalî demo verileri",
+    "altWork": "KOVA: İş ve Gelir · Pro — Hayalî demo verileri",
     "previous": "Önceki ekran",
     "next": "Sonraki ekran",
     "navigation": "Ana gezinme",
     "pageTitle": "KOVA — tek bir yerden finans",
     "faqFreeQ": "KOVA ücretsiz olacak mı?",
-    "faqFreeA": "KOVA Premium. Yaşam Planlayıcı · Pro. Fiyat Geçmişi · Pro. Vault · Pro. Premium; iş ve gelir, finans takvimi, tüm raporlar, fiş tarama ve vergi merkezini içerir. Temel kayıtlar, notlar, şifreleme, yedekleme, geri yükleme ve veri dışa aktarımı ücretsizdir. Kayıtlı veriler erişilebilir kalır. Bu modülde yeni işlemler Premium gerektirir. Yedekleme ve dışa aktarma ücretsizdir. Deneme yalnızca Google Play’de uygun olduğunuz teklifin satın alımını onayladıktan sonra başlar. 30 gün ücretsiz, ardından satın almadan önce Google Play’de gösterilen fiyat (Her ay faturalandırılır / Yılda bir kez faturalandırılır). Deneme bitmeden iptal edilmezse otomatik yenilenir. Uygunluğu Google Play belirler.",
-    "tourNote": "Gerçek uygulama ekranları · kurgusal demo verileri · video kaydı değil",
+    "faqFreeA": "KOVA Premium · Gelişmiş yerel araçlar için isteğe bağlı abonelik. Günlük finans, kayıtlarınız ve yedeklemeniz ücretsiz kalır. KOVA hesabı gerekmez. Kayıtlarınız, temel özellikleriniz, yedeklemeniz ve normal dışa aktarma işlemleriniz, Pro sona erdiğinde kullanılabilir durumda kalır.",
+    "tourNote": "Hayalî veriler içeren gerçek uygulama ekranları. Önizlemede yalnızca belirli geçişler mümkündür; veriler kaydedilemez.",
     "tourChapters": "Bir tur ekranı seçin",
     "factAndroid": "Android 7,0+",
     "factOffline": "Serbest taban",
     "factAccount": "İsteğe bağlı Premium",
     "faqBackupQ": "Verilerimi nasıl koruyabilirim veya telefonları nasıl değiştirebilirim?",
-    "faqBackupA": "Parola korumalı bir manuel dışa aktarma oluşturun ve bunu telefonunuzun dışında güvenli bir şekilde saklayın. İçe aktarma işlemi onay gerektirir ve seçilen profilin desteklenen verilerinin yerine geçer. Bu, tam uygulama görüntüsü değil, kısmi bir kopyadır: Gömülü not görselleri dahildir, ancak harici ekler ve fatura fotoğraflarının ayrı kopyaları gerekir. Yayıncı, verileri buluttan geri yükleyemez veya yedekleme şifrenizi kurtaramaz.",
+    "faqBackupA": "Parolalı el ile yedekleme, desteklenen kayıtları ve notlara gömülü resim ve dosyaları içerir; kurulum anahtarlarını, widget ayarlarını veya bildirim kutusunu içermez. Kasa ekinin ya da fiş fotoğrafının bağlantısı dosyanın kendisi değildir; aslını ayrı saklayın. Ayrı dışa aktarılan not (ör. TXT veya ZIP) ya da PDF fiş yedek parolasıyla korunmaz. Paylaşmadan önce içeriği, ekleri ve alıcıyı kontrol edin. Onaylandıktan sonra içe aktarma, seçilen profilin desteklenen verilerinin yerini alır; daha önceki bir kopyayı saklayın ve dosyayı ve hedef profilini kontrol edin.",
     "faqOcrQ": "Makbuz taraması çevrimdışı çalışıyor mu?",
     "faqOcrA": "OCR uygulamayla birlikte verilen bir modeli kullanıyor. Bir fotoğraf çekin veya Android seçiciyi kullanarak galerinizden bir fotoğraf seçin. Tanıma yanlış olabilir; kaydetmeden önce tutarı, para birimini ve tarihi kontrol edin. Kamera erişiminin reddedilmesi dosya seçimini engellemez. Pro: Kayıtlı veriler erişilebilir kalır. Bu modülde yeni işlemler Premium gerektirir. Yedekleme ve dışa aktarma ücretsizdir.",
     "faqDeviceQ": "KOVA hangi cihazlar ve kitle için?",
     "faqDeviceA": "KOVA, Android 7.0 veya üzerini çalıştıran Android telefonlar için hazırlanıyor. KOVA arayüzü 27 dili destekler; uyumluluk ve dil incelemesi devam etmektedir. Mağaza ve yerel gerekliliklere bağlı olarak 13+ yaş grubuna yöneliktir. Hiçbir iOS veya saat sürümü sunulmamaktadır.",
     "aboutKicker": "KOVA nedir?",
-    "aboutTitle": "Daha az para stresi. Planlarınız için daha fazla alan.",
-    "aboutCopy": "KOVA, günlük kişisel finans için bir Android uygulamasıdır. Giderleri, bütçeleri ve çalışma saatlerini bir arada tutun, böylece faturalardan sonra kalanları görebilir ve önümüzdeki ayı planlayabilirsiniz.",
-    "aboutAudience": "Öğrenciler, çalışanlar ve kendi parasıyla ilgili daha bilinçli kararlar vermek isteyen herkes için.",
-    "aboutForWhom": "KOVA size neler kazandırır",
-    "aboutSpendingTitle": "Paranızın nereye gittiğini görün",
-    "aboutSpendingCopy": "Günlük harcamaları kaydedin ve kategoriye göre bulun. Hangi maliyetlerin ayınızda en büyük farkı yarattığını anlayın.",
-    "aboutGoalsTitle": "Bütçenizde ne kaldığını öğrenin",
-    "aboutGoalsCopy": "Kategori sınırlarını belirleyin ve harcadıkça ilerlemeyi kontrol edin. Geriye kalanları daha net bir şekilde görerek bir sonraki satın alma işlemini planlayın.",
-    "aboutIncomeTitle": "Gelirinizi değiştirmeye yönelik plan yapın",
-    "aboutIncomeCopy": "Pro · Kazançları tahmin etmek için çalışma saatlerini ve oranlarını kaydedin. Çalışma programınızı ve aylık bütçenizi tek bir planda birleştirin.",
+    "aboutTitle": "Günlük finans kayıtları.",
+    "aboutCopy": "KOVA, kişisel finans bilgilerini elle kaydetmek için bir Android uygulamasıdır. İşlemleri, hesapları ve bütçeleri düzenleyin; geliriniz değişiyorsa isteğe bağlı Premium araçlarını kullanın.",
+    "aboutAudience": "Geliri düzenli ya da değişken olan ve kendi finans kayıtlarını tutmak isteyen herkes için.",
+    "aboutForWhom": "Uygulamanın işlevleri",
+    "aboutSpendingTitle": "Harcamaları kaydetme",
+    "aboutSpendingCopy": "Tutar, tarih ve kategori ile harcama ekleyin. Kaydedilen işlemleri kategoriye göre inceleyin.",
+    "aboutGoalsTitle": "Harcama limitleri",
+    "aboutGoalsCopy": "Kategori limitleri belirleyin. Mevcut dönemde limitin ne kadarını kullandığınızı ve ne kadar kaldığını görün.",
+    "aboutIncomeTitle": "Çalışma saati kaydı",
+    "aboutIncomeCopy": "Pro · İş gelirini tahmin etmek için saatleri ve ücretleri kaydedin. Tahmin, gerçek ödemenizden farklı olabilir.",
     "aboutPrivacy": "Finans kayıtlarınız bu cihazda kalır. KOVA bulut hesabı, kayıt veya finansal bulut eşitlemesi gerekmez. Geri yükleme, satın alma işlemlerini Google Play ile kontrol eder. Mali kayıtları geri yüklemez veya senkronize etmez. Premium, bu kurulumdaki yerel profiller genelinde geçerlidir. Yeniden kurulum ve başka bir cihaz ayrı bir satın alma kontrolü gerektirir. Planınızı değiştirmek Google Play aracılığıyla yapılabilir.",
-    "aboutAction": "KOVA'i çalışırken görün",
+    "aboutAction": "Ekran önizlemesini aç",
     "gmailCompose": "Gmail’de yaz",
     "followLaunch": "Teste başvur",
     "downloadApp": "Google Play'den edinin",
     "launchChannel": "contact@kovacompass.app · KOVA Android beta",
-    "workScreenNote": "Uygulama arayüzü İngilizcedir · Pro · 2026-10-29",
+    "workScreenNote": "Hayalî demo verileri · Pro · 2026-12-02",
     "plansKicker": "İlk sürüm için planlandı",
-    "plansTitle": "Ücretsiz bir üs. Premium ile daha fazlası.",
-    "plansCopy": "Bu bir beta sürümdür. Uygulamanın bazı bölümleri halen geliştirilmektedir ve hatalar meydana gelebilir. Pro yalnızca aşağıda listelenen araçları kapsar; tamamlanmamış veya gelecekte vaat edilen özellikleri kapsamaz. Satın almadan önce sınırlamaları kontrol edin. Bazı araçlar yeterli finansal geçmiş gerektirir. Vergi hesapları yalnızca desteklenen ülke ve vergi yıllarını kapsar. Premium bulut eşitlemesi sağlamaz.",
+    "plansTitle": "Free ve Premium işlevleri",
+    "plansCopy": "Beta: hatalar oluşabilir. Tüketici hakları saklıdır. Analizler yeterli veri gerektirir. Vergiler yalnızca desteklenen ülke ve yılları kapsar. Bulut eşitleme yoktur.",
     "planFreeTitle": "KOVA Free",
-    "planFreeCopy": "Kendi verilerinizin günlük kaydı ve kontrolü.",
+    "planFreeCopy": "Kendi verilerinizin günlük kaydı ve kontrolü. İsteğe bağlı Android bildirim erişimiyle KOVA belirli ödemeleri cihazda algılar. Her öneriyi siz kontrol eder ve onaylarsınız.",
     "planFreeOne": "Hesaplar, işlemler ve kategoriler",
-    "planFreeTwo": "Bütçeler · Hedefler · Yinelenen ödemeler · Notlar",
+    "planFreeTwo": "Bütçeler · Hedefler · Yinelenen ödemeler · Notlar · Borçlar",
     "planFreeThree": "Şifreleme, yedekleme ve veri aktarımı",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "Gelişmiş yerel araçlar için isteğe bağlı abonelik. Günlük finans, kayıtlarınız ve yedeklemeniz ücretsiz kalır. KOVA hesabı gerekmez.",
     "planPremiumOne": "Çalışma ve Gelir · Mali Takvim",
-    "planPremiumTwo": "Raporlar · Yerel makbuz OCR'si · Vergi Merkezi",
-    "planPremiumThree": "Kasa · Yaşam Planlayıcı · Fiyat Geçmişi",
+    "planPremiumTwo": "Raporlar · Tahmin · KOVA Puanı · Net Değer",
+    "planPremiumThree": "Yerel makbuz OCR'si · Vergi Merkezi · Kasa · Yaşam Planlayıcı · Fiyat Geçmişi",
     "plansNote": "KOVA Premium · Deneme yalnızca Google Play’de uygun olduğunuz teklifin satın alımını onayladıktan sonra başlar. 30 gün ücretsiz, ardından satın almadan önce Google Play’de gösterilen fiyat (Her ay faturalandırılır / Yılda bir kez faturalandırılır). Deneme bitmeden iptal edilmezse otomatik yenilenir. Uygunluğu Google Play belirler.",
     "plansDetails": "Abonelik taslağını okuyun",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "KOVA kapalı testi için başvurular açıldı",
+    "closingTitle": "KOVA kapalı test kaydı",
     "closingCopy": "Google Play e-posta adresinizden yazın veya bu adresi mesajınıza ekleyin. Şifre ya da mali bilgi göndermeyin. Teste eklenirseniz ayrıca davet alırsınız. Uygulama henüz herkese açık değil.",
     "closingSecondary": "Ayrıca KOVA'yi TikTok'de de bulabilirsiniz.",
     "forecastNote": "Özellikler KOVA kullanıldıkça ve gerekli veriler eklendikçe görünür. Bu Pro için de geçerlidir: abonelik, yeterli ilgili geçmiş olmadan veriye bağlı analizleri göstermez.",
     "faqDataQ": "Her analiz ne kadar veri gerektirir?",
-    "faqDataA": "<p>Başlangıçtan itibaren gider ve bütçe kaydedebilirsiniz. Temel raporlar en az 3 farklı günde 5 işlem gerektirir.</p><ul><li>Değişken gider tahmini: en az 7 günlük gözlem ve son 3 ayda 2 gider. Bu eşik tüm Premium için değil, hesaplamanın bir bileşeni içindir.</li><li>Gelişmiş raporlar: en az 60 günlük geçmiş, 75 işlem, işlem yapılan 20 gün ve en az 1 bütçe veya hedef. Tüm koşullar karşılanmalıdır.</li><li>Öngörüler: en az 90 günlük geçmiş, 3 farklı ayda 100 işlem ve düzenli gelir veya yinelenen ödeme (kaydedilmiş ya da tespit edilmiş). Tüm koşullar karşılanmalıdır.</li></ul><p>Premium satın almak gerekli geçmişin yerini tutmaz. Doğru içe aktarılmış veriler dahil profil kayıtları sayılır; yalnızca kurulum tarihi yeterli değildir. Öngörüler tahmin niteliğindedir.</p>"
+    "faqDataA": "<p>Başlangıçtan itibaren gider ve bütçe kaydedebilirsiniz. Temel raporlar en az 3 farklı günde 5 işlem gerektirir.</p><ul><li>Değişken gider tahmini: en az 7 günlük gözlem ve son 3 ayda 2 gider. Bu eşik tüm Premium için değil, hesaplamanın bir bileşeni içindir.</li><li>Gelişmiş raporlar: en az 60 günlük geçmiş, 75 işlem, işlem yapılan 20 gün ve en az 1 bütçe veya hedef. Tüm koşullar karşılanmalıdır.</li><li>Öngörüler: en az 90 günlük geçmiş, 3 farklı ayda 100 işlem ve düzenli gelir veya yinelenen ödeme (kaydedilmiş ya da tespit edilmiş). Tüm koşullar karşılanmalıdır.</li></ul><p>Premium satın almak gerekli geçmişin yerini tutmaz. Doğru içe aktarılmış veriler dahil profil kayıtları sayılır; yalnızca kurulum tarihi yeterli değildir. Öngörüler tahmin niteliğindedir.</p>",
+    "storyGoalTitle": "Gelir hedefi",
+    "storyGoalCopy": "Bir gelir hedefi belirleyin ve seçtiğiniz dönemde gelirleri izleyin. Bu ayrı bir özelliktir; harcamalar bu hedefteki ilerlemeyi artırmaz.",
+    "storyDemo": "Hayalî demo verileri · Geliştirme sürümü · 2026-12-01 – 2026-12-02",
+    "storyMotion": "Kaydırma animasyonları",
+    "betaVersionLabel": "Geliştirme sürümü",
+    "featurePaymentSuggestions": "Ödeme önerileri",
+    "featurePaymentSuggestionsCopy": "İsteğe bağlı Android bildirim erişimiyle KOVA belirli ödemeleri cihazda algılar. Her öneriyi siz kontrol eder ve onaylarsınız.",
+    "featureAccounts": "Hesaplar",
+    "featureAccountsCopy": "Hesapları, bakiyeleri ve hesap görünürlüğünü yönetin. Banknot ve madeni para sayılarını bakiyeden bağımsız olarak kaydedebilirsiniz.",
+    "galleryHistoricalNote": "Önizleme, veri girme veya kaydetme olanağı olmadan seçili ekranları gösterir."
   },
   "slides": [
     {
       "title": "Bugünkü mali durumunuz",
-      "caption": "Denge, gelir ve son harcamalar",
-      "copy": "KOVA'nin, kurgusal bir kullanıcı olan Marta'ya ait yerel kayıtların yer aldığı gerçek ana ekranı. Bu turdaki her ekrana aynı finansal geçmiş güç veriyor."
+      "caption": "Ana kontrol paneli ve günlük genel bakış.",
+      "copy": "Finans kayıtlarınız bu cihazda kalır. KOVA bulut hesabı, kayıt veya finansal bulut eşitlemesi gerekmez."
     },
     {
       "title": "Hesaplar",
-      "caption": "Cari hesap, tasarruf ve nakit",
-      "copy": "Üç yerel hesap günlük finansmanı organize ediyor. Bakiyeler satın almaları, maaşları ve kendi hesaplarınız arasındaki transferleri içerir. Banka bağlantısı yok."
+      "caption": "Bakiyeleri ve hesap görünürlüğünü yönetin.",
+      "copy": "Hesapları, bakiyeleri ve hesap görünürlüğünü yönetin. Banknot ve madeni para sayılarını bakiyeden bağımsız olarak kaydedebilirsiniz."
     },
     {
       "title": "İşlemler",
-      "caption": "Altı aylık günlük kayıtlar",
-      "copy": "Yiyecek, kahve, ulaşım, kira ve maaş. Farklı tutarlar ve tarihler, aynı işlemlerin bir listesini değil, gerçekçi bir geçmiş oluşturur."
+      "caption": "Harcamaları, geliri, transferleri ve geri ödemeleri takip edin.",
+      "copy": "Tutar, tarih ve kategori ile harcama ekleyin. Kaydedilen işlemleri kategoriye göre inceleyin."
     },
     {
       "title": "Bütçeler ve sınırlar",
-      "caption": "Harcama planları ve mevcut kullanım",
-      "copy": "Yiyecek, eğlence ve ulaşıma ilişkin aylık limitler, planları kaydedilen harcamalarla karşılaştırır. Tutarlar aynı demo profilinden gelir."
+      "caption": "Sınırları belirleyin ve aylık ilerlemeyi takip edin.",
+      "copy": "Kategori limitleri belirleyin. Mevcut dönemde limitin ne kadarını kullandığınızı ve ne kadar kaldığını görün."
     },
     {
       "title": "Yinelenen ödemeler",
-      "caption": "Kira, internet, telefon ve abonelikler",
+      "caption": "Abonelikleri, kiraları ve tekrarlanan faturaları takip edin.",
       "copy": "Yinelenen faturaların kendi vade tarihleri ve ödeme geçmişi vardır. KOVA kayıtları düzenler; para aktarmaz veya toplamaz."
     },
     {
       "title": "Raporlar · Pro",
-      "caption": "Kaydedilen girişlerin özetleri",
-      "copy": "Grafikler ve özetler yerel işlemlerden KOVA ile hesaplanır. Veriler kurgusaldır ancak ekran ve hesaplamalar çalışan uygulamadan gelmektedir."
+      "caption": "Gelir · Giderler · Net Nakit Akışı",
+      "copy": "Gelir ve harcama raporlarını ve kayıt geçmişine dayalı tahminleri inceleyin. Analizlerin kullanılabilirliği veri miktarına bağlıdır."
     },
     {
       "title": "Mali takvim · Pro",
@@ -204,7 +214,7 @@
     {
       "title": "Notlar",
       "caption": "Planlar, listeler ve günlük ayrıntılar",
-      "copy": "Acil durum fonu planı ve hafta sonu gezi notları, mali kaynakların yanı sıra yerel olarak saklanıyor. Bu demo içeriğidir, başka birinin özel notları değildir."
+      "copy": "Notları, fikirleri ve bağlantılı finans bağlamını yakalayın."
     }
   ],
   "shell": {
@@ -253,9 +263,9 @@
     },
     "status": {
       "label": "Proje durumu",
-      "title": "Günlük mali durumunuz. Bir yayın devam ediyor.",
+      "title": "KOVA kapalı test kaydı",
       "intro": "KOVA kapalı testi için başvurular açıldı. Teste eklenirseniz ayrıca davet alırsınız. Uygulama henüz herkese açık değil.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "badge": "2026-12-01 · Geliştirme sürümü 1.0.9.0.2.0 (16)",
       "cards": [
         [
           "İlk sürümün getirdikleri",
@@ -267,7 +277,7 @@
         ],
         [
           "Mali durumunuz yerel kalır",
-          "KOVA, mali kayıtları telefonunuzda saklar. Google Play, isteğe bağlı abonelik satın alma, geri yükleme ve erişim kontrollerini ayrı ayrı yönetir. Hiçbir finansal bulut senkronizasyonu veya banka bağlantısı sunulmaz."
+          "KOVA, mali kayıtları telefonunuzda saklar. Google Play, isteğe bağlı abonelik satın alma, geri yükleme ve erişim kontrollerini ayrı ayrı yönetir. Hiçbir finansal bulut senkronizasyonu veya banka bağlantısı sunulmaz. İsteğe bağlı Android bildirim erişimiyle KOVA belirli ödemeleri cihazda algılar. Her öneriyi siz kontrol eder ve onaylarsınız."
         ],
         [
           "KOVA kapalı testi için başvurular açıldı",
@@ -296,7 +306,7 @@
     },
     "roadmap": {
       "label": "Yol Haritası",
-      "title": "Büyümeye açık, kullanışlı bir ilk sürüm.",
+      "title": "İlk sürüm planı",
       "intro": "İlk sürüm, ücretsiz bir yerel tabanı ve isteğe bağlı Premium'yi birleştirir. Onaylanmamış bir son tarih olmadan, lansmandan önce hazırladığımız şey şu:",
       "badge": "İlk sürüm · Android",
       "cards": [
@@ -330,7 +340,7 @@
     },
     "security": {
       "label": "Gizlilik ve güvenlik",
-      "title": "Gizlilik en büyük önceliğimizdir.",
+      "title": "Finans verileriniz cihazınızda.",
       "intro": "KOVA'yi mümkün olduğunca güvenli hale getirmek için çalışıyoruz. Mali kayıtlar telefonunuzda kalır. İsteğe bağlı Play satın alma işlemleri ve bu web sitesi, aşağıda açıklanan ayrı veri akışlarına sahiptir.",
       "badge": "Yerel finans · ayrı isteğe bağlı satın almalar",
       "cards": [
@@ -352,11 +362,15 @@
         ],
         [
           "Bu web sitesi ayrı",
-          "Web sitesi analizi ve analiz çerezleri devre dışıdır. Site dili hatırlayabilir ancak uygulamadaki finansal kayıtlara erişemez."
+          "Web sitesi analizi ve analiz çerezleri devre dışıdır. Site dili hatırlayabilir ancak uygulamadaki finansal kayıtlara erişemez. Açık veya koyu modu elle seçerseniz tercihiniz tarayıcıda yerel olarak saklanır. Otomatik mod tema tercihini saklamaz."
         ],
         [
           "Güvenli bir şekilde raporlayın",
           "Uygulama ve Android sürümü ve örnek verileri kullanan adımlarla contact@kovacompass.app ile iletişime geçin. Parola göndermeyin, jeton satın almayın, tam yedeklemeler veya gerçek mali kayıtlar göndermeyin."
+        ],
+        [
+          "Ödeme önerileri",
+          "İsteğe bağlı Android bildirim erişimiyle KOVA belirli ödemeleri cihazda algılar. Her öneriyi siz kontrol eder ve onaylarsınız. Yalnızca belirli Google Wallet ve desteklenen banka uygulamaları biçimleri desteklenir; SMS, e-posta veya banka erişimi yoktur. Gelir ve giderler onay ister. İade ve transferleri normal elle giriş yolundan kaydedin. İptal, ret, bekleme veya belirsiz olaylar işlem oluşturmaz. Yön, tutar, para birimi, hesap ve kategoriyi kontrol edin. Bu bir yardımcıdır, banka ekstresi değildir. Bildirim Erişimi izni gerektirir. Dışa aktardığınız şifreli yedek önerileri içerebilir. Algılamayı Ayarlar bölümünden kapatabilirsiniz."
         ]
       ],
       "actions": [
@@ -376,10 +390,14 @@
     },
     "updates": {
       "label": "Güncellemeler",
-      "title": "Ücretsiz bir üs. İsteğe bağlı Premium. Yerel finans.",
-      "intro": "Hızlı işlemler ve aylık tarih seçici özet ekranına geri döndü. İşlemleri görmek için bir harcama kategorisine dokunun.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "title": "Uygulamadaki değişiklikler",
+      "intro": "Hesapları, bakiyeleri ve hesap görünürlüğünü yönetin. Banknot ve madeni para sayılarını bakiyeden bağımsız olarak kaydedebilirsiniz. Bir gelir hedefi belirleyin ve seçtiğiniz dönemde gelirleri izleyin. Bu ayrı bir özelliktir; harcamalar bu hedefteki ilerlemeyi artırmaz.",
+      "badge": "2026-12-01 · Geliştirme sürümü 1.0.9.0.2.0 (16)",
       "cards": [
+        [
+          "2026-12-01 · Geliştirme sürümü 1.0.9.0.2.0 (16)",
+          "Bakiyeleri ve hesap görünürlüğünü yönetin. Gelir ve giderlerde banknotları bakiyeden ayrı takip edin. Madeni paraları banknotlardan ve bakiyeden ayrı takip edin. Yalnızca bu hedefe veya limite atadığınız işlemler sayılır. Seçilen hesapların her birindeki işlemler otomatik sayılır. Seçilen kategorilerdeki ve alt kategorilerindeki işlemler otomatik sayılır. İsteğe bağlı Android bildirim erişimiyle KOVA belirli ödemeleri cihazda algılar. Her öneriyi siz kontrol eder ve onaylarsınız."
+        ],
         [
           "2026-11-25 · Android 1.0.9.0.0.1 (13)",
           "KOVA kapalı testi için başvurular açıldı. Teste eklenirseniz ayrıca davet alırsınız. Uygulama henüz herkese açık değil."
@@ -427,7 +445,7 @@
     },
     "contact": {
       "label": "İletişim",
-      "title": "KOVA hakkında konuşalım.",
+      "title": "Ekiple iletişim",
       "intro": "Uygulamayla ilgili sorularınız mı var, bir sorun mu var yoksa gizlilik mi? Aşağıdaki kişiye yazın. Lansman haberleri için mevcut KOVA kanallarını takip edin.",
       "badge": "KOVA Development · proje markası",
       "cards": [
@@ -527,7 +545,7 @@
   "legal": {
     "language": "Dil",
     "back": "Ana sayfa",
-    "source": "KOVA uygulaması tarafından kullanılan içerik",
+    "source": "Sitedeki önceki belge taslağı",
     "loading": "Belge yükleniyor…",
     "error": "Belge yüklenemedi.",
     "privacy": "Gizlilik",
@@ -553,8 +571,8 @@
     },
     "descriptions": {
       "404": "Bu KOVA sayfası mevcut değil. Uygulamaya genel bakışa, güncellemelere veya iletişime dönün.",
-      "index": "Android için KOVA ile harcamaları, bütçeleri ve iş gelirini planlayın. Yerel mali veriler, ücretsiz bir taban ve isteğe bağlı Premium. İlk halka açık yayın hazırlık aşamasında.",
-      "status": "Android için KOVA, ücretsiz bir taban ve isteğe bağlı Premium ile ilk sürümü hazırlıyor. Kapsamı, ilerlemeyi ve lansman kanallarını görün. İndirmeler henüz kullanılamıyor.",
+      "index": "Android için KOVA: harcamaları, gelirleri ve bütçeleri cihazınızda elle kaydedin. Kapalı beta kaydı açık.",
+      "status": "KOVA kapalı testi için başvurular açıldı. Teste eklenirseniz ayrıca davet alırsınız. Uygulama henüz herkese açık değil.",
       "roadmap": "KOVA'nin Android sürümünün hazırlıklarını takip edin: ücretsiz bir yerel taban, isteğe bağlı Premium, son kontroller ve Google Play. Onaylanmamış lansman tarihi yok.",
       "updates": "KOVA proje güncellemeleri: çevrimdışı Android finans, orijinal uygulama ekranları, veri aktarımı ve ilk genel sürüme doğru ilerleme.",
       "security": "Finansal veriler telefonunuzda kalır. KOVA’daki yerel veri korumasını keşfedin. Site analitiği ve analiz çerezleri devre dışıdır.",
@@ -573,5 +591,5 @@
     "language": "Site dili",
     "pendingDecision": "Yayınlanmadan önce sahip onayı bekleniyor"
   },
-  "cookies": "<section data-doc-lang=\"tr\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analiz duraklatıldı.</h1><p>Daha önce izin vermiş olsanız bile site Google Analytics veya analiz çerezlerini çalıştırmaz.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Seçtiğiniz dili hatırlarız. Teknik çerezler analizin devre dışı olduğunu da hatırlayabilir.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Önceki analiz çerezleri bir sonraki ziyaretinizde silinir. Bu işlem Google’a daha önce gönderilen verileri silmez.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=tr\" data-shell-label=\"privacy\">Gizlilik Politikası</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"tr\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analiz duraklatıldı.</h1><p>Daha önce izin vermiş olsanız bile site Google Analytics veya analiz çerezlerini çalıştırmaz.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Seçtiğiniz dili hatırlarız. Teknik çerezler analizin devre dışı olduğunu da hatırlayabilir.</p><p data-theme-preference-disclosure>Açık veya koyu modu elle seçerseniz tercihiniz tarayıcıda yerel olarak saklanır. Otomatik mod tema tercihini saklamaz.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Önceki analiz çerezleri bir sonraki ziyaretinizde silinir. Bu işlem Google’a daha önce gönderilen verileri silmez.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=tr\" data-shell-label=\"privacy\">Gizlilik Politikası</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

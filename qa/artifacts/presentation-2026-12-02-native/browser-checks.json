@@ -1,0 +1,1285 @@
+{
+  "routes": [
+    {
+      "selector": ".phone-hotspots [data-phone-target=add-expense]",
+      "id": "add-expense",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261202-add-expense-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261202-add-expense.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=back]",
+      "id": "home",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-home-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-home.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=more]",
+      "id": "more",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-more-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-more.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=accounts]",
+      "id": "accounts",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-accounts-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-accounts.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=back]",
+      "id": "more",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-more-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-more.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=reports]",
+      "id": "reports",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261202-reports-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261202-reports.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=back]",
+      "id": "more",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-more-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-more.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=work]",
+      "id": "work",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261202-work-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261202-work.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=back]",
+      "id": "more",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-more-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-more.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=calendar]",
+      "id": "calendar",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-calendar-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-calendar.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=back]",
+      "id": "more",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-more-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-more.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=notes]",
+      "id": "notes",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-notes-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-notes.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": "[data-phone-shortcut=back]",
+      "id": "more",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-more-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-more.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-catalog-list [data-phone-screen=transactions]",
+      "id": "transactions",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-transactions-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-transactions.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=add-expense]",
+      "id": "add-expense",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261202-add-expense-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261202-add-expense.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=back]",
+      "id": "transactions",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-transactions-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-transactions.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-catalog-list [data-phone-screen=budgets]",
+      "id": "budgets",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-budgets-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-budgets.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=income-goal]",
+      "id": "income-goal",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-income-goal-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-income-goal.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=income-detail]",
+      "id": "income-detail",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-income-detail-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-income-detail.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=budgets]",
+      "id": "budgets",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-budgets-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-budgets.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-catalog-list [data-phone-screen=recurring]",
+      "id": "recurring",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-recurring-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-recurring.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-catalog-list [data-phone-screen=settings]",
+      "id": "settings",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-settings-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-settings.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": "a[data-video-open]",
+      "id": "home",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-home-720.webp?v=bd14cafbfa78f17f39b8",
+      "original": "/assets/screenshots/current-20261201-home.png?v=bd14cafbfa78f17f39b8"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=more]",
+      "id": "more",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-more-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261201-more.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=reports]",
+      "id": "reports",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261202-reports-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261202-reports.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": "a[data-video-open]",
+      "id": "home",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-home-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261201-home.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-catalog-list [data-phone-screen=accounts]",
+      "id": "accounts",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-accounts-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261201-accounts.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-catalog-list [data-phone-screen=transactions]",
+      "id": "transactions",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-transactions-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261201-transactions.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-catalog-list [data-phone-screen=recurring]",
+      "id": "recurring",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-recurring-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261201-recurring.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-catalog-list [data-phone-screen=reports]",
+      "id": "reports",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261202-reports-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261202-reports.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-catalog-list [data-phone-screen=calendar]",
+      "id": "calendar",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-calendar-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261201-calendar.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-catalog-list [data-phone-screen=notes]",
+      "id": "notes",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-notes-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261201-notes.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-catalog-list [data-phone-screen=work]",
+      "id": "work",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261202-work-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261202-work.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-catalog-list [data-phone-screen=settings]",
+      "id": "settings",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-settings-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261201-settings.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-catalog-list [data-phone-screen=budgets]",
+      "id": "budgets",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-budgets-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261201-budgets.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=income-goal]",
+      "id": "income-goal",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-income-goal-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261201-income-goal.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=income-detail]",
+      "id": "income-detail",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-income-detail-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261201-income-detail.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": "[data-phone-shortcut=home]",
+      "id": "home",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-home-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261201-home.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=add-expense]",
+      "id": "add-expense",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261202-add-expense-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261202-add-expense.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": "[data-phone-shortcut=more]",
+      "id": "more",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-more-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261201-more.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=reports]",
+      "id": "reports",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261202-reports-720.webp?v=b03775425fccebedf25f",
+      "original": "/assets/screenshots/current-20261202-reports.png?v=b03775425fccebedf25f"
+    },
+    {
+      "selector": "a[data-video-open]",
+      "id": "home",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-home-720.webp?v=c3798e34a8d0dcbe4118",
+      "original": "/assets/screenshots/current-20261201-home.png?v=c3798e34a8d0dcbe4118"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=more]",
+      "id": "more",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-more-720.webp?v=c3798e34a8d0dcbe4118",
+      "original": "/assets/screenshots/current-20261201-more.png?v=c3798e34a8d0dcbe4118"
+    },
+    {
+      "selector": ".phone-hotspots [data-phone-target=reports]",
+      "id": "reports",
+      "image": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261202-reports-720.webp?v=c3798e34a8d0dcbe4118",
+      "original": "/assets/screenshots/current-20261202-reports.png?v=c3798e34a8d0dcbe4118"
+    }
+  ],
+  "widths": [
+    {
+      "broken": 0,
+      "client": 305,
+      "current": true,
+      "h": 700,
+      "heroWidth": 243,
+      "motionHidden": true,
+      "scroll": 305,
+      "story": false,
+      "w": 320
+    },
+    {
+      "broken": 0,
+      "client": 345,
+      "current": true,
+      "h": 800,
+      "heroWidth": 274,
+      "motionHidden": true,
+      "scroll": 345,
+      "story": false,
+      "w": 360
+    },
+    {
+      "broken": 0,
+      "client": 375,
+      "current": true,
+      "h": 844,
+      "heroWidth": 297,
+      "motionHidden": true,
+      "scroll": 375,
+      "story": false,
+      "w": 390
+    },
+    {
+      "broken": 0,
+      "client": 753,
+      "current": true,
+      "h": 900,
+      "heroWidth": 317,
+      "motionHidden": true,
+      "scroll": 753,
+      "story": false,
+      "w": 768
+    },
+    {
+      "broken": 0,
+      "client": 1009,
+      "current": true,
+      "h": 768,
+      "heroWidth": 257,
+      "motionHidden": false,
+      "scroll": 1009,
+      "story": true,
+      "w": 1024
+    },
+    {
+      "broken": 0,
+      "client": 1425,
+      "current": true,
+      "h": 900,
+      "heroWidth": 322,
+      "motionHidden": false,
+      "scroll": 1425,
+      "story": true,
+      "w": 1440
+    }
+  ],
+  "languages": [
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Budżet i wydatki\nw telefonie.",
+      "lang": "pl",
+      "metadata": 124,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "预算与支出\n在手机上管理。",
+      "lang": "zh",
+      "metadata": 45,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "預算同開支\n喺手機管理。",
+      "lang": "yue",
+      "metadata": 45,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Presupuestos y gastos\nen tu teléfono.",
+      "lang": "es",
+      "metadata": 135,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Budgets and spending\non your phone.",
+      "lang": "en",
+      "metadata": 121,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "rtl",
+      "h1": "الميزانية والنفقات\nعلى هاتفك.",
+      "lang": "ar",
+      "metadata": 110,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "बजट और खर्च\nआपके फोन पर।",
+      "lang": "hi",
+      "metadata": 103,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "বাজেট ও খরচ\nআপনার ফোনে।",
+      "lang": "bn",
+      "metadata": 96,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Orçamentos e despesas\nno seu celular.",
+      "lang": "pt",
+      "metadata": 131,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Бюджет и расходы\nв телефоне.",
+      "lang": "ru",
+      "metadata": 106,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Бюджет і витрати\nв телефоні.",
+      "lang": "uk",
+      "metadata": 106,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "予算と支出を\nスマートフォンで。",
+      "lang": "ja",
+      "metadata": 58,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "rtl",
+      "h1": "بجٹ تے خرچے\nتہاڈے فون وچ۔",
+      "lang": "pnb",
+      "metadata": 98,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Anggaran lan pengeluaran\ning telponmu.",
+      "lang": "jv",
+      "metadata": 127,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "예산과 지출\n휴대전화에서.",
+      "lang": "ko",
+      "metadata": 66,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Budgets und Ausgaben\nauf Ihrem Handy.",
+      "lang": "de",
+      "metadata": 124,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Budgets et dépenses\nsur votre téléphone.",
+      "lang": "fr",
+      "metadata": 131,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "బడ్జెట్, ఖర్చులు\nమీ ఫోన్‌లో.",
+      "lang": "te",
+      "metadata": 112,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "बजेट आणि खर्च\nतुमच्या फोनवर.",
+      "lang": "mr",
+      "metadata": 109,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Bütçeler ve harcamalar\ntelefonunuzda.",
+      "lang": "tr",
+      "metadata": 105,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "rtl",
+      "h1": "بجٹ اور اخراجات\nآپ کے فون میں۔",
+      "lang": "ur",
+      "metadata": 114,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Ngân sách và chi tiêu\ntrên điện thoại.",
+      "lang": "vi",
+      "metadata": 116,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "பட்ஜெட் மற்றும் செலவுகள்\nஉங்கள் தொலைபேசியில்.",
+      "lang": "ta",
+      "metadata": 143,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Budget e spese\nsul tuo telefono.",
+      "lang": "it",
+      "metadata": 121,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "rtl",
+      "h1": "بودجه و هزینه‌ها\nدر گوشی شما.",
+      "lang": "fa",
+      "metadata": 111,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Bajeti na matumizi\nkwenye simu yako.",
+      "lang": "sw",
+      "metadata": 115,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    },
+    {
+      "current": true,
+      "dir": "ltr",
+      "h1": "Bajet dan perbelanjaan\ndi telefon anda.",
+      "lang": "ms",
+      "metadata": 122,
+      "motionHidden": true,
+      "scroll": 305,
+      "theme": "dark",
+      "width": 305
+    }
+  ],
+  "subpages": [
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "Zapisy do zamkniętego testu KOVA",
+      "lang": "pl",
+      "page": "/status.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "Plan pierwszego wydania",
+      "lang": "pl",
+      "page": "/roadmap.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "Zmiany w aplikacji",
+      "lang": "pl",
+      "page": "/updates.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "Kontakt z zespołem",
+      "lang": "pl",
+      "page": "/contact.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "Dane finansowe na urządzeniu.",
+      "lang": "pl",
+      "page": "/security.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "Polityka prywatności KOVA — LOCAL FREEMIUM V1 — DRAFT",
+      "lang": "pl",
+      "page": "/privacy.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "Regulamin KOVA — LOCAL FREEMIUM V1 — DRAFT",
+      "lang": "pl",
+      "page": "/terms.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "Analityka jest wyłączona.",
+      "lang": "pl",
+      "page": "/cookies.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "Eksport i usuwanie danych lokalnych.",
+      "lang": "pl",
+      "page": "/delete-account.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "KOVA மூடிய சோதனைக்குப் பதிவு",
+      "lang": "ta",
+      "page": "/status-ta.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "முதல் வெளியீட்டுத் திட்டம்",
+      "lang": "ta",
+      "page": "/roadmap-ta.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "செயலியில் மாற்றங்கள்",
+      "lang": "ta",
+      "page": "/updates-ta.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "குழுவைத் தொடர்பு கொள்ளவும்",
+      "lang": "ta",
+      "page": "/contact-ta.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "நிதித் தரவுகள் உங்கள் சாதனத்தில்.",
+      "lang": "ta",
+      "page": "/security-ta.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "KOVA தனியுரிமைக் கொள்கை — லோக்கல் ஃப்ரீமியம் V1 — DRAFT",
+      "lang": "ta",
+      "page": "/privacy-ta.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "KOVA விதிமுறைகள் — லோக்கல் ஃப்ரீமியம் V1 — DRAFT",
+      "lang": "ta",
+      "page": "/terms-ta.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "பகுப்பாய்வு நிறுத்தப்பட்டுள்ளது.",
+      "lang": "ta",
+      "page": "/cookies-ta.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "ltr",
+      "heading": "உள்ளூர் தரவை ஏற்றுமதி செய்து நீக்கவும்.",
+      "lang": "ta",
+      "page": "/delete-account-ta.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "rtl",
+      "heading": "التسجيل في اختبار KOVA المغلق",
+      "lang": "ar",
+      "page": "/status-ar.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "rtl",
+      "heading": "خطة الإصدار الأول",
+      "lang": "ar",
+      "page": "/roadmap-ar.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "rtl",
+      "heading": "التغييرات في التطبيق",
+      "lang": "ar",
+      "page": "/updates-ar.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "rtl",
+      "heading": "التواصل مع الفريق",
+      "lang": "ar",
+      "page": "/contact-ar.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "rtl",
+      "heading": "البيانات المالية على جهازك.",
+      "lang": "ar",
+      "page": "/security-ar.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "rtl",
+      "heading": "KOVA سياسة الخصوصية — فريميوم المحلي V1 — DRAFT",
+      "lang": "ar",
+      "page": "/privacy-ar.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "rtl",
+      "heading": "شروط KOVA — فريميوم محلي V1 — DRAFT",
+      "lang": "ar",
+      "page": "/terms-ar.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "rtl",
+      "heading": "تم إيقاف التحليلات.",
+      "lang": "ar",
+      "page": "/cookies-ar.html",
+      "scroll": 305,
+      "theme": "dark"
+    },
+    {
+      "client": 305,
+      "dir": "rtl",
+      "heading": "تصدير وحذف البيانات المحلية.",
+      "lang": "ar",
+      "page": "/delete-account-ar.html",
+      "scroll": 305,
+      "theme": "dark"
+    }
+  ],
+  "checks": [
+    "Escape nested detail restores income goal",
+    "Open preview resets to Home and disables Back; Escape at root remains safe",
+    {
+      "mobileFit": {
+        "bottom": 762.171875,
+        "h": 844,
+        "scroll": 375,
+        "top": 100.40625,
+        "w": 375
+      }
+    },
+    {
+      "heroFacts": {
+        "closedTest": true,
+        "cta": "mailto:contact@kovacompass.app?subject=KOVA%20Android%20beta",
+        "hero": "Budżet i wydatki\nw telefonie.",
+        "privacy": "Dane finansowe zapisujesz na telefonie — bez automatycznego wysyłania ich do chmury."
+      }
+    },
+    {
+      "menuResult": {
+        "expanded": "false",
+        "focus": "Podgląd aplikacji",
+        "hash": "#screens"
+      }
+    },
+    {
+      "faq": {
+        "open": true,
+        "hash": "#analysis-data",
+        "thresholds": true
+      }
+    },
+    {
+      "project": {
+        "statusTitle": "Zapisy do zamkniętego testu KOVA",
+        "roadmapTitle": "Plan pierwszego wydania",
+        "backTitle": "Zapisy do zamkniętego testu KOVA",
+        "theme": "dark"
+      }
+    },
+    {
+      "preferences": {
+        "ukStatus": {
+          "lang": "uk",
+          "page": "/status-uk.html",
+          "theme": "dark"
+        },
+        "ukRoot": {
+          "lang": "uk",
+          "page": "/index-uk.html",
+          "theme": "dark"
+        },
+        "auto": {
+          "auto": true,
+          "bg": "rgb(11, 12, 9)",
+          "mode": "auto",
+          "systemDark": true
+        }
+      }
+    },
+    {
+      "observedAssets": {
+        "total": 26,
+        "external": []
+      }
+    },
+    {
+      "lightbox": {
+        "asset": "assets/screenshots/current-20261202-work.png?v=b03775425fccebedf25f",
+        "counter": "4 / 11",
+        "label": "Podgląd aplikacji",
+        "open": true,
+        "unique": 11
+      },
+      "moved": "5 / 11",
+      "closed": {
+        "closed": true,
+        "focus": true
+      }
+    },
+    {
+      "story": {
+        "active": "1",
+        "asset": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-budgets-720.webp?v=b03775425fccebedf25f"
+      },
+      "off": {
+        "enhanced": false,
+        "static": 3
+      }
+    },
+    {
+      "finalCaption": {
+        "build": "c3798e34a8d0dcbe4118",
+        "caption": "Przychody · Wydatki · Przepływ netto",
+        "stage": {
+          "bottom": 812.96875,
+          "height": 713.328125,
+          "left": 856.5,
+          "right": 1177.5,
+          "top": 99.640625,
+          "width": 321,
+          "x": 856.5,
+          "y": 99.640625
+        }
+      }
+    }
+  ],
+  "finalViews": [
+    "home",
+    "accounts",
+    "transactions",
+    "recurring",
+    "reports",
+    "calendar",
+    "notes",
+    "work",
+    "settings",
+    "budgets",
+    "income-goal",
+    "income-detail",
+    "add-expense",
+    "more"
+  ],
+  "console": [],
+  "finalLanguages": [
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "pl",
+      "metadata": 124,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "zh",
+      "metadata": 45,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "yue",
+      "metadata": 45,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "es",
+      "metadata": 135,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "en",
+      "metadata": 121,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "rtl",
+      "lang": "ar",
+      "metadata": 110,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "hi",
+      "metadata": 103,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "bn",
+      "metadata": 96,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "pt",
+      "metadata": 131,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "ru",
+      "metadata": 106,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "uk",
+      "metadata": 106,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "ja",
+      "metadata": 58,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "rtl",
+      "lang": "pnb",
+      "metadata": 98,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "jv",
+      "metadata": 127,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "ko",
+      "metadata": 66,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "de",
+      "metadata": 124,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "fr",
+      "metadata": 131,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "te",
+      "metadata": 112,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "mr",
+      "metadata": 109,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "tr",
+      "metadata": 105,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "rtl",
+      "lang": "ur",
+      "metadata": 114,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "vi",
+      "metadata": 116,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "ta",
+      "metadata": 143,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "it",
+      "metadata": 121,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "rtl",
+      "lang": "fa",
+      "metadata": 111,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "sw",
+      "metadata": 115,
+      "scroll": 305,
+      "theme": "light"
+    },
+    {
+      "build": "c3798e34a8d0dcbe4118",
+      "client": 305,
+      "current": true,
+      "dir": "ltr",
+      "lang": "ms",
+      "metadata": 122,
+      "scroll": 305,
+      "theme": "light"
+    }
+  ],
+  "finalBuild": "c3798e34a8d0dcbe4118",
+  "finalHero": {
+    "build": "c3798e34a8d0dcbe4118",
+    "heroSrc": "http://127.0.0.1:4174/assets/screenshots/thumbs/current-20261201-home-360.webp?v=c3798e34a8d0dcbe4118",
+    "theme": "light",
+    "y": 0
+  }
+}

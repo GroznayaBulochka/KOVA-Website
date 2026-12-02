@@ -27,8 +27,10 @@ const forbidden = [/hello@kova\.app/i, /https:\/\/play\.google\.com\/store\/apps
 for (const [file, source] of searchable) for (const pattern of forbidden) if (pattern.test(source)) failures.push(`${file}: forbidden unverified claim ${pattern}`);
 
 const home = await readFile(join(root, 'index.html'), 'utf8');
+const release=JSON.parse(await readFile(join(root,'release-config.json'),'utf8'));
+const presentation=release.presentationEvidence.endsWith('-native/provenance.json')?JSON.parse(await readFile(join(root,release.presentationEvidence),'utf8')):null;
 if (!home.includes('href="workspace.html"')) failures.push('index.html: missing Workspace entry point');
-if (!home.includes('assets/screenshots/offline-demo-home.png')) failures.push('index.html: missing current Offline V1 demonstration screenshot');
+if (!home.includes(presentation?.screenshots.find(s=>s.id==='home').asset||'assets/screenshots/beta-nov21-home.png')) failures.push('index.html: missing verified beta demonstration screenshot');
 if (!home.includes('id="site-language"')) failures.push('index.html: missing main language selector');
 for (const legalPage of ['privacy.html', 'terms.html', 'cookies.html']) if (!home.includes(`href="${legalPage}"`)) failures.push(`index.html: missing visible ${legalPage} link`);
 

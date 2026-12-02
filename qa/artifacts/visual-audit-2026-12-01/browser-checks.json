@@ -1,0 +1,968 @@
+{
+  "scope": "Local build, embedded Chromium, not a physical phone",
+  "checks": [
+    "PageDown: spending → budget",
+    "PageDown: budget → income goal",
+    "PageUp: goal → budget",
+    "Manual motion off/on exposes static views",
+    "Manual Ukrainian selection persists on root navigation",
+    "Mobile menu focus and Escape, navigation to features",
+    "No-JS mobile menu, static footer and language link",
+    "Story CTA writes #screens history; Back restores goal stage",
+    "Static image lightbox opens and Escape restores focus"
+  ],
+  "locales": [
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "pl",
+      "scenes": [
+        "Wiesz, na co wydajesz",
+        "Widzisz, ile zostało w budżecie",
+        "Cel przychodu"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Finanse pod kontrolą.\nNa Twoich zasadach.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "zh",
+      "scenes": [
+        "看看你的钱去哪儿了",
+        "了解您的预算还剩下什么",
+        "收入目标"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "财务尽在掌握。\n按你的方式管理。",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "yue",
+      "scenes": [
+        "睇下你啲錢去咗邊",
+        "知道你嘅預算仲有啲咩",
+        "收入目標"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "財務盡在掌握。\n按你嘅方式管理。",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "es",
+      "scenes": [
+        "Mira a dónde va tu dinero",
+        "Sepa lo que queda en su presupuesto",
+        "Meta de ingresos"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Tus finanzas, bajo control.\nA tu manera.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "en",
+      "scenes": [
+        "See where your money goes",
+        "Know what is left in your budget",
+        "Income goal"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Finances in focus.\nOn your terms.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "rtl",
+      "features": 9,
+      "lang": "ar",
+      "scenes": [
+        "انظر أين تذهب أموالك",
+        "تعرف على ما تبقى في ميزانيتك",
+        "هدف الدخل"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "أموالك تحت السيطرة.\nبطريقتك الخاصة.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "hi",
+      "scenes": [
+        "देखें कि आपका पैसा कहां जाता है",
+        "जानिए आपके बजट में क्या बचा है",
+        "आय लक्ष्य"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "पैसों पर नियंत्रण।\nआपकी शर्तों पर।",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "bn",
+      "scenes": [
+        "দেখুন আপনার টাকা কোথায় যায়",
+        "আপনার বাজেটে কি বাকি আছে জেনে নিন",
+        "আয় লক্ষ্য"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "আর্থিক নিয়ন্ত্রণ আপনার হাতে।\nআপনার শর্তে।",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "pt",
+      "scenes": [
+        "Veja para onde vai seu dinheiro",
+        "Saiba o que resta no seu orçamento",
+        "Meta de receita"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Finanças sob controle.\nDo seu jeito.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "ru",
+      "scenes": [
+        "Посмотрите, куда идут ваши деньги",
+        "Видите, сколько осталось в бюджете",
+        "Цель дохода"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Финансы под контролем.\nНа ваших условиях.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "uk",
+      "scenes": [
+        "Подивіться, куди йдуть ваші гроші",
+        "Дізнайтеся, що залишилося у вашому бюджеті",
+        "Мета доходу"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Фінанси під контролем.\nНа ваших умовах.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "ja",
+      "scenes": [
+        "お金の行き先を確認する",
+        "予算内に何が残っているかを把握する",
+        "収入目標"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "お金の流れを把握。\n自分らしく管理。",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "rtl",
+      "features": 9,
+      "lang": "pnb",
+      "scenes": [
+        "ویکھو تیرے پیسے کتھے جاندے نیں",
+        "جان لو تہاڈے بجٹ چ کی بچیا اے",
+        "آمدنی دا مقصد"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "مالی معاملات قابو وچ۔\nتہاڈیاں شرطاں تے۔",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "jv",
+      "scenes": [
+        "Delengen menyang ngendi dhuwit sampeyan",
+        "Ngerti apa sing isih ana ing anggaran sampeyan",
+        "gol income"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Keuangan luwih cetha.\nKanthi caramu dhewe.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "ko",
+      "scenes": [
+        "돈이 어디로 가는지 확인하세요",
+        "예산에 남은 금액을 파악하세요",
+        "소득목표"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "재정을 한눈에.\n나만의 방식으로.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "de",
+      "scenes": [
+        "Sehen Sie, wohin Ihr Geld fließt",
+        "Wissen Sie, was in Ihrem Budget noch übrig ist",
+        "Einkommensziel"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Finanzen im Blick.\nNach deinen Regeln.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "fr",
+      "scenes": [
+        "Voyez où va votre argent",
+        "Sachez ce qui reste dans votre budget",
+        "Objectif de revenu"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Vos finances en main.\nÀ votre façon.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "te",
+      "scenes": [
+        "మీ డబ్బు ఎక్కడికి వెళుతుందో చూడండి",
+        "మీ బడ్జెట్‌లో ఏమి మిగిలి ఉందో తెలుసుకోండి",
+        "ఆదాయ లక్ష్యం"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "ఆర్థిక విషయాలు మీ నియంత్రణలో.\nమీ నిబంధనలతో.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "mr",
+      "scenes": [
+        "तुमचे पैसे कुठे जातात ते पहा",
+        "तुमच्या बजेटमध्ये काय शिल्लक आहे ते जाणून घ्या",
+        "उत्पन्नाचे ध्येय"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "आर्थिक व्यवहार नियंत्रणात.\nतुमच्या अटींवर.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "tr",
+      "scenes": [
+        "Paranızın nereye gittiğini görün",
+        "Bütçenizde ne kaldığını öğrenin",
+        "Gelir hedefi"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Finansınız kontrol altında.\nSizin koşullarınızla.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "rtl",
+      "features": 9,
+      "lang": "ur",
+      "scenes": [
+        "دیکھیں آپ کا پیسہ کہاں جاتا ہے۔",
+        "جانئے کہ آپ کے بجٹ میں کیا بچا ہے۔",
+        "آمدنی کا ہدف"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "مالی معاملات قابو میں۔\nآپ کی شرائط پر۔",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "vi",
+      "scenes": [
+        "Xem tiền của bạn đi đâu",
+        "Biết những gì còn lại trong ngân sách của bạn",
+        "Mục tiêu thu nhập"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Tài chính trong tầm tay.\nTheo cách của bạn.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "ta",
+      "scenes": [
+        "உங்கள் பணம் எங்கு செல்கிறது என்று பாருங்கள்",
+        "உங்கள் பட்ஜெட்டில் என்ன மிச்சம் இருக்கிறது என்பதை அறிந்து கொள்ளுங்கள்",
+        "வருமான இலக்கு"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "நிதி உங்கள் கட்டுப்பாட்டில்.\nஉங்கள் விருப்பப்படி.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "it",
+      "scenes": [
+        "Guarda dove vanno i tuoi soldi",
+        "Scopri cosa rimane nel tuo budget",
+        "Obiettivo di reddito"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Finanze sotto controllo.\nA modo tuo.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "rtl",
+      "features": 9,
+      "lang": "fa",
+      "scenes": [
+        "ببین پولت کجا میره",
+        "بدانید چه چیزی در بودجه شما باقی مانده است",
+        "هدف درآمدی"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "امور مالی در کنترل شما.\nبه روش خودتان.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "sw",
+      "scenes": [
+        "Angalia pesa zako zinakwenda wapi",
+        "Jua kilichobaki katika bajeti yako",
+        "Lengo la mapato"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Fedha chini ya udhibiti.\nKwa masharti yako.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    },
+    {
+      "dir": "ltr",
+      "features": 9,
+      "lang": "ms",
+      "scenes": [
+        "Lihat ke mana wang anda pergi",
+        "Ketahui apa yang tinggal dalam belanjawan anda",
+        "Matlamat pendapatan"
+      ],
+      "scrollWidth": 345,
+      "static": true,
+      "title": "Kewangan dalam kawalan.\nMengikut cara anda.",
+      "version": "1.0.9.0.2.0",
+      "w": 345
+    }
+  ],
+  "layouts": [
+    {
+      "client": 345,
+      "enhanced": false,
+      "h": 800,
+      "images": [
+        {
+          "display": "block",
+          "width": 277.1875
+        },
+        {
+          "display": "block",
+          "width": 277.1875
+        },
+        {
+          "display": "block",
+          "width": 277.1875
+        }
+      ],
+      "scrollWidth": 345,
+      "storyWidth": 305,
+      "w": 360
+    },
+    {
+      "client": 375,
+      "enhanced": false,
+      "h": 844,
+      "images": [
+        {
+          "display": "block",
+          "width": 300.296875
+        },
+        {
+          "display": "block",
+          "width": 300.296875
+        },
+        {
+          "display": "block",
+          "width": 300.296875
+        }
+      ],
+      "scrollWidth": 375,
+      "storyWidth": 335,
+      "w": 390
+    },
+    {
+      "client": 753,
+      "enhanced": false,
+      "h": 1024,
+      "images": [
+        {
+          "display": "block",
+          "width": 310
+        },
+        {
+          "display": "block",
+          "width": 310
+        },
+        {
+          "display": "block",
+          "width": 310
+        }
+      ],
+      "scrollWidth": 753,
+      "storyWidth": 689,
+      "w": 768
+    },
+    {
+      "active": "1",
+      "client": 1009,
+      "enhanced": true,
+      "h": 768,
+      "images": [
+        {
+          "display": "none",
+          "width": 0
+        },
+        {
+          "display": "none",
+          "width": 0
+        },
+        {
+          "display": "none",
+          "width": 0
+        }
+      ],
+      "scrollWidth": 1009,
+      "storyWidth": 448.5,
+      "w": 1024
+    },
+    {
+      "active": "1",
+      "client": 1265,
+      "enhanced": true,
+      "h": 720,
+      "images": [
+        {
+          "display": "none",
+          "width": 0
+        },
+        {
+          "display": "none",
+          "width": 0
+        },
+        {
+          "display": "none",
+          "width": 0
+        }
+      ],
+      "scrollWidth": 1265,
+      "storyWidth": 576.5,
+      "w": 1280
+    },
+    {
+      "active": "1",
+      "client": 1425,
+      "enhanced": true,
+      "h": 900,
+      "images": [
+        {
+          "display": "none",
+          "width": 0
+        },
+        {
+          "display": "none",
+          "width": 0
+        },
+        {
+          "display": "none",
+          "width": 0
+        }
+      ],
+      "scrollWidth": 1425,
+      "storyWidth": 596,
+      "w": 1440
+    }
+  ],
+  "subpages": [
+    {
+      "footer": 3,
+      "h1": "Codzienne finanse. Wydanie w przygotowaniu.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 345,
+      "theme": "light",
+      "url": "/status.html",
+      "w": 345
+    },
+    {
+      "footer": 3,
+      "h1": "Przydatne pierwsze wydanie. Miejsce na rozwój.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 345,
+      "theme": "light",
+      "url": "/roadmap.html",
+      "w": 345
+    },
+    {
+      "footer": 3,
+      "h1": "Darmowa baza. Opcjonalne Premium. Lokalne finanse.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 345,
+      "theme": "light",
+      "url": "/updates.html",
+      "w": 345
+    },
+    {
+      "footer": 3,
+      "h1": "Porozmawiajmy o KOVA.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 345,
+      "theme": "light",
+      "url": "/contact.html",
+      "w": 345
+    },
+    {
+      "footer": 3,
+      "h1": "Prywatność jest dla nas najważniejsza.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 345,
+      "theme": "light",
+      "url": "/security.html",
+      "w": 345
+    },
+    {
+      "footer": 3,
+      "h1": "Polityka prywatności KOVA — LOCAL FREEMIUM V1 — DRAFT",
+      "header": 1,
+      "lang": "pl",
+      "sw": 345,
+      "theme": "light",
+      "url": "/privacy.html",
+      "w": 345
+    },
+    {
+      "footer": 3,
+      "h1": "Regulamin KOVA — LOCAL FREEMIUM V1 — DRAFT",
+      "header": 1,
+      "lang": "pl",
+      "sw": 345,
+      "theme": "light",
+      "url": "/terms.html",
+      "w": 345
+    },
+    {
+      "footer": 3,
+      "h1": "Analityka jest wyłączona.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 345,
+      "theme": "light",
+      "url": "/cookies.html",
+      "w": 345
+    },
+    {
+      "footer": 3,
+      "h1": "Eksport i usuwanie danych lokalnych.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 345,
+      "theme": "light",
+      "url": "/delete-account.html",
+      "w": 345
+    },
+    {
+      "footer": 3,
+      "h1": "Codzienne finanse. Wydanie w przygotowaniu.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 1425,
+      "theme": "light",
+      "url": "/status.html",
+      "w": 1425
+    },
+    {
+      "footer": 3,
+      "h1": "Przydatne pierwsze wydanie. Miejsce na rozwój.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 1425,
+      "theme": "light",
+      "url": "/roadmap.html",
+      "w": 1425
+    },
+    {
+      "footer": 3,
+      "h1": "Darmowa baza. Opcjonalne Premium. Lokalne finanse.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 1425,
+      "theme": "light",
+      "url": "/updates.html",
+      "w": 1425
+    },
+    {
+      "footer": 3,
+      "h1": "Porozmawiajmy o KOVA.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 1425,
+      "theme": "light",
+      "url": "/contact.html",
+      "w": 1425
+    },
+    {
+      "footer": 3,
+      "h1": "Prywatność jest dla nas najważniejsza.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 1425,
+      "theme": "light",
+      "url": "/security.html",
+      "w": 1425
+    },
+    {
+      "footer": 3,
+      "h1": "Polityka prywatności KOVA — LOCAL FREEMIUM V1 — DRAFT",
+      "header": 1,
+      "lang": "pl",
+      "sw": 1425,
+      "theme": "light",
+      "url": "/privacy.html",
+      "w": 1425
+    },
+    {
+      "footer": 3,
+      "h1": "Regulamin KOVA — LOCAL FREEMIUM V1 — DRAFT",
+      "header": 1,
+      "lang": "pl",
+      "sw": 1425,
+      "theme": "light",
+      "url": "/terms.html",
+      "w": 1425
+    },
+    {
+      "footer": 3,
+      "h1": "Analityka jest wyłączona.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 1425,
+      "theme": "light",
+      "url": "/cookies.html",
+      "w": 1425
+    },
+    {
+      "footer": 3,
+      "h1": "Eksport i usuwanie danych lokalnych.",
+      "header": 1,
+      "lang": "pl",
+      "sw": 1425,
+      "theme": "light",
+      "url": "/delete-account.html",
+      "w": 1425
+    }
+  ],
+  "routes": [
+    {
+      "id": "add-expense",
+      "img": 720,
+      "shortcut": false,
+      "title": "Dodaj wydatek"
+    },
+    {
+      "id": "home",
+      "img": 720,
+      "shortcut": true,
+      "title": "Finanse na dziś"
+    },
+    {
+      "id": "more",
+      "img": 720,
+      "shortcut": false,
+      "title": "Więcej"
+    },
+    {
+      "id": "budgets",
+      "img": 720,
+      "shortcut": false,
+      "title": "Budżety i limity"
+    },
+    {
+      "id": "income-goal",
+      "img": 720,
+      "shortcut": false,
+      "title": "Cel przychodu"
+    },
+    {
+      "id": "income-detail",
+      "img": 720,
+      "shortcut": false,
+      "title": "Cel przychodu — Szczegóły"
+    },
+    {
+      "id": "income-goal",
+      "img": 720,
+      "shortcut": false,
+      "title": "Cel przychodu"
+    },
+    {
+      "id": "budgets",
+      "img": 720,
+      "shortcut": false,
+      "title": "Budżety i limity"
+    },
+    {
+      "id": "home",
+      "img": 720,
+      "shortcut": false,
+      "title": "Finanse na dziś"
+    },
+    {
+      "id": "more",
+      "img": 720,
+      "shortcut": false,
+      "title": "Więcej"
+    },
+    {
+      "id": "home",
+      "img": 720,
+      "shortcut": false,
+      "title": "Finanse na dziś"
+    },
+    {
+      "id": "more",
+      "img": 720,
+      "shortcut": false,
+      "title": "Więcej"
+    },
+    {
+      "id": "accounts",
+      "img": 720,
+      "shortcut": false,
+      "title": "Konta"
+    },
+    {
+      "id": "more",
+      "img": 720,
+      "shortcut": false,
+      "title": "Więcej"
+    },
+    {
+      "id": "transactions",
+      "img": 720,
+      "shortcut": false,
+      "title": "Transakcje"
+    },
+    {
+      "id": "more",
+      "img": 720,
+      "shortcut": false,
+      "title": "Więcej"
+    },
+    {
+      "id": "budgets",
+      "img": 720,
+      "shortcut": false,
+      "title": "Budżety i limity"
+    },
+    {
+      "id": "more",
+      "img": 720,
+      "shortcut": false,
+      "title": "Więcej"
+    },
+    {
+      "id": "recurring",
+      "img": 720,
+      "shortcut": false,
+      "title": "Stałe opłaty"
+    },
+    {
+      "id": "more",
+      "img": 720,
+      "shortcut": false,
+      "title": "Więcej"
+    },
+    {
+      "id": "reports",
+      "img": 720,
+      "shortcut": false,
+      "title": "Raporty · Pro"
+    },
+    {
+      "id": "more",
+      "img": 720,
+      "shortcut": false,
+      "title": "Więcej"
+    },
+    {
+      "id": "calendar",
+      "img": 720,
+      "shortcut": false,
+      "title": "Kalendarz finansowy · Pro"
+    },
+    {
+      "id": "more",
+      "img": 720,
+      "shortcut": false,
+      "title": "Więcej"
+    },
+    {
+      "id": "notes",
+      "img": 720,
+      "shortcut": false,
+      "title": "Notatki"
+    },
+    {
+      "id": "more",
+      "img": 720,
+      "shortcut": false,
+      "title": "Więcej"
+    },
+    {
+      "id": "work",
+      "img": 720,
+      "shortcut": false,
+      "title": "Praca i dochód"
+    },
+    {
+      "id": "more",
+      "img": 720,
+      "shortcut": false,
+      "title": "Więcej"
+    },
+    {
+      "id": "income-goal",
+      "img": 720,
+      "shortcut": false,
+      "title": "Cel przychodu"
+    },
+    {
+      "id": "more",
+      "img": 720,
+      "shortcut": false,
+      "title": "Więcej"
+    },
+    {
+      "id": "settings",
+      "img": 720,
+      "shortcut": false,
+      "title": "Ustawienia"
+    },
+    {
+      "id": "more",
+      "img": 720,
+      "shortcut": false,
+      "title": "Więcej"
+    }
+  ],
+  "staticFallback": {
+    "client": 375,
+    "footer": 3,
+    "images": [
+      {
+        "display": "block",
+        "width": 300.296875
+      },
+      {
+        "display": "block",
+        "width": 300.296875
+      },
+      {
+        "display": "block",
+        "width": 300.296875
+      }
+    ],
+    "languageFallback": "flex",
+    "menuFallback": "block",
+    "storyStatic": true,
+    "sw": 375,
+    "w": 390
+  },
+  "finalDevice": {
+    "bottom": 862.328125,
+    "height": 713.328125,
+    "left": 856.5,
+    "right": 1177.5,
+    "top": 149,
+    "width": 321,
+    "x": 856.5,
+    "y": 149
+  },
+  "consoleErrors": []
+}

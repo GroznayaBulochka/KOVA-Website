@@ -1,0 +1,80 @@
+{
+  "home": [
+    {"target":"add-expense","sourceBounds":[796,1822,1038,2064],"uiLabel":"Dodaj transakcję"},
+    {"target":"notes","sourceBounds":[301,2169,539,2295],"uiLabel":"Notatki"},
+    {"target":"more","sourceBounds":[778,2169,1017,2295],"uiLabel":"Więcej"}
+  ],
+  "more": [
+    {"target":"work","sourceBounds":[42,580,1038,820],"uiLabel":"Praca i dochód"},
+    {"target":"accounts","sourceBounds":[42,852,1038,1093],"uiLabel":"Konta"},
+    {"target":"reports","sourceBounds":[42,1397,1038,1690],"uiLabel":"Raporty"},
+    {"target":"calendar","sourceBounds":[42,1722,1038,1962],"uiLabel":"Kalendarz finansowy"},
+    {"target":"home","sourceBounds":[63,2169,301,2295],"uiLabel":"Home"},
+    {"target":"notes","sourceBounds":[301,2169,539,2295],"uiLabel":"Notatki"}
+  ],
+  "accounts": [
+    {"target":"back","sourceBounds":[42,99,168,225],"uiLabel":"Wstecz"},
+    {"target":"home","sourceBounds":[63,2169,301,2295],"uiLabel":"Home"},
+    {"target":"notes","sourceBounds":[301,2169,539,2295],"uiLabel":"Notatki"},
+    {"target":"more","sourceBounds":[778,2169,1017,2295],"uiLabel":"Więcej"}
+  ],
+  "transactions": [
+    {"target":"back","sourceBounds":[63,105,189,231],"uiLabel":"Wstecz"},
+    {"target":"add-expense","sourceBounds":[760,942,1017,1068],"uiLabel":"Dodaj"},
+    {"target":"home","sourceBounds":[63,2169,301,2295],"uiLabel":"Home"},
+    {"target":"notes","sourceBounds":[301,2169,539,2295],"uiLabel":"Notatki"},
+    {"target":"more","sourceBounds":[778,2169,1017,2295],"uiLabel":"Więcej"}
+  ],
+  "budgets": [
+    {"target":"back","sourceBounds":[37,84,163,210],"uiLabel":"Wstecz"},
+    {"target":"income-goal","sourceBounds":[548,236,1038,362],"uiLabel":"Cel przychodu"},
+    {"target":"home","sourceBounds":[63,2169,301,2295],"uiLabel":"Home"},
+    {"target":"notes","sourceBounds":[301,2169,539,2295],"uiLabel":"Notatki"},
+    {"target":"more","sourceBounds":[778,2169,1017,2295],"uiLabel":"Więcej"}
+  ],
+  "income-goal": [
+    {"target":"back","sourceBounds":[37,84,163,210],"uiLabel":"Wstecz"},
+    {"target":"budgets","sourceBounds":[42,236,532,362],"uiLabel":"Limit wydatków"},
+    {"target":"income-detail","sourceBounds":[42,1158,1038,1381],"uiLabel":"Wynagrodzenie"},
+    {"target":"home","sourceBounds":[63,2169,301,2295],"uiLabel":"Home"},
+    {"target":"notes","sourceBounds":[301,2169,539,2295],"uiLabel":"Notatki"},
+    {"target":"more","sourceBounds":[778,2169,1017,2295],"uiLabel":"Więcej"}
+  ],
+  "income-detail": [
+    {"target":"back","sourceBounds":[933,1334,1059,1460],"uiLabel":"Zamknij"}
+  ],
+  "recurring": [
+    {"target":"back","sourceBounds":[37,84,163,210],"uiLabel":"Wstecz"},
+    {"target":"home","sourceBounds":[63,2169,301,2295],"uiLabel":"Home"},
+    {"target":"notes","sourceBounds":[301,2169,539,2295],"uiLabel":"Notatki"},
+    {"target":"more","sourceBounds":[778,2169,1017,2295],"uiLabel":"Więcej"}
+  ],
+  "reports": [
+    {"target":"back","sourceBounds":[42,109,168,235],"uiLabel":"Wstecz"},
+    {"target":"home","sourceBounds":[63,2169,301,2295],"uiLabel":"Home"},
+    {"target":"notes","sourceBounds":[301,2169,539,2295],"uiLabel":"Notatki"},
+    {"target":"more","sourceBounds":[778,2169,1017,2295],"uiLabel":"Więcej"}
+  ],
+  "calendar": [
+    {"target":"back","sourceBounds":[37,87,163,213],"uiLabel":"Wstecz"},
+    {"target":"home","sourceBounds":[63,2169,301,2295],"uiLabel":"Home"},
+    {"target":"notes","sourceBounds":[301,2169,539,2295],"uiLabel":"Notatki"},
+    {"target":"more","sourceBounds":[778,2169,1017,2295],"uiLabel":"Więcej"}
+  ],
+  "notes": [
+    {"target":"home","sourceBounds":[63,2169,301,2295],"uiLabel":"Home"},
+    {"target":"more","sourceBounds":[778,2169,1017,2295],"uiLabel":"Więcej"}
+  ],
+  "work": [
+    {"target":"back","sourceBounds":[32,84,158,210],"uiLabel":"Wstecz"}
+  ],
+  "settings": [
+    {"target":"back","sourceBounds":[42,84,168,210],"uiLabel":"Wstecz"},
+    {"target":"home","sourceBounds":[63,2169,301,2295],"uiLabel":"Home"},
+    {"target":"notes","sourceBounds":[301,2169,539,2295],"uiLabel":"Notatki"},
+    {"target":"more","sourceBounds":[778,2169,1017,2295],"uiLabel":"Więcej"}
+  ],
+  "add-expense": [
+    {"target":"back","sourceBounds":[42,105,168,231],"uiLabel":"Wstecz"}
+  ]
+}

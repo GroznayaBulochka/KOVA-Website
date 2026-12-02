@@ -1,7 +1,7 @@
 {
   "home": {
     "skip": "跳到內容",
-    "tagline": "財務喺一個地方。",
+    "tagline": "個人財務記錄。",
     "language": "語言",
     "openMenu": "打開選單",
     "close": "閂咗",
@@ -11,9 +11,9 @@
     "navLegal": "文件",
     "navRoadmap": "路線圖",
     "heroKicker": "KOVA: Money & Budget · Android · Beta",
-    "heroTitle": "開支同預算。<br><em>工作收入。</em>",
-    "heroCopy": "KOVA 幫你整理日常財務：記低開支、規劃預算，睇下仲有幾多錢可以用嚟實現目標。按鐘出糧？將工作時數同預計收入連埋一齊，喺同一個地方睇晒成個月嘅收支。",
-    "heroPrivacy": "你嘅財務，由你掌握。我哋用心設計 KOVA，務求令財務資料留喺你自己部手機，唔會流向第三方。",
+    "heroTitle": "預算同開支<br><em>喺手機管理。</em>",
+    "heroCopy": "記錄開支同收入、設定限額同追蹤收入目標。KOVA Premium 亦可以根據工時同更表估算收入。",
+    "heroPrivacy": "財務記錄保留喺手機，唔會自動上載到雲端。",
     "projectStatus": "檢查項目狀態",
     "watchVideo": "睇下個應用程式",
     "pauseVideo": "暫停",
@@ -36,12 +36,12 @@
     "featureCalendar": "日曆",
     "featureCalendarCopy": "Pro · 將交帳單、收款同其他財務事項嘅日期放埋喺同一個日曆。",
     "featureReports": "報告",
-    "featureReportsCopy": "Pro · 比較收入同開支、了解趨勢，並查看按你嘅記錄計算嘅預測。",
+    "featureReportsCopy": "Pro · 睇收支報告同根據記錄歷史作出嘅預測。可用嘅分析取決於數據量。",
     "featureGoals": "目標",
-    "featureGoalsCopy": "設定儲蓄目標同所需金額，追蹤達成目標嘅進度。",
+    "featureGoalsCopy": "追蹤你嘅收入目標進度。",
     "clarityKicker": "個應用程式",
-    "clarityTitle": "睇吓入面 KOVA 。",
-    "clarityCopy": "附有示例資料嘅 KOVA 真實畫面。睇下點樣記錄開支、規劃預算同整理日常財務。",
+    "clarityTitle": "應用程式預覽",
+    "clarityCopy": "真實應用程式畫面，使用虛構數據。預覽只可以跳去部分畫面，唔可以儲存數據。",
     "clarityAccounts": "帳戶、交易同類別",
     "clarityReports": "報告同預測",
     "clarityWork": "工作同收入",
@@ -54,20 +54,20 @@
     "screenFeatures": "淺色主題",
     "screenFeaturesCopy": "同一個數據，唔同嘅外觀",
     "screenWork": "本地筆記",
-    "screenWorkCopy": "應用程式介面為英文 · 2026-10-29",
+    "screenWorkCopy": "虛構示範數據 · 2026-12-02",
     "securityKicker": "私隱",
-    "securityTitle": "私隱係我哋嘅首要任務。",
-    "securityCopy": "你嘅財務記錄會留喺呢部裝置。唔需要 KOVA 雲端帳戶、註冊或者財務雲端同步。 購物係透過 Google Play 檢查，而唔需要 KOVA 伺服器。喺連接咗檢查之後，存取權可以離線保持最多 48 個鐘。重新啟動或者有重大嘅時鐘變動需要再次檢查。呢個應用程式冇確切嘅訂閱到期日；請參閱 Google Play 。",
+    "securityTitle": "財務數據保留喺你嘅裝置。",
+    "securityCopy": "你嘅財務記錄會留喺呢部裝置。唔需要 KOVA 雲端帳戶、註冊或者財務雲端同步。 經 Google Play 驗證之後，Premium 離線可用時間最長為 48 小時。重新啟動或者系統時間有重大變動，就需要重新驗證。財務記錄同基本 Free 功能仍然可以使用。",
     "securityModel": "睇下安全性",
     "secureLocal": "本地加密",
     "secureOwner": "數據隔離",
     "secureOwnerCopy": "記錄會分配畀佢哋嘅擁有者",
     "secureNoBank": "冇銀行密碼",
     "secureNoBankCopy": "KOVA 連接唔到你嘅銀行",
-    "secureOnline": "你嘅數據，你嘅選擇",
+    "secureOnline": "備份同匯出",
     "secureOnlineCopy": "手動備份同匯出",
     "legalKicker": "文件",
-    "legalTitle": "KOVA 政策。",
+    "legalTitle": "文件同規則",
     "legalCopy": "應用程式私隱同訂閱條款係等待最終核准嘅草稿。呢個網站有獨立嘅 Cookie 同分析資料。",
     "privacyTitle": "私隱政策",
     "privacyCopy": "地方財政， Google Play 購買和支持。",
@@ -82,7 +82,7 @@
     "cookieSettings": "設定",
     "navFaq": "常見問題",
     "navStatus": "項目",
-    "galleryHint": "撳手機入面嘅按鈕，打開「更多」睇其他畫面。",
+    "galleryHint": "撳畫面上嘅可用按鈕，或者喺列表揀一個畫面。",
     "secureLocalCopy": "你部裝置上面嘅加密資料庫",
     "projectKicker": "第一個發佈",
     "projectHeading": "一個免費嘅基地。更多關於 Premium 。",
@@ -91,110 +91,120 @@
     "roadmapLink": "我哋做緊嘅嘢",
     "updatesLink": "最近嘅更新",
     "faqKicker": "好開心知道",
-    "faqTitle": "幾個簡單嘅答案。",
-    "faqCopy": "喺你開始用 KOVA 之前。",
+    "faqTitle": "應用程式相關問題",
+    "faqCopy": "關於可用性、數據同功能嘅資料。",
     "faqDownloadQ": "我可唔可以下載 KOVA 未？",
     "faqDownloadA": "KOVA 封閉測試開始招募. 請用你喺 Google Play 用開嘅電郵地址寄信，或者喺信入面寫低嗰個地址。唔好傳送密碼或財務資料。 如果獲選，你會另外收到邀請。應用程式仲未公開推出。",
     "faqOfflineQ": "呢個應用程式係咪可以喺冇互聯網嘅情況下運作？",
     "faqOfflineA": "財務記錄同埋自由基地喺本地運作。可選 Premium 購買，還原和存取刷新使用 Google Play 並需要連接。目前嘅 Premium 存取可能需要喺長達48小時或者重新啟動手機之後重新進行連線檢查。噉樣唔會刪除你嘅記錄，亦唔會阻止基本使用同匯出。冇提供金融雲端同步或者銀行連線。",
     "faqBankQ": "我需唔需要連接我嘅銀行戶口？",
-    "faqBankA": "唔係。 KOVA 唔會要求你提供銀行密碼。應用程式入面嘅帳戶有助整理你記錄嘅財務資料。",
+    "faqBankA": "唔係。 KOVA 唔會要求你提供銀行密碼。應用程式入面嘅帳戶有助整理你記錄嘅財務資料。 自願授予 Android 通知權限後，KOVA 會喺裝置上辨識部分付款。每項建議由你自己檢查同確認。",
     "faqEstimateQ": "預測同淨薪酬金額係咪有保證？",
     "faqEstimateA": "唔係。佢哋係根據記錄咗嘅數據同配置進行嘅估計。佢哋可能同實際嘅付款唔同，亦都唔會取代僱主文件或者個人建議。",
     "faqWebsiteQ": "呢個網站可唔可以存取我嘅財務？",
-    "faqWebsiteA": "唔係。個網站會介紹個項目，而且唔會連接到你手機上面嘅財務資料庫。可選嘅網站分析取決於你嘅同意。",
-    "altHome": "KOVA: 你今日嘅財務狀況 — 虛構嘅示範數據. 應用程式介面為英文",
-    "altProfile": "KOVA: 帳戶 — 虛構嘅示範數據. 應用程式介面為英文",
-    "altFeatures": "KOVA: 你今日嘅財務狀況 — 虛構嘅示範數據. 應用程式介面為英文",
-    "altWork": "KOVA: 工作同收入 · Pro — 應用程式介面為英文 · Pro · 2026-10-29",
+    "faqWebsiteA": "網站分析同分析 Cookie 已停用。網站無法存取應用程式入面嘅財務記錄。",
+    "altHome": "KOVA: 你今日嘅財務狀況 — 虛構示範數據",
+    "altProfile": "KOVA: 帳戶 — 虛構示範數據",
+    "altFeatures": "KOVA: 你今日嘅財務狀況 — 虛構示範數據",
+    "altWork": "KOVA: 工作同收入 · Pro — 虛構示範數據",
     "previous": "上一個畫面",
     "next": "下一個畫面",
     "navigation": "主要導航",
     "pageTitle": "KOVA — 財務集中喺一個地方",
     "faqFreeQ": "KOVA 會唔會免費？",
-    "faqFreeA": "KOVA Premium. 人生規劃師 · Pro. 價格記錄 · Pro. Vault · Pro. Premium 包括工作與收入、財務日曆、所有報告、收據掃描同稅務中心。基本記帳、筆記、加密、備份、還原同資料匯出仍然免費。 已儲存資料仍可存取。喺呢個模組進行新操作需要 Premium。備份同匯出仍然免費。 試用只會喺你確認購買 Google Play 提供畀你嘅合資格優惠後開始。 免費30日，之後 購買前 Google Play 顯示嘅價格（每月收費 / 每年收費一次）。如冇喺試用完結前取消，將自動續訂。可用資格由 Google Play 決定。",
-    "tourNote": "真實嘅應用程式畫面 · 虛構嘅示範資料 · 唔係錄影",
+    "faqFreeA": "KOVA Premium · 可選擇訂閱高級本地工具。日常財務、你嘅記錄同備份都係免費嘅。唔需要 KOVA 戶口。 當 Pro 結束嗰陣，你嘅記錄、基本功能、備份同普通匯出仍然可以使用。",
+    "tourNote": "真實應用程式畫面，使用虛構數據。預覽只可以跳去部分畫面，唔可以儲存數據。",
     "tourChapters": "揀個導覽畫面",
     "factAndroid": "Android 7.0 +",
     "factOffline": "自由基地",
     "factAccount": "可選嘅 Premium",
     "faqBackupQ": "我點樣保護我嘅數據或者換手機？",
-    "faqBackupA": "建立受密碼保護嘅手冊匯出，然後將佢安全噉儲存喺手機外面。匯入需要確認同埋取代所選設定檔嘅支援資料。呢個係部分副本，而唔係完整嘅應用程式圖片：包括嵌入式筆記圖片，但係外部附件同收據相片需要分開副本。發佈者唔可以喺雲端還原資料，亦唔可以恢復你嘅備份密碼。",
+    "faqBackupA": "手動設定密碼嘅備份包括支援嘅紀錄，同埋嵌入筆記嘅圖片及檔案；唔包括安裝金鑰、小工具設定或通知收件匣。保險庫附件或收據相片嘅連結唔包含檔案本身，要另外保存原件。獨立匯出嘅筆記（例如 TXT 或 ZIP）或收據 PDF 唔受備份密碼保護。分享前請核對內容、附件同收件人。 確認後，匯入會取代所選設定檔嘅支援資料；保留一份較早嘅副本，同埋檢查檔案同目的地設定檔。",
     "faqOcrQ": "收據掃描係咪可以離線運作？",
     "faqOcrA": "OCR 使用同應用程式捆綁嘅模型。影張相，或者透過 Android 挑選器喺你嘅相簿入面揀一張。識別可能會錯 — 喺儲蓄之前檢查金額、貨幣同日期。拒絕相機存取唔會阻止檔案選擇。 Pro: 已儲存資料仍可存取。喺呢個模組進行新操作需要 Premium。備份同匯出仍然免費。",
     "faqDeviceQ": "KOVA 係針對邊啲裝置同受眾？",
     "faqDeviceA": "KOVA 正為運行 Android 7.0或更高版本嘅 Android 手機做準備。 KOVA 介面支援 27 種語言；兼容性同語言審查仲進行緊。適合年滿 13 歲嘅用戶，視乎店舖同當地嘅要求而定。冇提供 iOS 或者手錶版本。",
     "aboutKicker": "咩係 KOVA ？",
-    "aboutTitle": "少啲錢嘅壓力。你嘅計劃有更多空間。",
-    "aboutCopy": "KOVA 係一個適用於日常個人理財嘅 Android 應用程式。將開支、預算同工作時間放埋一齊，噉你就可以睇到帳單之後剩低啲咩，同埋計劃下個月。",
-    "aboutAudience": "對於學生、打工仔同任何想對自己嘅錢作出更有意識嘅決定嘅人嚟講。",
-    "aboutForWhom": "KOVA 幫到你啲乜",
-    "aboutSpendingTitle": "睇下你啲錢去咗邊",
-    "aboutSpendingCopy": "記錄日常開支，然後按類別搵。了解邊啲費用對你嘅月份有最大嘅影響。",
-    "aboutGoalsTitle": "知道你嘅預算仲有啲咩",
-    "aboutGoalsCopy": "設定類別上限，同埋喺你嘅消費嗰陣檢查進度。計劃下一次購買，清楚睇到剩低嘅嘢。",
-    "aboutIncomeTitle": "計劃改變收入",
-    "aboutIncomeCopy": "Pro · 記錄工作時間同工資嚟估計收入。將你嘅工作時間表同每月預算納入一個計劃。",
+    "aboutTitle": "日常財務記錄。",
+    "aboutCopy": "KOVA 係一個用嚟手動記錄個人財務嘅 Android 應用程式。整理交易、帳戶同預算；收入唔固定嘅話，仲可以選用 Premium 工具。",
+    "aboutAudience": "適合想自己記錄財務嘅人，無論收入固定定係唔固定。",
+    "aboutForWhom": "應用程式功能",
+    "aboutSpendingTitle": "記錄開支",
+    "aboutSpendingCopy": "加入開支嘅金額、日期同類別。按類別睇返已記錄嘅交易。",
+    "aboutGoalsTitle": "開支限額",
+    "aboutGoalsCopy": "設定各個類別嘅限額，睇下今期用咗幾多同剩低幾多。",
+    "aboutIncomeTitle": "工時記錄",
+    "aboutIncomeCopy": "Pro · 記錄工時同工資率去估算收入。估算同實際出糧金額可能唔同。",
     "aboutPrivacy": "你嘅財務記錄會留喺呢部裝置。唔需要 KOVA 雲端帳戶、註冊或者財務雲端同步。 用 Google Play 還原支票購物。佢唔會還原或者同步財務記錄。 Premium 喺呢個安裝上面適用於跨本地設定檔。重新安裝同另一部裝置需要另外進行購買檢查。你可以透過 Google Play 更改你嘅計劃。",
-    "aboutAction": "請參閱 KOVA 嘅行動",
+    "aboutAction": "開啟畫面預覽",
     "gmailCompose": "用 Gmail 寫電郵",
     "followLaunch": "報名參加測試",
     "downloadApp": "喺 Google Play 上面攞到",
     "launchChannel": "contact@kovacompass.app · KOVA Android beta",
-    "workScreenNote": "應用程式介面為英文 · Pro · 2026-10-29",
+    "workScreenNote": "虛構示範數據 · Pro · 2026-12-02",
     "plansKicker": "計劃咗第一個發佈",
-    "plansTitle": "一個免費嘅基地。更多關於 Premium 。",
-    "plansCopy": "呢個係測試版。應用程式嘅部分部分仲喺度改良緊，可能會出現錯誤。 Pro 只包括下面列出嘅工具，而唔係未完成或者承諾嘅未來功能。買之前睇吓啲限制。 部分工具需要足夠嘅財務紀錄。稅務計算只適用於支援嘅國家同課稅年度。Premium 唔會加入雲端同步。",
+    "plansTitle": "Free 同 Premium 功能",
+    "plansCopy": "測試版可能有錯誤，消費者權利不受影響。 分析需要足夠數據。稅務工具只支援指定國家同年份。冇雲端同步。",
     "planFreeTitle": "KOVA Free",
-    "planFreeCopy": "每日記錄同控制你自己嘅數據。",
+    "planFreeCopy": "每日記錄同控制你自己嘅數據。 自願授予 Android 通知權限後，KOVA 會喺裝置上辨識部分付款。每項建議由你自己檢查同確認。",
     "planFreeOne": "帳戶、交易同類別",
-    "planFreeTwo": "預算 · 目標 · 定期付款 · 筆記",
+    "planFreeTwo": "預算 · 目標 · 定期付款 · 筆記 · 債務",
     "planFreeThree": "加密、備份同數據匯出",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "可選擇訂閱高級本地工具。日常財務、你嘅記錄同備份都係免費嘅。唔需要 KOVA 戶口。",
     "planPremiumOne": "工作同收入 · 財務日曆",
-    "planPremiumTwo": "報告 · 本地收據 OCR · 稅務中心",
-    "planPremiumThree": "金庫 · 人生規劃師 · 價格記錄",
+    "planPremiumTwo": "報告 · 預測 · KOVA 分數 · 淨值",
+    "planPremiumThree": "本地收據 OCR · 稅務中心 · 金庫 · 人生規劃師 · 價格記錄",
     "plansNote": "KOVA Premium · 試用只會喺你確認購買 Google Play 提供畀你嘅合資格優惠後開始。 免費30日，之後 購買前 Google Play 顯示嘅價格（每月收費 / 每年收費一次）。如冇喺試用完結前取消，將自動續訂。可用資格由 Google Play 決定。",
     "plansDetails": "睇吓訂閱草稿",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "KOVA 封閉測試開始招募",
+    "closingTitle": "KOVA 封閉測試報名",
     "closingCopy": "請用你喺 Google Play 用開嘅電郵地址寄信，或者喺信入面寫低嗰個地址。唔好傳送密碼或財務資料。 如果獲選，你會另外收到邀請。應用程式仲未公開推出。",
     "closingSecondary": "你亦可以喺 TikTok 搵到 KOVA 。",
     "forecastNote": "功能會隨住使用 KOVA 同加入所需資料而出現。Pro 都一樣：未有足夠相關歷史資料之前，訂閱唔會顯示依賴資料嘅分析。",
     "faqDataQ": "各種分析需要幾多數據？",
-    "faqDataA": "<p>你一開始就可以記錄開支同預算。基本報表需要最少 3 個唔同日子嘅 5 筆交易。</p><ul><li>浮動開支估算：最少觀察 7 日，同埋最近 3 個月有 2 筆開支。呢個只係一個計算部分嘅門檻，唔係成個 Premium 嘅門檻。</li><li>進階報表：最少 60 日歷史、75 筆交易、20 個有交易嘅日子，同埋最少 1 個預算或目標。全部條件都要符合。</li><li>預測：最少 90 日歷史、分佈喺 3 個唔同月份嘅 100 筆交易，同埋固定收入或定期付款（已記錄或偵測到）。全部條件都要符合。</li></ul><p>買 Premium 唔能夠代替所需歷史。系統會計入個人檔案嘅記錄，包括正確匯入嘅數據；淨係安裝日期唔夠。預測始終係估算。</p>"
+    "faqDataA": "<p>你一開始就可以記錄開支同預算。基本報表需要最少 3 個唔同日子嘅 5 筆交易。</p><ul><li>浮動開支估算：最少觀察 7 日，同埋最近 3 個月有 2 筆開支。呢個只係一個計算部分嘅門檻，唔係成個 Premium 嘅門檻。</li><li>進階報表：最少 60 日歷史、75 筆交易、20 個有交易嘅日子，同埋最少 1 個預算或目標。全部條件都要符合。</li><li>預測：最少 90 日歷史、分佈喺 3 個唔同月份嘅 100 筆交易，同埋固定收入或定期付款（已記錄或偵測到）。全部條件都要符合。</li></ul><p>買 Premium 唔能夠代替所需歷史。系統會計入個人檔案嘅記錄，包括正確匯入嘅數據；淨係安裝日期唔夠。預測始終係估算。</p>",
+    "storyGoalTitle": "收入目標",
+    "storyGoalCopy": "設定收入目標，追蹤所選期間嘅收入。呢個係獨立功能，開支唔會增加目標進度。",
+    "storyDemo": "虛構示範數據 · 開發版本 · 2026-12-01 – 2026-12-02",
+    "storyMotion": "捲動畫面動畫",
+    "betaVersionLabel": "開發版本",
+    "featurePaymentSuggestions": "付款建議",
+    "featurePaymentSuggestionsCopy": "自願授予 Android 通知權限後，KOVA 會喺裝置上辨識部分付款。每項建議由你自己檢查同確認。",
+    "featureAccounts": "戶口",
+    "featureAccountsCopy": "管理帳戶、結餘同帳戶顯示。可以獨立於結餘記錄紙幣同硬幣嘅數量。",
+    "galleryHistoricalNote": "預覽只展示部分畫面，唔可以輸入或者儲存數據。"
   },
   "slides": [
     {
       "title": "你今日嘅財務狀況",
-      "caption": "餘額、收入同最近嘅開支",
-      "copy": "KOVA 嘅真實主畫面，入面有虛構用戶 Marta 嘅本地記錄。呢個巡迴演出嘅每個畫面都有相同嘅財務歷史。"
+      "caption": "主要資訊主頁同每日概覽。",
+      "copy": "你嘅財務記錄會留喺呢部裝置。唔需要 KOVA 雲端帳戶、註冊或者財務雲端同步。"
     },
     {
       "title": "帳戶",
-      "caption": "經常戶口、儲蓄同現金",
-      "copy": "三個本地戶口組織日常財務。餘額包括購物、人工同埋你自己戶口之間嘅轉帳。冇銀行連線。"
+      "caption": "管理餘額同帳戶可見度。",
+      "copy": "管理帳戶、結餘同帳戶顯示。可以獨立於結餘記錄紙幣同硬幣嘅數量。"
     },
     {
       "title": "交易",
-      "caption": "半年嘅日常記錄",
-      "copy": "雜貨、咖啡、交通、租金同人工。唔同嘅金額同日期會創造出一個現實嘅歷史，而唔係一個相同嘅交易清單。"
+      "caption": "追蹤開支、收入、轉賬同退款。",
+      "copy": "加入開支嘅金額、日期同類別。按類別睇返已記錄嘅交易。"
     },
     {
       "title": "預算同限制",
-      "caption": "支出計劃同現時嘅使用情況",
-      "copy": "食物、娛樂同交通嘅月限額比較計劃同記錄咗嘅開支。金額嚟自同一個示範個人檔案。"
+      "caption": "設定限制同追蹤每月進度。",
+      "copy": "設定各個類別嘅限額，睇下今期用咗幾多同剩低幾多。"
     },
     {
       "title": "定期付款",
-      "caption": "租金、互聯網、電話同訂閱",
+      "caption": "追蹤訂閱、租金同重複帳單。",
       "copy": "經常性帳單有自己嘅到期日同付款記錄。 KOVA 整理記錄；佢唔會轉帳或者收錢。"
     },
     {
       "title": "報告 · Pro",
-      "caption": "記錄咗嘅條目摘要",
-      "copy": "圖表同摘要係由 KOVA 喺本地交易中計算出嚟。呢啲數據係虛構嘅，但係個螢幕同計算係嚟自執行緊嘅應用程式。"
+      "caption": "收入 · 開支 · 淨現金流",
+      "copy": "睇收支報告同根據記錄歷史作出嘅預測。可用嘅分析取決於數據量。"
     },
     {
       "title": "財務日曆 · Pro",
@@ -204,7 +214,7 @@
     {
       "title": "筆記",
       "caption": "計劃、清單同日常詳情",
-      "copy": "緊急基金計劃同週末旅行筆記，同財務一齊儲存喺當地。呢個係示範內容，唔係其他人嘅私人筆記。"
+      "copy": "捕捉筆記、想法同埋連結嘅財務背景。"
     }
   ],
   "shell": {
@@ -253,9 +263,9 @@
     },
     "status": {
       "label": "項目狀態",
-      "title": "你嘅日常財務。發佈中嘅版本。",
+      "title": "KOVA 封閉測試報名",
       "intro": "KOVA 封閉測試開始招募. 如果獲選，你會另外收到邀請。應用程式仲未公開推出。",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "badge": "2026-12-01 · 開發版本 1.0.9.0.2.0 (16)",
       "cards": [
         [
           "第一個發佈會帶嚟啲咩",
@@ -267,7 +277,7 @@
         ],
         [
           "你嘅財務保持喺本地",
-          "KOVA 將財務記錄儲存喺你嘅手機上面。 Google Play 分別處理可選嘅訂閱購買、還原同存取檢查。冇提供金融雲端同步或者銀行連線。"
+          "KOVA 將財務記錄儲存喺你嘅手機上面。 Google Play 分別處理可選嘅訂閱購買、還原同存取檢查。冇提供金融雲端同步或者銀行連線。 自願授予 Android 通知權限後，KOVA 會喺裝置上辨識部分付款。每項建議由你自己檢查同確認。"
         ],
         [
           "KOVA 封閉測試開始招募",
@@ -296,7 +306,7 @@
     },
     "roadmap": {
       "label": "路線圖",
-      "title": "一個有用嘅第一版，仲有成長空間。",
+      "title": "首個版本計劃",
       "intro": "第一個版本結合咗免費嘅本地基礎同埋可選嘅 Premium 。以下係我哋喺推出前準備緊嘅嘢，冇未確認嘅截止日期。",
       "badge": "首發 · Android",
       "cards": [
@@ -330,7 +340,7 @@
     },
     "security": {
       "label": "私隱同安全",
-      "title": "私隱係我哋嘅首要任務。",
+      "title": "財務數據保留喺你嘅裝置。",
       "intro": "我哋努力令 KOVA 盡量安全。財務記錄會保留喺你部手機上面。可選嘅 Play 購買同呢個網站有獨立嘅數據流，下面會講解。",
       "badge": "本地財政 · 單獨選擇性購買",
       "cards": [
@@ -352,11 +362,15 @@
         ],
         [
           "呢個網站係獨立嘅",
-          "網站分析同分析 Cookie 已停用。網站可以記住語言，但無法存取應用程式入面嘅財務記錄。"
+          "網站分析同分析 Cookie 已停用。網站可以記住語言，但無法存取應用程式入面嘅財務記錄。 如果你手動揀淺色或者深色模式，呢個偏好會儲存喺本機嘅瀏覽器入面。自動模式唔會儲存主題偏好。"
         ],
         [
           "安全報告",
           "使用應用程式同 Android 版本同步驟，用例子資料聯絡 contact@kovacompass.app 。唔好傳送密碼、購買憑證、完整備份或者真實嘅財務記錄。"
+        ],
+        [
+          "付款建議",
+          "自願授予 Android 通知權限後，KOVA 會喺裝置上辨識部分付款。每項建議由你自己檢查同確認。 只支援部分 Google Wallet 同支援嘅銀行應用程式 格式，唔會讀短訊、電郵或存取銀行。收入同支出要你確認。退款同轉帳請用一般手動流程。已撤銷、拒絕、待處理或唔清晰嘅事件唔會產生交易。請核對方向、金額、貨幣、帳戶同分類。呢個係輔助工具，唔係銀行月結單。 需要通知存取權限。 你匯出嘅加密備份可能包含呢啲建議。 你可以喺設定關閉偵測。"
         ]
       ],
       "actions": [
@@ -376,10 +390,14 @@
     },
     "updates": {
       "label": "更新",
-      "title": "一個免費嘅基地。可選 Premium 。地方財政。",
-      "intro": "總覽頁加返快捷操作同月曆日期選擇。撳開開支類別就可以睇嗰個類別嘅交易。",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "title": "應用程式改動",
+      "intro": "管理帳戶、結餘同帳戶顯示。可以獨立於結餘記錄紙幣同硬幣嘅數量。 設定收入目標，追蹤所選期間嘅收入。呢個係獨立功能，開支唔會增加目標進度。",
+      "badge": "2026-12-01 · 開發版本 1.0.9.0.2.0 (16)",
       "cards": [
+        [
+          "2026-12-01 · 開發版本 1.0.9.0.2.0 (16)",
+          "管理餘額同帳戶可見度。 獨立記錄收支入面嘅紙幣張數，唔影響結餘計算。 硬幣同紙幣、結餘分開記錄。 只會計入你手動分配畀呢個目標或上限嘅交易。 自動計入所有已選戶口嘅交易。 自動計入已選類別同子類別嘅交易。 自願授予 Android 通知權限後，KOVA 會喺裝置上辨識部分付款。每項建議由你自己檢查同確認。"
+        ],
         [
           "2026-11-25 · Android 1.0.9.0.0.1 (13)",
           "KOVA 封閉測試開始招募. 如果獲選，你會另外收到邀請。應用程式仲未公開推出。"
@@ -427,7 +445,7 @@
     },
     "contact": {
       "label": "聯絡人",
-      "title": "我哋講下 KOVA 。",
+      "title": "聯絡團隊",
       "intro": "有關應用程式嘅問題、問題定係私隱？寫信畀下面嘅聯絡人。關注現有 KOVA 頻道，獲取推出消息。",
       "badge": "KOVA Development · 項目品牌",
       "cards": [
@@ -527,7 +545,7 @@
   "legal": {
     "language": "語言",
     "back": "屋企",
-    "source": "KOVA 應用程式所用嘅內容",
+    "source": "網站上較早嘅文件草案",
     "loading": "載入緊文件 …",
     "error": "個文件加載唔到。",
     "privacy": "私隱",
@@ -553,8 +571,8 @@
     },
     "descriptions": {
       "404": "呢個 KOVA 頁面唔存在。返去應用程式概覽、更新或者聯絡人。",
-      "index": "用 KOVA 為 Android 計劃開支、預算同工作收入。本地財務數據，一個免費嘅基礎同埋可選嘅 Premium 。準備中嘅首次公開發佈。",
-      "status": "針對 Android 嘅 KOVA 正準備緊一個免費底座同可選嘅 Premium 嘅第一版。睇下範圍、進度同推出渠道。下載仲未有得用。",
+      "index": "KOVA Android 應用程式：喺裝置上手動記錄開支、收入同預算。封閉測試版接受報名。",
+      "status": "KOVA 封閉測試開始招募. 如果獲選，你會另外收到邀請。應用程式仲未公開推出。",
       "roadmap": "跟住準備 KOVA 嘅 Android 發佈：一個免費嘅本地基地、可選嘅 Premium 、最後檢查同埋 Google Play 。冇未確認嘅推出日期。",
       "updates": "KOVA 項目更新：離線 Android 財務、真實嘅應用程式畫面、資料匯出同埋第一次公開發佈嘅進度。",
       "security": "財務資料留喺你部手機。了解 KOVA 點樣喺本機保護資料。網站分析同分析 Cookie 已停用。",
@@ -573,5 +591,5 @@
     "language": "網站語言",
     "pendingDecision": "喺發佈之前等緊擁有者確認"
   },
-  "cookies": "<section data-doc-lang=\"yue\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>分析功能已停用。</h1><p>網站唔會啟動 Google Analytics 或分析 Cookie，就算你之前同意咗都一樣。</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>我哋會記住你揀嘅語言。技術 Cookie 亦可能用嚟記住分析功能已停用。</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>你下次瀏覽時，之前嘅分析 Cookie 會被刪除。呢個操作唔會刪除已經傳送畀 Google 嘅資料。</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=yue\" data-shell-label=\"privacy\">私隱政策</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"yue\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>分析功能已停用。</h1><p>網站唔會啟動 Google Analytics 或分析 Cookie，就算你之前同意咗都一樣。</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>我哋會記住你揀嘅語言。技術 Cookie 亦可能用嚟記住分析功能已停用。</p><p data-theme-preference-disclosure>如果你手動揀淺色或者深色模式，呢個偏好會儲存喺本機嘅瀏覽器入面。自動模式唔會儲存主題偏好。</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>你下次瀏覽時，之前嘅分析 Cookie 會被刪除。呢個操作唔會刪除已經傳送畀 Google 嘅資料。</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=yue\" data-shell-label=\"privacy\">私隱政策</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

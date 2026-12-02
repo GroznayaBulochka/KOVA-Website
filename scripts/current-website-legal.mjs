@@ -5,6 +5,12 @@ import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 const root=fileURLToPath(new URL('..',import.meta.url));
 const decode=s=>s.replace(/^<!\[CDATA\[|\]\]>$/g,'').replaceAll('&amp;','&').replaceAll('&lt;','<').replaceAll('&gt;','>').replaceAll('&quot;','"').replaceAll('&apos;',"'").replaceAll("\\'","'").replaceAll('\\"','"').replaceAll('\\n',' ');
+// App drafts and website drafts now have separate authorization boundaries.
+// The owner supplied a correspondence address on 29 November for local drafts
+// only. A later source revision is not permission to copy that data to a site.
+export function websiteDraftsMayBeMirrored(owner) {
+ return owner?.publicationAuthorized===true&&owner?.legalReviewComplete===true&&owner?.effectiveDateApproved===true&&owner?.publisher?.privateAddressPublicationAuthorized===true;
+}
 export async function currentAppProductStrings(lang) {
  const folder=lang==='en'?'values':({pnb:'values-b+pnb',yue:'values-b+yue',zh:'values-zh-rCN'}[lang]||'values-'+lang);
  const resources={};

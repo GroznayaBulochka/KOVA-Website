@@ -23,7 +23,7 @@
   const renderHeader = (lang, page, selectHtml) => {
     const copy=labels[lang];
     const active=projectPages.includes(page)?'project':page==='security'?'security':page==='index'?'product':null;
-    return `<header class="topbar public-header"><a class="brand" href="${page==='index'?'#top':'index.html'}" aria-label="KOVA"><img src="assets/logo.svg" alt="" width="40" height="40"><b>KOVA</b></a><nav class="main-nav public-nav" id="public-nav" aria-label="${escape(copy.menu)}">${primaryLinks.map(([key,href])=>`<a href="${page==='index'&&href.startsWith('index.html#')?href.slice(10):href}" data-header-key="${key}"${active===key?' aria-current="true"':''}>${escape(copy[key])}</a>`).join('')}</nav><div class="header-actions public-header-actions"><label class="site-language"><span class="sr-only">${escape(copy.language)}</span>${selectHtml}</label><button class="menu-button public-menu" type="button" aria-expanded="false" aria-controls="public-nav" aria-label="${escape(copy.menu)}"><span></span><span></span><span></span></button></div></header>`;
+    return `<header class="topbar public-header"><a class="brand" href="${page==='index'?'#top':'index.html'}" aria-label="KOVA"><img src="assets/logo.svg" alt="" width="40" height="40"><b>KOVA</b></a><nav class="main-nav public-nav" id="public-nav" tabindex="-1" aria-label="${escape(copy.menu)}">${primaryLinks.map(([key,href])=>`<a href="${page==='index'?(key==='security'?'#security':href.startsWith('index.html#')?href.slice(10):href):href}" data-header-key="${key}"${active===key?` aria-current="${page==='index'?'location':'true'}"`:''}>${escape(copy[key])}</a>`).join('')}<a class="menu-close-fallback" data-shell-label="skip" href="#main">${escape(copy.skip)}</a></nav><div class="header-actions public-header-actions"><a class="language-fallback" href="#site-languages" data-shell-label="language">${escape(copy.language)}</a><label class="site-language"><span class="sr-only">${escape(copy.language)}</span>${selectHtml}</label><a class="menu-fallback" href="#public-nav" aria-label="${escape(copy.menu)}"><span></span><span></span><span></span></a><button class="menu-button public-menu" type="button" aria-expanded="false" aria-controls="public-nav" aria-label="${escape(copy.menu)}"><span></span><span></span><span></span></button></div></header>`;
   };
   const renderContext = (lang,page) => {
     if(page==='index') return '';
@@ -33,6 +33,13 @@
     const current=copy[key] || '404';
     const links=project?projectLinks:information?informationLinks:[];
     return `<nav class="page-trail" aria-label="${escape(copy.menu)}"><a href="index.html">${escape(copy.home)}</a>${group?`<span aria-hidden="true">›</span><span>${escape(copy[group])}</span>`:''}<span aria-hidden="true">›</span><span aria-current="page">${escape(current)}</span></nav>${links.length?`<nav class="section-nav" aria-label="${escape(copy[group])}">${links.map(([label,href])=>`<a href="${href}"${href===page+'.html'?' aria-current="page"':''}>${escape(copy[label])}</a>`).join('')}</nav>`:''}`;
+  };
+  // The same complete, localized footer is emitted by the static generator and
+  // by a source preview. Navigation therefore does not depend on JavaScript.
+  const renderFooter = lang => {
+    const copy=labels[lang];
+    const groups = [['product',[['features','index.html#features'],['screens','index.html#screens'],['faq','index.html#faq']]],['project',projectLinks],['legal',[['security','security.html'],...informationLinks]]];
+    return `<footer class="public-footer"><div class="footer-grid"><div class="footer-about"><a class="brand" href="index.html"><img src="assets/logo.svg" width="40" height="40" alt=""><b>KOVA</b></a><p data-shell-label="tagline">${escape(copy.tagline)}</p><span class="footer-status" data-shell-label="note">${escape(copy.note)}</span><p class="publisher-line"><span>KOVA Development · Vadyslav Konohrai</span><a href="mailto:contact@kovacompass.app">contact@kovacompass.app</a></p>${socialLinks}</div>${groups.map(([heading,links])=>`<nav aria-label="${escape(copy[heading])}"><h2 data-shell-label="${heading}">${escape(copy[heading])}</h2>${links.map(([key,href])=>`<a href="${href}" data-shell-label="${key}">${escape(copy[key])}</a>`).join('')}</nav>`).join('')}</div><div class="footer-bottom"><span>© ${new Date().getFullYear()} KOVA</span><a href="cookies.html" data-shell-settings data-cookie-settings data-shell-label="cookies">${escape(copy.cookies)}</a><a href="#main" data-back-top>${icon('chevron-left')}<span data-shell-label="top">${escape(copy.top)}</span></a></div></footer>`;
   };
   window.addEventListener?.('kova:locale-loaded', ({detail:{code,data}}) => {labels[code]=data.shell;});
   const page = window.KOVA_ROUTES?.parse()?.page || document.body.dataset.projectPage || (document.body.dataset.legalDocument==='privacy-policy'?'privacy':document.body.dataset.legalDocument==='terms-of-service'?'terms':document.querySelector('[data-document-language]')?'cookies':'index');
@@ -45,33 +52,47 @@
   const language=previousHeader.querySelector('select');
   const workspace=previousHeader.querySelector('[data-local-workspace]');
   const initialLanguage=document.documentElement.lang in labels?document.documentElement.lang:'pl';
-  previousHeader.outerHTML=renderHeader(initialLanguage,page,language.outerHTML);
-  const header=document.querySelector('.public-header');
+  let header=previousHeader;
+  if(!header.classList.contains('public-header')){
+    previousHeader.outerHTML=renderHeader(initialLanguage,page,language.outerHTML);
+    header=document.querySelector('.public-header');
+    header.querySelector('select').replaceWith(language);
+  }
   window.KOVA_THEME?.mount(header);
-  header.querySelector('select').replaceWith(language);
   const nav=header.querySelector('.public-nav'),toggle=header.querySelector('.public-menu');
   const closeMenu=(focus=false)=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false');if(focus)toggle.focus();};
-  toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});
-  nav.addEventListener('click',event=>{if(event.target.closest('a'))closeMenu();});
+  toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));if(open)nav.querySelector('a')?.focus({preventScroll:true});});
+  nav.addEventListener('click',event=>{
+    const link=event.target.closest('a');if(!link)return;
+    const wasOpen=nav.classList.contains('open');closeMenu();
+    if(!wasOpen||event.defaultPrevented||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button>0)return;
+    const destination=new URL(link.href,location.href),current=new URL(location.href);
+    if(destination.origin!==current.origin||destination.pathname!==current.pathname||destination.search!==current.search||!destination.hash)return;
+    let target;
+    try {target=document.getElementById(decodeURIComponent(destination.hash.slice(1)));}catch{}
+    if(!target){toggle.focus({preventScroll:true});return;}
+    // Let the browser preserve the native hash and history entry, then give
+    // keyboard and screen-reader users a visible destination for their focus.
+    const heading=target.matches('main,h1,h2,h3,[tabindex]')?target:target.querySelector('h1,h2,h3')||target;
+    if(!heading.hasAttribute('tabindex'))heading.setAttribute('tabindex','-1');
+    requestAnimationFrame(()=>heading.focus({preventScroll:true}));
+  });
   document.addEventListener('keydown',event=>{if(event.key==='Escape'&&nav.classList.contains('open')){event.preventDefault();closeMenu(true);}});
-  document.addEventListener('pointerdown',event=>{if(!header.contains(event.target))closeMenu();});
+  document.addEventListener('pointerdown',event=>{if(!nav.contains(event.target)&&!toggle.contains(event.target))closeMenu();});
+  header.addEventListener('focusout',event=>{if(!header.contains(event.relatedTarget))closeMenu();});
   const wide=matchMedia('(min-width:1201px)');wide.addEventListener('change',()=>{if(wide.matches)closeMenu();});
+  header.dataset.menuReady='';
   let context=main.querySelector('[data-site-context]');
   if(page!=='index'&&!context){main.querySelector('.document-back')?.remove();context=document.createElement('div');context.dataset.siteContext='';main.prepend(context);}
 
   let footer = document.querySelector('footer');
-  if (!footer) { footer = document.createElement('footer'); document.body.append(footer); }
-  footer.className = 'public-footer';
-  footer.innerHTML = `<div class="footer-grid"><div class="footer-about"><a class="brand" href="index.html"><img src="assets/logo.svg" width="40" height="40" alt="KOVA"><b>KOVA</b></a><p data-shell-label="tagline"></p><span class="footer-status" data-shell-label="note"></span></div>${[
-    ['product', [['features','index.html#features'],['screens','index.html#screens'],['faq','index.html#faq']]],
-    ['project', [['status','status.html'],['roadmap','roadmap.html'],['updates','updates.html'],['contact','contact.html']]],
-    ['legal', [['security','security.html'],['privacy','privacy.html'],['terms','terms.html'],['cookies','cookies.html'],['deletion','delete-account.html']]]
-  ].map(([heading, links]) => `<nav aria-label="${heading}"><h2 data-shell-label="${heading}"></h2>${links.map(([key,href])=>`<a href="${href}" data-shell-label="${key}"></a>`).join('')}</nav>`).join('')}</div><div class="footer-bottom"><span>© ${new Date().getFullYear()} KOVA</span><a href="index.html?cookies=settings" data-shell-settings data-shell-label="settings"></a><a href="#" data-back-top>${icon('chevron-left')}<span data-shell-label="top"></span></a></div>`;
+  if (!footer?.querySelector('.footer-grid')) {
+    const template=document.createElement('template');template.innerHTML=renderFooter(initialLanguage);
+    const next=template.content.firstElementChild;
+    if(footer)footer.replaceWith(next);else document.body.append(next);
+    footer=next;
+  }
   footer.querySelector('[data-back-top]').href = `#${main?.id || 'main'}`;
-  const publisher = document.createElement('p'); publisher.className = 'publisher-line';
-  publisher.innerHTML = 'KOVA Development<br>Vadyslav Konohrai · <a href="mailto:contact@kovacompass.app">contact@kovacompass.app</a>';
-  footer.querySelector('.footer-about').append(publisher);
-  footer.querySelector('.footer-about').insertAdjacentHTML('beforeend',socialLinks);
   if(workspace){workspace.setAttribute('aria-label','Workspace');footer.querySelector('.footer-about').append(workspace);}
   // Analytics is paused: link to the current disclosure, not an opt-in dialog.
   footer.querySelector('[data-shell-settings]').href = 'cookies.html';
@@ -88,11 +109,19 @@
     const copy = labels[lang];
     document.querySelectorAll('[data-shell-label]').forEach(node => { node.textContent = copy[node.dataset.shellLabel]; });
     footer.querySelectorAll('nav').forEach(nav => nav.setAttribute('aria-label', nav.querySelector('h2').textContent));
-    document.querySelectorAll('select').forEach(select => { if (!select.closest('[data-task-dialog]')) select.setAttribute('aria-label', copy.language); });
+    const languageLinks=document.getElementById('site-languages');
+    if(languageLinks){
+      languageLinks.setAttribute('aria-label',copy.language);
+      languageLinks.querySelector('p').textContent=copy.language;
+      for(const link of languageLinks.querySelectorAll('[data-language-link]')){
+        if(link.lang===lang)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');
+      }
+    }
+    header.querySelectorAll('select').forEach(select => select.setAttribute('aria-label', copy.language));
     const languageLabel=header.querySelector('.sr-only');
     if(languageLabel)languageLabel.textContent=copy.language;
     nav.setAttribute('aria-label',copy.menu);toggle.setAttribute('aria-label',copy.menu);
-    const section={about:'product',features:'features',screens:'screens',faq:'faq','analysis-data':'faq'}[location.hash.slice(1)] || 'product';
+    const section={about:'product','story-spending':'product','story-budget':'product','story-goal':'product',features:'features',screens:'screens',plans:'features',security:'security',faq:'faq','analysis-data':'faq'}[location.hash.slice(1)] || 'product';
     const active=projectPages.includes(page)?'project':page==='security'?'security':page==='index'?section:null;
     for(const link of header.querySelectorAll('[data-header-key]')) {
       link.textContent=copy[link.dataset.headerKey];
@@ -113,4 +142,24 @@
   sync();
   window.addEventListener('hashchange',sync);
   new MutationObserver(sync).observe(document.documentElement, { attributes:true, attributeFilter:['lang'] });
+  if(page==='index'){
+    const sections=[['top','product'],['about','product'],['features','features'],['screens','screens'],['plans','features'],['security','security'],['faq','faq'],['legal',null],['closed-test','product']]
+      .map(([id,key])=>({element:document.getElementById(id),key})).filter(s=>s.element);
+    const sectionLinks=[...header.querySelectorAll('[data-header-key]')];
+    let activeFrame=0;
+    function updateCurrent(){
+      activeFrame=0;
+      const line=header.getBoundingClientRect().bottom+64;
+      const key=sections.findLast(s=>s.element.getBoundingClientRect().top<=line)?.key||null;
+      for(const link of sectionLinks){
+        if(link.dataset.headerKey===key)link.setAttribute('aria-current','location');
+        else link.removeAttribute('aria-current');
+      }
+    }
+    const schedule=()=>{if(!activeFrame)activeFrame=requestAnimationFrame(updateCurrent);};
+    window.addEventListener('scroll',schedule,{passive:true});
+    window.addEventListener('resize',schedule,{passive:true});
+    window.addEventListener('hashchange',schedule);
+    schedule();
+  }
 })();

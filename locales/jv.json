@@ -1,7 +1,7 @@
 {
   "home": {
     "skip": "Lumpat menyang isi",
-    "tagline": "Keuangan ing sak panggonan.",
+    "tagline": "Cathetan keuangan pribadi.",
     "language": "Basa",
     "openMenu": "Bukak menu",
     "close": "Nutup",
@@ -11,9 +11,9 @@
     "navLegal": "Dokumen",
     "navRoadmap": "Peta dalan",
     "heroKicker": "KOVA: Money & Budget · Android · Beta",
-    "heroTitle": "Pangeluaran. Anggaran.<br><em>Pangasilan saka kerja.</em>",
-    "heroCopy": "KOVA mbantu nata dhuwit saben dina: cathet pengeluaran, rancang anggaran lan delengen pira sing isih ana kanggo tujuanmu. Kerja dibayar saben jam? Sambungake jam kerja karo prakiraan penghasilan lan delengen sakwulan ing sak panggonan.",
-    "heroPrivacy": "Keuanganmu iku urusanmu dhewe. Kita ngrancang KOVA kanthi ngati-ati supaya data keuangan tetep ana ing telponmu lan ora tekan pihak katelu.",
+    "heroTitle": "Anggaran lan pengeluaran<br><em>ing telponmu.</em>",
+    "heroCopy": "Cathet pengeluaran lan pemasukan, atur wates lan lacak target pemasukan. KOVA Premium uga ngidini sampeyan ngira pemasukan saka jam lan jadwal kerja.",
+    "heroPrivacy": "Cathetan keuangan tetep ana ing telponmu, ora diunggah otomatis menyang cloud.",
     "projectStatus": "Priksa status proyek",
     "watchVideo": "Ndeleng app",
     "pauseVideo": "ngaso",
@@ -36,12 +36,12 @@
     "featureCalendar": "Tanggalan",
     "featureCalendarCopy": "Pro · Gabungake tanggal tagihan, dhuwit mlebu lan acara keuangan liyane ing siji tanggalan.",
     "featureReports": "Laporan",
-    "featureReportsCopy": "Pro · Bandhingake penghasilan lan pengeluaran, delengen tren lan prakiraan adhedhasar cathetanmu.",
+    "featureReportsCopy": "Pro · Deleng laporan pemasukan lan pengeluaran uga perkiraan saka riwayat cathetan. Analisis sing kasedhiya gumantung jumlah data.",
     "featureGoals": "gol",
-    "featureGoalsCopy": "Pilih tujuan tabungan, temtokake jumlah sing dibutuhake lan pantau kemajuanmu.",
+    "featureGoalsCopy": "Lacak kemajuan menyang target penghasilan sampeyan.",
     "clarityKicker": "Aplikasi kasebut",
-    "clarityTitle": "Deleng ing KOVA.",
-    "clarityCopy": "Layar KOVA nyata nganggo data conto. Delengen carane nyathet pengeluaran, ngrancang anggaran lan nata dhuwit saben dina.",
+    "clarityTitle": "Pratinjau aplikasi",
+    "clarityCopy": "Layar aplikasi nyata nganggo data rekaan. Mung sawetara perpindahan layar sing bisa digunakake ing pratinjau, lan data ora bisa disimpen.",
     "clarityAccounts": "Akun, transaksi lan kategori",
     "clarityReports": "Laporan lan ramalan",
     "clarityWork": "Kerja & Penghasilan",
@@ -54,20 +54,20 @@
     "screenFeatures": "Tema cahya",
     "screenFeaturesCopy": "Data sing padha, tampilan sing beda",
     "screenWork": "Cathetan lokal",
-    "screenWorkCopy": "Antarmuka aplikasi nganggo basa Inggris · 2026-10-29",
+    "screenWorkCopy": "Data demo rekaan · 2026-12-02",
     "securityKicker": "Privasi",
-    "securityTitle": "Privasi minangka prioritas utama.",
-    "securityCopy": "Cathetan keuangan tetep ana ing piranti iki. Ora perlu akun awan KOVA, registrasi utawa sinkronisasi keuangan awan. Tuku dicenthang liwat Google Play tanpa server KOVA. Akses bisa tetep kasedhiya ing offline nganti jam 48 sawise mriksa sambungan. Urip maneh utawa owah-owahan jam sing signifikan mbutuhake mriksa liyane. Kadaluwarsa langganan sing tepat ora kasedhiya ing aplikasi iki; ndeleng Google Play.",
+    "securityTitle": "Data keuangan ing pirantimu.",
+    "securityCopy": "Cathetan keuangan tetep ana ing piranti iki. Ora perlu akun awan KOVA, registrasi utawa sinkronisasi keuangan awan. Premium bisa tetep kasedhiya offline nganti 48 jam sawise dipriksa ing Google Play. Miwiti maneh utawa owah-owahan jam sing gedhe mbutuhake pamriksan maneh. Cathetan keuangan lan fitur dasar Free tetep kasedhiya.",
     "securityModel": "Maca babagan keamanan",
     "secureLocal": "Enkripsi lokal",
     "secureOwner": "Isolasi data",
     "secureOwnerCopy": "Cathetan ditugasake marang pemilike",
     "secureNoBank": "Ora sandhi bank",
     "secureNoBankCopy": "KOVA ora nyambung menyang bank sampeyan",
-    "secureOnline": "Data sampeyan, pilihan sampeyan",
+    "secureOnline": "Serep lan ekspor",
     "secureOnlineCopy": "Gawe serep lan ekspor manual",
     "legalKicker": "Dokumen",
-    "legalTitle": "KOVA kabijakan.",
+    "legalTitle": "Dokumen lan kabijakan",
     "legalCopy": "Privasi aplikasi lan syarat langganan minangka draf sing ngenteni persetujuan pungkasan. Situs web kasebut nduweni informasi cookie lan analytics sing kapisah.",
     "privacyTitle": "Kebijakan Privasi",
     "privacyCopy": "Keuangan lokal, tuku lan dhukungan Google Play.",
@@ -82,7 +82,7 @@
     "cookieSettings": "Setelan",
     "navFaq": "FAQ",
     "navStatus": "Proyek",
-    "galleryHint": "Tutul tombol ing telpon. Bukak “Liyane” kanggo ndeleng layar liyane.",
+    "galleryHint": "Tutul tombol aktif ing layar utawa pilih layar saka dhaptar.",
     "secureLocalCopy": "Database sing dienkripsi ing piranti sampeyan",
     "projectKicker": "Rilis pisanan",
     "projectHeading": "Dasar gratis. Liyane karo Premium.",
@@ -91,110 +91,120 @@
     "roadmapLink": "Apa sing lagi digarap",
     "updatesLink": "Nganyari paling anyar",
     "faqKicker": "Apik ngerti",
-    "faqTitle": "A sawetara jawaban prasaja.",
-    "faqCopy": "Sadurunge miwiti nggunakake KOVA.",
+    "faqTitle": "Pitakon babagan aplikasi",
+    "faqCopy": "Informasi babagan kasedhiyan, data lan fitur.",
     "faqDownloadQ": "Apa aku bisa ngundhuh KOVA durung?",
     "faqDownloadA": "Pendaftaran uji coba tertutup KOVA wis dibukak. Kirim email saka alamat sing kokanggo ing Google Play utawa tulisen alamat kuwi ing pesenmu. Aja ngirim sandhi utawa informasi keuangan. Yen kowe ditampa ing uji coba, kowe bakal oleh undhangan kapisah. Aplikasi iki durung kasedhiya kanggo umum.",
     "faqOfflineQ": "Apa app bisa tanpa internet?",
     "faqOfflineA": "cathetan Financial lan basa Free karya lokal. Tuku Premium opsional, mulihake lan ngakses refresh nggunakake Google Play lan mbutuhake konektivitas. Akses Premium saiki mbutuhake mriksa sambungan anyar sawise nganti 48 jam utawa telpon diwiwiti maneh. Iki ora mbusak cathetan utawa mblokir panggunaan dhasar lan ekspor. Ora ana sinkronisasi awan finansial utawa sambungan bank.",
     "faqBankQ": "Apa aku kudu nyambungake akun bank?",
-    "faqBankA": "Ora. KOVA ora njaluk sandhi bank sampeyan. Akun ing app mbantu ngatur informasi finansial sing sampeyan rekam.",
+    "faqBankA": "Ora. KOVA ora njaluk sandhi bank sampeyan. Akun ing app mbantu ngatur informasi finansial sing sampeyan rekam. Kanthi akses notifikasi Android sing opsional, KOVA ngenali pembayaran tartamtu ing piranti. Sampeyan dhewe sing mriksa lan ngonfirmasi saben saran.",
     "faqEstimateQ": "Apa ramalan lan jumlah bayaran net dijamin?",
     "faqEstimateA": "Ora. Iki minangka perkiraan adhedhasar data lan konfigurasi sing direkam. Bisa uga beda karo pembayaran nyata lan ora ngganti dokumen majikan utawa saran individu.",
     "faqWebsiteQ": "Apa situs web iki bisa ngakses keuanganku?",
-    "faqWebsiteA": "Ora. Situs web ngenalake proyek kasebut lan ora nyambung menyang database finansial ing telpon sampeyan. Analitik situs web opsional gumantung saka idin sampeyan.",
-    "altHome": "KOVA: Keuangan sampeyan dina iki — data demo fiksi. Antarmuka aplikasi nganggo basa Inggris",
-    "altProfile": "KOVA: Akun — data demo fiksi. Antarmuka aplikasi nganggo basa Inggris",
-    "altFeatures": "KOVA: Keuangan sampeyan dina iki — data demo fiksi. Antarmuka aplikasi nganggo basa Inggris",
-    "altWork": "KOVA: Kerja & Penghasilan · Pro — Antarmuka aplikasi nganggo basa Inggris · Pro · 2026-10-29",
+    "faqWebsiteA": "Analitik situs lan kuki analitik dipateni. Situs ora bisa ngakses cathetan keuangan ing aplikasi.",
+    "altHome": "KOVA: Keuangan sampeyan dina iki — Data demo rekaan",
+    "altProfile": "KOVA: Akun — Data demo rekaan",
+    "altFeatures": "KOVA: Keuangan sampeyan dina iki — Data demo rekaan",
+    "altWork": "KOVA: Kerja & Penghasilan · Pro — Data demo rekaan",
     "previous": "Layar sadurunge",
     "next": "Layar sabanjuré",
     "navigation": "Pandhu arah utama",
     "pageTitle": "KOVA — keuangan ing sak panggonan",
     "faqFreeQ": "Apa KOVA bakal gratis?",
-    "faqFreeA": "KOVA Premium. Planner urip · Pro. Sajarah rega · Pro. Vault · Pro. Premium kalebu pakaryan lan penghasilan, tanggalan finansial, kabeh laporan, pindai struk lan pusat pajak. Cathetan dhasar, cathetan pribadi, enkripsi, serep, pamulihan lan ekspor data tetep gratis. Data sing disimpen tetep bisa diakses. Tumindak anyar ing modul iki mbutuhake Premium. Serep lan ekspor tetep gratis. Uji coba mung diwiwiti sawise sampeyan ngonfirmasi tuku tawaran sing layak ing Google Play. 30 dina gratis, banjur rega sing ditampilake Google Play sadurunge tuku (Ditagih saben wulan / Ditagih setaun sepisan). Dianyari kanthi otomatis kajaba dibatalake sadurunge uji coba rampung. Google Play nemtokake kelayakan.",
-    "tourNote": "Layar aplikasi nyata · data demo fiksi · dudu rekaman video",
+    "faqFreeA": "KOVA Premium · Langganan opsional kanggo piranti lokal canggih. Keuangan saben dina, cathetan lan serep sampeyan tetep gratis. Ora ana akun KOVA sing dibutuhake. Cathetan, fitur dhasar, serep lan ekspor biasa tetep kasedhiya nalika Pro rampung.",
+    "tourNote": "Layar aplikasi nyata nganggo data rekaan. Mung sawetara perpindahan layar sing bisa digunakake ing pratinjau, lan data ora bisa disimpen.",
     "tourChapters": "Pilih layar tur",
     "factAndroid": "Android 7.0+",
     "factOffline": "Dasar gratis",
     "factAccount": "Opsional Premium",
     "faqBackupQ": "Kepiye carane nglindhungi data utawa ngganti telpon?",
-    "faqBackupA": "Gawe ekspor manual sing dilindhungi sandi lan simpen kanthi aman ing njaba telpon. Impor mbutuhake konfirmasi lan ngganti data sing didhukung saka profil sing dipilih. Iku salinan sebagean, dudu gambar app lengkap: gambar cathetan ditempelake klebu, nanging lampiran external lan foto panrimo kudu salinan kapisah. Penerbit ora bisa mulihake data saka awan utawa mbalekake sandhi serep.",
+    "faqBackupA": "Serep manual nganggo tembung sandhi nyakup cathetan sing didhukung lan gambar utawa berkas sing ditempel ing cathetan. Kunci instalasi, setelan widget lan kothak notifikasi ora kalebu. Pranala menyang lampiran brankas utawa foto struk dudu salinan berkas; simpen asline kanthi kapisah. Ekspor cathetan kapisah (kayata TXT utawa ZIP) utawa struk PDF ora direksa tembung sandhi serep. Priksa isi, lampiran lan sing nampa sadurunge mbagekake. Sawise konfirmasi, ngimpor ngganti data sing didhukung profil sing dipilih; simpen salinan sadurungé lan priksa file lan profil tujuan.",
     "faqOcrQ": "Apa pindai resi bisa digunakake ing offline?",
     "faqOcrA": "OCR nggunakake model sing digabung karo app. Njupuk foto utawa pilih salah siji saka galeri liwat pemilih Android. Pangenalan bisa uga salah - priksa jumlah, mata uang, lan tanggal sadurunge nyimpen. Nolak akses kamera ora ngalangi pilihan file. Pro: Data sing disimpen tetep bisa diakses. Tumindak anyar ing modul iki mbutuhake Premium. Serep lan ekspor tetep gratis.",
     "faqDeviceQ": "Kanggo piranti lan pamirsa sing KOVA?",
     "faqDeviceA": "KOVA lagi disiapake kanggo Android telpon nganggo Android 7.0 utawa mengko. Antarmuka KOVA ndhukung 27 basa; kompatibilitas lan review basa lagi ditindakake. Ditujukake kanggo umur 13+, miturut syarat toko lan lokal. Ora ana rilis iOS utawa jam tangan sing ditawakake.",
     "aboutKicker": "Apa KOVA?",
-    "aboutTitle": "Kurang stres dhuwit. Ruang liyane kanggo rencana sampeyan.",
-    "aboutCopy": "KOVA minangka aplikasi Android kanggo keuangan pribadi saben dina. Tansah biaya, anggaran lan jam kerja, supaya sampeyan bisa ndeleng apa sing isih ana sawise tagihan lan rencana sasi ngarep.",
-    "aboutAudience": "Kanggo siswa, wong kerja lan sapa wae sing pengin nggawe keputusan sing luwih disengaja babagan dhuwit dhewe.",
-    "aboutForWhom": "Paedahe KOVA kanggo sampeyan",
-    "aboutSpendingTitle": "Delengen menyang ngendi dhuwit sampeyan",
-    "aboutSpendingCopy": "Rekam mbuwang saben dina lan goleki miturut kategori. Ngerti biaya sing nggawe prabédan paling gedhe kanggo sasi sampeyan.",
-    "aboutGoalsTitle": "Ngerti apa sing isih ana ing anggaran sampeyan",
-    "aboutGoalsCopy": "Setel watesan kategori lan priksa kemajuan nalika sampeyan nglampahi. Rencana tuku sabanjure kanthi tampilan sing luwih jelas babagan apa sing isih ana.",
-    "aboutIncomeTitle": "Rencana babagan ngganti penghasilan",
-    "aboutIncomeCopy": "Pro · Rekam jam kerja lan tarif kanggo ngira penghasilan. Gawe jadwal kerja lan anggaran saben wulan dadi siji rencana.",
+    "aboutTitle": "Cathetan keuangan saben dina.",
+    "aboutCopy": "KOVA iku aplikasi Android kanggo nyathet keuangan pribadi kanthi manual. Atur transaksi, akun lan anggaran; gunakake piranti Premium opsional yen pemasukanmu owah-owahan.",
+    "aboutAudience": "Kanggo sapa wae sing pengin nyathet keuangan dhewe, apa pemasukane tetep utawa owah-owahan.",
+    "aboutForWhom": "Fitur aplikasi",
+    "aboutSpendingTitle": "Nyathet pengeluaran",
+    "aboutSpendingCopy": "Tambah pengeluaran nganggo jumlah, tanggal lan kategori. Deleng transaksi sing wis dicathet miturut kategori.",
+    "aboutGoalsTitle": "Wates pengeluaran",
+    "aboutGoalsCopy": "Atur wates saben kategori. Priksa sepira sing wis digunakake lan sisane ing wektu saiki.",
+    "aboutIncomeTitle": "Nyathet jam kerja",
+    "aboutIncomeCopy": "Pro · Cathet jam lan tarif kanggo ngira pemasukan saka kerja. Perkiraan bisa beda karo bayaran nyata.",
     "aboutPrivacy": "Cathetan keuangan tetep ana ing piranti iki. Ora perlu akun awan KOVA, registrasi utawa sinkronisasi keuangan awan. Mulihake mriksa tumbas karo Google Play. Ora mulihake utawa nyinkronake cathetan finansial. Premium ditrapake ing profil lokal ing instalasi iki. Instalasi maneh lan piranti liyane mbutuhake pamriksa tuku kapisah. Ngganti rencana sampeyan kasedhiya liwat Google Play.",
-    "aboutAction": "Waca KOVA ing tumindak",
+    "aboutAction": "Bukak pratinjau layar",
     "gmailCompose": "Tulis ing Gmail",
     "followLaunch": "Ndaftar uji coba",
     "downloadApp": "Entuk ing Google Play",
     "launchChannel": "contact@kovacompass.app · KOVA Android beta",
-    "workScreenNote": "Antarmuka aplikasi nganggo basa Inggris · Pro · 2026-10-29",
+    "workScreenNote": "Data demo rekaan · Pro · 2026-12-02",
     "plansKicker": "Dirancang kanggo release pisanan",
-    "plansTitle": "Dasar gratis. Liyane karo Premium.",
-    "plansCopy": "Iki versi beta. Sawetara bagean app isih ditapis lan bisa uga ana kesalahan. Pro mung kalebu alat sing kapacak ing ngisor iki, dudu fitur mangsa sing durung rampung utawa janji. Priksa watesan sadurunge tuku. Sawetara piranti mbutuhake riwayat finansial sing cukup. Petungan pajak mung kanggo negara lan taun pajak sing didhukung. Premium ora nambah sinkronisasi awan.",
+    "plansTitle": "Fitur Free lan Premium",
+    "plansCopy": "Beta — bisa ana kesalahan. Hak konsumen tetep dijaga. Analisis mbutuhake data sing cukup. Pajak mung kanggo negara lan taun sing didhukung. Ora ana sinkronisasi awan.",
     "planFreeTitle": "KOVA Free",
-    "planFreeCopy": "Ngrekam saben dina lan ngontrol data sampeyan dhewe.",
+    "planFreeCopy": "Ngrekam saben dina lan ngontrol data sampeyan dhewe. Kanthi akses notifikasi Android sing opsional, KOVA ngenali pembayaran tartamtu ing piranti. Sampeyan dhewe sing mriksa lan ngonfirmasi saben saran.",
     "planFreeOne": "Akun, transaksi lan kategori",
-    "planFreeTwo": "Anggaran · gol · Pembayaran bola-bali · Cathetan",
+    "planFreeTwo": "Anggaran · gol · Pembayaran bola-bali · Cathetan · Utang",
     "planFreeThree": "Enkripsi, serep & ekspor data",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "Langganan opsional kanggo piranti lokal canggih. Keuangan saben dina, cathetan lan serep sampeyan tetep gratis. Ora ana akun KOVA sing dibutuhake.",
     "planPremiumOne": "Karya & Penghasilan · Tanggalan Keuangan",
-    "planPremiumTwo": "Laporan · OCR panrimo lokal · Pusat Pajak",
-    "planPremiumThree": "Vault · Planner urip · Sajarah rega",
+    "planPremiumTwo": "Laporan · Prakiraan · Skor KOVA · Net Worth",
+    "planPremiumThree": "OCR panrimo lokal · Pusat Pajak · Vault · Planner urip · Sajarah rega",
     "plansNote": "KOVA Premium · Uji coba mung diwiwiti sawise sampeyan ngonfirmasi tuku tawaran sing layak ing Google Play. 30 dina gratis, banjur rega sing ditampilake Google Play sadurunge tuku (Ditagih saben wulan / Ditagih setaun sepisan). Dianyari kanthi otomatis kajaba dibatalake sadurunge uji coba rampung. Google Play nemtokake kelayakan.",
     "plansDetails": "Maca draf langganan",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "Pendaftaran uji coba tertutup KOVA wis dibukak",
+    "closingTitle": "Pendaftaran tes tertutup KOVA",
     "closingCopy": "Kirim email saka alamat sing kokanggo ing Google Play utawa tulisen alamat kuwi ing pesenmu. Aja ngirim sandhi utawa informasi keuangan. Yen kowe ditampa ing uji coba, kowe bakal oleh undhangan kapisah. Aplikasi iki durung kasedhiya kanggo umum.",
     "closingSecondary": "Sampeyan uga bisa nemokake KOVA ing TikTok.",
     "forecastNote": "Fitur katon nalika nggunakake KOVA lan nambah data sing dibutuhake. Iki uga kanggo Pro: langganan ora nampilake analisis gumantung data sadurunge ana riwayat relevan sing cukup.",
     "faqDataQ": "Pira data sing dibutuhake saben analisis?",
-    "faqDataA": "<p>Sampeyan bisa nyathet pangeluaran lan anggaran wiwit awal. Laporan dhasar butuh 5 transaksi ing paling ora 3 dina sing beda.</p><ul><li>Perkiraan pangeluaran sing owah-owahan: paling ora 7 dina pengamatan lan 2 pangeluaran sajrone 3 sasi pungkasan. Iki syarat kanggo siji bagean petungan, dudu kabeh Premium.</li><li>Laporan jangkep: paling ora riwayat 60 dina, 75 transaksi, 20 dina sing ana transaksine lan paling ora 1 anggaran utawa tujuan. Kabeh syarat kudu kawujud.</li><li>Prakiraan: paling ora riwayat 90 dina, 100 transaksi ing 3 sasi sing beda lan penghasilan rutin utawa pembayaran bola-bali (dicathet utawa dideteksi). Kabeh syarat kudu kawujud.</li></ul><p>Tuku Premium ora ngganti riwayat sing dibutuhake. Cathetan profil, kalebu data sing diimpor kanthi bener, diitung; tanggal instalasi wae ora cukup. Prakiraan tetep mung perkiraan.</p>"
+    "faqDataA": "<p>Sampeyan bisa nyathet pangeluaran lan anggaran wiwit awal. Laporan dhasar butuh 5 transaksi ing paling ora 3 dina sing beda.</p><ul><li>Perkiraan pangeluaran sing owah-owahan: paling ora 7 dina pengamatan lan 2 pangeluaran sajrone 3 sasi pungkasan. Iki syarat kanggo siji bagean petungan, dudu kabeh Premium.</li><li>Laporan jangkep: paling ora riwayat 60 dina, 75 transaksi, 20 dina sing ana transaksine lan paling ora 1 anggaran utawa tujuan. Kabeh syarat kudu kawujud.</li><li>Prakiraan: paling ora riwayat 90 dina, 100 transaksi ing 3 sasi sing beda lan penghasilan rutin utawa pembayaran bola-bali (dicathet utawa dideteksi). Kabeh syarat kudu kawujud.</li></ul><p>Tuku Premium ora ngganti riwayat sing dibutuhake. Cathetan profil, kalebu data sing diimpor kanthi bener, diitung; tanggal instalasi wae ora cukup. Prakiraan tetep mung perkiraan.</p>",
+    "storyGoalTitle": "gol income",
+    "storyGoalCopy": "Temtokake target penghasilan lan lacak dhuwit sing mlebu sajrone wektu sing dipilih. Iki fitur kapisah; pangeluaran ora nambah kemajuan target iki.",
+    "storyDemo": "Data demo rekaan · Versi pangembangan · 2026-12-01 – 2026-12-02",
+    "storyMotion": "Animasi nalika nggulung",
+    "betaVersionLabel": "Versi pangembangan",
+    "featurePaymentSuggestions": "Saran pembayaran",
+    "featurePaymentSuggestionsCopy": "Kanthi akses notifikasi Android sing opsional, KOVA ngenali pembayaran tartamtu ing piranti. Sampeyan dhewe sing mriksa lan ngonfirmasi saben saran.",
+    "featureAccounts": "Akun",
+    "featureAccountsCopy": "Atur akun, saldo lan tampilan akun. Jumlah dhuwit kertas lan receh bisa dicathet tanpa gumantung marang saldo.",
+    "galleryHistoricalNote": "Pratinjau nuduhake sawetara layar tanpa bisa nglebokake utawa nyimpen data."
   },
   "slides": [
     {
       "title": "Keuangan sampeyan dina iki",
-      "caption": "Balance, income lan mbuwang anyar",
-      "copy": "KOVALayar ngarep nyata karo cathetan lokal kanggo Marta, pangguna fiksi. Sajarah finansial sing padha nguwasani saben layar ing tur iki."
+      "caption": "Dasbor utama lan ringkesan saben dina.",
+      "copy": "Cathetan keuangan tetep ana ing piranti iki. Ora perlu akun awan KOVA, registrasi utawa sinkronisasi keuangan awan."
     },
     {
       "title": "Akun",
-      "caption": "Akun saiki, tabungan lan awis",
-      "copy": "Telung akun lokal ngatur keuangan saben dina. Saldo kalebu tumbas, gaji lan transfer antarane akun sampeyan dhewe. Ora ana sambungan bank."
+      "caption": "Ngatur saldo lan visibilitas akun.",
+      "copy": "Atur akun, saldo lan tampilan akun. Jumlah dhuwit kertas lan receh bisa dicathet tanpa gumantung marang saldo."
     },
     {
       "title": "Transaksi",
-      "caption": "Nem sasi cathetan saben dina",
-      "copy": "Sembako, kopi, transportasi, sewa lan gaji. Jumlah lan tanggal sing beda-beda nggawe sejarah sing nyata, dudu dhaptar transaksi sing padha."
+      "caption": "Lacak mbuwang, penghasilan, transfer lan mbalekaken.",
+      "copy": "Tambah pengeluaran nganggo jumlah, tanggal lan kategori. Deleng transaksi sing wis dicathet miturut kategori."
     },
     {
       "title": "Anggaran lan watesan",
-      "caption": "Rencana mbuwang lan panggunaan saiki",
-      "copy": "Watesan saben wulan kanggo panganan, hiburan lan transportasi mbandhingake rencana karo mbuwang sing direkam. Jumlah teka saka profil demo padha."
+      "caption": "Setel watesan lan lacak kemajuan saben wulan.",
+      "copy": "Atur wates saben kategori. Priksa sepira sing wis digunakake lan sisane ing wektu saiki."
     },
     {
       "title": "Pembayaran bola-bali",
-      "caption": "Sewa, internet, telpon lan langganan",
+      "caption": "Lacak langganan, nyewa lan mbaleni tagihan.",
       "copy": "Tagihan ambalan duwe tanggal lan riwayat pembayaran dhewe. KOVA ngatur rekaman; iku ora nransfer utawa ngumpulake dhuwit."
     },
     {
       "title": "Laporan · Pro",
-      "caption": "Ringkesan entri sing direkam",
-      "copy": "Bagan lan ringkesan diwilang dening KOVA saka transaksi lokal. Data kasebut fiksi, nanging layar lan petungan teka saka aplikasi sing mlaku."
+      "caption": "Penghasilan · Beyo · Arus Kas Net",
+      "copy": "Deleng laporan pemasukan lan pengeluaran uga perkiraan saka riwayat cathetan. Analisis sing kasedhiya gumantung jumlah data."
     },
     {
       "title": "Tanggalan finansial · Pro",
@@ -204,7 +214,7 @@
     {
       "title": "Cathetan",
       "caption": "Rencana, dhaptar lan rincian saben dina",
-      "copy": "Rencana dana darurat lan cathetan perjalanan akhir minggu sing disimpen sacara lokal bebarengan karo keuangan. Iki konten demo, dudu cathetan pribadi wong liya."
+      "copy": "Njupuk cathetan, gagasan lan konteks finance disambung."
     }
   ],
   "shell": {
@@ -253,9 +263,9 @@
     },
     "status": {
       "label": "Status proyek",
-      "title": "Keuangan saben dina. A release ing proses.",
+      "title": "Pendaftaran tes tertutup KOVA",
       "intro": "Pendaftaran uji coba tertutup KOVA wis dibukak. Yen kowe ditampa ing uji coba, kowe bakal oleh undhangan kapisah. Aplikasi iki durung kasedhiya kanggo umum.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "badge": "2026-12-01 · Versi pangembangan 1.0.9.0.2.0 (16)",
       "cards": [
         [
           "Apa release pisanan ndadekke",
@@ -267,7 +277,7 @@
         ],
         [
           "Keuangan sampeyan tetep lokal",
-          "KOVA nyimpen cathetan finansial ing telpon. Google Play nangani tuku langganan opsional, mulihake lan akses mriksa kanthi kapisah. Ora ana sinkronisasi awan finansial utawa sambungan bank."
+          "KOVA nyimpen cathetan finansial ing telpon. Google Play nangani tuku langganan opsional, mulihake lan akses mriksa kanthi kapisah. Ora ana sinkronisasi awan finansial utawa sambungan bank. Kanthi akses notifikasi Android sing opsional, KOVA ngenali pembayaran tartamtu ing piranti. Sampeyan dhewe sing mriksa lan ngonfirmasi saben saran."
         ],
         [
           "Pendaftaran uji coba tertutup KOVA wis dibukak",
@@ -296,7 +306,7 @@
     },
     "roadmap": {
       "label": "Peta dalan",
-      "title": "A release pisanan migunani, karo kamar kanggo tuwuh.",
+      "title": "Rencana rilis kapisan",
       "intro": "Rilis pisanan nggabungake basis lokal gratis lan Premium opsional. Mangkene sing disiapake sadurunge diluncurake, tanpa wates wektu sing durung dikonfirmasi.",
       "badge": "Rilis pisanan · Android",
       "cards": [
@@ -330,7 +340,7 @@
     },
     "security": {
       "label": "Privasi lan keamanan",
-      "title": "Privasi minangka prioritas utama.",
+      "title": "Data keuangan ing pirantimu.",
       "intro": "Kita bisa kanggo nggawe KOVA minangka aman sabisa. Cathetan finansial tetep ing telpon sampeyan. Tuku Play opsional lan situs web iki duwe aliran data sing kapisah, diterangake ing ngisor iki.",
       "badge": "Keuangan lokal · tuku opsional sing kapisah",
       "cards": [
@@ -352,11 +362,15 @@
         ],
         [
           "Situs web iki kapisah",
-          "Analitik situs lan kuki analitik dipateni. Situs bisa ngelingi basa, nanging ora bisa ngakses cathetan keuangan ing aplikasi."
+          "Analitik situs lan kuki analitik dipateni. Situs bisa ngelingi basa, nanging ora bisa ngakses cathetan keuangan ing aplikasi. Yen sampeyan milih mode padhang utawa peteng kanthi manual, pilihan kasebut disimpen lokal ing browser. Mode otomatis ora nyimpen pilihan tema."
         ],
         [
           "Laporan kanthi aman",
           "Hubungi contact@kovacompass.app karo app lan versi Android lan langkah nggunakake data conto. Aja ngirim sandhi, tuku token, serep lengkap utawa cathetan finansial nyata."
+        ],
+        [
+          "Saran pembayaran",
+          "Kanthi akses notifikasi Android sing opsional, KOVA ngenali pembayaran tartamtu ing piranti. Sampeyan dhewe sing mriksa lan ngonfirmasi saben saran. Mung format Google Wallet lan aplikasi bank sing didhukung tartamtu sing didhukung, dudu SMS, email utawa akses bank. Penghasilan lan biaya mbutuhake konfirmasi. Balekna dhuwit lan transfer nganggo alur manual biasa. Kedadeyan dibatalake, ditolak, ditundha utawa ora cetha ora nggawe transaksi. Priksa arah, jumlah, mata uang, akun lan kategori. Iki bantuan, dudu rekening koran bank. Mbutuhake ijin Akses Notifikasi. Cadangan terenkripsi sing sampeyan ekspor bisa ngemot saran kasebut. Deteksi bisa dipateni ing Setelan."
         ]
       ],
       "actions": [
@@ -376,10 +390,14 @@
     },
     "updates": {
       "label": "Nganyari",
-      "title": "Dasar gratis. Opsional Premium. Keuangan lokal.",
-      "intro": "Tumindak cepet lan pilihan tanggal ing tanggalan sasi wis bali ing ringkesan. Tutul kategori pangeluaran kanggo ndeleng transaksine.",
-      "badge": "2026-11-25 · Android 1.0.9.0.0.1 (13)",
+      "title": "Owah-owahan ing aplikasi",
+      "intro": "Atur akun, saldo lan tampilan akun. Jumlah dhuwit kertas lan receh bisa dicathet tanpa gumantung marang saldo. Temtokake target penghasilan lan lacak dhuwit sing mlebu sajrone wektu sing dipilih. Iki fitur kapisah; pangeluaran ora nambah kemajuan target iki.",
+      "badge": "2026-12-01 · Versi pangembangan 1.0.9.0.2.0 (16)",
       "cards": [
+        [
+          "2026-12-01 · Versi pangembangan 1.0.9.0.2.0 (16)",
+          "Ngatur saldo lan visibilitas akun. Cathet dhuwit kertas kanggo pangeluaran lan pemasukan kapisah saka saldo. Etung dhuwit receh kapisah saka dhuwit kertas lan saldo. Mung transaksi sing sampeyan gandhengake karo target utawa wates iki sing diitung. Transaksi saka saben akun sing dipilih diitung kanthi otomatis. Transaksi ing kategori sing dipilih lan subkategorine diitung kanthi otomatis. Kanthi akses notifikasi Android sing opsional, KOVA ngenali pembayaran tartamtu ing piranti. Sampeyan dhewe sing mriksa lan ngonfirmasi saben saran."
+        ],
         [
           "2026-11-25 · Android 1.0.9.0.0.1 (13)",
           "Pendaftaran uji coba tertutup KOVA wis dibukak. Yen kowe ditampa ing uji coba, kowe bakal oleh undhangan kapisah. Aplikasi iki durung kasedhiya kanggo umum."
@@ -427,7 +445,7 @@
     },
     "contact": {
       "label": "Kontak",
-      "title": "Ayo dadi pirembagan bab KOVA.",
+      "title": "Hubungi tim",
       "intro": "Pitakonan babagan app, masalah utawa privasi? Tulis menyang kontak ing ngisor iki. Tindakake saluran KOVA sing ana kanggo warta peluncuran.",
       "badge": "KOVA Development · merek proyek",
       "cards": [
@@ -527,7 +545,7 @@
   "legal": {
     "language": "Basa",
     "back": "Ngarep",
-    "source": "Konten sing digunakake dening aplikasi KOVA",
+    "source": "Draf dokumen situs sadurunge",
     "loading": "Memuat dokumen…",
     "error": "Dokumen ora bisa dimuat.",
     "privacy": "Privasi",
@@ -553,8 +571,8 @@
     },
     "descriptions": {
       "404": "Kaca KOVA iki ora ana. Bali menyang ringkesan app, nganyari utawa kontak.",
-      "index": "Rencana mbuwang, anggaran lan penghasilan kerja karo KOVA kanggo Android. Data keuangan lokal, basis gratis lan opsional Premium. Rilis umum pisanan minangka persiapan.",
-      "status": "KOVA kanggo Android nyiapake rilis pisanan kanthi basis gratis lan Premium opsional. Deleng ruang lingkup, kemajuan lan saluran peluncuran. Download durung kasedhiya.",
+      "index": "KOVA kanggo Android: cathet pengeluaran, pemasukan lan anggaran kanthi manual ing pirantimu. Pendaftaran beta tertutup dibukak.",
+      "status": "Pendaftaran uji coba tertutup KOVA wis dibukak. Yen kowe ditampa ing uji coba, kowe bakal oleh undhangan kapisah. Aplikasi iki durung kasedhiya kanggo umum.",
       "roadmap": "Tindakake persiapan KOVA release Android: basis lokal gratis, Premium opsional, mriksa pungkasan lan Google Play. Ora ana tanggal peluncuran sing durung dikonfirmasi.",
       "updates": "KOVA nganyari proyek: offline Android keuangan, layar aplikasi asli, ekspor data lan kemajuan menyang rilis umum pisanan.",
       "security": "Data keuangan tetep ana ing telpon sampeyan. Sinau babagan pangayoman data lokal ing KOVA. Analitik situs lan cookie analitik dipateni.",
@@ -573,5 +591,5 @@
     "language": "Basa situs",
     "pendingDecision": "Nunggu konfirmasi pemilik sadurunge diterbitake"
   },
-  "cookies": "<section data-doc-lang=\"jv\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analitik dipateni.</h1><p>Situs ora nglakokake Google Analytics utawa cookie analitik, senajan sampeyan wis menehi idin sadurunge.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Kita ngelingi basa sing sampeyan pilih. Cookie teknis uga bisa ngelingi manawa analitik dipateni.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Cookie analitik lawas dibusak nalika kunjungan sabanjure. Iki ora mbusak data sing wis dikirim menyang Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=jv\" data-shell-label=\"privacy\">Kebijakan Privasi</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"jv\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analitik dipateni.</h1><p>Situs ora nglakokake Google Analytics utawa cookie analitik, senajan sampeyan wis menehi idin sadurunge.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Kita ngelingi basa sing sampeyan pilih. Cookie teknis uga bisa ngelingi manawa analitik dipateni.</p><p data-theme-preference-disclosure>Yen sampeyan milih mode padhang utawa peteng kanthi manual, pilihan kasebut disimpen lokal ing browser. Mode otomatis ora nyimpen pilihan tema.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Cookie analitik lawas dibusak nalika kunjungan sabanjure. Iki ora mbusak data sing wis dikirim menyang Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=jv\" data-shell-label=\"privacy\">Kebijakan Privasi</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

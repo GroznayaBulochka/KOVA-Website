@@ -3,7 +3,8 @@ import { readFile, readdir, access } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { resolve } from 'node:path';
 import vm from 'node:vm';
-import {websiteLegalDraft} from '../scripts/current-website-legal.mjs';
+import {createHash} from 'node:crypto';
+import {websiteLegalDraft,websiteDraftsMayBeMirrored} from '../scripts/current-website-legal.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const read = name => readFile(resolve(root, name), 'utf8');
@@ -49,16 +50,36 @@ console.log(JSON.stringify({ publicPages:pages.length, translatedProjectPages:tr
 
 // Optional repository-to-repository check, without changing legal text.
 if (process.argv[2]) {
-  let documents = 0;
-  for (const kind of ['privacy-policy','terms-of-service']) for (const lang of ['pl','en','ru']) {
-    const name = `${kind}-${lang}.md`;
-    const app = await readFile(resolve(process.argv[2], 'docs/release/local-freemium-legal', name),'utf8');
-    // App sources use mixed CRLF/LF and copies contain one extra trailing blank line.
-    // Compare every content character, ignoring only line endings and empty lines at EOF.
-    const canonical = text => text.replace(/\r\n/g,'\n').replace(/\n*$/, '\n');
-    const expected=await websiteLegalDraft(kind,lang,app);
-    assert.ok(canonical(await read(`legal/${name}`)) === canonical(expected), `${name}: unexpected change outside the explicit current package scope`);
+  const appRoot=resolve(process.argv[2]);
+  const config=JSON.parse(await read('release-config.json'));
+  const version=await readFile(resolve(appRoot,'release.properties'),'utf8');
+  const property=name=>version.match(new RegExp('^'+name+'=(.+)$','m'))?.[1].trim();
+  assert.equal(config.appVersionName,property('VERSION_NAME'),'Current development source version');
+  assert.equal(config.appVersionCode,Number(property('VERSION_CODE')),'Current development source version code');
+  assert.equal(config.appVersionScope,'DEVELOPMENT_SOURCE_NOT_PUBLIC_PLAY');
+  const owner=JSON.parse(await readFile(resolve(appRoot,'docs/release/OWNER_CONFIRMED_LEGAL_FACTS.json'),'utf8'));
+  const approved=websiteDraftsMayBeMirrored(owner);
+  const pins=JSON.parse(await read('qa/artifacts/content-refresh-2026-10-29/app-source-pins.json')).artifacts.filter(x=>x.destination?.startsWith('legal/'));
+  assert.equal(pins.length,54,'All public website drafts are pinned');
+  let documents=0,localSourceDrift=0;
+  const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
+  const canonical=text=>text.replace(/\r\n/g,'\n').replace(/\n*$/,'\n');
+  for(const kind of ['privacy-policy','terms-of-service'])for(const lang of Object.keys(JSON.parse(await read('language-registry.json')))){
+    const name=`${kind}-${lang}.md`,path=`legal/${name}`;
+    const appBytes=await readFile(resolve(appRoot,'docs/release/local-freemium-legal',name));
+    const publicBytes=await readFile(resolve(root,path));
+    const pin=pins.find(x=>x.destination===path);
+    assert.ok(pin,`${name}: known public draft pin`);
+    if(hash(appBytes)!==pin.sourceSha256)localSourceDrift++;
+    if(approved){
+      const expected=await websiteLegalDraft(kind,lang,appBytes.toString('utf8'));
+      assert.equal(canonical(publicBytes.toString('utf8')),canonical(expected),`${name}: current approved source drift`);
+    }else{
+      assert.equal(hash(publicBytes),pin.sha256,`${name}: preserve exact previously prepared public draft`);
+      if(owner.publisher?.postalAddress)assert.ok(!publicBytes.toString('utf8').includes(owner.publisher.postalAddress),`${name}: private contact details must stay out of public drafts`);
+      assert.ok(publicBytes.toString('utf8').includes('OWNER_INPUT_REQUIRED'),`${name}: pending owner approval retained`);
+    }
     documents++;
   }
-  console.log(JSON.stringify({ appBasedDraftsVerified:documents, allowedPrivacyDelta:'section3 current localized app package; DRAFT', normalization:'CRLF/LF and trailing empty lines', result:'PASS' }));
+  console.log(JSON.stringify({websiteDraftsVerified:documents,localSourceDrift,latestAppDraftsAuthorizedForWebsite:approved,scope:approved?'Approved source plus privacy section3 delta':'Existing public draft pins preserved; newer local-only drafts deliberately not mirrored',result:'PASS'}));
 }

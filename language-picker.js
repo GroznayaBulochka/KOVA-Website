@@ -39,12 +39,19 @@
     }
     function close(restoreFocus = false) {
       menu.hidden = true; trigger.setAttribute('aria-expanded','false');
-      if (restoreFocus) trigger.focus();
+      if (restoreFocus) trigger.focus({preventScroll:true});
+    }
+    // Keep keyboard navigation in the menu's own scroll area. Avoid moving the
+    // entire page when the selected language is near the bottom of the list.
+    function focusOption(option) {
+      option.focus({preventScroll:true});
+      const bounds=option.getBoundingClientRect(), container=menu.getBoundingClientRect();
+      if(bounds.top<container.top)menu.scrollTop-=container.top-bounds.top;
+      else if(bounds.bottom>container.bottom)menu.scrollTop+=bounds.bottom-container.bottom;
     }
     function open(last = false) {
       menu.hidden = false; trigger.setAttribute('aria-expanded','true');
-      options.find(o => o.dataset.language === select.value)?.scrollIntoView({block:'nearest'});
-      (last ? options.at(-1) : options.find(o => o.dataset.language === select.value) || options[0]).focus();
+      focusOption(last ? options.at(-1) : options.find(o => o.dataset.language === select.value) || options[0]);
     }
     trigger.addEventListener('click',() => menu.hidden ? open() : close(true));
     trigger.addEventListener('keydown',event => {
@@ -57,12 +64,12 @@
       if (event.key === 'ArrowUp') next = (current - 1 + options.length) % options.length;
       if (event.key === 'Home') next = 0;
       if (event.key === 'End') next = options.length - 1;
-      if (next !== undefined) { event.preventDefault(); options[next].focus(); }
+      if (next !== undefined) { event.preventDefault(); focusOption(options[next]); }
       if (['Enter',' '].includes(event.key) && current >= 0) { event.preventDefault(); options[current].click(); }
       if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); close(true); }
       if (event.key.length === 1) {
         const match = options.find(o => names[o.dataset.language].toLowerCase().startsWith(event.key.toLowerCase()) || o.dataset.language.startsWith(event.key.toLowerCase()));
-        if (match) { event.preventDefault(); match.focus(); }
+        if (match) { event.preventDefault(); focusOption(match); }
       }
     });
     wrapper.addEventListener('focusout',event => { if (!wrapper.contains(event.relatedTarget)) close(); });
