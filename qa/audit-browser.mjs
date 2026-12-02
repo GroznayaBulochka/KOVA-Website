@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {mkdir,writeFile} from 'node:fs/promises';
 import {resolve} from 'node:path';
 import {browserSession,delay} from './browser-session.mjs';
+import {officialTestingUrl} from '../scripts/release-data.mjs';
 const out=resolve(process.env.KOVA_AUDIT_OUTPUT||'qa/artifacts/audit-2026-10-24');await mkdir(out,{recursive:true});
 const b=await browserSession(),checks=[],errors=[],requests=[];
 const record=(name,value)=>{assert.ok(value,name);checks.push(name);};
@@ -15,7 +16,7 @@ try{
   await b.send('Emulation.setDeviceMetricsOverride',{width,height,deviceScaleFactor:1,mobile:width<700});
   await b.navigate(`http://127.0.0.1:4174/index${lang==='pl'?'':'-'+lang}.html?lang=${lang}`,ready(lang));await delay(150);
   const initial=await b.evaluate(`(()=>{const c=document.querySelector('[data-primary-cta]'),r=c.getBoundingClientRect();return {layout:document.documentElement.scrollWidth===document.documentElement.clientWidth,ctaVisible:r.top>=0&&r.bottom<=innerHeight,cta:c.href,action:c.dataset.ctaAction,model:document.querySelector('#plans').innerText,privacy:document.querySelector('.hero-privacy').innerText,reduced:getComputedStyle(document.documentElement).scrollBehavior==='auto',broken:[...document.images].filter(i=>i.complete&&i.getAttribute('src')&&!i.naturalWidth).length}})()`);
-  record(name+': no page overflow',initial.layout);record(name+': closed-test CTA visible and correct',initial.ctaVisible&&initial.cta==='mailto:contact@kovacompass.app?subject=KOVA%20Android%20beta'&&initial.action==='closed_test');
+  record(name+': no page overflow',initial.layout);record(name+': closed-test CTA visible and correct',initial.ctaVisible&&initial.cta===officialTestingUrl&&initial.action==='closed_test');
   record(name+': Free/Premium and privacy rendered',initial.model.includes('Premium')&&initial.privacy.length>5);record(name+': reduced motion and intact images',initial.reduced&&initial.broken===0);
   record(name+': no all-language bundle or unrelated locale',requests.slice(before).every(url=>!new URL(url).pathname.endsWith('/translations.js')&&(!url.includes('/locales/')||new URL(url).pathname.endsWith('/'+lang+'.json'))));
   await b.screenshot(resolve(out,`home-${name}.png`));

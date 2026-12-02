@@ -1,5 +1,6 @@
 import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
+import {publicRelease} from './release-data.mjs';
 export const languageNames=JSON.parse(await readFile(new URL('../language-registry.json',import.meta.url),'utf8'));
 export const languages=Object.keys(languageNames);
 const translations=Object.fromEntries(await Promise.all(languages.filter(l=>!['pl','en','ru'].includes(l)).map(async l=>[l,JSON.parse(await readFile(new URL(`../locales/${l}.json`,import.meta.url),'utf8'))])));
@@ -78,14 +79,14 @@ const descriptions={
     "Этой страницы KOVA нет. Вернитесь к обзору приложения, новостям или контактам."
   ],
   "index": [
-    "KOVA na Androida: ręczne zapisywanie wydatków, przychodów i budżetów na urządzeniu. Trwają zapisy do zamkniętego testu beta.",
-    "KOVA for Android: manually record expenses, income and budgets on your device. Applications are open for the closed beta.",
-    "KOVA для Android: ручной учёт расходов, доходов и бюджетов на устройстве. Идёт набор в закрытый бета-тест."
+    "KOVA na Androida: ręczne zapisywanie wydatków, przychodów i budżetów na urządzeniu. Zamknięte testy alfa KOVA w Google Play — dostęp dla zatwierdzonych kont.",
+    "KOVA for Android: manually record expenses, income and budgets on your device. KOVA closed alpha testing on Google Play — access for approved accounts.",
+    "KOVA для Android: ручной учёт расходов, доходов и бюджетов на устройстве. Закрытый альфа-тест KOVA в Google Play — доступ для одобренных аккаунтов."
   ],
   "status": [
-    "Otwieramy zapisy do zamkniętego testu KOVA. Po dodaniu do testu otrzymasz osobne zaproszenie. Aplikacja nie jest jeszcze dostępna publicznie.",
-    "Applications are open for the KOVA closed test. If you are added to the test, you will receive a separate invitation. The app is not publicly available yet.",
-    "Открыт набор в закрытый тест KOVA. Если вас добавят в тест, вы получите отдельное приглашение. Приложение пока недоступно для публичного скачивания."
+    "Zamknięte testy alfa KOVA w Google Play — dostęp dla zatwierdzonych kont. Aplikacja nie jest jeszcze dostępna publicznie.",
+    "KOVA closed alpha testing on Google Play — access for approved accounts. The app is not publicly available yet.",
+    "Закрытый альфа-тест KOVA в Google Play — доступ для одобренных аккаунтов. Приложение пока недоступно для публичного скачивания."
   ],
   "roadmap": [
     "Śledź przygotowania KOVA na Androida: darmowa baza lokalna, opcjonalne Premium, końcowe sprawdzenia i Google Play. Bez niepotwierdzonej daty premiery.",
@@ -170,6 +171,7 @@ export function robots(origin,isRelease){return isRelease?`User-agent: *\nAllow:
 export async function prepareRenderer(root){
  const read=name=>readFile(new URL(name,root),'utf8');
  const landing=await read('landing.js'),projects=await read('project-content.js'),legal=await read('legal-document.js');
+ const release=publicRelease(JSON.parse(await read('release-config.json')));
  const context={window:{KOVA_TRANSLATIONS:translations}};
  const shell=await read('site-shell.js');
  vm.runInNewContext(shell.slice(shell.indexOf('  const labels'),shell.indexOf('  const page'))+';window.shellLabels=labels;window.renderHeader=renderHeader;window.renderContext=renderContext;window.renderFooter=renderFooter;',context);
@@ -189,6 +191,16 @@ export async function prepareRenderer(root){
   html=html.replace(/aria-label="(?:Język strony|Language|Język)"/g,`aria-label="${escape(shell.language)}"`).replace(/(<span class="sr-only">)(?:Język strony|Language)(<\/span>)/g,`$1${escape(shell.language)}$2`);
   if(page==='index'){
    const copy=content.home[lang];
+   // Match the runtime CTA to the validated release contract, also without JS.
+   const primaryUrl=release.available?release.storeUrl:(release.testingUrl||release.applicationUrl);
+   const primaryAction=release.available?'google_play':'closed_test';
+   const primaryLabel=release.available?'downloadApp':(release.testingUrl?'followLaunch':'alphaAccess');
+   html=html.replace(/<a\b[^>]*>/g,link=>{
+    if(/\sdata-primary-cta(?=\s|>)/.test(link))return link.replace(/\bhref="[^"]*"/,`href="${escape(primaryUrl)}"`).replace(/\bdata-cta-action="[^"]*"/,`data-cta-action="${primaryAction}"`);
+    if(/\sdata-alpha-access(?=\s|>)/.test(link))return link.replace(/\bhref="[^"]*"/,`href="${escape(release.applicationUrl)}"`);
+    return link;
+   });
+   html=html.replace(/<span\b[^>]*\sdata-primary-cta-label(?=\s|>)[^>]*>/g,label=>label.replace(/\bdata-i18n="[^"]*"/,`data-i18n="${primaryLabel}"`));
    html=html.replace(/<([a-z][a-z0-9]*)\b([^>]*\bdata-i18n(?:-html)?="([^"]+)"[^>]*)>[\s\S]*?<\/\1>/g,(all,tag,attrs,key)=>copy[key]===undefined?all:`<${tag}${attrs}>${attrs.includes('data-i18n-html')?copy[key]:escape(copy[key])}</${tag}>`);
    html=html.replace(/<img\b[^>]*data-i18n-alt="([^"]+)"[^>]*>/g,(all,key)=>all.replace(/ alt="[^"]*"/,` alt="${escape(copy[key])}"`));
    const demo=translations[lang]?.extra.demo || {pl:'fikcyjne dane demonstracyjne',en:'fictional demo data',ru:'вымышленные данные'}[lang];

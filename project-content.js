@@ -53,8 +53,8 @@ window.KOVA_PROJECT_PAGES = {
   "status": {
     "pl": {
       "label": "Stan projektu",
-      "title": "Zapisy do zamkniętego testu KOVA",
-      "intro": "Otwieramy zapisy do zamkniętego testu KOVA. Po dodaniu do testu otrzymasz osobne zaproszenie. Aplikacja nie jest jeszcze dostępna publicznie.",
+      "title": "Zamknięte testy alfa KOVA",
+      "intro": "Zamknięte testy alfa KOVA w Google Play — dostęp dla zatwierdzonych kont. Aplikacja nie jest jeszcze dostępna publicznie.",
       "badge": "2026-12-01 · Wersja rozwojowa 1.0.9.0.2.0 (16)",
       "cards": [
         [
@@ -70,14 +70,14 @@ window.KOVA_PROJECT_PAGES = {
           "KOVA przechowuje dane finansowe na telefonie. Opcjonalny zakup subskrypcji, przywracanie i sprawdzanie dostępu obsługuje oddzielnie Google Play. Nie oferujemy synchronizacji finansów w chmurze ani połączenia z bankiem. Po dobrowolnym włączeniu dostępu do powiadomień Androida KOVA lokalnie rozpoznaje wybrane płatności. Każdą sugestię sprawdzasz i zatwierdzasz samodzielnie."
         ],
         [
-          "Otwieramy zapisy do zamkniętego testu KOVA",
-          "Napisz z adresu, którego używasz w Google Play, albo podaj go w treści. Nie wysyłaj haseł ani danych finansowych."
+          "Zamknięte testy alfa KOVA",
+          "Otwórz link do testów w Google Play na koncie, które ma do nich dostęp. Jeśli nie możesz dołączyć, napisz na contact@kovacompass.app, podając adres używany w Google Play. Nie wysyłaj haseł ani danych finansowych."
         ]
       ],
       "note": "KOVA Development jest marką projektu. Aplikacja nie jest jeszcze publicznie dostępna; wyniki testów nie oznaczają zatwierdzenia publicznej sprzedaży.",
       "actions": [
         [
-          "Zgłoś się do testu",
+          "Dołącz do testów alfa",
           "index.html#closed-test"
         ],
         [
@@ -96,8 +96,8 @@ window.KOVA_PROJECT_PAGES = {
     },
     "en": {
       "label": "Project status",
-      "title": "KOVA closed test registration",
-      "intro": "Applications are open for the KOVA closed test. If you are added to the test, you will receive a separate invitation. The app is not publicly available yet.",
+      "title": "KOVA closed alpha test",
+      "intro": "KOVA closed alpha testing on Google Play — access for approved accounts. The app is not publicly available yet.",
       "badge": "2026-12-01 · Development version 1.0.9.0.2.0 (16)",
       "cards": [
         [
@@ -113,14 +113,14 @@ window.KOVA_PROJECT_PAGES = {
           "KOVA stores financial records on your phone. Google Play handles optional subscription purchase, restore and access checks separately. No financial cloud sync or bank connection is offered. With optional Android notification access, KOVA recognises selected payments locally. You review and confirm each suggestion yourself."
         ],
         [
-          "Applications are open for the KOVA closed test",
-          "Email us from your Google Play account address, or include it in your message. Do not send passwords or financial details."
+          "KOVA closed alpha test",
+          "Open the Google Play testing link with an account that has access. If you cannot join, email contact@kovacompass.app with the address you use for Google Play. Do not send passwords or financial details."
         ]
       ],
       "note": "KOVA Development is the project brand. The app is not publicly available yet; test results do not amount to public-sales approval.",
       "actions": [
         [
-          "Apply for the test",
+          "Join the alpha test",
           "index.html#closed-test"
         ],
         [
@@ -139,8 +139,8 @@ window.KOVA_PROJECT_PAGES = {
     },
     "ru": {
       "label": "Статус проекта",
-      "title": "Запись на закрытое тестирование KOVA",
-      "intro": "Открыт набор в закрытый тест KOVA. Если вас добавят в тест, вы получите отдельное приглашение. Приложение пока недоступно для публичного скачивания.",
+      "title": "Закрытое альфа-тестирование KOVA",
+      "intro": "Закрытый альфа-тест KOVA в Google Play — доступ для одобренных аккаунтов. Приложение пока недоступно для публичного скачивания.",
       "badge": "2026-12-01 · Версия в разработке 1.0.9.0.2.0 (16)",
       "cards": [
         [
@@ -156,14 +156,14 @@ window.KOVA_PROJECT_PAGES = {
           "KOVA хранит финансовые данные на устройстве. Покупку, восстановление и проверку доступа Premium отдельно обрабатывает Google Play. Синхронизации финансов с облаком и подключения к банкам нет. При добровольном доступе к уведомлениям Android KOVA распознаёт отдельные платежи на устройстве. Каждую подсказку проверяете и подтверждаете вы сами."
         ],
         [
-          "Открыт набор в закрытый тест KOVA",
-          "Напишите с адреса вашего аккаунта Google Play или укажите его в письме. Не отправляйте пароли или финансовые данные."
+          "Закрытое альфа-тестирование KOVA",
+          "Откройте ссылку на тест в Google Play с аккаунта, у которого есть доступ. Если не удаётся присоединиться, напишите на contact@kovacompass.app, указав адрес, который используете в Google Play. Не отправляйте пароли или финансовые данные."
         ]
       ],
       "note": "KOVA Development — бренд проекта. Приложение пока не доступно публично; результаты отдельных тестов не означают готовности к публичным продажам.",
       "actions": [
         [
-          "Подать заявку",
+          "Присоединиться к альфа-тесту",
           "index.html#closed-test"
         ],
         [
@@ -479,7 +479,7 @@ window.KOVA_PROJECT_PAGES = {
       ],
       "actions": [
         [
-          "Zgłoś się do testu",
+          "Dołącz do testów alfa",
           "index.html#closed-test"
         ],
         [
@@ -534,7 +534,7 @@ window.KOVA_PROJECT_PAGES = {
       ],
       "actions": [
         [
-          "Apply for the test",
+          "Join the alpha test",
           "index.html#closed-test"
         ],
         [
@@ -589,7 +589,7 @@ window.KOVA_PROJECT_PAGES = {
       ],
       "actions": [
         [
-          "Подать заявку",
+          "Присоединиться к альфа-тесту",
           "index.html#closed-test"
         ],
         [
@@ -631,7 +631,7 @@ window.KOVA_PROJECT_PAGES = {
       "note": "Nie wysyłaj haseł, kluczy szyfrowania ani rzeczywistych danych finansowych. Dokumenty aplikacji pozostają projektami oczekującymi na końcowe zatwierdzenie.",
       "actions": [
         [
-          "Zgłoś się do testu",
+          "Dołącz do testów alfa",
           "index.html#closed-test"
         ],
         [
@@ -674,7 +674,7 @@ window.KOVA_PROJECT_PAGES = {
       "note": "Never send passwords, encryption keys or real financial records. The app documents remain drafts awaiting final approval.",
       "actions": [
         [
-          "Apply for the test",
+          "Join the alpha test",
           "index.html#closed-test"
         ],
         [
@@ -717,7 +717,7 @@ window.KOVA_PROJECT_PAGES = {
       "note": "Не отправляйте пароли, ключи шифрования или реальные финансовые данные. Документы приложения остаются проектами и ожидают окончательного утверждения.",
       "actions": [
         [
-          "Подать заявку",
+          "Присоединиться к альфа-тесту",
           "index.html#closed-test"
         ],
         [

@@ -10,7 +10,7 @@
     "navSecurity": "安全性",
     "navLegal": "文件",
     "navRoadmap": "路線圖",
-    "heroKicker": "KOVA: Money & Budget · Android · Beta",
+    "heroKicker": "KOVA: Money & Budget · Android · Alpha 測試",
     "heroTitle": "預算同開支<br><em>喺手機管理。</em>",
     "heroCopy": "記錄開支同收入、設定限額同追蹤收入目標。KOVA Premium 亦可以根據工時同更表估算收入。",
     "heroPrivacy": "財務記錄保留喺手機，唔會自動上載到雲端。",
@@ -18,7 +18,7 @@
     "watchVideo": "睇下個應用程式",
     "pauseVideo": "暫停",
     "playVideo": "玩",
-    "releaseNote": "KOVA 封閉測試開始招募.",
+    "releaseNote": "KOVA 喺 Google Play 進行封閉 Alpha 測試，只限獲准嘅帳戶參加。",
     "trustPrivacy": "私隱第一",
     "trustPrivacyCopy": "本地資料庫，冇自動上載",
     "trustReports": "實用嘅摘要",
@@ -94,7 +94,7 @@
     "faqTitle": "應用程式相關問題",
     "faqCopy": "關於可用性、數據同功能嘅資料。",
     "faqDownloadQ": "我可唔可以下載 KOVA 未？",
-    "faqDownloadA": "KOVA 封閉測試開始招募. 請用你喺 Google Play 用開嘅電郵地址寄信，或者喺信入面寫低嗰個地址。唔好傳送密碼或財務資料。 如果獲選，你會另外收到邀請。應用程式仲未公開推出。",
+    "faqDownloadA": "請用有權限嘅帳戶打開 Google Play 測試連結。如果加入唔到，請電郵 contact@kovacompass.app，同時寫低你喺 Google Play 用嘅電郵地址。唔好傳送密碼或財務資料。 應用程式仲未公開推出。",
     "faqOfflineQ": "呢個應用程式係咪可以喺冇互聯網嘅情況下運作？",
     "faqOfflineA": "財務記錄同埋自由基地喺本地運作。可選 Premium 購買，還原和存取刷新使用 Google Play 並需要連接。目前嘅 Premium 存取可能需要喺長達48小時或者重新啟動手機之後重新進行連線檢查。噉樣唔會刪除你嘅記錄，亦唔會阻止基本使用同匯出。冇提供金融雲端同步或者銀行連線。",
     "faqBankQ": "我需唔需要連接我嘅銀行戶口？",
@@ -138,9 +138,9 @@
     "aboutPrivacy": "你嘅財務記錄會留喺呢部裝置。唔需要 KOVA 雲端帳戶、註冊或者財務雲端同步。 用 Google Play 還原支票購物。佢唔會還原或者同步財務記錄。 Premium 喺呢個安裝上面適用於跨本地設定檔。重新安裝同另一部裝置需要另外進行購買檢查。你可以透過 Google Play 更改你嘅計劃。",
     "aboutAction": "開啟畫面預覽",
     "gmailCompose": "用 Gmail 寫電郵",
-    "followLaunch": "報名參加測試",
+    "followLaunch": "加入 Alpha 測試",
     "downloadApp": "喺 Google Play 上面攞到",
-    "launchChannel": "contact@kovacompass.app · KOVA Android beta",
+    "launchChannel": "contact@kovacompass.app",
     "workScreenNote": "虛構示範數據 · Pro · 2026-12-02",
     "plansKicker": "計劃咗第一個發佈",
     "plansTitle": "Free 同 Premium 功能",
@@ -158,8 +158,8 @@
     "plansNote": "KOVA Premium · 試用只會喺你確認購買 Google Play 提供畀你嘅合資格優惠後開始。 免費30日，之後 購買前 Google Play 顯示嘅價格（每月收費 / 每年收費一次）。如冇喺試用完結前取消，將自動續訂。可用資格由 Google Play 決定。",
     "plansDetails": "睇吓訂閱草稿",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "KOVA 封閉測試報名",
-    "closingCopy": "請用你喺 Google Play 用開嘅電郵地址寄信，或者喺信入面寫低嗰個地址。唔好傳送密碼或財務資料。 如果獲選，你會另外收到邀請。應用程式仲未公開推出。",
+    "closingTitle": "KOVA 封閉 Alpha 測試",
+    "closingCopy": "請用有權限嘅帳戶打開 Google Play 測試連結。如果加入唔到，請電郵 contact@kovacompass.app，同時寫低你喺 Google Play 用嘅電郵地址。唔好傳送密碼或財務資料。 應用程式仲未公開推出。",
     "closingSecondary": "你亦可以喺 TikTok 搵到 KOVA 。",
     "forecastNote": "功能會隨住使用 KOVA 同加入所需資料而出現。Pro 都一樣：未有足夠相關歷史資料之前，訂閱唔會顯示依賴資料嘅分析。",
     "faqDataQ": "各種分析需要幾多數據？",
@@ -173,7 +173,8 @@
     "featurePaymentSuggestionsCopy": "自願授予 Android 通知權限後，KOVA 會喺裝置上辨識部分付款。每項建議由你自己檢查同確認。",
     "featureAccounts": "戶口",
     "featureAccountsCopy": "管理帳戶、結餘同帳戶顯示。可以獨立於結餘記錄紙幣同硬幣嘅數量。",
-    "galleryHistoricalNote": "預覽只展示部分畫面，唔可以輸入或者儲存數據。"
+    "galleryHistoricalNote": "預覽只展示部分畫面，唔可以輸入或者儲存數據。",
+    "alphaAccess": "電郵申請測試資格"
   },
   "slides": [
     {
@@ -263,8 +264,8 @@
     },
     "status": {
       "label": "項目狀態",
-      "title": "KOVA 封閉測試報名",
-      "intro": "KOVA 封閉測試開始招募. 如果獲選，你會另外收到邀請。應用程式仲未公開推出。",
+      "title": "KOVA 封閉 Alpha 測試",
+      "intro": "KOVA 喺 Google Play 進行封閉 Alpha 測試，只限獲准嘅帳戶參加。 應用程式仲未公開推出。",
       "badge": "2026-12-01 · 開發版本 1.0.9.0.2.0 (16)",
       "cards": [
         [
@@ -280,14 +281,14 @@
           "KOVA 將財務記錄儲存喺你嘅手機上面。 Google Play 分別處理可選嘅訂閱購買、還原同存取檢查。冇提供金融雲端同步或者銀行連線。 自願授予 Android 通知權限後，KOVA 會喺裝置上辨識部分付款。每項建議由你自己檢查同確認。"
         ],
         [
-          "KOVA 封閉測試開始招募",
-          "請用你喺 Google Play 用開嘅電郵地址寄信，或者喺信入面寫低嗰個地址。唔好傳送密碼或財務資料。"
+          "KOVA 封閉 Alpha 測試",
+          "請用有權限嘅帳戶打開 Google Play 測試連結。如果加入唔到，請電郵 contact@kovacompass.app，同時寫低你喺 Google Play 用嘅電郵地址。唔好傳送密碼或財務資料。"
         ]
       ],
       "note": "KOVA Development 為項目品牌。呢個應用程式仲未公開；測試結果唔等於公開銷售批准。",
       "actions": [
         [
-          "報名參加測試",
+          "加入 Alpha 測試",
           "index.html#closed-test"
         ],
         [
@@ -429,7 +430,7 @@
       ],
       "actions": [
         [
-          "報名參加測試",
+          "加入 Alpha 測試",
           "index.html#closed-test"
         ],
         [
@@ -469,7 +470,7 @@
       "note": "千祈唔好傳送密碼、加密密鑰或者真實嘅財務記錄。應用程式文件仍然係草稿，等待最終核准。",
       "actions": [
         [
-          "報名參加測試",
+          "加入 Alpha 測試",
           "index.html#closed-test"
         ],
         [
@@ -571,8 +572,8 @@
     },
     "descriptions": {
       "404": "呢個 KOVA 頁面唔存在。返去應用程式概覽、更新或者聯絡人。",
-      "index": "KOVA Android 應用程式：喺裝置上手動記錄開支、收入同預算。封閉測試版接受報名。",
-      "status": "KOVA 封閉測試開始招募. 如果獲選，你會另外收到邀請。應用程式仲未公開推出。",
+      "index": "KOVA Android 應用程式：喺裝置上手動記錄開支、收入同預算。 KOVA 喺 Google Play 進行封閉 Alpha 測試，只限獲准嘅帳戶參加。",
+      "status": "KOVA 喺 Google Play 進行封閉 Alpha 測試，只限獲准嘅帳戶參加。 應用程式仲未公開推出。",
       "roadmap": "跟住準備 KOVA 嘅 Android 發佈：一個免費嘅本地基地、可選嘅 Premium 、最後檢查同埋 Google Play 。冇未確認嘅推出日期。",
       "updates": "KOVA 項目更新：離線 Android 財務、真實嘅應用程式畫面、資料匯出同埋第一次公開發佈嘅進度。",
       "security": "財務資料留喺你部手機。了解 KOVA 點樣喺本機保護資料。網站分析同分析 Cookie 已停用。",

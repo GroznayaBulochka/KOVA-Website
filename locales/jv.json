@@ -10,7 +10,7 @@
     "navSecurity": "Keamanan",
     "navLegal": "Dokumen",
     "navRoadmap": "Peta dalan",
-    "heroKicker": "KOVA: Money & Budget · Android · Beta",
+    "heroKicker": "KOVA: Money & Budget · Android · Tes alfa",
     "heroTitle": "Anggaran lan pengeluaran<br><em>ing telponmu.</em>",
     "heroCopy": "Cathet pengeluaran lan pemasukan, atur wates lan lacak target pemasukan. KOVA Premium uga ngidini sampeyan ngira pemasukan saka jam lan jadwal kerja.",
     "heroPrivacy": "Cathetan keuangan tetep ana ing telponmu, ora diunggah otomatis menyang cloud.",
@@ -18,7 +18,7 @@
     "watchVideo": "Ndeleng app",
     "pauseVideo": "ngaso",
     "playVideo": "Dolanan",
-    "releaseNote": "Pendaftaran uji coba tertutup KOVA wis dibukak.",
+    "releaseNote": "Tes alfa winates KOVA ing Google Play — kanggo akun sing disetujoni.",
     "trustPrivacy": "Privasi dhisik",
     "trustPrivacyCopy": "Database lokal, ora ana unggahan otomatis",
     "trustReports": "Ringkesan praktis",
@@ -94,7 +94,7 @@
     "faqTitle": "Pitakon babagan aplikasi",
     "faqCopy": "Informasi babagan kasedhiyan, data lan fitur.",
     "faqDownloadQ": "Apa aku bisa ngundhuh KOVA durung?",
-    "faqDownloadA": "Pendaftaran uji coba tertutup KOVA wis dibukak. Kirim email saka alamat sing kokanggo ing Google Play utawa tulisen alamat kuwi ing pesenmu. Aja ngirim sandhi utawa informasi keuangan. Yen kowe ditampa ing uji coba, kowe bakal oleh undhangan kapisah. Aplikasi iki durung kasedhiya kanggo umum.",
+    "faqDownloadA": "Bukak pranala tes Google Play nganggo akun sing duwe akses. Yen ora bisa melu, kirim email menyang contact@kovacompass.app lan tulis alamat email sing digunakake ing Google Play. Aja ngirim sandhi utawa data keuangan. Aplikasi iki durung kasedhiya kanggo umum.",
     "faqOfflineQ": "Apa app bisa tanpa internet?",
     "faqOfflineA": "cathetan Financial lan basa Free karya lokal. Tuku Premium opsional, mulihake lan ngakses refresh nggunakake Google Play lan mbutuhake konektivitas. Akses Premium saiki mbutuhake mriksa sambungan anyar sawise nganti 48 jam utawa telpon diwiwiti maneh. Iki ora mbusak cathetan utawa mblokir panggunaan dhasar lan ekspor. Ora ana sinkronisasi awan finansial utawa sambungan bank.",
     "faqBankQ": "Apa aku kudu nyambungake akun bank?",
@@ -138,9 +138,9 @@
     "aboutPrivacy": "Cathetan keuangan tetep ana ing piranti iki. Ora perlu akun awan KOVA, registrasi utawa sinkronisasi keuangan awan. Mulihake mriksa tumbas karo Google Play. Ora mulihake utawa nyinkronake cathetan finansial. Premium ditrapake ing profil lokal ing instalasi iki. Instalasi maneh lan piranti liyane mbutuhake pamriksa tuku kapisah. Ngganti rencana sampeyan kasedhiya liwat Google Play.",
     "aboutAction": "Bukak pratinjau layar",
     "gmailCompose": "Tulis ing Gmail",
-    "followLaunch": "Ndaftar uji coba",
+    "followLaunch": "Melu tes alfa",
     "downloadApp": "Entuk ing Google Play",
-    "launchChannel": "contact@kovacompass.app · KOVA Android beta",
+    "launchChannel": "contact@kovacompass.app",
     "workScreenNote": "Data demo rekaan · Pro · 2026-12-02",
     "plansKicker": "Dirancang kanggo release pisanan",
     "plansTitle": "Fitur Free lan Premium",
@@ -158,8 +158,8 @@
     "plansNote": "KOVA Premium · Uji coba mung diwiwiti sawise sampeyan ngonfirmasi tuku tawaran sing layak ing Google Play. 30 dina gratis, banjur rega sing ditampilake Google Play sadurunge tuku (Ditagih saben wulan / Ditagih setaun sepisan). Dianyari kanthi otomatis kajaba dibatalake sadurunge uji coba rampung. Google Play nemtokake kelayakan.",
     "plansDetails": "Maca draf langganan",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "Pendaftaran tes tertutup KOVA",
-    "closingCopy": "Kirim email saka alamat sing kokanggo ing Google Play utawa tulisen alamat kuwi ing pesenmu. Aja ngirim sandhi utawa informasi keuangan. Yen kowe ditampa ing uji coba, kowe bakal oleh undhangan kapisah. Aplikasi iki durung kasedhiya kanggo umum.",
+    "closingTitle": "Tes alfa winates KOVA",
+    "closingCopy": "Bukak pranala tes Google Play nganggo akun sing duwe akses. Yen ora bisa melu, kirim email menyang contact@kovacompass.app lan tulis alamat email sing digunakake ing Google Play. Aja ngirim sandhi utawa data keuangan. Aplikasi iki durung kasedhiya kanggo umum.",
     "closingSecondary": "Sampeyan uga bisa nemokake KOVA ing TikTok.",
     "forecastNote": "Fitur katon nalika nggunakake KOVA lan nambah data sing dibutuhake. Iki uga kanggo Pro: langganan ora nampilake analisis gumantung data sadurunge ana riwayat relevan sing cukup.",
     "faqDataQ": "Pira data sing dibutuhake saben analisis?",
@@ -173,7 +173,8 @@
     "featurePaymentSuggestionsCopy": "Kanthi akses notifikasi Android sing opsional, KOVA ngenali pembayaran tartamtu ing piranti. Sampeyan dhewe sing mriksa lan ngonfirmasi saben saran.",
     "featureAccounts": "Akun",
     "featureAccountsCopy": "Atur akun, saldo lan tampilan akun. Jumlah dhuwit kertas lan receh bisa dicathet tanpa gumantung marang saldo.",
-    "galleryHistoricalNote": "Pratinjau nuduhake sawetara layar tanpa bisa nglebokake utawa nyimpen data."
+    "galleryHistoricalNote": "Pratinjau nuduhake sawetara layar tanpa bisa nglebokake utawa nyimpen data.",
+    "alphaAccess": "Nyuwun akses liwat email"
   },
   "slides": [
     {
@@ -263,8 +264,8 @@
     },
     "status": {
       "label": "Status proyek",
-      "title": "Pendaftaran tes tertutup KOVA",
-      "intro": "Pendaftaran uji coba tertutup KOVA wis dibukak. Yen kowe ditampa ing uji coba, kowe bakal oleh undhangan kapisah. Aplikasi iki durung kasedhiya kanggo umum.",
+      "title": "Tes alfa winates KOVA",
+      "intro": "Tes alfa winates KOVA ing Google Play — kanggo akun sing disetujoni. Aplikasi iki durung kasedhiya kanggo umum.",
       "badge": "2026-12-01 · Versi pangembangan 1.0.9.0.2.0 (16)",
       "cards": [
         [
@@ -280,14 +281,14 @@
           "KOVA nyimpen cathetan finansial ing telpon. Google Play nangani tuku langganan opsional, mulihake lan akses mriksa kanthi kapisah. Ora ana sinkronisasi awan finansial utawa sambungan bank. Kanthi akses notifikasi Android sing opsional, KOVA ngenali pembayaran tartamtu ing piranti. Sampeyan dhewe sing mriksa lan ngonfirmasi saben saran."
         ],
         [
-          "Pendaftaran uji coba tertutup KOVA wis dibukak",
-          "Kirim email saka alamat sing kokanggo ing Google Play utawa tulisen alamat kuwi ing pesenmu. Aja ngirim sandhi utawa informasi keuangan."
+          "Tes alfa winates KOVA",
+          "Bukak pranala tes Google Play nganggo akun sing duwe akses. Yen ora bisa melu, kirim email menyang contact@kovacompass.app lan tulis alamat email sing digunakake ing Google Play. Aja ngirim sandhi utawa data keuangan."
         ]
       ],
       "note": "KOVA Development minangka merek proyek. Aplikasi iki durung kasedhiya kanggo umum; asil tes ora jumlah persetujuan dodolan umum.",
       "actions": [
         [
-          "Ndaftar uji coba",
+          "Melu tes alfa",
           "index.html#closed-test"
         ],
         [
@@ -429,7 +430,7 @@
       ],
       "actions": [
         [
-          "Ndaftar uji coba",
+          "Melu tes alfa",
           "index.html#closed-test"
         ],
         [
@@ -469,7 +470,7 @@
       "note": "Aja ngirim tembung sandhi, kunci enkripsi utawa cathetan finansial nyata. Dokumen aplikasi tetep dadi draf ngenteni persetujuan pungkasan.",
       "actions": [
         [
-          "Ndaftar uji coba",
+          "Melu tes alfa",
           "index.html#closed-test"
         ],
         [
@@ -571,8 +572,8 @@
     },
     "descriptions": {
       "404": "Kaca KOVA iki ora ana. Bali menyang ringkesan app, nganyari utawa kontak.",
-      "index": "KOVA kanggo Android: cathet pengeluaran, pemasukan lan anggaran kanthi manual ing pirantimu. Pendaftaran beta tertutup dibukak.",
-      "status": "Pendaftaran uji coba tertutup KOVA wis dibukak. Yen kowe ditampa ing uji coba, kowe bakal oleh undhangan kapisah. Aplikasi iki durung kasedhiya kanggo umum.",
+      "index": "KOVA kanggo Android: cathet pengeluaran, pemasukan lan anggaran kanthi manual ing pirantimu. Tes alfa winates KOVA ing Google Play — kanggo akun sing disetujoni.",
+      "status": "Tes alfa winates KOVA ing Google Play — kanggo akun sing disetujoni. Aplikasi iki durung kasedhiya kanggo umum.",
       "roadmap": "Tindakake persiapan KOVA release Android: basis lokal gratis, Premium opsional, mriksa pungkasan lan Google Play. Ora ana tanggal peluncuran sing durung dikonfirmasi.",
       "updates": "KOVA nganyari proyek: offline Android keuangan, layar aplikasi asli, ekspor data lan kemajuan menyang rilis umum pisanan.",
       "security": "Data keuangan tetep ana ing telpon sampeyan. Sinau babagan pangayoman data lokal ing KOVA. Analitik situs lan cookie analitik dipateni.",

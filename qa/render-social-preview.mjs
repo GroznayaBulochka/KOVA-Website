@@ -13,6 +13,7 @@ try {sharp=require('sharp');} catch {sharp=createRequire(join(process.env.USERPR
 const root=fileURLToPath(new URL('../',import.meta.url));
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 const config=JSON.parse(await readFile(join(root,'release-config.json'),'utf8'));
+const alpha=Boolean(config.closedTest?.testingUrl);
 const native=config.presentationEvidence.endsWith('-native/provenance.json');
 const evidence=native?config.presentationEvidence:'qa/artifacts/phone-refresh-2026-12-01/provenance.json';
 const provenance=JSON.parse(await readFile(join(root,evidence),'utf8'));
@@ -49,8 +50,8 @@ const background=svg(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" h
     <text x="73" y="419" fill="${colors.muted}" font-size="25" font-weight="400">Financial records are stored on your phone.</text>
     <rect x="72" y="465" width="170" height="42" rx="13" fill="${colors.tint}" stroke="#665232"/>
     <circle cx="91" cy="486" r="4" fill="${colors.accent}"/>
-    <text x="103" y="492" fill="${colors.accent}" font-size="15" font-weight="700" letter-spacing=".7">ANDROID BETA</text>
-    <text x="258" y="492" fill="${colors.ink}" font-size="16" font-weight="500">Closed test applications open</text>
+    <text x="103" y="492" fill="${colors.accent}" font-size="15" font-weight="700" letter-spacing=".7">${alpha?'ALPHA TEST':'ANDROID BETA'}</text>
+    <text x="258" y="492" fill="${colors.ink}" font-size="16" font-weight="500">${alpha?'Closed test on Google Play':'Closed test applications open'}</text>
     <text x="73" y="578" fill="${colors.muted}" font-size="18" font-weight="500">kovacompass.app</text>
     <text x="965.5" y="611" text-anchor="middle" fill="${colors.muted}" font-size="14">${native?'Development preview':'Earlier beta preview'} · fictional data</text>
   </g>

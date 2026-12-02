@@ -107,6 +107,8 @@
 .launch-panel::before{content:"";position:absolute;z-index:-1;inset-block-start:-240px;inset-inline-start:calc(50% - 260px);width:520px;aspect-ratio:1;border:1px solid var(--theme-tint-line);border-radius:50%;background:radial-gradient(circle,var(--theme-tint),transparent 70%)}
 .launch-panel .button{min-height:54px;border-radius:16px}
 .launch-panel .mail-alternative a{font-size:14px;color:var(--theme-accent)}
+.alpha-access-links{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 18px}
+.alpha-access-links a{min-height:44px;display:inline-flex;align-items:center}
 .version-note{display:flex;align-items:center;gap:8px;flex-wrap:wrap;color:var(--theme-muted);font-size:12px;margin:16px 0}
 .version-note code{font:600 12px/1.5 system-ui,sans-serif;color:var(--theme-ink);border:1px solid var(--theme-line);border-radius:6px;background:var(--theme-surface);padding:3px 6px}
 @keyframes kova-enter{from{opacity:.5;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}

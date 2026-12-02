@@ -10,7 +10,7 @@
     "navSecurity": "Usalama",
     "navLegal": "Nyaraka",
     "navRoadmap": "Ramani ya barabara",
-    "heroKicker": "KOVA: Money & Budget · Android · Beta",
+    "heroKicker": "KOVA: Money & Budget · Android · Jaribio la alfa",
     "heroTitle": "Bajeti na matumizi<br><em>kwenye simu yako.</em>",
     "heroCopy": "Rekodi matumizi na mapato, weka vikomo na fuatilia malengo ya mapato. KOVA Premium pia hukuwezesha kukadiria mapato kutokana na saa na ratiba za kazi.",
     "heroPrivacy": "Rekodi za fedha hubaki kwenye simu yako, bila kupakiwa kiotomatiki kwenye wingu.",
@@ -18,7 +18,7 @@
     "watchVideo": "Tazama programu",
     "pauseVideo": "Sitisha",
     "playVideo": "Cheza",
-    "releaseNote": "Maombi ya jaribio la KOVA kwa mwaliko yamefunguliwa.",
+    "releaseNote": "Jaribio funge la alfa la KOVA kwenye Google Play — kwa akaunti zilizoidhinishwa.",
     "trustPrivacy": "Faragha kwanza",
     "trustPrivacyCopy": "Hifadhidata ya ndani, hakuna upakiaji otomatiki",
     "trustReports": "Muhtasari wa vitendo",
@@ -94,7 +94,7 @@
     "faqTitle": "Maswali kuhusu programu",
     "faqCopy": "Maelezo kuhusu upatikanaji, data na vipengele.",
     "faqDownloadQ": "Je, ninaweza kupakua KOVA bado?",
-    "faqDownloadA": "Maombi ya jaribio la KOVA kwa mwaliko yamefunguliwa. Tuandikie kutoka anwani ya barua pepe unayotumia kwenye Google Play au itaje kwenye ujumbe. Usitume nenosiri au taarifa za kifedha. Ukiongezwa kwenye jaribio utapokea mwaliko tofauti. Programu bado haipatikani kwa umma.",
+    "faqDownloadA": "Fungua kiungo cha majaribio cha Google Play kwa akaunti iliyo na ufikiaji. Ikiwa huwezi kujiunga, tuma barua pepe kwa contact@kovacompass.app ukitaja anwani unayotumia kwenye Google Play. Usitume nywila au taarifa za kifedha. Programu bado haijatolewa kwa umma.",
     "faqOfflineQ": "Je, programu inafanya kazi bila mtandao?",
     "faqOfflineA": "Rekodi za fedha na Msingi wa Bure hufanya kazi ndani ya nchi. Premium ya hiari ya kununua, kurejesha na kufikia onyesha upya tumia Google Play na unahitaji muunganisho. Ufikiaji wa sasa wa Premium unaweza kuhitaji ukaguzi mpya uliounganishwa baada ya hadi saa 48 au kuwasha tena simu. Hii haifuti rekodi zako au kuzuia matumizi ya kimsingi na usafirishaji. Hakuna usawazishaji wa wingu wa kifedha au muunganisho wa benki unaotolewa.",
     "faqBankQ": "Je, ninahitaji kuunganisha akaunti yangu ya benki?",
@@ -138,9 +138,9 @@
     "aboutPrivacy": "Rekodi zako za fedha hubaki kwenye kifaa hiki. Hakuna haja ya akaunti ya wingu ya KOVA, usajili au usawazishaji wa fedha kwenye wingu. Rejesha ununuzi wa hundi kwa Google Play. Hairejeshi au kusawazisha rekodi za kifedha. Premium inatumika katika wasifu wa ndani kwenye usakinishaji huu. Kusakinisha upya na kifaa kingine kunahitaji ukaguzi tofauti wa ununuzi. Kubadilisha mpango wako kunapatikana kupitia Google Play.",
     "aboutAction": "Fungua onyesho la skrini",
     "gmailCompose": "Andika katika Gmail",
-    "followLaunch": "Omba kujiunga na jaribio",
+    "followLaunch": "Jiunge na jaribio la alfa",
     "downloadApp": "Ipate kwenye Google Play",
-    "launchChannel": "contact@kovacompass.app · KOVA Android beta",
+    "launchChannel": "contact@kovacompass.app",
     "workScreenNote": "Data ya majaribio iliyobuniwa · Pro · 2026-12-02",
     "plansKicker": "Imepangwa kwa toleo la kwanza",
     "plansTitle": "Vipengele vya Free na Premium",
@@ -158,8 +158,8 @@
     "plansNote": "KOVA Premium · Jaribio huanza tu baada ya kuthibitisha ununuzi wa ofa unayostahiki katika Google Play. Siku 30 bure, kisha bei iliyoonyeshwa na Google Play kabla ya kununua (Hutozwa kila mwezi / Hutozwa mara moja kwa mwaka). Husasishwa kiotomatiki isipokuwa ughairi kabla ya jaribio kuisha. Google Play huamua ustahiki.",
     "plansDetails": "Soma rasimu ya usajili",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "Usajili wa jaribio funge la KOVA",
-    "closingCopy": "Tuandikie kutoka anwani ya barua pepe unayotumia kwenye Google Play au itaje kwenye ujumbe. Usitume nenosiri au taarifa za kifedha. Ukiongezwa kwenye jaribio utapokea mwaliko tofauti. Programu bado haipatikani kwa umma.",
+    "closingTitle": "Jaribio funge la alfa la KOVA",
+    "closingCopy": "Fungua kiungo cha majaribio cha Google Play kwa akaunti iliyo na ufikiaji. Ikiwa huwezi kujiunga, tuma barua pepe kwa contact@kovacompass.app ukitaja anwani unayotumia kwenye Google Play. Usitume nywila au taarifa za kifedha. Programu bado haijatolewa kwa umma.",
     "closingSecondary": "Unaweza pia kupata KOVA kwenye TikTok.",
     "forecastNote": "Vipengele huonekana unapotumia KOVA na kuongeza data inayohitajika. Hii inahusu Pro pia: usajili hauonyeshi uchanganuzi unaotegemea data kabla ya kuwa na historia husika ya kutosha.",
     "faqDataQ": "Kila uchanganuzi unahitaji data kiasi gani?",
@@ -173,7 +173,8 @@
     "featurePaymentSuggestionsCopy": "Kwa ruhusa ya hiari ya arifa za Android, KOVA hutambua malipo fulani kwenye kifaa. Wewe mwenyewe hukagua na kuthibitisha kila pendekezo.",
     "featureAccounts": "Akaunti",
     "featureAccountsCopy": "Dhibiti akaunti, salio na mwonekano wa akaunti. Unaweza kurekodi idadi ya noti na sarafu bila kutegemea salio.",
-    "galleryHistoricalNote": "Onyesho linaonyesha skrini zilizochaguliwa bila kuruhusu kuingiza au kuhifadhi data."
+    "galleryHistoricalNote": "Onyesho linaonyesha skrini zilizochaguliwa bila kuruhusu kuingiza au kuhifadhi data.",
+    "alphaAccess": "Omba ufikiaji kwa barua pepe"
   },
   "slides": [
     {
@@ -263,8 +264,8 @@
     },
     "status": {
       "label": "Hali ya mradi",
-      "title": "Usajili wa jaribio funge la KOVA",
-      "intro": "Maombi ya jaribio la KOVA kwa mwaliko yamefunguliwa. Ukiongezwa kwenye jaribio utapokea mwaliko tofauti. Programu bado haipatikani kwa umma.",
+      "title": "Jaribio funge la alfa la KOVA",
+      "intro": "Jaribio funge la alfa la KOVA kwenye Google Play — kwa akaunti zilizoidhinishwa. Programu bado haijatolewa kwa umma.",
       "badge": "2026-12-01 · Toleo linalotengenezwa 1.0.9.0.2.0 (16)",
       "cards": [
         [
@@ -280,14 +281,14 @@
           "KOVA huhifadhi rekodi za fedha kwenye simu yako. Google Play hushughulikia ununuzi wa hiari wa usajili, kurejesha na kufikia ukaguzi kando. Hakuna usawazishaji wa wingu wa kifedha au muunganisho wa benki unaotolewa. Kwa ruhusa ya hiari ya arifa za Android, KOVA hutambua malipo fulani kwenye kifaa. Wewe mwenyewe hukagua na kuthibitisha kila pendekezo."
         ],
         [
-          "Maombi ya jaribio la KOVA kwa mwaliko yamefunguliwa",
-          "Tuandikie kutoka anwani ya barua pepe unayotumia kwenye Google Play au itaje kwenye ujumbe. Usitume nenosiri au taarifa za kifedha."
+          "Jaribio funge la alfa la KOVA",
+          "Fungua kiungo cha majaribio cha Google Play kwa akaunti iliyo na ufikiaji. Ikiwa huwezi kujiunga, tuma barua pepe kwa contact@kovacompass.app ukitaja anwani unayotumia kwenye Google Play. Usitume nywila au taarifa za kifedha."
         ]
       ],
       "note": "KOVA Development ndio chapa ya mradi. Programu bado haipatikani kwa umma; matokeo ya majaribio hayalingani na idhini ya mauzo ya umma.",
       "actions": [
         [
-          "Omba kujiunga na jaribio",
+          "Jiunge na jaribio la alfa",
           "index.html#closed-test"
         ],
         [
@@ -429,7 +430,7 @@
       ],
       "actions": [
         [
-          "Omba kujiunga na jaribio",
+          "Jiunge na jaribio la alfa",
           "index.html#closed-test"
         ],
         [
@@ -469,7 +470,7 @@
       "note": "Usitume kamwe manenosiri, funguo za usimbaji fiche au rekodi halisi za fedha. Hati za programu zinasalia kuwa rasimu zinazosubiri idhini ya mwisho.",
       "actions": [
         [
-          "Omba kujiunga na jaribio",
+          "Jiunge na jaribio la alfa",
           "index.html#closed-test"
         ],
         [
@@ -571,8 +572,8 @@
     },
     "descriptions": {
       "404": "Ukurasa huu wa KOVA haupo. Rudi kwa muhtasari wa programu, masasisho au anwani.",
-      "index": "KOVA ya Android: rekodi matumizi, mapato na bajeti mwenyewe kwenye kifaa chako. Usajili wa beta funge umefunguliwa.",
-      "status": "Maombi ya jaribio la KOVA kwa mwaliko yamefunguliwa. Ukiongezwa kwenye jaribio utapokea mwaliko tofauti. Programu bado haipatikani kwa umma.",
+      "index": "KOVA ya Android: rekodi matumizi, mapato na bajeti mwenyewe kwenye kifaa chako. Jaribio funge la alfa la KOVA kwenye Google Play — kwa akaunti zilizoidhinishwa.",
+      "status": "Jaribio funge la alfa la KOVA kwenye Google Play — kwa akaunti zilizoidhinishwa. Programu bado haijatolewa kwa umma.",
       "roadmap": "Fuata utayarishaji wa toleo la KOVA la Android: msingi wa ndani usiolipishwa, Premium ya hiari, ukaguzi wa mwisho na Google Play. Hakuna tarehe ya uzinduzi ambayo haijathibitishwa.",
       "updates": "KOVA masasisho ya mradi: nje ya mtandao Android fedha, skrini halisi za programu, uhamishaji wa data na maendeleo kuelekea toleo la kwanza la umma.",
       "security": "Data za fedha zinabaki kwenye simu yako. Jifunze kuhusu ulinzi wa data za ndani katika KOVA. Uchanganuzi wa tovuti na vidakuzi vyake vimezimwa.",

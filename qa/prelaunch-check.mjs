@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import {publicationBlockers} from '../scripts/publication-policy.mjs';
 import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
-import {publicRelease} from '../scripts/release-data.mjs';
+import {officialTestingUrl,publicRelease} from '../scripts/release-data.mjs';
 import {prepareRenderer,pages,languages,file,robots,sitemap} from '../scripts/seo.mjs';
 const read=name=>readFile(new URL('../'+name,import.meta.url),'utf8');
 const checks=[];const check=(label,fn)=>{fn();checks.push(label);};
@@ -13,12 +13,22 @@ check('Current contract and honest availability',()=>{
  assert.equal(config.contract,'KOVA_PHONE_LOCAL_FREEMIUM_V1');assert.equal(config.productModel,'FREE_BASE_OPTIONAL_PREMIUM');
  assert.equal(config.publicDownloadAvailable,false);assert.equal(config.premium.price,null);assert.equal(config.premium.salesAvailable,false);
  assert.equal(config.publisher,'Vadyslav Konohrai');assert.equal(config.brand,'KOVA Development');
- assert.equal(publicRelease(config).available,false);
+ const release=publicRelease(config);
+ assert.equal(release.available,false);assert.equal(release.storeUrl,null);assert.equal(release.testingUrl,officialTestingUrl);
+ assert.equal(release.applicationUrl,'mailto:contact@kovacompass.app?subject=KOVA%20Android%20beta');
 });
 check('Unverified Play links cannot enable downloads',()=>{
  assert.throws(()=>publicRelease({...config,publicDownloadAvailable:true,storeUrl:'https://example.com'}));
+ assert.throws(()=>publicRelease({...config,publicDownloadAvailable:true,storeListingVerified:true,storeUrl:officialTestingUrl}));
  assert.throws(()=>publicRelease({...config,publicDownloadAvailable:true,storeUrl:'https://play.google.com/store/apps/details?id=com.kova.budget'}));
  assert.equal(publicRelease({...config,publicDownloadAvailable:true,storeListingVerified:true,storeUrl:'https://play.google.com/store/apps/details?id=com.kova.budget'}).available,true);
+});
+check('Only the official test opt-in destination is accepted; email remains the fallback',()=>{
+ for(const testingUrl of ['https://example.com','http://play.google.com/apps/testing/com.kova.budget','https://play.google.com/apps/testing/com.example.budget',officialTestingUrl+'?source=test',officialTestingUrl+'#fragment','https://play.google.com/store/apps/details?id=com.kova.budget']){
+  assert.throws(()=>publicRelease({...config,closedTest:{...config.closedTest,testingUrl}}));
+ }
+ const fallback=publicRelease({...config,closedTest:{...config.closedTest,testingUrl:null}});
+ assert.equal(fallback.testingUrl,null);assert.equal(fallback.applicationUrl,publicRelease(config).applicationUrl);
 });
 const pins=JSON.parse(await read('qa/artifacts/content-refresh-2026-10-29/app-source-pins.json'));
 const legalPins=pins.artifacts.filter(p=>p.destination?.startsWith('legal/'));
@@ -28,14 +38,19 @@ const render=await prepareRenderer(new URL('../',import.meta.url));
 const output=new URL('artifacts/content-refresh-2026-10-29/production-samples/',import.meta.url);await mkdir(output,{recursive:true});
 for(const language of languages){
  const html=await read('dist/'+file('index',language));
- check(language+': closed-test application is private and usable without JavaScript',()=>{
-  const primary=[...html.matchAll(/<a\b([^>]*\bdata-primary-cta(?:\s|>)[^>]*)>/g)].map(m=>m[1]);
+ check(language+': official alpha opt-in and private email fallback are usable without JavaScript',()=>{
+  const anchors=[...html.matchAll(/<a\b[^>]*>/g)].map(m=>m[0]);
+  const primary=anchors.filter(a=>/\sdata-primary-cta(?=\s|>)/.test(a));
   assert.equal(primary.length,2);
-  assert.ok(primary.some(a=>a.includes('href="'+publicRelease(config).applicationUrl+'"')&&a.includes('data-cta-location="hero"')));
+  assert.ok(primary.some(a=>a.includes('href="'+officialTestingUrl+'"')&&a.includes('data-cta-location="hero"')));
+  assert.ok(primary.every(a=>a.includes('data-cta-action="closed_test"')&&!a.includes('/store/apps/details')));
+  for(const a of primary)if(a.includes('target="_blank"'))assert.match(a,/rel="(?=[^"]*\bnoopener\b)(?=[^"]*\bnoreferrer\b)[^"]*"/);
   assert.equal((html.match(/data-webmail-compose/g)||[]).length,2);
-  assert.ok(primary.some(a=>a.includes('href="'+publicRelease(config).applicationUrl+'"')&&a.includes('data-cta-location="closing"')));
-  assert.ok(html.includes('id="closed-test"')&&html.includes('contact@kovacompass.app · KOVA Android beta'));
-  assert.ok(!primary.some(a=>a.includes('target="_blank"')||a.includes('play.google.com')));
+  assert.ok(primary.some(a=>a.includes('href="'+officialTestingUrl+'"')&&a.includes('data-cta-location="closing"')));
+  const fallbacks=anchors.filter(a=>/\sdata-alpha-access(?=\s|>)/.test(a));
+  assert.equal(fallbacks.length,2);
+  assert.ok(fallbacks.every(a=>a.includes('href="'+publicRelease(config).applicationUrl+'"')&&a.includes('data-i18n="alphaAccess"')));
+  assert.ok(html.includes('id="closed-test"')&&html.includes('contact@kovacompass.app'));
  });
  check(language+': static Free/Premium and one clear launch action',()=>{
   assert.ok(html.includes('data-primary-cta'));assert.ok(html.includes('KOVA Premium'));

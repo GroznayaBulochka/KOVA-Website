@@ -10,7 +10,7 @@
     "navSecurity": "Keselamatan",
     "navLegal": "Dokumen",
     "navRoadmap": "Pelan hala tuju",
-    "heroKicker": "KOVA: Money & Budget · Android · Beta",
+    "heroKicker": "KOVA: Money & Budget · Android · Ujian alfa",
     "heroTitle": "Bajet dan perbelanjaan<br><em>di telefon anda.</em>",
     "heroCopy": "Rekod perbelanjaan dan pendapatan, tetapkan had dan pantau sasaran pendapatan. KOVA Premium juga membolehkan anda menganggarkan pendapatan daripada waktu dan jadual kerja.",
     "heroPrivacy": "Rekod kewangan kekal pada telefon, tanpa muat naik automatik ke awan.",
@@ -18,7 +18,7 @@
     "watchVideo": "Lihat aplikasinya",
     "pauseVideo": "jeda",
     "playVideo": "Main",
-    "releaseNote": "Permohonan untuk ujian tertutup KOVA kini dibuka.",
+    "releaseNote": "Ujian alfa tertutup KOVA di Google Play — akses untuk akaun yang diluluskan.",
     "trustPrivacy": "Privasi dahulu",
     "trustPrivacyCopy": "Pangkalan data tempatan, tiada muat naik automatik",
     "trustReports": "Ringkasan praktikal",
@@ -94,7 +94,7 @@
     "faqTitle": "Soalan tentang aplikasi",
     "faqCopy": "Maklumat tentang ketersediaan, data dan fungsi.",
     "faqDownloadQ": "Bolehkah saya memuat turun KOVA lagi?",
-    "faqDownloadA": "Permohonan untuk ujian tertutup KOVA kini dibuka. Tulis daripada alamat e-mel Google Play anda atau sertakannya dalam mesej. Jangan hantar kata laluan atau maklumat kewangan. Jika anda diterima, anda akan mendapat jemputan berasingan. Aplikasi belum tersedia untuk umum.",
+    "faqDownloadA": "Buka pautan ujian Google Play menggunakan akaun yang mempunyai akses. Jika anda tidak dapat menyertai, tulis ke contact@kovacompass.app dengan menyertakan alamat e-mel yang digunakan di Google Play. Jangan hantar kata laluan atau butiran kewangan. Aplikasi belum tersedia kepada umum.",
     "faqOfflineQ": "Adakah aplikasi berfungsi tanpa internet?",
     "faqOfflineA": "Rekod kewangan dan asas Percuma berfungsi secara tempatan. Pembelian, pemulihan dan akses semula Premium pilihan menggunakan Google Play dan memerlukan sambungan. Akses Premium semasa mungkin memerlukan pemeriksaan bersambung baharu selepas sehingga 48 jam atau telefon dimulakan semula. Ini tidak memadamkan rekod anda atau menyekat penggunaan dan eksport asas. Tiada penyegerakan awan kewangan atau sambungan bank ditawarkan.",
     "faqBankQ": "Adakah saya perlu menyambungkan akaun bank saya?",
@@ -138,9 +138,9 @@
     "aboutPrivacy": "Rekod kewangan kekal pada peranti ini. Akaun awan KOVA, pendaftaran atau penyegerakan kewangan awan tidak diperlukan. Simpan semula cek pembelian dengan Google Play. Ia tidak memulihkan atau menyegerakkan rekod kewangan. Premium terpakai di seluruh profil tempatan pada pemasangan ini. Pemasangan semula dan peranti lain memerlukan semakan pembelian yang berasingan. Menukar pelan anda tersedia melalui Google Play.",
     "aboutAction": "Buka pratonton skrin",
     "gmailCompose": "Tulis dalam Gmail",
-    "followLaunch": "Mohon menyertai ujian",
+    "followLaunch": "Sertai ujian alfa",
     "downloadApp": "Dapatkannya di Google Play",
-    "launchChannel": "contact@kovacompass.app · KOVA Android beta",
+    "launchChannel": "contact@kovacompass.app",
     "workScreenNote": "Data demo rekaan · Pro · 2026-12-02",
     "plansKicker": "Dirancang untuk keluaran pertama",
     "plansTitle": "Fungsi Free dan Premium",
@@ -158,8 +158,8 @@
     "plansNote": "KOVA Premium · Percubaan hanya bermula selepas anda mengesahkan pembelian tawaran yang layak dalam Google Play. 30 hari percuma, kemudian harga yang dipaparkan oleh Google Play sebelum pembelian (Dibilkan setiap bulan / Dibilkan sekali setahun). Diperbaharui secara automatik kecuali dibatalkan sebelum percubaan tamat. Kelayakan ditentukan oleh Google Play.",
     "plansDetails": "Baca draf langganan",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "Pendaftaran ujian tertutup KOVA",
-    "closingCopy": "Tulis daripada alamat e-mel Google Play anda atau sertakannya dalam mesej. Jangan hantar kata laluan atau maklumat kewangan. Jika anda diterima, anda akan mendapat jemputan berasingan. Aplikasi belum tersedia untuk umum.",
+    "closingTitle": "Ujian alfa tertutup KOVA",
+    "closingCopy": "Buka pautan ujian Google Play menggunakan akaun yang mempunyai akses. Jika anda tidak dapat menyertai, tulis ke contact@kovacompass.app dengan menyertakan alamat e-mel yang digunakan di Google Play. Jangan hantar kata laluan atau butiran kewangan. Aplikasi belum tersedia kepada umum.",
     "closingSecondary": "Anda juga boleh mendapatkan KOVA di TikTok.",
     "forecastNote": "Ciri muncul apabila anda menggunakan KOVA dan menambah data yang diperlukan. Ini juga terpakai kepada Pro: langganan tidak memaparkan analisis berasaskan data sebelum sejarah berkaitan mencukupi.",
     "faqDataQ": "Berapa banyak data diperlukan untuk setiap analisis?",
@@ -173,7 +173,8 @@
     "featurePaymentSuggestionsCopy": "Dengan akses pemberitahuan Android pilihan, KOVA mengesan pembayaran tertentu pada peranti. Anda sendiri menyemak dan mengesahkan setiap cadangan.",
     "featureAccounts": "Akaun",
     "featureAccountsCopy": "Urus akaun, baki dan keterlihatan akaun. Anda boleh merekod bilangan wang kertas dan syiling secara berasingan daripada baki.",
-    "galleryHistoricalNote": "Pratonton memaparkan beberapa skrin tanpa membenarkan kemasukan atau penyimpanan data."
+    "galleryHistoricalNote": "Pratonton memaparkan beberapa skrin tanpa membenarkan kemasukan atau penyimpanan data.",
+    "alphaAccess": "Mohon akses melalui e-mel"
   },
   "slides": [
     {
@@ -263,8 +264,8 @@
     },
     "status": {
       "label": "Status projek",
-      "title": "Pendaftaran ujian tertutup KOVA",
-      "intro": "Permohonan untuk ujian tertutup KOVA kini dibuka. Jika anda diterima, anda akan mendapat jemputan berasingan. Aplikasi belum tersedia untuk umum.",
+      "title": "Ujian alfa tertutup KOVA",
+      "intro": "Ujian alfa tertutup KOVA di Google Play — akses untuk akaun yang diluluskan. Aplikasi belum tersedia kepada umum.",
       "badge": "2026-12-01 · Versi pembangunan 1.0.9.0.2.0 (16)",
       "cards": [
         [
@@ -280,14 +281,14 @@
           "KOVA menyimpan rekod kewangan pada telefon anda. Google Play mengendalikan pembelian langganan pilihan, memulihkan dan mengakses semakan secara berasingan. Tiada penyegerakan awan kewangan atau sambungan bank ditawarkan. Dengan akses pemberitahuan Android pilihan, KOVA mengesan pembayaran tertentu pada peranti. Anda sendiri menyemak dan mengesahkan setiap cadangan."
         ],
         [
-          "Permohonan untuk ujian tertutup KOVA kini dibuka",
-          "Tulis daripada alamat e-mel Google Play anda atau sertakannya dalam mesej. Jangan hantar kata laluan atau maklumat kewangan."
+          "Ujian alfa tertutup KOVA",
+          "Buka pautan ujian Google Play menggunakan akaun yang mempunyai akses. Jika anda tidak dapat menyertai, tulis ke contact@kovacompass.app dengan menyertakan alamat e-mel yang digunakan di Google Play. Jangan hantar kata laluan atau butiran kewangan."
         ]
       ],
       "note": "KOVA Development ialah jenama projek. Aplikasi ini belum tersedia secara umum lagi; keputusan ujian tidak sama dengan kelulusan jualan awam.",
       "actions": [
         [
-          "Mohon menyertai ujian",
+          "Sertai ujian alfa",
           "index.html#closed-test"
         ],
         [
@@ -429,7 +430,7 @@
       ],
       "actions": [
         [
-          "Mohon menyertai ujian",
+          "Sertai ujian alfa",
           "index.html#closed-test"
         ],
         [
@@ -469,7 +470,7 @@
       "note": "Jangan sekali-kali menghantar kata laluan, kunci penyulitan atau rekod kewangan sebenar. Dokumen apl kekal draf menunggu kelulusan akhir.",
       "actions": [
         [
-          "Mohon menyertai ujian",
+          "Sertai ujian alfa",
           "index.html#closed-test"
         ],
         [
@@ -571,8 +572,8 @@
     },
     "descriptions": {
       "404": "Halaman KOVA ini tidak wujud. Kembali ke gambaran keseluruhan apl, kemas kini atau kenalan.",
-      "index": "KOVA untuk Android: rekod perbelanjaan, pendapatan dan bajet secara manual pada peranti. Pendaftaran beta tertutup dibuka.",
-      "status": "Permohonan untuk ujian tertutup KOVA kini dibuka. Jika anda diterima, anda akan mendapat jemputan berasingan. Aplikasi belum tersedia untuk umum.",
+      "index": "KOVA untuk Android: rekod perbelanjaan, pendapatan dan bajet secara manual pada peranti. Ujian alfa tertutup KOVA di Google Play — akses untuk akaun yang diluluskan.",
+      "status": "Ujian alfa tertutup KOVA di Google Play — akses untuk akaun yang diluluskan. Aplikasi belum tersedia kepada umum.",
       "roadmap": "Ikuti penyediaan keluaran Android KOVA: pangkalan tempatan percuma, Premium pilihan, semakan akhir dan Google Play. Tiada tarikh pelancaran yang belum disahkan.",
       "updates": "KOVA kemas kini projek: luar talian Android kewangan, skrin apl tulen, eksport data dan kemajuan ke arah keluaran awam yang pertama.",
       "security": "Data kewangan kekal pada telefon anda. Ketahui perlindungan data setempat dalam KOVA. Analitik laman dan kuki analitik dinyahaktifkan.",

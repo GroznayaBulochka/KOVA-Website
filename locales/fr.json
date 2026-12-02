@@ -10,7 +10,7 @@
     "navSecurity": "Sécurité",
     "navLegal": "Documents",
     "navRoadmap": "Feuille de route",
-    "heroKicker": "KOVA: Money & Budget · Android · Beta",
+    "heroKicker": "KOVA: Money & Budget · Android · Test alpha",
     "heroTitle": "Budgets et dépenses<br><em>sur votre téléphone.</em>",
     "heroCopy": "Enregistrez vos dépenses et vos revenus, fixez des limites et suivez vos objectifs de revenus. KOVA Premium permet aussi d’estimer vos revenus selon vos heures et horaires de travail.",
     "heroPrivacy": "Vos données financières restent sur votre téléphone, sans envoi automatique dans le cloud.",
@@ -18,7 +18,7 @@
     "watchVideo": "Voir l'application",
     "pauseVideo": "Pause",
     "playVideo": "Jouer",
-    "releaseNote": "Les inscriptions au test fermé de KOVA sont ouvertes.",
+    "releaseNote": "Test alpha fermé de KOVA sur Google Play — accès réservé aux comptes approuvés.",
     "trustPrivacy": "La confidentialité avant tout",
     "trustPrivacyCopy": "Base de données locale, pas de téléchargements automatiques",
     "trustReports": "Résumés pratiques",
@@ -94,7 +94,7 @@
     "faqTitle": "Questions sur l’application",
     "faqCopy": "Informations sur la disponibilité, les données et les fonctionnalités.",
     "faqDownloadQ": "Puis-je déjà télécharger KOVA ?",
-    "faqDownloadA": "Les inscriptions au test fermé de KOVA sont ouvertes. Écrivez depuis votre adresse Google Play ou indiquez-la dans votre message. N’envoyez ni mot de passe ni donnée financière. Si vous êtes retenu, vous recevrez une invitation séparée. L’application n’est pas encore disponible au public.",
+    "faqDownloadA": "Ouvre le lien de test Google Play avec un compte qui y a accès. Si tu ne peux pas participer, écris à contact@kovacompass.app en indiquant l’adresse utilisée sur Google Play. N’envoie pas de mots de passe ni de données financières. L’application n’est pas encore accessible au public.",
     "faqOfflineQ": "L'application fonctionne-t-elle sans Internet ?",
     "faqOfflineA": "Les registres financiers et la base libre fonctionnent localement. L'achat, la restauration et l'actualisation d'accès en option de Premium utilisent Google Play et nécessitent une connectivité. L'accès actuel au Premium peut nécessiter une nouvelle vérification de la connexion après 48 heures maximum ou un redémarrage du téléphone. Cela ne supprime pas vos enregistrements et ne bloque pas l'utilisation de base et l'exportation. Aucune synchronisation financière avec le cloud ou connexion bancaire n'est proposée.",
     "faqBankQ": "Dois-je connecter mon compte bancaire ?",
@@ -138,9 +138,9 @@
     "aboutPrivacy": "Vos données financières restent sur cet appareil. Aucun compte cloud KOVA, aucune inscription ni synchronisation financière cloud ne sont nécessaires. Restaurez les achats de chèques avec Google Play. Il ne restaure ni ne synchronise les enregistrements financiers. Premium s'applique à tous les profils locaux sur cette installation. La réinstallation et un autre appareil nécessitent un chèque d'achat séparé. La modification de votre forfait est disponible via Google Play.",
     "aboutAction": "Ouvrir l’aperçu des écrans",
     "gmailCompose": "Écrire dans Gmail",
-    "followLaunch": "Demander à participer",
+    "followLaunch": "Participer au test alpha",
     "downloadApp": "Obtenez-le sur Google Play",
-    "launchChannel": "contact@kovacompass.app · KOVA Android beta",
+    "launchChannel": "contact@kovacompass.app",
     "workScreenNote": "Données fictives de démonstration · Pro · 2026-12-02",
     "plansKicker": "Prévu pour la première version",
     "plansTitle": "Fonctions Free et Premium",
@@ -158,8 +158,8 @@
     "plansNote": "KOVA Premium · L’essai commence uniquement après confirmation de l’achat d’une offre à laquelle vous êtes éligible dans Google Play. 30 jours gratuits, puis le prix affiché par Google Play avant l’achat (Facturé chaque mois / Facturé une fois par an). Renouvellement automatique sauf annulation avant la fin de l’essai. La disponibilité est déterminée par Google Play.",
     "plansDetails": "Lire le projet de souscription",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "Inscription au test fermé de KOVA",
-    "closingCopy": "Écrivez depuis votre adresse Google Play ou indiquez-la dans votre message. N’envoyez ni mot de passe ni donnée financière. Si vous êtes retenu, vous recevrez une invitation séparée. L’application n’est pas encore disponible au public.",
+    "closingTitle": "Test alpha fermé de KOVA",
+    "closingCopy": "Ouvre le lien de test Google Play avec un compte qui y a accès. Si tu ne peux pas participer, écris à contact@kovacompass.app en indiquant l’adresse utilisée sur Google Play. N’envoie pas de mots de passe ni de données financières. L’application n’est pas encore accessible au public.",
     "closingSecondary": "Vous pouvez également trouver KOVA sur TikTok.",
     "forecastNote": "Les fonctions apparaissent en utilisant KOVA et en ajoutant les données nécessaires. Cela vaut aussi pour Pro : un abonnement ne révèle pas les analyses dépendant des données avant un historique pertinent suffisant.",
     "faqDataQ": "De combien de données chaque analyse a-t-elle besoin ?",
@@ -173,7 +173,8 @@
     "featurePaymentSuggestionsCopy": "Avec l’accès facultatif aux notifications Android, KOVA détecte certains paiements sur votre appareil. Vous vérifiez et confirmez chaque suggestion.",
     "featureAccounts": "Comptes",
     "featureAccountsCopy": "Gérez vos comptes, leurs soldes et leur visibilité. Le nombre de billets et de pièces peut être enregistré indépendamment du solde.",
-    "galleryHistoricalNote": "L’aperçu présente certains écrans sans permettre la saisie ni l’enregistrement de données."
+    "galleryHistoricalNote": "L’aperçu présente certains écrans sans permettre la saisie ni l’enregistrement de données.",
+    "alphaAccess": "Demander un accès par e-mail"
   },
   "slides": [
     {
@@ -263,8 +264,8 @@
     },
     "status": {
       "label": "Statut du projet",
-      "title": "Inscription au test fermé de KOVA",
-      "intro": "Les inscriptions au test fermé de KOVA sont ouvertes. Si vous êtes retenu, vous recevrez une invitation séparée. L’application n’est pas encore disponible au public.",
+      "title": "Test alpha fermé de KOVA",
+      "intro": "Test alpha fermé de KOVA sur Google Play — accès réservé aux comptes approuvés. L’application n’est pas encore accessible au public.",
       "badge": "2026-12-01 · Version en développement 1.0.9.0.2.0 (16)",
       "cards": [
         [
@@ -280,14 +281,14 @@
           "KOVA stocke les enregistrements financiers sur votre téléphone. Google Play gère séparément l’achat d’abonnements facultatifs, la restauration et les contrôles d’accès. Aucune synchronisation financière avec le cloud ou connexion bancaire n'est proposée. Avec l’accès facultatif aux notifications Android, KOVA détecte certains paiements sur votre appareil. Vous vérifiez et confirmez chaque suggestion."
         ],
         [
-          "Les inscriptions au test fermé de KOVA sont ouvertes",
-          "Écrivez depuis votre adresse Google Play ou indiquez-la dans votre message. N’envoyez ni mot de passe ni donnée financière."
+          "Test alpha fermé de KOVA",
+          "Ouvre le lien de test Google Play avec un compte qui y a accès. Si tu ne peux pas participer, écris à contact@kovacompass.app en indiquant l’adresse utilisée sur Google Play. N’envoie pas de mots de passe ni de données financières."
         ]
       ],
       "note": "KOVA Development est la marque du projet. L'application n'est pas encore accessible au public ; les résultats des tests ne constituent pas une approbation de vente publique.",
       "actions": [
         [
-          "Demander à participer",
+          "Participer au test alpha",
           "index.html#closed-test"
         ],
         [
@@ -429,7 +430,7 @@
       ],
       "actions": [
         [
-          "Demander à participer",
+          "Participer au test alpha",
           "index.html#closed-test"
         ],
         [
@@ -469,7 +470,7 @@
       "note": "N’envoyez jamais de mots de passe, de clés de cryptage ou de véritables dossiers financiers. Les documents d'application restent des ébauches en attente d'approbation finale.",
       "actions": [
         [
-          "Demander à participer",
+          "Participer au test alpha",
           "index.html#closed-test"
         ],
         [
@@ -571,8 +572,8 @@
     },
     "descriptions": {
       "404": "Cette page KOVA n'existe pas. Revenez à l'aperçu de l'application, aux mises à jour ou au contact.",
-      "index": "KOVA pour Android : saisissez manuellement dépenses, revenus et budgets sur votre appareil. Inscriptions ouvertes à la bêta fermée.",
-      "status": "Les inscriptions au test fermé de KOVA sont ouvertes. Si vous êtes retenu, vous recevrez une invitation séparée. L’application n’est pas encore disponible au public.",
+      "index": "KOVA pour Android : saisissez manuellement dépenses, revenus et budgets sur votre appareil. Test alpha fermé de KOVA sur Google Play — accès réservé aux comptes approuvés.",
+      "status": "Test alpha fermé de KOVA sur Google Play — accès réservé aux comptes approuvés. L’application n’est pas encore accessible au public.",
       "roadmap": "Suivez la préparation de la version Android de KOVA : une base locale gratuite, Premium en option, les vérifications finales et Google Play. Aucune date de lancement non confirmée.",
       "updates": "KOVA mises à jour du projet : finances Android hors ligne, écrans d'application authentiques, exportation de données et progression vers la première version publique.",
       "security": "Vos données financières restent sur votre téléphone. Découvrez la protection locale dans KOVA. Les analyses du site et leurs cookies sont désactivés.",

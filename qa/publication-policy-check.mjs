@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {publicationBlockers} from '../scripts/publication-policy.mjs';
+import {officialTestingUrl} from '../scripts/release-data.mjs';
 const config=JSON.parse(await readFile(new URL('../release-config.json',import.meta.url),'utf8'));
 let checks=0;
 const check=(label,candidate,expected)=>{
@@ -18,6 +19,10 @@ check('Hosting remains required',{...config,hostingVerified:false},['hostingVeri
 check('HTTPS origin remains required',{...config,canonicalOrigin:'http://kovacompass.app'},['canonicalOrigin']);
 check('Prelaunch cannot enable downloads',{...config,publicDownloadAvailable:true},['prelaunch.publicDownloadAvailable=false']);
 check('Prelaunch cannot advertise a download URL',{...config,storeUrl:'https://play.google.com/store/apps/details?id=com.kova.budget'},['prelaunch.storeUrl=null']);
+check('Prelaunch can link to the official opt-in independently of public downloads',{...config,closedTest:{...config.closedTest,testingUrl:officialTestingUrl}},null);
+check('Prelaunch can retain the private application mailbox when opt-in is absent',{...config,closedTest:{...config.closedTest,testingUrl:null}},null);
+check('Prelaunch rejects unofficial opt-in links',{...config,closedTest:{...config.closedTest,testingUrl:'https://play.google.com/apps/testing/com.example.budget'}},['closedTest.testingUrl']);
+check('An official opt-in link cannot be treated as a public download',{...config,publicDownloadAvailable:true,storeUrl:officialTestingUrl},['prelaunch.publicDownloadAvailable=false','prelaunch.storeUrl=null']);
 check('Prelaunch cannot enable sales',{...config,premium:{...config.premium,salesAvailable:true}},['prelaunch.premium.salesAvailable=false']);
 check('Prelaunch cannot enable analytics',{...config,websiteAnalytics:{...config.websiteAnalytics,enabled:true}},['prelaunch.websiteAnalytics.enabled=false','websiteAnalytics.accountConfigurationVerified']);
 check('Prelaunch documents must retain their draft state',{...config,legalState:'APPROVED'},['prelaunch.legalState=DRAFT_OWNER_INPUT_REQUIRED']);

@@ -10,7 +10,7 @@
     "navSecurity": "安全",
     "navLegal": "文件",
     "navRoadmap": "路线图",
-    "heroKicker": "KOVA: Money & Budget · Android · Beta",
+    "heroKicker": "KOVA: Money & Budget · Android · Alpha 测试",
     "heroTitle": "预算与支出<br><em>在手机上管理。</em>",
     "heroCopy": "记录支出和收入，设置限额并跟踪收入目标。KOVA Premium 还可根据工时和排班估算收入。",
     "heroPrivacy": "财务记录保存在手机上，不会自动上传到云端。",
@@ -18,7 +18,7 @@
     "watchVideo": "查看应用程序",
     "pauseVideo": "暂停",
     "playVideo": "玩",
-    "releaseNote": "KOVA 封闭测试现已开放报名.",
+    "releaseNote": "KOVA 在 Google Play 进行封闭 Alpha 测试，仅限获准账号参与。",
     "trustPrivacy": "隐私第一",
     "trustPrivacyCopy": "本地数据库，不自动上传",
     "trustReports": "实用总结",
@@ -94,7 +94,7 @@
     "faqTitle": "应用相关问题",
     "faqCopy": "有关可用性、数据和功能的信息。",
     "faqDownloadQ": "我可以下载 KOVA 吗？",
-    "faqDownloadA": "KOVA 封闭测试现已开放报名. 请用 Google Play 账号的邮箱来信，或在邮件中注明该地址。请勿发送密码或财务信息。 入选后会另行收到邀请。应用尚未公开发布。",
+    "faqDownloadA": "请使用有权限的账号打开 Google Play 测试链接。如果无法加入，请发送邮件至 contact@kovacompass.app，并注明你在 Google Play 使用的邮箱地址。请勿发送密码或财务数据。 应用尚未公开发布。",
     "faqOfflineQ": "该应用程序可以在没有互联网的情况下运行吗？",
     "faqOfflineA": "财务记录和免费基地在本地工作。可选 Premium 购买、恢复和访问刷新使用 Google Play 并需要连接。当前的 Premium 访问可能需要在最多 48 小时后进行新的连接检查或重新启动手机。这不会删除您的记录或阻止基本使用和导出。不提供金融云同步或银行连接。",
     "faqBankQ": "我需要连接我的银行账户吗？",
@@ -138,9 +138,9 @@
     "aboutPrivacy": "财务记录保留在此设备上。无需 KOVA 云账户、注册或财务云同步。 恢复购买会通过 Google Play 验证购买，但不会恢复或同步财务记录。Premium 适用于本次安装中的本地个人资料。重新安装或使用其他设备时需要单独验证购买。您可以在 Google Play 中更改订阅方案。",
     "aboutAction": "打开屏幕预览",
     "gmailCompose": "使用 Gmail 写邮件",
-    "followLaunch": "申请参加测试",
+    "followLaunch": "加入 Alpha 测试",
     "downloadApp": "在 Google Play 上获取",
-    "launchChannel": "contact@kovacompass.app · KOVA Android beta",
+    "launchChannel": "contact@kovacompass.app",
     "workScreenNote": "虚构演示数据 · Pro · 2026-12-02",
     "plansKicker": "计划首次发布",
     "plansTitle": "Free 和 Premium 功能",
@@ -158,8 +158,8 @@
     "plansNote": "KOVA Premium · 试用期仅在您确认购买 Google Play 中可用的合资格优惠后开始。 免费30天，之后 购买前 Google Play 显示的价格（每月扣费 / 每年扣费一次）。若未在试用结束前取消，将自动续订。是否可用由 Google Play 决定。",
     "plansDetails": "阅读订阅草稿",
     "closingKicker": "KOVA · Android",
-    "closingTitle": "KOVA 封闭测试报名",
-    "closingCopy": "请用 Google Play 账号的邮箱来信，或在邮件中注明该地址。请勿发送密码或财务信息。 入选后会另行收到邀请。应用尚未公开发布。",
+    "closingTitle": "KOVA 封闭 Alpha 测试",
+    "closingCopy": "请使用有权限的账号打开 Google Play 测试链接。如果无法加入，请发送邮件至 contact@kovacompass.app，并注明你在 Google Play 使用的邮箱地址。请勿发送密码或财务数据。 应用尚未公开发布。",
     "closingSecondary": "您还可以在TikTok上找到KOVA。",
     "forecastNote": "功能会随着使用 KOVA 并添加所需数据而出现。Pro 也一样：在相关历史数据充足之前，订阅不会显示依赖数据的分析。",
     "faqDataQ": "不同分析需要多少数据？",
@@ -173,7 +173,8 @@
     "featurePaymentSuggestionsCopy": "在自愿授予 Android 通知权限后，KOVA 会在设备上识别部分付款。每条建议均由你自行检查并确认。",
     "featureAccounts": "账户",
     "featureAccountsCopy": "管理账户、余额和账户可见性。可以独立于余额记录纸币和硬币的数量。",
-    "galleryHistoricalNote": "预览仅展示部分界面，无法输入或保存数据。"
+    "galleryHistoricalNote": "预览仅展示部分界面，无法输入或保存数据。",
+    "alphaAccess": "通过邮件申请访问"
   },
   "slides": [
     {
@@ -263,8 +264,8 @@
     },
     "status": {
       "label": "项目状况",
-      "title": "KOVA 封闭测试报名",
-      "intro": "KOVA 封闭测试现已开放报名. 入选后会另行收到邀请。应用尚未公开发布。",
+      "title": "KOVA 封闭 Alpha 测试",
+      "intro": "KOVA 在 Google Play 进行封闭 Alpha 测试，仅限获准账号参与。 应用尚未公开发布。",
       "badge": "2026-12-01 · 开发版本 1.0.9.0.2.0 (16)",
       "cards": [
         [
@@ -280,14 +281,14 @@
           "KOVA 在您的手机上存储财务记录。 Google Play 单独处理可选订阅购买、恢复和访问检查。不提供金融云同步或银行连接。 在自愿授予 Android 通知权限后，KOVA 会在设备上识别部分付款。每条建议均由你自行检查并确认。"
         ],
         [
-          "KOVA 封闭测试现已开放报名",
-          "请用 Google Play 账号的邮箱来信，或在邮件中注明该地址。请勿发送密码或财务信息。"
+          "KOVA 封闭 Alpha 测试",
+          "请使用有权限的账号打开 Google Play 测试链接。如果无法加入，请发送邮件至 contact@kovacompass.app，并注明你在 Google Play 使用的邮箱地址。请勿发送密码或财务数据。"
         ]
       ],
       "note": "KOVA Development为项目品牌。该应用程序尚未公开发布；测试结果并不等于公开销售的批准。",
       "actions": [
         [
-          "申请参加测试",
+          "加入 Alpha 测试",
           "index.html#closed-test"
         ],
         [
@@ -429,7 +430,7 @@
       ],
       "actions": [
         [
-          "申请参加测试",
+          "加入 Alpha 测试",
           "index.html#closed-test"
         ],
         [
@@ -469,7 +470,7 @@
       "note": "切勿发送密码、加密密钥或真实的财务记录。该应用程序文件仍处于草稿状态，等待最终批准。",
       "actions": [
         [
-          "申请参加测试",
+          "加入 Alpha 测试",
           "index.html#closed-test"
         ],
         [
@@ -571,8 +572,8 @@
     },
     "descriptions": {
       "404": "此KOVA页面不存在。返回应用程序概述、更新或联系方式。",
-      "index": "KOVA Android 应用：在设备上手动记录支出、收入和预算。封闭测试版正在接受报名。",
-      "status": "KOVA 封闭测试现已开放报名. 入选后会另行收到邀请。应用尚未公开发布。",
+      "index": "KOVA Android 应用：在设备上手动记录支出、收入和预算。 KOVA 在 Google Play 进行封闭 Alpha 测试，仅限获准账号参与。",
+      "status": "KOVA 在 Google Play 进行封闭 Alpha 测试，仅限获准账号参与。 应用尚未公开发布。",
       "roadmap": "遵循 KOVA 的 Android 版本的准备工作：免费的本地基础、可选的 Premium、最终检查和 Google Play。没有未确认的发布日期。",
       "updates": "KOVA 项目更新：离线Android 财务、真实的应用屏幕、数据导出和首次公开发布的进展。",
       "security": "财务数据保留在您的手机上。了解 KOVA 如何在本地保护数据。网站分析和分析 Cookie 已停用。",

@@ -1,5 +1,7 @@
 // Publishing an informational website is distinct from launching app sales.
 // A prelaunch publication never claims the unfinished product/legal checks passed.
+import {validClosedTestingUrl} from './release-data.mjs';
+
 export function publicationBlockers(config) {
  const profile=config.publicationProfile || 'PRODUCT_LAUNCH';
  const required=['operatorApproved','supportContactApproved','domainApprovedByOwner','hostingVerified','publicationApproved'];
@@ -14,6 +16,7 @@ export function publicationBlockers(config) {
   if(config.legalState!=='DRAFT_OWNER_INPUT_REQUIRED')missing.push('prelaunch.legalState=DRAFT_OWNER_INPUT_REQUIRED');
  }
  if(config.websiteAnalytics?.enabled!==false && config.websiteAnalytics?.accountConfigurationVerified!==true)missing.push('websiteAnalytics.accountConfigurationVerified');
+ if(!validClosedTestingUrl(config.closedTest?.testingUrl))missing.push('closedTest.testingUrl');
  let validOrigin=false;
  try{const u=new URL(config.canonicalOrigin);validOrigin=u.protocol==='https:'&&u.origin===config.canonicalOrigin&&!u.username&&!u.password;}catch{}
  if(!validOrigin)missing.push('canonicalOrigin');
