@@ -2,22 +2,21 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import vm from 'node:vm';
+import {verifyPresentationPin} from '../scripts/release-data.mjs';
 const root=new URL('../',import.meta.url),read=name=>readFile(new URL(name,root));
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 export async function verifyNativePresentation(config){
   const capture=JSON.parse(await read(config.presentationEvidence));
   const manifest=JSON.parse(await read('dist/build-manifest.json'));
   const shipped=new Map(manifest.files.map(pin=>[pin.path,pin.sha256]));
-  assert.equal(capture.appVersionName,config.appVersionName);
-  assert.equal(Number(capture.appVersionCode),config.appVersionCode);
-  assert.equal(capture.data,'FICTIONAL_SYNTHETIC_ONLY');
-  assert.match(capture.status,/^PASS/);
+  verifyPresentationPin(config,capture);
+  for(const change of [{appVersionCode:config.presentationVersionCode+1},{appVersionName:'0.0'},{sourceCommit:'00000000'},{data:'UNKNOWN'},{status:'INCOMPLETE'}]){
+    assert.throws(()=>verifyPresentationPin(config,{...capture,...change}),/verified capture/);
+  }
   assert.equal(capture.runtime.premium,'INSTRUMENTATION_ONLY_MOCK_NOT_PLAY');
   assert.equal(capture.runtime.startupReadyLogObserved,true);
   assert.equal(capture.payments,0);
   assert.match(capture.fixture.status,/^PASS/);
-  assert.match(capture.sourceCommit,/^[\da-f]{7,40}$/);
-  assert.ok(capture.sourceCommit.startsWith(config.appVersionSourceRevision),'Exact current app source revision');
   assert.match(capture.targetApkSha256,/^[\da-f]{64}$/i);
   assert.match(capture.testApkSha256,/^[\da-f]{64}$/i);
   const evidenceDir=config.presentationEvidence.replace(/provenance\.json$/,'');

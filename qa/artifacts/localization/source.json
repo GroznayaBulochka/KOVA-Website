@@ -18,7 +18,7 @@
     "watchVideo": "See the app",
     "pauseVideo": "Pause",
     "playVideo": "Play",
-    "releaseNote": "KOVA closed alpha testing on Google Play — access for approved accounts.",
+    "releaseNote": "KOVA’s closed phone alpha on Google Play is open to approved accounts.",
     "trustPrivacy": "Privacy first",
     "trustPrivacyCopy": "Local database, no automatic uploads",
     "trustReports": "Practical summaries",
@@ -38,7 +38,7 @@
     "featureReports": "Reports",
     "featureReportsCopy": "Pro · Review income and expense reports and forecasts based on recorded history. Analysis availability depends on the amount of data.",
     "featureGoals": "Goals",
-    "featureGoalsCopy": "Track progress toward your income goals.",
+    "featureGoalsCopy": "Income goals and spending limits can run for a set period or stay open-ended. Choose “No period” to keep progress from resetting at the start of a new month.",
     "clarityKicker": "The app",
     "clarityTitle": "App preview",
     "clarityCopy": "Actual app screens with fictional data. Only selected navigation is available in the preview, and data cannot be saved.",
@@ -123,7 +123,7 @@
     "faqOcrQ": "Does receipt scanning work offline?",
     "faqOcrA": "OCR uses a model bundled with the app. Take a photo or choose one from your gallery through the Android picker. Recognition can be wrong — check the amount, currency, and date before saving. Denying camera access does not block file selection. Pro: Saved records remain accessible. Premium is required for new operations in this module. Backup and export remain free.",
     "faqDeviceQ": "Which devices and audience is KOVA for?",
-    "faqDeviceA": "KOVA is being prepared for Android phones running Android 7.0 or later. KOVA’s interface supports 27 languages; compatibility and language review are ongoing. Intended for ages 13+, subject to store and local requirements. No iOS or watch release is offered.",
+    "faqDeviceA": "KOVA is being prepared for Android phones running Android 7.0 or later. KOVA’s interface supports 27 languages; compatibility and language review are ongoing. Intended for ages 13+, subject to store and local requirements. There’s no iOS app. This is a development preview. The closed Google Play test is for phones only. There’s no public watch download.",
     "aboutKicker": "What is KOVA?",
     "aboutTitle": "A record of everyday finances.",
     "aboutCopy": "KOVA is an Android app for manually recording personal finances. Organize transactions, accounts and budgets, and use optional Premium tools if your income varies.",
@@ -174,7 +174,14 @@
     "featureAccounts": "Accounts",
     "featureAccountsCopy": "Manage accounts, balances and account visibility. You can record counts of notes and coins independently of the balance.",
     "galleryHistoricalNote": "The preview shows selected screens without allowing data entry or saving.",
-    "alphaAccess": "Request access by email"
+    "alphaAccess": "Request access by email",
+    "wearKicker": "Wear OS",
+    "wearTitle": "KOVA on your watch",
+    "wearOverview": "See your balance and the share for each category around the dial. Check progress on the goals and spending limits you set on your phone.",
+    "wearActions": "Enter an expense or income on the watch; the phone confirms when it’s saved. Check off shopping items and tasks, or start and end a work shift with Premium.",
+    "wearAppearance": "Use the phone’s gradient or choose two colors just for the watch. Wear OS controls light and dark mode.",
+    "wearAvailability": "This is a development preview. The closed Google Play test is for phones only. There’s no public watch download.",
+    "wearHomeAlt": "KOVA home screen on a Wear OS watch"
   },
   "slides": [
     {
@@ -265,8 +272,8 @@
     "status": {
       "label": "Project status",
       "title": "KOVA closed alpha test",
-      "intro": "KOVA closed alpha testing on Google Play — access for approved accounts. The app is not publicly available yet.",
-      "badge": "2026-12-01 · Development version 1.0.9.0.2.0 (16)",
+      "intro": "KOVA’s closed phone alpha on Google Play is open to approved accounts. The app is not publicly available yet.",
+      "badge": "2026-12-04 · Development version 1.0.9.0.2.0 (17)",
       "cards": [
         [
           "What the first release brings",
@@ -283,6 +290,10 @@
         [
           "KOVA closed alpha test",
           "Open the Google Play testing link with an account that has access. If you cannot join, email contact@kovacompass.app with the address you use for Google Play. Do not send passwords or financial details."
+        ],
+        [
+          "KOVA on your watch",
+          "This is a development preview. The closed Google Play test is for phones only. There’s no public watch download."
         ]
       ],
       "note": "KOVA Development is the project brand. The app is not publicly available yet; test results do not amount to public-sales approval.",
@@ -326,6 +337,10 @@
         [
           "Share the launch",
           "Publish app previews and progress on the existing KOVA channels. When the release is approved and available, replace the launch link with the official Google Play link."
+        ],
+        [
+          "KOVA on your watch",
+          "See your balance and the share for each category around the dial. Check progress on the goals and spending limits you set on your phone. This is a development preview. The closed Google Play test is for phones only. There’s no public watch download."
         ]
       ],
       "actions": [
@@ -392,9 +407,13 @@
     "updates": {
       "label": "Updates",
       "title": "Changes in the app",
-      "intro": "Manage accounts, balances and account visibility. You can record counts of notes and coins independently of the balance. Set an income target and track incoming funds over your chosen period. This is separate from spending: expenses do not increase its progress.",
-      "badge": "2026-12-01 · Development version 1.0.9.0.2.0 (16)",
+      "intro": "Income goals and spending limits can run for a set period or stay open-ended. Choose “No period” to keep progress from resetting at the start of a new month. Filter the overview by account. To enter a transaction from your home screen, set up the quick-entry widget with an account and category.",
+      "badge": "2026-12-04 · Development version 1.0.9.0.2.0 (17)",
       "cards": [
+        [
+          "2026-12-04 · Development version 1.0.9.0.2.0 (17)",
+          "KOVA on your watch · Enter an expense or income on the watch; the phone confirms when it’s saved. Check off shopping items and tasks, or start and end a work shift with Premium. Use the phone’s gradient or choose two colors just for the watch. Wear OS controls light and dark mode. This is a development preview. The closed Google Play test is for phones only. There’s no public watch download."
+        ],
         [
           "2026-12-01 · Development version 1.0.9.0.2.0 (16)",
           "Manage balances and account visibility. Track notes with expenses and income, separately from the balance. Count coins separately from banknotes and the balance. Only transactions you assign to this goal or limit count. Transactions from any selected account count automatically. Transactions in any selected category or its subcategories count automatically. With optional Android notification access, KOVA recognises selected payments locally. You review and confirm each suggestion yourself."
@@ -572,7 +591,7 @@
     },
     "descriptions": {
       "404": "This KOVA page does not exist. Return to the app overview, updates or contact.",
-      "index": "KOVA for Android: manually record expenses, income and budgets on your device. KOVA closed alpha testing on Google Play — access for approved accounts.",
+      "index": "Track spending, income and goals with KOVA for Android and take a first look at KOVA Wear. KOVA’s closed phone alpha on Google Play is open to approved accounts.",
       "status": "KOVA closed alpha testing on Google Play — access for approved accounts. The app is not publicly available yet.",
       "roadmap": "Follow preparation of KOVA’s Android release: a free local base, optional Premium, final checks and Google Play. No unconfirmed launch date.",
       "updates": "KOVA project updates: offline Android finances, authentic app screens, data export and progress toward the first public release.",

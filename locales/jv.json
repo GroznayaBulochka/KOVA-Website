@@ -18,7 +18,7 @@
     "watchVideo": "Ndeleng app",
     "pauseVideo": "ngaso",
     "playVideo": "Dolanan",
-    "releaseNote": "Tes alfa winates KOVA ing Google Play — kanggo akun sing disetujoni.",
+    "releaseNote": "Tes alfa tertutup KOVA kanggo telpon ing Google Play mung bisa diakses nganggo akun sing wis disetujoni.",
     "trustPrivacy": "Privasi dhisik",
     "trustPrivacyCopy": "Database lokal, ora ana unggahan otomatis",
     "trustReports": "Ringkesan praktis",
@@ -38,7 +38,7 @@
     "featureReports": "Laporan",
     "featureReportsCopy": "Pro · Deleng laporan pemasukan lan pengeluaran uga perkiraan saka riwayat cathetan. Analisis sing kasedhiya gumantung jumlah data.",
     "featureGoals": "gol",
-    "featureGoalsCopy": "Lacak kemajuan menyang target penghasilan sampeyan.",
+    "featureGoalsCopy": "Target pemasukan lan wates pangeluaran bisa nganggo jangka wektu tartamtu utawa tanpa wates wektu. Yen ora diwatesi wektu, kemajuane ora bali menyang nol nalika ganti sasi.",
     "clarityKicker": "Aplikasi kasebut",
     "clarityTitle": "Pratinjau aplikasi",
     "clarityCopy": "Layar aplikasi nyata nganggo data rekaan. Mung sawetara perpindahan layar sing bisa digunakake ing pratinjau, lan data ora bisa disimpen.",
@@ -123,7 +123,7 @@
     "faqOcrQ": "Apa pindai resi bisa digunakake ing offline?",
     "faqOcrA": "OCR nggunakake model sing digabung karo app. Njupuk foto utawa pilih salah siji saka galeri liwat pemilih Android. Pangenalan bisa uga salah - priksa jumlah, mata uang, lan tanggal sadurunge nyimpen. Nolak akses kamera ora ngalangi pilihan file. Pro: Data sing disimpen tetep bisa diakses. Tumindak anyar ing modul iki mbutuhake Premium. Serep lan ekspor tetep gratis.",
     "faqDeviceQ": "Kanggo piranti lan pamirsa sing KOVA?",
-    "faqDeviceA": "KOVA lagi disiapake kanggo Android telpon nganggo Android 7.0 utawa mengko. Antarmuka KOVA ndhukung 27 basa; kompatibilitas lan review basa lagi ditindakake. Ditujukake kanggo umur 13+, miturut syarat toko lan lokal. Ora ana rilis iOS utawa jam tangan sing ditawakake.",
+    "faqDeviceA": "KOVA lagi disiapake kanggo Android telpon nganggo Android 7.0 utawa mengko. Antarmuka KOVA ndhukung 27 basa; kompatibilitas lan review basa lagi ditindakake. Ditujukake kanggo umur 13+, miturut syarat toko lan lokal. Durung ana aplikasi iOS. Iki pratinjau versi sing isih dikembangake. Tes tertutup ing Google Play mung kanggo telpon. Versi jam tangan durung bisa diundhuh umum.",
     "aboutKicker": "Apa KOVA?",
     "aboutTitle": "Cathetan keuangan saben dina.",
     "aboutCopy": "KOVA iku aplikasi Android kanggo nyathet keuangan pribadi kanthi manual. Atur transaksi, akun lan anggaran; gunakake piranti Premium opsional yen pemasukanmu owah-owahan.",
@@ -174,7 +174,14 @@
     "featureAccounts": "Akun",
     "featureAccountsCopy": "Atur akun, saldo lan tampilan akun. Jumlah dhuwit kertas lan receh bisa dicathet tanpa gumantung marang saldo.",
     "galleryHistoricalNote": "Pratinjau nuduhake sawetara layar tanpa bisa nglebokake utawa nyimpen data.",
-    "alphaAccess": "Nyuwun akses liwat email"
+    "alphaAccess": "Nyuwun akses liwat email",
+    "wearKicker": "Wear OS",
+    "wearTitle": "KOVA ing jam tangan",
+    "wearOverview": "Delengen saldo ing tengah layar lan porsi saben kategori ing sakupenge. Sampeyan uga bisa mriksa kemajuan target lan wates pangeluaran sing disetel ing telpon.",
+    "wearActions": "Lebokna pangeluaran utawa pemasukan ing jam tangan. Telpon bakal menehi konfirmasi yen cathetan wis disimpen. Sampeyan bisa menehi centhang barang sing wis dituku lan tugas sing wis rampung, utawa nyathet wiwitan lan pungkasane giliran kerja nganggo Premium.",
+    "wearAppearance": "Gunakna gradasi warna telpon utawa pilih rong warna khusus kanggo jam tangan. Mode padhang lan peteng manut setelan Wear OS.",
+    "wearAvailability": "Iki pratinjau versi sing isih dikembangake. Tes tertutup ing Google Play mung kanggo telpon. Versi jam tangan durung bisa diundhuh umum.",
+    "wearHomeAlt": "Layar utama KOVA ing jam tangan Wear OS"
   },
   "slides": [
     {
@@ -265,8 +272,8 @@
     "status": {
       "label": "Status proyek",
       "title": "Tes alfa winates KOVA",
-      "intro": "Tes alfa winates KOVA ing Google Play — kanggo akun sing disetujoni. Aplikasi iki durung kasedhiya kanggo umum.",
-      "badge": "2026-12-01 · Versi pangembangan 1.0.9.0.2.0 (16)",
+      "intro": "Tes alfa tertutup KOVA kanggo telpon ing Google Play mung bisa diakses nganggo akun sing wis disetujoni. Aplikasi iki durung kasedhiya kanggo umum.",
+      "badge": "2026-12-04 · Versi pangembangan 1.0.9.0.2.0 (17)",
       "cards": [
         [
           "Apa release pisanan ndadekke",
@@ -283,6 +290,10 @@
         [
           "Tes alfa winates KOVA",
           "Bukak pranala tes Google Play nganggo akun sing duwe akses. Yen ora bisa melu, kirim email menyang contact@kovacompass.app lan tulis alamat email sing digunakake ing Google Play. Aja ngirim sandhi utawa data keuangan."
+        ],
+        [
+          "KOVA ing jam tangan",
+          "Iki pratinjau versi sing isih dikembangake. Tes tertutup ing Google Play mung kanggo telpon. Versi jam tangan durung bisa diundhuh umum."
         ]
       ],
       "note": "KOVA Development minangka merek proyek. Aplikasi iki durung kasedhiya kanggo umum; asil tes ora jumlah persetujuan dodolan umum.",
@@ -326,6 +337,10 @@
         [
           "Nuduhake peluncuran",
           "Nerbitake pratinjau app lan kemajuan ing saluran KOVA sing wis ana. Nalika release disetujoni lan kasedhiya, ngganti link Bukak karo link resmi Google Play."
+        ],
+        [
+          "KOVA ing jam tangan",
+          "Delengen saldo ing tengah layar lan porsi saben kategori ing sakupenge. Sampeyan uga bisa mriksa kemajuan target lan wates pangeluaran sing disetel ing telpon. Iki pratinjau versi sing isih dikembangake. Tes tertutup ing Google Play mung kanggo telpon. Versi jam tangan durung bisa diundhuh umum."
         ]
       ],
       "actions": [
@@ -392,9 +407,13 @@
     "updates": {
       "label": "Nganyari",
       "title": "Owah-owahan ing aplikasi",
-      "intro": "Atur akun, saldo lan tampilan akun. Jumlah dhuwit kertas lan receh bisa dicathet tanpa gumantung marang saldo. Temtokake target penghasilan lan lacak dhuwit sing mlebu sajrone wektu sing dipilih. Iki fitur kapisah; pangeluaran ora nambah kemajuan target iki.",
-      "badge": "2026-12-01 · Versi pangembangan 1.0.9.0.2.0 (16)",
+      "intro": "Target pemasukan lan wates pangeluaran bisa nganggo jangka wektu tartamtu utawa tanpa wates wektu. Yen ora diwatesi wektu, kemajuane ora bali menyang nol nalika ganti sasi. Ringkesan bisa disaring miturut akun. Pilih akun lan kategori ing widget cathetan cepet supaya transaksi bisa dicathet langsung saka layar utama.",
+      "badge": "2026-12-04 · Versi pangembangan 1.0.9.0.2.0 (17)",
       "cards": [
+        [
+          "2026-12-04 · Versi pangembangan 1.0.9.0.2.0 (17)",
+          "KOVA ing jam tangan · Lebokna pangeluaran utawa pemasukan ing jam tangan. Telpon bakal menehi konfirmasi yen cathetan wis disimpen. Sampeyan bisa menehi centhang barang sing wis dituku lan tugas sing wis rampung, utawa nyathet wiwitan lan pungkasane giliran kerja nganggo Premium. Gunakna gradasi warna telpon utawa pilih rong warna khusus kanggo jam tangan. Mode padhang lan peteng manut setelan Wear OS. Iki pratinjau versi sing isih dikembangake. Tes tertutup ing Google Play mung kanggo telpon. Versi jam tangan durung bisa diundhuh umum."
+        ],
         [
           "2026-12-01 · Versi pangembangan 1.0.9.0.2.0 (16)",
           "Ngatur saldo lan visibilitas akun. Cathet dhuwit kertas kanggo pangeluaran lan pemasukan kapisah saka saldo. Etung dhuwit receh kapisah saka dhuwit kertas lan saldo. Mung transaksi sing sampeyan gandhengake karo target utawa wates iki sing diitung. Transaksi saka saben akun sing dipilih diitung kanthi otomatis. Transaksi ing kategori sing dipilih lan subkategorine diitung kanthi otomatis. Kanthi akses notifikasi Android sing opsional, KOVA ngenali pembayaran tartamtu ing piranti. Sampeyan dhewe sing mriksa lan ngonfirmasi saben saran."
@@ -572,7 +591,7 @@
     },
     "descriptions": {
       "404": "Kaca KOVA iki ora ana. Bali menyang ringkesan app, nganyari utawa kontak.",
-      "index": "KOVA kanggo Android: cathet pengeluaran, pemasukan lan anggaran kanthi manual ing pirantimu. Tes alfa winates KOVA ing Google Play — kanggo akun sing disetujoni.",
+      "index": "Cathet pengeluaran, pemasukan lan target ing KOVA kanggo Android, lan delengen pratinjau KOVA Wear ing jam tangan. Tes alfa tertutup KOVA kanggo telpon ing Google Play mung bisa diakses nganggo akun sing wis disetujoni.",
       "status": "Tes alfa winates KOVA ing Google Play — kanggo akun sing disetujoni. Aplikasi iki durung kasedhiya kanggo umum.",
       "roadmap": "Tindakake persiapan KOVA release Android: basis lokal gratis, Premium opsional, mriksa pungkasan lan Google Play. Ora ana tanggal peluncuran sing durung dikonfirmasi.",
       "updates": "KOVA nganyari proyek: offline Android keuangan, layar aplikasi asli, ekspor data lan kemajuan menyang rilis umum pisanan.",

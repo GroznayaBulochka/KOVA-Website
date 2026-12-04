@@ -54,8 +54,8 @@ window.KOVA_PROJECT_PAGES = {
     "pl": {
       "label": "Stan projektu",
       "title": "Zamknięte testy alfa KOVA",
-      "intro": "Zamknięte testy alfa KOVA w Google Play — dostęp dla zatwierdzonych kont. Aplikacja nie jest jeszcze dostępna publicznie.",
-      "badge": "2026-12-01 · Wersja rozwojowa 1.0.9.0.2.0 (16)",
+      "intro": "Zamknięte testy alfa KOVA na telefon w Google Play — dostęp dla zatwierdzonych kont. Aplikacja nie jest jeszcze dostępna publicznie.",
+      "badge": "2026-12-04 · Wersja rozwojowa 1.0.9.0.2.0 (17)",
       "cards": [
         [
           "Co przyniesie pierwsze wydanie",
@@ -72,6 +72,10 @@ window.KOVA_PROJECT_PAGES = {
         [
           "Zamknięte testy alfa KOVA",
           "Otwórz link do testów w Google Play na koncie, które ma do nich dostęp. Jeśli nie możesz dołączyć, napisz na contact@kovacompass.app, podając adres używany w Google Play. Nie wysyłaj haseł ani danych finansowych."
+        ],
+        [
+          "KOVA na zegarku",
+          "To podgląd wersji rozwojowej. Zamknięte testy w Google Play dotyczą aplikacji na telefon. Wersja na zegarek nie jest dostępna do publicznego pobrania."
         ]
       ],
       "note": "KOVA Development jest marką projektu. Aplikacja nie jest jeszcze publicznie dostępna; wyniki testów nie oznaczają zatwierdzenia publicznej sprzedaży.",
@@ -97,8 +101,8 @@ window.KOVA_PROJECT_PAGES = {
     "en": {
       "label": "Project status",
       "title": "KOVA closed alpha test",
-      "intro": "KOVA closed alpha testing on Google Play — access for approved accounts. The app is not publicly available yet.",
-      "badge": "2026-12-01 · Development version 1.0.9.0.2.0 (16)",
+      "intro": "KOVA’s closed phone alpha on Google Play is open to approved accounts. The app is not publicly available yet.",
+      "badge": "2026-12-04 · Development version 1.0.9.0.2.0 (17)",
       "cards": [
         [
           "What the first release brings",
@@ -115,6 +119,10 @@ window.KOVA_PROJECT_PAGES = {
         [
           "KOVA closed alpha test",
           "Open the Google Play testing link with an account that has access. If you cannot join, email contact@kovacompass.app with the address you use for Google Play. Do not send passwords or financial details."
+        ],
+        [
+          "KOVA on your watch",
+          "This is a development preview. The closed Google Play test is for phones only. There’s no public watch download."
         ]
       ],
       "note": "KOVA Development is the project brand. The app is not publicly available yet; test results do not amount to public-sales approval.",
@@ -140,8 +148,8 @@ window.KOVA_PROJECT_PAGES = {
     "ru": {
       "label": "Статус проекта",
       "title": "Закрытое альфа-тестирование KOVA",
-      "intro": "Закрытый альфа-тест KOVA в Google Play — доступ для одобренных аккаунтов. Приложение пока недоступно для публичного скачивания.",
-      "badge": "2026-12-01 · Версия в разработке 1.0.9.0.2.0 (16)",
+      "intro": "Закрытая альфа-версия KOVA для телефона доступна в Google Play участникам с одобренными аккаунтами. Приложение пока недоступно для публичного скачивания.",
+      "badge": "2026-12-04 · Версия в разработке 1.0.9.0.2.0 (17)",
       "cards": [
         [
           "Что будет в первом выпуске",
@@ -158,6 +166,10 @@ window.KOVA_PROJECT_PAGES = {
         [
           "Закрытое альфа-тестирование KOVA",
           "Откройте ссылку на тест в Google Play с аккаунта, у которого есть доступ. Если не удаётся присоединиться, напишите на contact@kovacompass.app, указав адрес, который используете в Google Play. Не отправляйте пароли или финансовые данные."
+        ],
+        [
+          "KOVA на часах",
+          "Это предварительный показ версии в разработке. Закрытое тестирование в Google Play касается только телефонов. Версии для часов в открытом доступе нет."
         ]
       ],
       "note": "KOVA Development — бренд проекта. Приложение пока не доступно публично; результаты отдельных тестов не означают готовности к публичным продажам.",
@@ -203,6 +215,10 @@ window.KOVA_PROJECT_PAGES = {
         [
           "Informacja o premierze",
           "Prezentacje aplikacji i postępów w istniejących kanałach KOVA. Gdy wydanie zostanie zatwierdzone i udostępnione, link do śledzenia premiery zastąpi oficjalny link Google Play."
+        ],
+        [
+          "KOVA na zegarku",
+          "Na tarczy podsumowania widzisz saldo i udział kategorii. Zegarek pokazuje też postęp celów i wykorzystanie limitów z telefonu. To podgląd wersji rozwojowej. Zamknięte testy w Google Play dotyczą aplikacji na telefon. Wersja na zegarek nie jest dostępna do publicznego pobrania."
         ]
       ],
       "actions": [
@@ -237,6 +253,10 @@ window.KOVA_PROJECT_PAGES = {
         [
           "Share the launch",
           "Publish app previews and progress on the existing KOVA channels. When the release is approved and available, replace the launch link with the official Google Play link."
+        ],
+        [
+          "KOVA on your watch",
+          "See your balance and the share for each category around the dial. Check progress on the goals and spending limits you set on your phone. This is a development preview. The closed Google Play test is for phones only. There’s no public watch download."
         ]
       ],
       "actions": [
@@ -271,6 +291,10 @@ window.KOVA_PROJECT_PAGES = {
         [
           "Новости о выпуске",
           "Показываем приложение и рассказываем о прогрессе в каналах KOVA. Когда выпуск будет одобрен и доступен, на сайте появится официальная ссылка на Google Play."
+        ],
+        [
+          "KOVA на часах",
+          "На круговом экране видны баланс и доля каждой категории. Здесь же можно посмотреть прогресс по целям и лимитам расходов, заданным на телефоне. Это предварительный показ версии в разработке. Закрытое тестирование в Google Play касается только телефонов. Версии для часов в открытом доступе нет."
         ]
       ],
       "actions": [
@@ -441,9 +465,13 @@ window.KOVA_PROJECT_PAGES = {
     "pl": {
       "label": "Aktualności",
       "title": "Zmiany w aplikacji",
-      "intro": "Zarządzaj kontami, saldami i widocznością kont. Liczbę banknotów i monet możesz ewidencjonować niezależnie od salda. Ustal cel przychodu i śledź wpływy w wybranym okresie. To osobna funkcja — wydatki nie zwiększają realizacji tego celu.",
-      "badge": "2026-12-01 · Wersja rozwojowa 1.0.9.0.2.0 (16)",
+      "intro": "Cele przychodowe i limity wydatków mogą mieć określony okres albo działać bezterminowo. Jeśli wybierzesz „Bez okresu”, postęp nie zeruje się wraz z początkiem miesiąca. W podsumowaniu możesz wybrać konkretne konto. Widżet na ekranie głównym zapisuje transakcje na wybranym koncie i w wybranej kategorii.",
+      "badge": "2026-12-04 · Wersja rozwojowa 1.0.9.0.2.0 (17)",
       "cards": [
+        [
+          "2026-12-04 · Wersja rozwojowa 1.0.9.0.2.0 (17)",
+          "KOVA na zegarku · Zapis wydatku lub przychodu potwierdza telefon. Na zegarku można odhaczać zakupy i zadania, a z Premium — rozpocząć lub zakończyć zmianę w pracy. Zegarek może używać gradientu telefonu lub własnej pary kolorów. Jasny i ciemny motyw zależą od ustawień Wear OS. To podgląd wersji rozwojowej. Zamknięte testy w Google Play dotyczą aplikacji na telefon. Wersja na zegarek nie jest dostępna do publicznego pobrania."
+        ],
         [
           "2026-12-01 · Wersja rozwojowa 1.0.9.0.2.0 (16)",
           "Zarządzaj saldami i widocznością kont. Śledź liczbę banknotów przy wydatkach i przychodach, niezależnie od salda. Śledź monety niezależnie od banknotów i salda. Liczą się tylko transakcje, które przypiszesz do tego celu lub limitu. Automatycznie liczą się transakcje z każdego zaznaczonego konta. Automatycznie liczą się transakcje z wybranych kategorii i ich podkategorii. Po dobrowolnym włączeniu dostępu do powiadomień Androida KOVA lokalnie rozpoznaje wybrane płatności. Każdą sugestię sprawdzasz i zatwierdzasz samodzielnie."
@@ -496,9 +524,13 @@ window.KOVA_PROJECT_PAGES = {
     "en": {
       "label": "Updates",
       "title": "Changes in the app",
-      "intro": "Manage accounts, balances and account visibility. You can record counts of notes and coins independently of the balance. Set an income target and track incoming funds over your chosen period. This is separate from spending: expenses do not increase its progress.",
-      "badge": "2026-12-01 · Development version 1.0.9.0.2.0 (16)",
+      "intro": "Income goals and spending limits can run for a set period or stay open-ended. Choose “No period” to keep progress from resetting at the start of a new month. Filter the overview by account. To enter a transaction from your home screen, set up the quick-entry widget with an account and category.",
+      "badge": "2026-12-04 · Development version 1.0.9.0.2.0 (17)",
       "cards": [
+        [
+          "2026-12-04 · Development version 1.0.9.0.2.0 (17)",
+          "KOVA on your watch · Enter an expense or income on the watch; the phone confirms when it’s saved. Check off shopping items and tasks, or start and end a work shift with Premium. Use the phone’s gradient or choose two colors just for the watch. Wear OS controls light and dark mode. This is a development preview. The closed Google Play test is for phones only. There’s no public watch download."
+        ],
         [
           "2026-12-01 · Development version 1.0.9.0.2.0 (16)",
           "Manage balances and account visibility. Track notes with expenses and income, separately from the balance. Count coins separately from banknotes and the balance. Only transactions you assign to this goal or limit count. Transactions from any selected account count automatically. Transactions in any selected category or its subcategories count automatically. With optional Android notification access, KOVA recognises selected payments locally. You review and confirm each suggestion yourself."
@@ -551,9 +583,13 @@ window.KOVA_PROJECT_PAGES = {
     "ru": {
       "label": "Обновления",
       "title": "Изменения в приложении",
-      "intro": "Управляйте счетами, остатками и видимостью счетов. Количество банкнот и монет можно учитывать независимо от остатка. Установите цель по доходу и отслеживайте поступления за выбранный период. Это отдельная функция: расходы не приближают достижение цели.",
-      "badge": "2026-12-01 · Версия в разработке 1.0.9.0.2.0 (16)",
+      "intro": "Для целей по доходам и лимитов расходов можно указать период или выбрать «Без периода». Во втором случае прогресс не сбрасывается в начале месяца. В обзоре можно выбрать конкретный счёт. Чтобы записывать операции с главного экрана, укажите счёт и категорию в настройках виджета быстрого ввода.",
+      "badge": "2026-12-04 · Версия в разработке 1.0.9.0.2.0 (17)",
       "cards": [
+        [
+          "2026-12-04 · Версия в разработке 1.0.9.0.2.0 (17)",
+          "KOVA на часах · Введите расход или доход на часах — сохранение подтвердит телефон. На часах можно отмечать покупки и задачи, а с Premium — начинать и завершать рабочую смену. Можно использовать градиент телефона или выбрать для часов два других цвета. Светлая и тёмная темы зависят от настроек Wear OS. Это предварительный показ версии в разработке. Закрытое тестирование в Google Play касается только телефонов. Версии для часов в открытом доступе нет."
+        ],
         [
           "2026-12-01 · Версия в разработке 1.0.9.0.2.0 (16)",
           "Управление балансами и видимостью счетов. Учитывайте купюры при расходах и доходах отдельно от баланса. Учитывайте монеты отдельно от купюр и баланса. Учитываются только операции, которые вы сами привязали к цели или лимиту. Автоматически учитываются операции с любого выбранного счёта. Автоматически учитываются операции из выбранных категорий и их подкатегорий. При добровольном доступе к уведомлениям Android KOVA распознаёт отдельные платежи на устройстве. Каждую подсказку проверяете и подтверждаете вы сами."

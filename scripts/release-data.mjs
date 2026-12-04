@@ -1,6 +1,15 @@
 // Only this validated, public subset may be shipped to the browser.
 export const officialTestingUrl='https://play.google.com/apps/testing/com.kova.budget';
 
+// Gallery images describe one dated QA run, not necessarily today's development build.
+export function verifyPresentationPin(config,capture) {
+ if(!/^[a-f0-9]{40}$/.test(config.presentationSource)||capture.sourceCommit!==config.presentationSource||
+    !/^\d+(?:\.\d+)+$/.test(config.presentationVersionName)||capture.appVersionName!==config.presentationVersionName||
+    !Number.isSafeInteger(config.presentationVersionCode)||config.presentationVersionCode<1||Number(capture.appVersionCode)!==config.presentationVersionCode||
+    capture.data!=='FICTIONAL_SYNTHETIC_ONLY'||capture.status!=='PASS')
+  throw Error('Native presentation must match its verified capture version, source commit and synthetic-data evidence.');
+}
+
 export function validClosedTestingUrl(url) {
  return url==null||url===officialTestingUrl;
 }

@@ -18,7 +18,7 @@
     "watchVideo": "Ver la aplicación",
     "pauseVideo": "Pausa",
     "playVideo": "Jugar",
-    "releaseNote": "Prueba alfa cerrada de KOVA en Google Play, con acceso para cuentas autorizadas.",
+    "releaseNote": "La prueba alfa cerrada de KOVA para teléfonos está disponible en Google Play para las cuentas autorizadas.",
     "trustPrivacy": "Privacidad primero",
     "trustPrivacyCopy": "Base de datos local, sin cargas automáticas",
     "trustReports": "Resúmenes prácticos",
@@ -38,7 +38,7 @@
     "featureReports": "Informes",
     "featureReportsCopy": "Pro · Consulta informes de ingresos y gastos y previsiones basadas en el historial registrado. La disponibilidad de análisis depende de la cantidad de datos.",
     "featureGoals": "Metas",
-    "featureGoalsCopy": "Sigue el progreso de tus metas de ingresos.",
+    "featureGoalsCopy": "Las metas de ingresos y los límites de gasto pueden tener un periodo definido o quedar abiertos. Sin periodo, el progreso no vuelve a cero al empezar el mes.",
     "clarityKicker": "la aplicación",
     "clarityTitle": "Vista previa de la aplicación",
     "clarityCopy": "Pantallas reales de la aplicación con datos ficticios. La vista previa solo permite determinadas transiciones y no guarda datos.",
@@ -123,7 +123,7 @@
     "faqOcrQ": "¿El escaneo de recibos funciona sin conexión?",
     "faqOcrA": "OCR utiliza un modelo incluido con la aplicación. Toma una foto o elige una de tu galería a través del selector Android. El reconocimiento puede ser incorrecto: verifique el monto, la moneda y la fecha antes de guardar. Denegar el acceso a la cámara no bloquea la selección de archivos. Pro: Los datos guardados siguen accesibles. Las nuevas operaciones de este módulo requieren Premium. Las copias y la exportación siguen siendo gratuitas.",
     "faqDeviceQ": "¿Para qué dispositivos y audiencia está KOVA?",
-    "faqDeviceA": "KOVA se está preparando para teléfonos Android que ejecutan Android 7.0 o posterior. La interfaz de KOVA admite 27 idiomas; La revisión de compatibilidad y lenguaje está en curso. Destinado a mayores de 13 años, sujeto a los requisitos locales y de la tienda. No se ofrece ninguna versión de iOS o reloj.",
+    "faqDeviceA": "KOVA se está preparando para teléfonos Android que ejecutan Android 7.0 o posterior. La interfaz de KOVA admite 27 idiomas; La revisión de compatibilidad y lenguaje está en curso. Destinado a mayores de 13 años, sujeto a los requisitos locales y de la tienda. No hay una aplicación para iOS. Esta es una vista previa de la versión en desarrollo. La prueba cerrada de Google Play es solo para teléfonos. La versión para el reloj no está disponible para su descarga pública.",
     "aboutKicker": "¿Qué es KOVA?",
     "aboutTitle": "Un registro de las finanzas cotidianas.",
     "aboutCopy": "KOVA es una aplicación para Android que permite registrar manualmente tus finanzas personales. Organiza transacciones, cuentas y presupuestos; si tus ingresos son variables, puedes utilizar las herramientas opcionales de Premium.",
@@ -174,7 +174,14 @@
     "featureAccounts": "Cuentas",
     "featureAccountsCopy": "Gestiona cuentas, saldos y visibilidad de las cuentas. Puedes registrar la cantidad de billetes y monedas independientemente del saldo.",
     "galleryHistoricalNote": "La vista previa muestra determinadas pantallas sin permitir introducir ni guardar datos.",
-    "alphaAccess": "Solicitar acceso por correo"
+    "alphaAccess": "Solicitar acceso por correo",
+    "wearKicker": "Wear OS",
+    "wearTitle": "KOVA en el reloj",
+    "wearOverview": "Consulta el saldo en el centro de la esfera y la proporción de cada categoría a su alrededor. Revisa también el avance de las metas y los límites de gasto del teléfono.",
+    "wearActions": "Introduce un gasto o un ingreso en el reloj; el teléfono confirma que se ha guardado. Marca compras y tareas como hechas o, con Premium, inicia y termina un turno de trabajo.",
+    "wearAppearance": "Usa el degradado del teléfono o elige dos colores solo para el reloj. El modo claro u oscuro depende de Wear OS.",
+    "wearAvailability": "Esta es una vista previa de la versión en desarrollo. La prueba cerrada de Google Play es solo para teléfonos. La versión para el reloj no está disponible para su descarga pública.",
+    "wearHomeAlt": "Pantalla de inicio de KOVA en un reloj con Wear OS"
   },
   "slides": [
     {
@@ -265,8 +272,8 @@
     "status": {
       "label": "Estado del proyecto",
       "title": "Prueba alfa cerrada de KOVA",
-      "intro": "Prueba alfa cerrada de KOVA en Google Play, con acceso para cuentas autorizadas. La aplicación aún no está disponible públicamente.",
-      "badge": "2026-12-01 · Versión en desarrollo 1.0.9.0.2.0 (16)",
+      "intro": "La prueba alfa cerrada de KOVA para teléfonos está disponible en Google Play para las cuentas autorizadas. La aplicación aún no está disponible públicamente.",
+      "badge": "2026-12-04 · Versión en desarrollo 1.0.9.0.2.0 (17)",
       "cards": [
         [
           "Lo que trae el primer lanzamiento",
@@ -283,6 +290,10 @@
         [
           "Prueba alfa cerrada de KOVA",
           "Abre el enlace de prueba de Google Play con una cuenta que tenga acceso. Si no puedes unirte, escribe a contact@kovacompass.app indicando el correo que usas en Google Play. No envíes contraseñas ni datos financieros."
+        ],
+        [
+          "KOVA en el reloj",
+          "Esta es una vista previa de la versión en desarrollo. La prueba cerrada de Google Play es solo para teléfonos. La versión para el reloj no está disponible para su descarga pública."
         ]
       ],
       "note": "KOVA Development es la marca del proyecto. La aplicación aún no está disponible públicamente; Los resultados de las pruebas no equivalen a la aprobación de ventas públicas.",
@@ -326,6 +337,10 @@
         [
           "Comparte el lanzamiento",
           "Publique vistas previas de aplicaciones y el progreso en los canales KOVA existentes. Cuando el lanzamiento esté aprobado y esté disponible, reemplace el enlace de lanzamiento con el enlace oficial Google Play."
+        ],
+        [
+          "KOVA en el reloj",
+          "Consulta el saldo en el centro de la esfera y la proporción de cada categoría a su alrededor. Revisa también el avance de las metas y los límites de gasto del teléfono. Esta es una vista previa de la versión en desarrollo. La prueba cerrada de Google Play es solo para teléfonos. La versión para el reloj no está disponible para su descarga pública."
         ]
       ],
       "actions": [
@@ -392,9 +407,13 @@
     "updates": {
       "label": "Actualizaciones",
       "title": "Cambios en la aplicación",
-      "intro": "Gestiona cuentas, saldos y visibilidad de las cuentas. Puedes registrar la cantidad de billetes y monedas independientemente del saldo. Fija una meta de ingresos y sigue las entradas durante el período elegido. Es una función independiente: los gastos no aumentan el progreso de esta meta.",
-      "badge": "2026-12-01 · Versión en desarrollo 1.0.9.0.2.0 (16)",
+      "intro": "Las metas de ingresos y los límites de gasto pueden tener un periodo definido o quedar abiertos. Sin periodo, el progreso no vuelve a cero al empezar el mes. Filtra el resumen por cuenta. Para registrar movimientos desde la pantalla de inicio, elige una cuenta y una categoría en el widget de acceso rápido.",
+      "badge": "2026-12-04 · Versión en desarrollo 1.0.9.0.2.0 (17)",
       "cards": [
+        [
+          "2026-12-04 · Versión en desarrollo 1.0.9.0.2.0 (17)",
+          "KOVA en el reloj · Introduce un gasto o un ingreso en el reloj; el teléfono confirma que se ha guardado. Marca compras y tareas como hechas o, con Premium, inicia y termina un turno de trabajo. Usa el degradado del teléfono o elige dos colores solo para el reloj. El modo claro u oscuro depende de Wear OS. Esta es una vista previa de la versión en desarrollo. La prueba cerrada de Google Play es solo para teléfonos. La versión para el reloj no está disponible para su descarga pública."
+        ],
         [
           "2026-12-01 · Versión en desarrollo 1.0.9.0.2.0 (16)",
           "Saldos. Registra los billetes de gastos e ingresos por separado del saldo. Cuenta las monedas por separado de los billetes y del saldo. Solo se cuentan los movimientos que asignes a esta meta o límite. Se cuentan automáticamente los movimientos de cualquiera de las cuentas seleccionadas. Se cuentan automáticamente los movimientos de las categorías seleccionadas y sus subcategorías. Con acceso opcional a las notificaciones de Android, KOVA reconoce ciertos pagos de forma local. Tú revisas y confirmas cada sugerencia."
@@ -572,7 +591,7 @@
     },
     "descriptions": {
       "404": "Esta página KOVA no existe. Volver a la descripción general de la aplicación, actualizaciones o contacto.",
-      "index": "KOVA para Android: registra manualmente gastos, ingresos y presupuestos en tu dispositivo. Prueba alfa cerrada de KOVA en Google Play, con acceso para cuentas autorizadas.",
+      "index": "Lleva tus gastos, ingresos y objetivos en KOVA para Android y descubre cómo se ve KOVA Wear en el reloj. La prueba alfa cerrada de KOVA para teléfonos está disponible en Google Play para las cuentas autorizadas.",
       "status": "Prueba alfa cerrada de KOVA en Google Play, con acceso para cuentas autorizadas. La aplicación aún no está disponible públicamente.",
       "roadmap": "Siga la preparación del lanzamiento Android de KOVA: una base local gratuita, Premium opcional, comprobaciones finales y Google Play. Sin fecha de lanzamiento no confirmada.",
       "updates": "KOVA actualizaciones del proyecto: finanzas Android fuera de línea, pantallas de aplicaciones auténticas, exportación de datos y progreso hacia el primer lanzamiento público.",

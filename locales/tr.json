@@ -18,7 +18,7 @@
     "watchVideo": "Uygulamayı görün",
     "pauseVideo": "Duraklat",
     "playVideo": "Oyna",
-    "releaseNote": "Google Play’de KOVA kapalı alfa testi — yalnızca onaylı hesaplar erişebilir.",
+    "releaseNote": "KOVA telefon uygulamasının Google Play’deki kapalı alfa testine yalnızca onaylı hesaplar katılabilir.",
     "trustPrivacy": "Önce gizlilik",
     "trustPrivacyCopy": "Yerel veritabanı, otomatik yükleme yok",
     "trustReports": "Pratik özetler",
@@ -38,7 +38,7 @@
     "featureReports": "Raporlar",
     "featureReportsCopy": "Pro · Gelir ve harcama raporlarını ve kayıt geçmişine dayalı tahminleri inceleyin. Analizlerin kullanılabilirliği veri miktarına bağlıdır.",
     "featureGoals": "Hedefler",
-    "featureGoalsCopy": "Gelir hedeflerinize doğru ilerlemeyi takip edin.",
+    "featureGoalsCopy": "Gelir hedefleri ve harcama limitleri belirli bir dönemle sınırlı veya süresiz olabilir. Süresiz seçeneğinde ilerleme ay başında sıfırlanmaz.",
     "clarityKicker": "Uygulama",
     "clarityTitle": "Uygulama önizlemesi",
     "clarityCopy": "Hayalî veriler içeren gerçek uygulama ekranları. Önizlemede yalnızca belirli geçişler mümkündür; veriler kaydedilemez.",
@@ -123,7 +123,7 @@
     "faqOcrQ": "Makbuz taraması çevrimdışı çalışıyor mu?",
     "faqOcrA": "OCR uygulamayla birlikte verilen bir modeli kullanıyor. Bir fotoğraf çekin veya Android seçiciyi kullanarak galerinizden bir fotoğraf seçin. Tanıma yanlış olabilir; kaydetmeden önce tutarı, para birimini ve tarihi kontrol edin. Kamera erişiminin reddedilmesi dosya seçimini engellemez. Pro: Kayıtlı veriler erişilebilir kalır. Bu modülde yeni işlemler Premium gerektirir. Yedekleme ve dışa aktarma ücretsizdir.",
     "faqDeviceQ": "KOVA hangi cihazlar ve kitle için?",
-    "faqDeviceA": "KOVA, Android 7.0 veya üzerini çalıştıran Android telefonlar için hazırlanıyor. KOVA arayüzü 27 dili destekler; uyumluluk ve dil incelemesi devam etmektedir. Mağaza ve yerel gerekliliklere bağlı olarak 13+ yaş grubuna yöneliktir. Hiçbir iOS veya saat sürümü sunulmamaktadır.",
+    "faqDeviceA": "KOVA, Android 7.0 veya üzerini çalıştıran Android telefonlar için hazırlanıyor. KOVA arayüzü 27 dili destekler; uyumluluk ve dil incelemesi devam etmektedir. Mağaza ve yerel gerekliliklere bağlı olarak 13+ yaş grubuna yöneliktir. iOS uygulaması yoktur. Bu, geliştirme sürümünün bir ön izlemesidir. Google Play’deki kapalı test yalnızca telefonlar içindir. Saat sürümü herkese açık olarak indirilemez.",
     "aboutKicker": "KOVA nedir?",
     "aboutTitle": "Günlük finans kayıtları.",
     "aboutCopy": "KOVA, kişisel finans bilgilerini elle kaydetmek için bir Android uygulamasıdır. İşlemleri, hesapları ve bütçeleri düzenleyin; geliriniz değişiyorsa isteğe bağlı Premium araçlarını kullanın.",
@@ -174,7 +174,14 @@
     "featureAccounts": "Hesaplar",
     "featureAccountsCopy": "Hesapları, bakiyeleri ve hesap görünürlüğünü yönetin. Banknot ve madeni para sayılarını bakiyeden bağımsız olarak kaydedebilirsiniz.",
     "galleryHistoricalNote": "Önizleme, veri girme veya kaydetme olanağı olmadan seçili ekranları gösterir.",
-    "alphaAccess": "E-postayla erişim iste"
+    "alphaAccess": "E-postayla erişim iste",
+    "wearKicker": "Wear OS",
+    "wearTitle": "KOVA bileğinizde",
+    "wearOverview": "Yuvarlak ekranda bakiyenizi ve her kategorinin payını görün. Telefonda belirlediğiniz hedeflerdeki ilerlemeyi ve harcama limitlerinin ne kadarını kullandığınızı da takip edin.",
+    "wearActions": "Saatte gelir veya gider girdiğinizde kaydın tamamlandığını telefon onaylar. Alışveriş listenizdeki ürünleri ve görevleri işaretleyebilir, Premium ile vardiyanızı başlatıp bitirebilirsiniz.",
+    "wearAppearance": "Telefonun renk geçişini kullanın veya saatiniz için iki ayrı renk seçin. Açık ve koyu mod Wear OS ayarına göre değişir.",
+    "wearAvailability": "Bu, geliştirme sürümünün bir ön izlemesidir. Google Play’deki kapalı test yalnızca telefonlar içindir. Saat sürümü herkese açık olarak indirilemez.",
+    "wearHomeAlt": "Wear OS yüklü bir saatte KOVA ana ekranı"
   },
   "slides": [
     {
@@ -265,8 +272,8 @@
     "status": {
       "label": "Proje durumu",
       "title": "KOVA kapalı alfa testi",
-      "intro": "Google Play’de KOVA kapalı alfa testi — yalnızca onaylı hesaplar erişebilir. Uygulama henüz herkese açık değil.",
-      "badge": "2026-12-01 · Geliştirme sürümü 1.0.9.0.2.0 (16)",
+      "intro": "KOVA telefon uygulamasının Google Play’deki kapalı alfa testine yalnızca onaylı hesaplar katılabilir. Uygulama henüz herkese açık değil.",
+      "badge": "2026-12-04 · Geliştirme sürümü 1.0.9.0.2.0 (17)",
       "cards": [
         [
           "İlk sürümün getirdikleri",
@@ -283,6 +290,10 @@
         [
           "KOVA kapalı alfa testi",
           "Google Play test bağlantısını erişim izni olan hesabınla aç. Katılamıyorsan Google Play’de kullandığın e-posta adresini belirterek contact@kovacompass.app adresine yaz. Şifre veya finansal bilgi gönderme."
+        ],
+        [
+          "KOVA bileğinizde",
+          "Bu, geliştirme sürümünün bir ön izlemesidir. Google Play’deki kapalı test yalnızca telefonlar içindir. Saat sürümü herkese açık olarak indirilemez."
         ]
       ],
       "note": "KOVA Development proje markasıdır. Uygulama henüz halka açık değil; Test sonuçları kamu satış onayı anlamına gelmez.",
@@ -326,6 +337,10 @@
         [
           "Lansmanı paylaş",
           "Uygulama önizlemelerini ve ilerleme durumunu mevcut KOVA kanallarında yayınlayın. Sürüm onaylandığında ve mevcut olduğunda başlatma bağlantısını resmi Google Play bağlantısıyla değiştirin."
+        ],
+        [
+          "KOVA bileğinizde",
+          "Yuvarlak ekranda bakiyenizi ve her kategorinin payını görün. Telefonda belirlediğiniz hedeflerdeki ilerlemeyi ve harcama limitlerinin ne kadarını kullandığınızı da takip edin. Bu, geliştirme sürümünün bir ön izlemesidir. Google Play’deki kapalı test yalnızca telefonlar içindir. Saat sürümü herkese açık olarak indirilemez."
         ]
       ],
       "actions": [
@@ -392,9 +407,13 @@
     "updates": {
       "label": "Güncellemeler",
       "title": "Uygulamadaki değişiklikler",
-      "intro": "Hesapları, bakiyeleri ve hesap görünürlüğünü yönetin. Banknot ve madeni para sayılarını bakiyeden bağımsız olarak kaydedebilirsiniz. Bir gelir hedefi belirleyin ve seçtiğiniz dönemde gelirleri izleyin. Bu ayrı bir özelliktir; harcamalar bu hedefteki ilerlemeyi artırmaz.",
-      "badge": "2026-12-01 · Geliştirme sürümü 1.0.9.0.2.0 (16)",
+      "intro": "Gelir hedefleri ve harcama limitleri belirli bir dönemle sınırlı veya süresiz olabilir. Süresiz seçeneğinde ilerleme ay başında sıfırlanmaz. Genel görünümü hesaba göre filtreleyin. Ana ekrandan işlem girmek için hızlı kayıt widget’ında bir hesap ve kategori seçin.",
+      "badge": "2026-12-04 · Geliştirme sürümü 1.0.9.0.2.0 (17)",
       "cards": [
+        [
+          "2026-12-04 · Geliştirme sürümü 1.0.9.0.2.0 (17)",
+          "KOVA bileğinizde · Saatte gelir veya gider girdiğinizde kaydın tamamlandığını telefon onaylar. Alışveriş listenizdeki ürünleri ve görevleri işaretleyebilir, Premium ile vardiyanızı başlatıp bitirebilirsiniz. Telefonun renk geçişini kullanın veya saatiniz için iki ayrı renk seçin. Açık ve koyu mod Wear OS ayarına göre değişir. Bu, geliştirme sürümünün bir ön izlemesidir. Google Play’deki kapalı test yalnızca telefonlar içindir. Saat sürümü herkese açık olarak indirilemez."
+        ],
         [
           "2026-12-01 · Geliştirme sürümü 1.0.9.0.2.0 (16)",
           "Bakiyeleri ve hesap görünürlüğünü yönetin. Gelir ve giderlerde banknotları bakiyeden ayrı takip edin. Madeni paraları banknotlardan ve bakiyeden ayrı takip edin. Yalnızca bu hedefe veya limite atadığınız işlemler sayılır. Seçilen hesapların her birindeki işlemler otomatik sayılır. Seçilen kategorilerdeki ve alt kategorilerindeki işlemler otomatik sayılır. İsteğe bağlı Android bildirim erişimiyle KOVA belirli ödemeleri cihazda algılar. Her öneriyi siz kontrol eder ve onaylarsınız."
@@ -572,7 +591,7 @@
     },
     "descriptions": {
       "404": "Bu KOVA sayfası mevcut değil. Uygulamaya genel bakışa, güncellemelere veya iletişime dönün.",
-      "index": "Android için KOVA: harcamaları, gelirleri ve bütçeleri cihazınızda elle kaydedin. Google Play’de KOVA kapalı alfa testi — yalnızca onaylı hesaplar erişebilir.",
+      "index": "Android için KOVA ile gider, gelir ve hedeflerinizi takip edin ve saatte KOVA Wear’ın ön izlemesine göz atın. KOVA telefon uygulamasının Google Play’deki kapalı alfa testine yalnızca onaylı hesaplar katılabilir.",
       "status": "Google Play’de KOVA kapalı alfa testi — yalnızca onaylı hesaplar erişebilir. Uygulama henüz herkese açık değil.",
       "roadmap": "KOVA'nin Android sürümünün hazırlıklarını takip edin: ücretsiz bir yerel taban, isteğe bağlı Premium, son kontroller ve Google Play. Onaylanmamış lansman tarihi yok.",
       "updates": "KOVA proje güncellemeleri: çevrimdışı Android finans, orijinal uygulama ekranları, veri aktarımı ve ilk genel sürüme doğru ilerleme.",

@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { resolve, dirname } from 'node:path';
 import { createHash } from 'node:crypto';
 import {pages,languages,file,prepareRenderer,sitemap,robots} from './seo.mjs';
-import {publicRelease} from './release-data.mjs';
+import {publicRelease,verifyPresentationPin} from './release-data.mjs';
 import {buildVersion,versionReferences,sha256} from './asset-versioning.mjs';
 import {publicationBlockers} from './publication-policy.mjs';
 const root = fileURLToPath(new URL('..',import.meta.url));
@@ -29,8 +29,7 @@ const nativeScreenPath=/^assets\/screenshots\/(?:current-\d{8}-[a-z0-9-]+\.png|t
 const nativeCapture=/^qa\/artifacts\/presentation-\d{4}-\d{2}-\d{2}-native\/provenance\.json$/.test(config.presentationEvidence);
 if(nativeCapture){
   const capture=JSON.parse(await readFile(resolve(root,config.presentationEvidence),'utf8'));
-  if(capture.appVersionName!==config.appVersionName||Number(capture.appVersionCode)!==config.appVersionCode||!capture.sourceCommit?.startsWith(config.appVersionSourceRevision)||capture.data!=='FICTIONAL_SYNTHETIC_ONLY'||!capture.status?.startsWith('PASS'))
-    throw Error('Native presentation must have verified synthetic data and match current development version.');
+  verifyPresentationPin(config,capture);
   publicScreens=[...capture.screenshots,...capture.derivatives].map(pin=>pin.asset);
   if(publicScreens.length!==new Set(publicScreens).size||publicScreens.some(path=>!nativeScreenPath.test(path)))
     throw Error('Unexpected public native screenshot path.');
@@ -40,6 +39,7 @@ const files=[
   'product-story.css','product-story.js','phone-preview.css','landing.css','site-ui.css','theme.css','styles.css','workspace.css',
   'phone-preview-data.js','phone-preview.js','site-theme.js','language-config.js','language-options.js','translations.js','landing.js','site-shell.js','site-consent.js','site-seo.js','language-picker.js','project-content.js','project-pages.js','legal-document.js','document-language.js','runtime-bootstrap.js','release-public.js','site-release.js',
   'site.webmanifest','CNAME','assets/logo.svg','assets/icons.svg','assets/hero-visual.webp','assets/social/kova.png',
+  'assets/wear/home-dark.webp','assets/wear/home-light.webp',
   ...publicScreens,
   ...languages.filter(l=>!['pl','en','ru'].includes(l)).map(l=>`locales/${l}.json`),
   ...['privacy-policy','terms-of-service'].flatMap(k=>languages.map(l=>`legal/${k}-${l}.md`))

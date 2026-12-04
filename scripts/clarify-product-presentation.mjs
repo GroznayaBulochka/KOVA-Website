@@ -1,6 +1,7 @@
 import {readFileSync, writeFileSync} from 'node:fs';
 import vm from 'node:vm';
 import {currentAppProductStrings} from './current-website-legal.mjs';
+import {verifyPresentationPin} from './release-data.mjs';
 
 // Each line: localized metadata, Premium offline limit, fiction disclosure,
 // and the Free feature "debts". Screen dates are changed only explicitly
@@ -77,7 +78,7 @@ if (screens) {
   const release=json('release-config.json');
   if (!release.presentationEvidence.endsWith('-native/provenance.json')) throw new Error('Current native captures must be integrated before updating capture dates.');
   const capture=json(release.presentationEvidence);
-  if (capture.status!=='PASS'||capture.appVersionName!==release.appVersionName||!capture.sourceCommit?.startsWith(release.appVersionSourceRevision)) throw new Error('Verified current native presentation evidence required.');
+  verifyPresentationPin(release,capture);
   const dates=[...new Set(capture.screenshots.map(shot=>shot.capturedAt))].sort();
   date=dates.length===1?dates[0]:dates[0]+' – '+dates.at(-1);
   workDate=capture.screenshots.find(shot=>shot.id==='work').capturedAt;

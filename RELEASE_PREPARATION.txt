@@ -1,4 +1,25 @@
 KOVA: Money & Budget — current website preparation
+
+CURRENT LOCAL CHECKPOINT — 4 DECEMBER 2026
+Phone development source: ../KOVA-App/release.properties at 35855f1d,
+1.0.9.0.2.0 (17). This is not a Play version or an approval for sales.
+The dated phone gallery is an independent capture: 2 December, build 16,
+14 Polish screens, fictional QA data, source f25b9dc4. Keep its original
+provenance and version; importing a new gallery requires its own capture.
+Wear is a separate internal paired-device prototype, not an available companion.
+The Google Play closed-alpha link is for admitted testers, not a public listing.
+The 54 website legal drafts stay pinned; newer local-only drafts are not approved
+for this site. Do not copy private app-side legal details into the website.
+
+Local checks: npm run build, then npm test. With npm run preview running on
+localhost:4174, npm run check:release validates the served noindex preview;
+npm run test:browser runs the browser matrix. Set KOVA_QA_OUTPUT to a fresh
+directory for new browser evidence. npm run build:public locally builds the
+informational release artifact; it does not deploy. A push to main does deploy.
+
+HISTORICAL PREPARATION NOTES — OCTOBER 2026
+Dates, screenshot inventories, release blockers and CTAs below record that
+checkpoint; use release-config.json and the workflow for current state.
 AUTOMATIC WEBSITE PUBLICATION — 30 OCTOBER 2026
 The owner explicitly requested publication on the next push. Every push to main
 now runs .github/workflows/pages.yml: preview build/tests, production build,

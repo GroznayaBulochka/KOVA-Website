@@ -1,0 +1,26 @@
+{
+  "capturedOn": "2026-12-04",
+  "origin": "KOVA Wear local development build 17, Android instrumentation, synthetic demo data only",
+  "device": "Wear OS Small Round emulator",
+  "captureTest": "WatchQuickLedgerScreenTest",
+  "locale": "en-US",
+  "width": 384,
+  "height": 384,
+  "conversion": "Lossless WebP; decoded RGB matches the source PNG pixel for pixel. The hardware frame is drawn separately by the website.",
+  "screenshots": [
+    {
+      "theme": "dark",
+      "source": "qa/artifacts/wear-showcase-2026-12-04/dark.png",
+      "sourceSha256": "2a66b092bf32758ddf6f117a48fe909aec203e18f3128a55464cdad4822cf466",
+      "asset": "assets/wear/home-dark.webp",
+      "sha256": "cc5b68a7ee5f57fb0abb3f35e5e743ddee1eb1c210c7c1b6f45fad727fd32c4f"
+    },
+    {
+      "theme": "light",
+      "source": "qa/artifacts/wear-showcase-2026-12-04/light.png",
+      "sourceSha256": "7929d183b82ffd4ef2ed0163690fb2d1a7c63a94c50b4f78faad73dd2c5de7aa",
+      "asset": "assets/wear/home-light.webp",
+      "sha256": "ced2a2535931741f75f5b8be66f11d39b2be45a1ff3fa76568afb97b86834ea3"
+    }
+  ]
+}

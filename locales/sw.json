@@ -18,7 +18,7 @@
     "watchVideo": "Tazama programu",
     "pauseVideo": "Sitisha",
     "playVideo": "Cheza",
-    "releaseNote": "Jaribio funge la alfa la KOVA kwenye Google Play — kwa akaunti zilizoidhinishwa.",
+    "releaseNote": "Jaribio la alfa la faragha la KOVA kwa simu kwenye Google Play ni la akaunti zilizoidhinishwa pekee.",
     "trustPrivacy": "Faragha kwanza",
     "trustPrivacyCopy": "Hifadhidata ya ndani, hakuna upakiaji otomatiki",
     "trustReports": "Muhtasari wa vitendo",
@@ -38,7 +38,7 @@
     "featureReports": "Ripoti",
     "featureReportsCopy": "Pro · Kagua ripoti za mapato na matumizi na makadirio yanayotokana na rekodi za awali. Upatikanaji wa uchambuzi hutegemea kiasi cha data.",
     "featureGoals": "Malengo",
-    "featureGoalsCopy": "Fuatilia maendeleo kuelekea malengo yako ya mapato.",
+    "featureGoalsCopy": "Malengo ya mapato na vikomo vya matumizi vinaweza kuwa na kipindi maalumu au visiwe na kikomo cha muda. Bila kipindi, maendeleo hayaanzi tena kutoka sifuri mwanzoni mwa mwezi.",
     "clarityKicker": "programu",
     "clarityTitle": "Onyesho la programu",
     "clarityCopy": "Skrini halisi za programu zenye data ya kubuniwa. Ni baadhi tu ya mabadiliko ya skrini yanayopatikana; data haiwezi kuhifadhiwa.",
@@ -123,7 +123,7 @@
     "faqOcrQ": "Je, kuchanganua risiti hufanya kazi nje ya mtandao?",
     "faqOcrA": "OCR hutumia muundo uliounganishwa na programu. Piga picha au chagua moja kutoka kwenye ghala yako kupitia kiteua Android. Utambuzi unaweza kuwa mbaya - angalia kiasi, sarafu na tarehe kabla ya kuhifadhi. Kunyima ufikiaji wa kamera hakuzuii uteuzi wa faili. Pro: Data iliyohifadhiwa hubaki kupatikana. Operesheni mpya katika moduli hii zinahitaji Premium. Nakala rudufu na uhamishaji hubaki bure.",
     "faqDeviceQ": "KOVA ni vifaa na hadhira gani?",
-    "faqDeviceA": "KOVA inatayarishwa kwa simu za Android zinazotumia Android 7.0 au matoleo mapya zaidi. Kiolesura cha KOVA kinaunga mkono lugha 27; utangamano na uhakiki wa lugha unaendelea. Inakusudiwa watu walio na umri wa miaka 13+, kulingana na mahitaji ya duka na ya ndani. Hakuna iOS au toleo la saa linalotolewa.",
+    "faqDeviceA": "KOVA inatayarishwa kwa simu za Android zinazotumia Android 7.0 au matoleo mapya zaidi. Kiolesura cha KOVA kinaunga mkono lugha 27; utangamano na uhakiki wa lugha unaendelea. Inakusudiwa watu walio na umri wa miaka 13+, kulingana na mahitaji ya duka na ya ndani. Hakuna programu ya iOS. Hili ni onyesho la toleo linaloendelezwa. Jaribio la faragha la Google Play ni la simu pekee. Toleo la saa bado halipatikani kwa umma kupakua.",
     "aboutKicker": "KOVA ni nini?",
     "aboutTitle": "Rekodi ya fedha za kila siku.",
     "aboutCopy": "KOVA ni programu ya Android ya kurekodi fedha binafsi mwenyewe. Panga miamala, akaunti na bajeti; tumia zana za hiari za Premium ikiwa mapato yako yanabadilika.",
@@ -174,7 +174,14 @@
     "featureAccounts": "Akaunti",
     "featureAccountsCopy": "Dhibiti akaunti, salio na mwonekano wa akaunti. Unaweza kurekodi idadi ya noti na sarafu bila kutegemea salio.",
     "galleryHistoricalNote": "Onyesho linaonyesha skrini zilizochaguliwa bila kuruhusu kuingiza au kuhifadhi data.",
-    "alphaAccess": "Omba ufikiaji kwa barua pepe"
+    "alphaAccess": "Omba ufikiaji kwa barua pepe",
+    "wearKicker": "Wear OS",
+    "wearTitle": "KOVA kwenye saa yako",
+    "wearOverview": "Angalia salio katikati ya skrini na sehemu ya kila kategoria kuizunguka. Unaweza pia kuona maendeleo ya malengo na kiasi kilichotumika katika vikomo ulivyoweka kwenye simu.",
+    "wearActions": "Weka matumizi au mapato kwenye saa; simu itathibitisha rekodi ikihifadhiwa. Tia alama kwenye bidhaa ulizonunua na kazi ulizokamilisha, au rekodi mwanzo na mwisho wa zamu kwa kutumia Premium.",
+    "wearAppearance": "Tumia mpito wa rangi wa simu au uchague rangi mbili kwa ajili ya saa pekee. Hali ya mwanga na giza hufuata mipangilio ya Wear OS.",
+    "wearAvailability": "Hili ni onyesho la toleo linaloendelezwa. Jaribio la faragha la Google Play ni la simu pekee. Toleo la saa bado halipatikani kwa umma kupakua.",
+    "wearHomeAlt": "Skrini kuu ya KOVA kwenye saa ya Wear OS"
   },
   "slides": [
     {
@@ -265,8 +272,8 @@
     "status": {
       "label": "Hali ya mradi",
       "title": "Jaribio funge la alfa la KOVA",
-      "intro": "Jaribio funge la alfa la KOVA kwenye Google Play — kwa akaunti zilizoidhinishwa. Programu bado haijatolewa kwa umma.",
-      "badge": "2026-12-01 · Toleo linalotengenezwa 1.0.9.0.2.0 (16)",
+      "intro": "Jaribio la alfa la faragha la KOVA kwa simu kwenye Google Play ni la akaunti zilizoidhinishwa pekee. Programu bado haijatolewa kwa umma.",
+      "badge": "2026-12-04 · Toleo linalotengenezwa 1.0.9.0.2.0 (17)",
       "cards": [
         [
           "Nini kutolewa kwanza huleta",
@@ -283,6 +290,10 @@
         [
           "Jaribio funge la alfa la KOVA",
           "Fungua kiungo cha majaribio cha Google Play kwa akaunti iliyo na ufikiaji. Ikiwa huwezi kujiunga, tuma barua pepe kwa contact@kovacompass.app ukitaja anwani unayotumia kwenye Google Play. Usitume nywila au taarifa za kifedha."
+        ],
+        [
+          "KOVA kwenye saa yako",
+          "Hili ni onyesho la toleo linaloendelezwa. Jaribio la faragha la Google Play ni la simu pekee. Toleo la saa bado halipatikani kwa umma kupakua."
         ]
       ],
       "note": "KOVA Development ndio chapa ya mradi. Programu bado haipatikani kwa umma; matokeo ya majaribio hayalingani na idhini ya mauzo ya umma.",
@@ -326,6 +337,10 @@
         [
           "Shiriki uzinduzi",
           "Chapisha muhtasari wa programu na maendeleo kwenye chaneli zilizopo KOVA. Wakati toleo limeidhinishwa na kupatikana, badilisha kiungo cha uzinduzi na kiungo rasmi cha Google Play."
+        ],
+        [
+          "KOVA kwenye saa yako",
+          "Angalia salio katikati ya skrini na sehemu ya kila kategoria kuizunguka. Unaweza pia kuona maendeleo ya malengo na kiasi kilichotumika katika vikomo ulivyoweka kwenye simu. Hili ni onyesho la toleo linaloendelezwa. Jaribio la faragha la Google Play ni la simu pekee. Toleo la saa bado halipatikani kwa umma kupakua."
         ]
       ],
       "actions": [
@@ -392,9 +407,13 @@
     "updates": {
       "label": "Sasisho",
       "title": "Mabadiliko katika programu",
-      "intro": "Dhibiti akaunti, salio na mwonekano wa akaunti. Unaweza kurekodi idadi ya noti na sarafu bila kutegemea salio. Weka lengo la mapato na ufuatilie fedha zinazoingia katika kipindi ulichochagua. Hiki ni kipengele tofauti; matumizi hayaongezi maendeleo ya lengo hili.",
-      "badge": "2026-12-01 · Toleo linalotengenezwa 1.0.9.0.2.0 (16)",
+      "intro": "Malengo ya mapato na vikomo vya matumizi vinaweza kuwa na kipindi maalumu au visiwe na kikomo cha muda. Bila kipindi, maendeleo hayaanzi tena kutoka sifuri mwanzoni mwa mwezi. Chuja muhtasari kwa akaunti. Chagua akaunti na kategoria kwenye wijeti ya kuingiza rekodi kwa haraka ili uweke muamala kutoka skrini ya mwanzo.",
+      "badge": "2026-12-04 · Toleo linalotengenezwa 1.0.9.0.2.0 (17)",
       "cards": [
+        [
+          "2026-12-04 · Toleo linalotengenezwa 1.0.9.0.2.0 (17)",
+          "KOVA kwenye saa yako · Weka matumizi au mapato kwenye saa; simu itathibitisha rekodi ikihifadhiwa. Tia alama kwenye bidhaa ulizonunua na kazi ulizokamilisha, au rekodi mwanzo na mwisho wa zamu kwa kutumia Premium. Tumia mpito wa rangi wa simu au uchague rangi mbili kwa ajili ya saa pekee. Hali ya mwanga na giza hufuata mipangilio ya Wear OS. Hili ni onyesho la toleo linaloendelezwa. Jaribio la faragha la Google Play ni la simu pekee. Toleo la saa bado halipatikani kwa umma kupakua."
+        ],
         [
           "2026-12-01 · Toleo linalotengenezwa 1.0.9.0.2.0 (16)",
           "Dhibiti salio na mwonekano wa akaunti. Fuatilia noti za matumizi na mapato kando na salio. Hesabu sarafu kando na noti na salio. Miamala unayohusisha na lengo au kikomo hiki pekee ndiyo huhesabiwa. Miamala ya kila akaunti iliyochaguliwa huhesabiwa kiotomatiki. Miamala katika kategoria zilizochaguliwa na kategoria zake ndogo huhesabiwa kiotomatiki. Kwa ruhusa ya hiari ya arifa za Android, KOVA hutambua malipo fulani kwenye kifaa. Wewe mwenyewe hukagua na kuthibitisha kila pendekezo."
@@ -572,7 +591,7 @@
     },
     "descriptions": {
       "404": "Ukurasa huu wa KOVA haupo. Rudi kwa muhtasari wa programu, masasisho au anwani.",
-      "index": "KOVA ya Android: rekodi matumizi, mapato na bajeti mwenyewe kwenye kifaa chako. Jaribio funge la alfa la KOVA kwenye Google Play — kwa akaunti zilizoidhinishwa.",
+      "index": "Fuatilia matumizi, mapato na malengo ukitumia KOVA kwa Android na uangalie mwonekano wa awali wa KOVA Wear kwenye saa. Jaribio la alfa la faragha la KOVA kwa simu kwenye Google Play ni la akaunti zilizoidhinishwa pekee.",
       "status": "Jaribio funge la alfa la KOVA kwenye Google Play — kwa akaunti zilizoidhinishwa. Programu bado haijatolewa kwa umma.",
       "roadmap": "Fuata utayarishaji wa toleo la KOVA la Android: msingi wa ndani usiolipishwa, Premium ya hiari, ukaguzi wa mwisho na Google Play. Hakuna tarehe ya uzinduzi ambayo haijathibitishwa.",
       "updates": "KOVA masasisho ya mradi: nje ya mtandao Android fedha, skrini halisi za programu, uhamishaji wa data na maendeleo kuelekea toleo la kwanza la umma.",

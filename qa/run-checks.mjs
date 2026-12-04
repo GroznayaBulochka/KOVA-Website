@@ -13,6 +13,7 @@ const commands=[
  ['qa/offline-content-check.mjs'],
  ['qa/presentation-check.mjs'],
  ['qa/phone-preview-check.mjs'],
+ ['qa/wear-showcase-check.mjs'],
  ['qa/product-story-check.mjs'],
  ['qa/ux-interactions-check.mjs'],
  ['qa/shared-shell-check.mjs'],

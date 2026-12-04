@@ -18,7 +18,7 @@
     "watchVideo": "Xem ứng dụng",
     "pauseVideo": "Tạm dừng",
     "playVideo": "Chơi",
-    "releaseNote": "Thử nghiệm alpha kín của KOVA trên Google Play — chỉ tài khoản được phê duyệt mới có quyền truy cập.",
+    "releaseNote": "Đợt thử nghiệm alpha kín của KOVA trên Google Play dành cho điện thoại và chỉ mở cho các tài khoản đã được duyệt.",
     "trustPrivacy": "Quyền riêng tư là trên hết",
     "trustPrivacyCopy": "Cơ sở dữ liệu cục bộ, không tải lên tự động",
     "trustReports": "Tóm tắt thực tế",
@@ -38,7 +38,7 @@
     "featureReports": "Báo cáo",
     "featureReportsCopy": "Pro · Xem báo cáo thu chi và dự báo dựa trên lịch sử đã ghi. Khả năng phân tích phụ thuộc vào lượng dữ liệu.",
     "featureGoals": "Bàn thắng",
-    "featureGoalsCopy": "Theo dõi tiến độ hướng tới mục tiêu thu nhập của bạn.",
+    "featureGoalsCopy": "Bạn có thể đặt thời hạn cho mục tiêu thu nhập và hạn mức chi tiêu hoặc để không thời hạn. Nếu không đặt thời hạn, tiến độ sẽ không về 0 khi sang tháng mới.",
     "clarityKicker": "ứng dụng",
     "clarityTitle": "Xem trước ứng dụng",
     "clarityCopy": "Các màn hình thật của ứng dụng với dữ liệu hư cấu. Bản xem trước chỉ hỗ trợ một số thao tác chuyển màn hình và không lưu dữ liệu.",
@@ -123,7 +123,7 @@
     "faqOcrQ": "Quét biên nhận có hoạt động ngoại tuyến không?",
     "faqOcrA": "OCR sử dụng mô hình đi kèm với ứng dụng. Chụp ảnh hoặc chọn ảnh từ thư viện của bạn thông qua bộ chọn Android. Việc nhận dạng có thể sai — hãy kiểm tra số tiền, loại tiền tệ và ngày tháng trước khi lưu. Việc từ chối quyền truy cập vào máy ảnh không chặn việc lựa chọn tệp. Pro: Dữ liệu đã lưu vẫn truy cập được. Thao tác mới trong mô-đun này cần Premium. Sao lưu và xuất dữ liệu vẫn miễn phí.",
     "faqDeviceQ": "KOVA dành cho thiết bị và đối tượng nào?",
-    "faqDeviceA": "KOVA đang được chuẩn bị cho điện thoại Android chạy Android 7.0 trở lên. Giao diện KOVA hỗ trợ 27 ngôn ngữ; tính tương thích và việc xem xét ngôn ngữ đang diễn ra. Dành cho lứa tuổi 13+, tùy theo yêu cầu của cửa hàng và địa phương. Không có bản phát hành iOS hoặc đồng hồ nào được cung cấp.",
+    "faqDeviceA": "KOVA đang được chuẩn bị cho điện thoại Android chạy Android 7.0 trở lên. Giao diện KOVA hỗ trợ 27 ngôn ngữ; tính tương thích và việc xem xét ngôn ngữ đang diễn ra. Dành cho lứa tuổi 13+, tùy theo yêu cầu của cửa hàng và địa phương. Chưa có ứng dụng cho iOS. Đây là bản xem trước đang được phát triển. Đợt thử nghiệm kín trên Google Play chỉ dành cho điện thoại. Bản đồng hồ chưa mở tải công khai.",
     "aboutKicker": "KOVA là gì?",
     "aboutTitle": "Ghi chép tài chính hằng ngày.",
     "aboutCopy": "KOVA là ứng dụng Android để ghi chép thủ công tài chính cá nhân. Sắp xếp giao dịch, tài khoản và ngân sách; sử dụng các công cụ Premium tùy chọn nếu thu nhập của bạn thay đổi.",
@@ -174,7 +174,14 @@
     "featureAccounts": "Tài khoản",
     "featureAccountsCopy": "Quản lý tài khoản, số dư và hiển thị tài khoản. Bạn có thể ghi số lượng tiền giấy và tiền xu độc lập với số dư.",
     "galleryHistoricalNote": "Bản xem trước chỉ hiển thị một số màn hình, không cho phép nhập hoặc lưu dữ liệu.",
-    "alphaAccess": "Yêu cầu quyền truy cập qua email"
+    "alphaAccess": "Yêu cầu quyền truy cập qua email",
+    "wearKicker": "Wear OS",
+    "wearTitle": "KOVA trên đồng hồ",
+    "wearOverview": "Xem số dư ở giữa mặt đồng hồ và tỷ trọng từng danh mục xung quanh. Bạn cũng có thể theo dõi các mục tiêu và hạn mức chi tiêu đã đặt trên điện thoại.",
+    "wearActions": "Nhập khoản chi hoặc khoản thu trên đồng hồ; điện thoại sẽ xác nhận khi đã lưu. Bạn có thể đánh dấu món đã mua, việc đã làm hoặc ghi nhận lúc bắt đầu và kết thúc ca làm với Premium.",
+    "wearAppearance": "Dùng dải màu của điện thoại hoặc chọn riêng hai màu cho đồng hồ. Chế độ sáng, tối tuân theo cài đặt Wear OS.",
+    "wearAvailability": "Đây là bản xem trước đang được phát triển. Đợt thử nghiệm kín trên Google Play chỉ dành cho điện thoại. Bản đồng hồ chưa mở tải công khai.",
+    "wearHomeAlt": "Màn hình chính của KOVA trên đồng hồ Wear OS"
   },
   "slides": [
     {
@@ -265,8 +272,8 @@
     "status": {
       "label": "Tình trạng dự án",
       "title": "Thử nghiệm alpha kín của KOVA",
-      "intro": "Thử nghiệm alpha kín của KOVA trên Google Play — chỉ tài khoản được phê duyệt mới có quyền truy cập. Ứng dụng chưa được phát hành công khai.",
-      "badge": "2026-12-01 · Phiên bản đang phát triển 1.0.9.0.2.0 (16)",
+      "intro": "Đợt thử nghiệm alpha kín của KOVA trên Google Play dành cho điện thoại và chỉ mở cho các tài khoản đã được duyệt. Ứng dụng chưa được phát hành công khai.",
+      "badge": "2026-12-04 · Phiên bản đang phát triển 1.0.9.0.2.0 (17)",
       "cards": [
         [
           "Bản phát hành đầu tiên mang lại điều gì",
@@ -283,6 +290,10 @@
         [
           "Thử nghiệm alpha kín của KOVA",
           "Mở liên kết thử nghiệm Google Play bằng tài khoản có quyền truy cập. Nếu không tham gia được, hãy gửi email đến contact@kovacompass.app, ghi rõ địa chỉ email dùng trên Google Play. Không gửi mật khẩu hoặc dữ liệu tài chính."
+        ],
+        [
+          "KOVA trên đồng hồ",
+          "Đây là bản xem trước đang được phát triển. Đợt thử nghiệm kín trên Google Play chỉ dành cho điện thoại. Bản đồng hồ chưa mở tải công khai."
         ]
       ],
       "note": "KOVA Development là thương hiệu của dự án. Ứng dụng này chưa được cung cấp rộng rãi; kết quả thử nghiệm không được coi là phê duyệt bán hàng công khai.",
@@ -326,6 +337,10 @@
         [
           "Chia sẻ buổi ra mắt",
           "Xuất bản bản xem trước và tiến trình ứng dụng trên các kênh KOVA hiện có. Khi bản phát hành được phê duyệt và có sẵn, hãy thay thế liên kết khởi chạy bằng liên kết Google Play chính thức."
+        ],
+        [
+          "KOVA trên đồng hồ",
+          "Xem số dư ở giữa mặt đồng hồ và tỷ trọng từng danh mục xung quanh. Bạn cũng có thể theo dõi các mục tiêu và hạn mức chi tiêu đã đặt trên điện thoại. Đây là bản xem trước đang được phát triển. Đợt thử nghiệm kín trên Google Play chỉ dành cho điện thoại. Bản đồng hồ chưa mở tải công khai."
         ]
       ],
       "actions": [
@@ -392,9 +407,13 @@
     "updates": {
       "label": "Cập nhật",
       "title": "Thay đổi trong ứng dụng",
-      "intro": "Quản lý tài khoản, số dư và hiển thị tài khoản. Bạn có thể ghi số lượng tiền giấy và tiền xu độc lập với số dư. Đặt mục tiêu thu nhập và theo dõi khoản tiền nhận được trong khoảng thời gian đã chọn. Đây là tính năng riêng; chi tiêu không làm tăng tiến độ mục tiêu này.",
-      "badge": "2026-12-01 · Phiên bản đang phát triển 1.0.9.0.2.0 (16)",
+      "intro": "Bạn có thể đặt thời hạn cho mục tiêu thu nhập và hạn mức chi tiêu hoặc để không thời hạn. Nếu không đặt thời hạn, tiến độ sẽ không về 0 khi sang tháng mới. Lọc phần tổng quan theo tài khoản. Chọn tài khoản và danh mục trong tiện ích nhập nhanh để ghi giao dịch ngay từ màn hình chính.",
+      "badge": "2026-12-04 · Phiên bản đang phát triển 1.0.9.0.2.0 (17)",
       "cards": [
+        [
+          "2026-12-04 · Phiên bản đang phát triển 1.0.9.0.2.0 (17)",
+          "KOVA trên đồng hồ · Nhập khoản chi hoặc khoản thu trên đồng hồ; điện thoại sẽ xác nhận khi đã lưu. Bạn có thể đánh dấu món đã mua, việc đã làm hoặc ghi nhận lúc bắt đầu và kết thúc ca làm với Premium. Dùng dải màu của điện thoại hoặc chọn riêng hai màu cho đồng hồ. Chế độ sáng, tối tuân theo cài đặt Wear OS. Đây là bản xem trước đang được phát triển. Đợt thử nghiệm kín trên Google Play chỉ dành cho điện thoại. Bản đồng hồ chưa mở tải công khai."
+        ],
         [
           "2026-12-01 · Phiên bản đang phát triển 1.0.9.0.2.0 (16)",
           "Quản lý số dư và khả năng hiển thị tài khoản. Theo dõi số tờ khi thu chi, độc lập với số dư. Đếm tiền xu độc lập với tiền giấy và số dư. Chỉ tính các giao dịch bạn gán cho mục tiêu hoặc hạn mức này. Tự động tính giao dịch từ mọi tài khoản đã chọn. Tự động tính giao dịch thuộc các danh mục đã chọn và danh mục con của chúng. Khi được cấp quyền tùy chọn truy cập thông báo Android, KOVA nhận diện một số khoản thanh toán ngay trên thiết bị. Bạn tự kiểm tra và xác nhận từng đề xuất."
@@ -572,7 +591,7 @@
     },
     "descriptions": {
       "404": "Trang KOVA này không tồn tại. Quay lại phần tổng quan, cập nhật hoặc liên hệ của ứng dụng.",
-      "index": "KOVA cho Android: ghi thủ công chi tiêu, thu nhập và ngân sách trên thiết bị. Thử nghiệm alpha kín của KOVA trên Google Play — chỉ tài khoản được phê duyệt mới có quyền truy cập.",
+      "index": "Theo dõi chi tiêu, thu nhập và mục tiêu với KOVA trên Android và xem trước giao diện KOVA Wear trên đồng hồ. Đợt thử nghiệm alpha kín của KOVA trên Google Play dành cho điện thoại và chỉ mở cho các tài khoản đã được duyệt.",
       "status": "Thử nghiệm alpha kín của KOVA trên Google Play — chỉ tài khoản được phê duyệt mới có quyền truy cập. Ứng dụng chưa được phát hành công khai.",
       "roadmap": "Thực hiện theo quá trình chuẩn bị phát hành Android của KOVA: cơ sở cục bộ miễn phí, Premium tùy chọn, kiểm tra lần cuối và Google Play. Không có ngày ra mắt chưa được xác nhận.",
       "updates": "Cập nhật dự án KOVA: tài chính Android ngoại tuyến, màn hình ứng dụng xác thực, xuất dữ liệu và tiến tới bản phát hành công khai đầu tiên.",

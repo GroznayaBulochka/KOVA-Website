@@ -52,8 +52,8 @@ for(const shot of shots.values()){
 }
 data.overrides=overrides;
 const config=JSON.parse(await read('release-config.json'));
-assert.equal(config.appVersionName,capture.appVersionName);assert.ok(capture.sourceCommit.startsWith(config.appVersionSourceRevision));
-Object.assign(config,{presentationEvidence:evidence,presentationLanguage:capture.runtime.language,presentationScreens:shots.size,presentationSource:capture.sourceCommit});
+assert.equal(config.appVersionName,capture.appVersionName);assert.equal(config.appVersionCode,Number(capture.appVersionCode));assert.ok(capture.sourceCommit.startsWith(config.appVersionSourceRevision));
+Object.assign(config,{presentationEvidence:evidence,presentationLanguage:capture.runtime.language,presentationScreens:shots.size,presentationVersionName:capture.appVersionName,presentationVersionCode:Number(capture.appVersionCode),presentationSource:capture.sourceCommit});
 let html=refs(await read('index.html'));
 html=html.replace(/<img\b[^>]*assets\/screenshots\/(?:thumbs\/)?current-\d{8}-[a-z0-9-]+[^>]*>/g,tag=>{
   const pin=[...shots.values()].find(s=>tag.includes(s.asset.split('/').pop().replace('.png','-'))||tag.includes(s.asset));

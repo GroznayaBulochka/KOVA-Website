@@ -18,7 +18,7 @@
     "watchVideo": "Lihat aplikasinya",
     "pauseVideo": "jeda",
     "playVideo": "Main",
-    "releaseNote": "Ujian alfa tertutup KOVA di Google Play — akses untuk akaun yang diluluskan.",
+    "releaseNote": "Ujian alfa tertutup KOVA untuk telefon di Google Play hanya dibuka kepada akaun yang diluluskan.",
     "trustPrivacy": "Privasi dahulu",
     "trustPrivacyCopy": "Pangkalan data tempatan, tiada muat naik automatik",
     "trustReports": "Ringkasan praktikal",
@@ -38,7 +38,7 @@
     "featureReports": "Laporan",
     "featureReportsCopy": "Pro · Semak laporan pendapatan dan perbelanjaan serta ramalan berdasarkan sejarah rekod. Ketersediaan analisis bergantung pada jumlah data.",
     "featureGoals": "Matlamat",
-    "featureGoalsCopy": "Jejaki kemajuan ke arah matlamat pendapatan anda.",
+    "featureGoalsCopy": "Matlamat pendapatan dan had perbelanjaan boleh ditetapkan untuk tempoh tertentu atau tanpa had masa. Tanpa tempoh, kemajuan tidak kembali ke sifar pada awal bulan.",
     "clarityKicker": "Aplikasi itu",
     "clarityTitle": "Pratonton aplikasi",
     "clarityCopy": "Skrin aplikasi sebenar dengan data rekaan. Hanya beberapa peralihan tersedia dalam pratonton, dan data tidak boleh disimpan.",
@@ -123,7 +123,7 @@
     "faqOcrQ": "Adakah pengimbasan resit berfungsi di luar talian?",
     "faqOcrA": "OCR menggunakan model yang digabungkan dengan apl. Ambil foto atau pilih satu daripada galeri anda melalui pemilih Android. Pengiktirafan boleh menjadi salah — semak jumlah, mata wang dan tarikh sebelum menyimpan. Menafikan akses kamera tidak menyekat pemilihan fail. Pro: Data tersimpan kekal boleh diakses. Operasi baharu dalam modul ini memerlukan Premium. Sandaran dan eksport kekal percuma.",
     "faqDeviceQ": "Peranti dan khalayak yang KOVA untuk mana?",
-    "faqDeviceA": "KOVA sedang disediakan untuk telefon Android yang menjalankan Android 7.0 atau lebih baru. Antara muka KOVA menyokong 27 bahasa; keserasian dan semakan bahasa sedang berjalan. Ditujukan untuk umur 13+, tertakluk kepada keperluan kedai dan tempatan. Tiada keluaran iOS atau jam tangan ditawarkan.",
+    "faqDeviceA": "KOVA sedang disediakan untuk telefon Android yang menjalankan Android 7.0 atau lebih baru. Antara muka KOVA menyokong 27 bahasa; keserasian dan semakan bahasa sedang berjalan. Ditujukan untuk umur 13+, tertakluk kepada keperluan kedai dan tempatan. Tiada aplikasi untuk iOS. Ini pratonton versi yang sedang dibangunkan. Ujian tertutup di Google Play hanya untuk telefon. Versi jam belum tersedia untuk dimuat turun oleh orang ramai.",
     "aboutKicker": "Apakah itu KOVA?",
     "aboutTitle": "Rekod kewangan harian.",
     "aboutCopy": "KOVA ialah aplikasi Android untuk merekod kewangan peribadi secara manual. Susun transaksi, akaun dan bajet; gunakan alat Premium pilihan jika pendapatan anda berubah-ubah.",
@@ -174,7 +174,14 @@
     "featureAccounts": "Akaun",
     "featureAccountsCopy": "Urus akaun, baki dan keterlihatan akaun. Anda boleh merekod bilangan wang kertas dan syiling secara berasingan daripada baki.",
     "galleryHistoricalNote": "Pratonton memaparkan beberapa skrin tanpa membenarkan kemasukan atau penyimpanan data.",
-    "alphaAccess": "Mohon akses melalui e-mel"
+    "alphaAccess": "Mohon akses melalui e-mel",
+    "wearKicker": "Wear OS",
+    "wearTitle": "KOVA pada jam tangan",
+    "wearOverview": "Lihat baki di tengah paparan dan bahagian setiap kategori di sekelilingnya. Semak juga kemajuan matlamat dan penggunaan had perbelanjaan yang ditetapkan pada telefon.",
+    "wearActions": "Masukkan perbelanjaan atau pendapatan pada jam; telefon akan mengesahkan apabila rekod disimpan. Tandakan barangan yang sudah dibeli dan tugasan yang selesai, atau rekodkan permulaan dan akhir syif dengan Premium.",
+    "wearAppearance": "Gunakan kecerunan warna telefon atau pilih dua warna khas untuk jam. Mod cerah dan gelap mengikut tetapan Wear OS.",
+    "wearAvailability": "Ini pratonton versi yang sedang dibangunkan. Ujian tertutup di Google Play hanya untuk telefon. Versi jam belum tersedia untuk dimuat turun oleh orang ramai.",
+    "wearHomeAlt": "Skrin utama KOVA pada jam tangan Wear OS"
   },
   "slides": [
     {
@@ -265,8 +272,8 @@
     "status": {
       "label": "Status projek",
       "title": "Ujian alfa tertutup KOVA",
-      "intro": "Ujian alfa tertutup KOVA di Google Play — akses untuk akaun yang diluluskan. Aplikasi belum tersedia kepada umum.",
-      "badge": "2026-12-01 · Versi pembangunan 1.0.9.0.2.0 (16)",
+      "intro": "Ujian alfa tertutup KOVA untuk telefon di Google Play hanya dibuka kepada akaun yang diluluskan. Aplikasi belum tersedia kepada umum.",
+      "badge": "2026-12-04 · Versi pembangunan 1.0.9.0.2.0 (17)",
       "cards": [
         [
           "Apa yang dibawa keluaran pertama",
@@ -283,6 +290,10 @@
         [
           "Ujian alfa tertutup KOVA",
           "Buka pautan ujian Google Play menggunakan akaun yang mempunyai akses. Jika anda tidak dapat menyertai, tulis ke contact@kovacompass.app dengan menyertakan alamat e-mel yang digunakan di Google Play. Jangan hantar kata laluan atau butiran kewangan."
+        ],
+        [
+          "KOVA pada jam tangan",
+          "Ini pratonton versi yang sedang dibangunkan. Ujian tertutup di Google Play hanya untuk telefon. Versi jam belum tersedia untuk dimuat turun oleh orang ramai."
         ]
       ],
       "note": "KOVA Development ialah jenama projek. Aplikasi ini belum tersedia secara umum lagi; keputusan ujian tidak sama dengan kelulusan jualan awam.",
@@ -326,6 +337,10 @@
         [
           "Kongsi pelancaran",
           "Terbitkan pratonton apl dan kemajuan pada saluran KOVA sedia ada. Apabila keluaran diluluskan dan tersedia, gantikan pautan pelancaran dengan pautan rasmi Google Play."
+        ],
+        [
+          "KOVA pada jam tangan",
+          "Lihat baki di tengah paparan dan bahagian setiap kategori di sekelilingnya. Semak juga kemajuan matlamat dan penggunaan had perbelanjaan yang ditetapkan pada telefon. Ini pratonton versi yang sedang dibangunkan. Ujian tertutup di Google Play hanya untuk telefon. Versi jam belum tersedia untuk dimuat turun oleh orang ramai."
         ]
       ],
       "actions": [
@@ -392,9 +407,13 @@
     "updates": {
       "label": "Kemas kini",
       "title": "Perubahan dalam aplikasi",
-      "intro": "Urus akaun, baki dan keterlihatan akaun. Anda boleh merekod bilangan wang kertas dan syiling secara berasingan daripada baki. Tetapkan sasaran pendapatan dan jejak wang yang diterima dalam tempoh pilihan. Ini ciri berasingan; perbelanjaan tidak meningkatkan kemajuan matlamat ini.",
-      "badge": "2026-12-01 · Versi pembangunan 1.0.9.0.2.0 (16)",
+      "intro": "Matlamat pendapatan dan had perbelanjaan boleh ditetapkan untuk tempoh tertentu atau tanpa had masa. Tanpa tempoh, kemajuan tidak kembali ke sifar pada awal bulan. Tapis paparan ringkasan mengikut akaun. Pilih akaun dan kategori dalam widget catatan pantas untuk merekodkan transaksi terus dari skrin utama.",
+      "badge": "2026-12-04 · Versi pembangunan 1.0.9.0.2.0 (17)",
       "cards": [
+        [
+          "2026-12-04 · Versi pembangunan 1.0.9.0.2.0 (17)",
+          "KOVA pada jam tangan · Masukkan perbelanjaan atau pendapatan pada jam; telefon akan mengesahkan apabila rekod disimpan. Tandakan barangan yang sudah dibeli dan tugasan yang selesai, atau rekodkan permulaan dan akhir syif dengan Premium. Gunakan kecerunan warna telefon atau pilih dua warna khas untuk jam. Mod cerah dan gelap mengikut tetapan Wear OS. Ini pratonton versi yang sedang dibangunkan. Ujian tertutup di Google Play hanya untuk telefon. Versi jam belum tersedia untuk dimuat turun oleh orang ramai."
+        ],
         [
           "2026-12-01 · Versi pembangunan 1.0.9.0.2.0 (16)",
           "Urus baki dan keterlihatan akaun. Jejak bilangan wang kertas untuk perbelanjaan dan pendapatan secara berasingan daripada baki. Kira syiling berasingan daripada wang kertas dan baki. Hanya transaksi yang anda kaitkan dengan sasaran atau had ini dikira. Transaksi daripada setiap akaun yang dipilih dikira secara automatik. Transaksi dalam kategori dan subkategori yang dipilih dikira secara automatik. Dengan akses pemberitahuan Android pilihan, KOVA mengesan pembayaran tertentu pada peranti. Anda sendiri menyemak dan mengesahkan setiap cadangan."
@@ -572,7 +591,7 @@
     },
     "descriptions": {
       "404": "Halaman KOVA ini tidak wujud. Kembali ke gambaran keseluruhan apl, kemas kini atau kenalan.",
-      "index": "KOVA untuk Android: rekod perbelanjaan, pendapatan dan bajet secara manual pada peranti. Ujian alfa tertutup KOVA di Google Play — akses untuk akaun yang diluluskan.",
+      "index": "Jejaki perbelanjaan, pendapatan dan matlamat dengan KOVA untuk Android dan lihat pratonton KOVA Wear pada jam tangan. Ujian alfa tertutup KOVA untuk telefon di Google Play hanya dibuka kepada akaun yang diluluskan.",
       "status": "Ujian alfa tertutup KOVA di Google Play — akses untuk akaun yang diluluskan. Aplikasi belum tersedia kepada umum.",
       "roadmap": "Ikuti penyediaan keluaran Android KOVA: pangkalan tempatan percuma, Premium pilihan, semakan akhir dan Google Play. Tiada tarikh pelancaran yang belum disahkan.",
       "updates": "KOVA kemas kini projek: luar talian Android kewangan, skrin apl tulen, eksport data dan kemajuan ke arah keluaran awam yang pertama.",

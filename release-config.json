@@ -1,13 +1,13 @@
 {
   "contract": "KOVA_PHONE_LOCAL_FREEMIUM_V1",
-  "verifiedOn": "2026-12-01",
+  "verifiedOn": "2026-12-04",
   "verificationScope": "CURRENT_LOCAL_SOURCE_FACTS_NOT_RELEASE_QUALIFICATION",
   "appStage": "BETA_PRE_RELEASE",
   "appVersionName": "1.0.9.0.2.0",
-  "appVersionCode": 16,
+  "appVersionCode": 17,
   "appVersionScope": "DEVELOPMENT_SOURCE_NOT_PUBLIC_PLAY",
   "appVersionSource": "../KOVA-App/release.properties",
-  "appVersionSourceRevision": "f25b9dc4",
+  "appVersionSourceRevision": "35855f1d",
   "lastDocumentedReleaseCandidate": {
     "date": "2026-11-29",
     "versionCode": 14,
@@ -133,5 +133,7 @@
   "presentationEvidence": "qa/artifacts/presentation-2026-12-02-native/provenance.json",
   "presentationLanguage": "pl",
   "presentationScreens": 14,
+  "presentationVersionName": "1.0.9.0.2.0",
+  "presentationVersionCode": 16,
   "presentationSource": "f25b9dc484ca96368107fdd3b6195874384133e5"
 }

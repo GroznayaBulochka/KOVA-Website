@@ -79,9 +79,9 @@ const descriptions={
     "Этой страницы KOVA нет. Вернитесь к обзору приложения, новостям или контактам."
   ],
   "index": [
-    "KOVA na Androida: ręczne zapisywanie wydatków, przychodów i budżetów na urządzeniu. Zamknięte testy alfa KOVA w Google Play — dostęp dla zatwierdzonych kont.",
-    "KOVA for Android: manually record expenses, income and budgets on your device. KOVA closed alpha testing on Google Play — access for approved accounts.",
-    "KOVA для Android: ручной учёт расходов, доходов и бюджетов на устройстве. Закрытый альфа-тест KOVA в Google Play — доступ для одобренных аккаунтов."
+    "Śledź wydatki, przychody i cele w KOVA na Androida i zobacz, jak wygląda KOVA Wear na zegarku. Zamknięte testy alfa KOVA na telefon w Google Play — dostęp dla zatwierdzonych kont.",
+    "Track spending, income and goals with KOVA for Android and take a first look at KOVA Wear. KOVA’s closed phone alpha on Google Play is open to approved accounts.",
+    "Ведите учёт расходов, доходов и целей в KOVA для Android и посмотрите, как выглядит KOVA Wear на часах. Закрытая альфа-версия KOVA для телефона доступна в Google Play участникам с одобренными аккаунтами."
   ],
   "status": [
     "Zamknięte testy alfa KOVA w Google Play — dostęp dla zatwierdzonych kont. Aplikacja nie jest jeszcze dostępna publicznie.",
