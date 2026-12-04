@@ -15,7 +15,8 @@ for(const lang of languages){
   const html=await read('dist/'+file('index',lang));
   for(const key of keys){assert.ok(copy[key]?.trim(),lang+': '+key);assert.ok(html.includes('data-i18n="'+key+'"'),lang+': rendered key '+key);}
   assert.equal((html.match(/data-story-step=/g)||[]).length,3);
-  assert.equal((html.match(/class="story-static-device product-phone"/g)||[]).length,3);
+  assert.equal((html.match(/class="capture-default story-static-device product-phone"/g)||[]).length,3);
+  assert.equal((html.match(/class="capture-system-dark story-static-device product-phone"/g)||[]).length,3,'No-script dark theme has a matching full-size image for every story');
   assert.equal((html.match(/<h1\b/g)||[]).length,1);
   assert.ok(html.includes('<code data-development-version>'+release.appVersionName+'</code>'),lang+': source version follows release config');
   assert.match(html,/href="#screens" data-video-open/);

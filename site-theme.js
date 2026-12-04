@@ -57,6 +57,29 @@
       }
     }
   }
+  // Originals and interactive screenshots follow the *opposite* site palette.
+  // Change only known native-image paths; keep cache versions/base paths intact.
+  const captureTheme=()=> (choice==='auto'?media.matches:choice==='dark')?'light':'dark';
+  function captureUrl(path){
+    const theme=captureTheme();
+    return path.replace(/(\/current-\d{8}-)(?:dark|light)(?=-)/, '$1'+theme)
+      .replace(/(\/(?:tablet\/home|wear\/[a-z][a-z-]*)-)(?:dark|light)(?=\.webp)/,'$1'+theme);
+  }
+  window.KOVA_CAPTURES=Object.freeze({theme:captureTheme,url:captureUrl});
+  let previousCapture;
+  function syncCaptures(){
+    for(const source of document.querySelectorAll('source[data-light-capture]')){
+      const next=choice==='auto'?'(prefers-color-scheme: dark)':choice==='dark'?'all':'not all';
+      if(source.media!==next)source.media=next;
+    }
+    for(const link of document.querySelectorAll('a[data-lightbox]')){
+      const next=captureUrl(link.dataset.lightbox);
+      if(link.getAttribute('href')!==next)link.setAttribute('href',next);
+    }
+    const next=captureTheme();
+    if(previousCapture!==undefined&&next!==previousCapture)window.dispatchEvent?.(new Event('kova:capture-theme'));
+    previousCapture=next;
+  }
   function apply(){
     if(choice==='auto')root.removeAttribute('data-theme');
     else root.setAttribute('data-theme',choice);
@@ -66,6 +89,7 @@
       const dark=choice==='auto'?tag.media.includes('dark'):choice==='dark';
       tag.content=dark?'#0b0c09':'#fafaf8';
     }
+    syncCaptures();
     syncControls();
   }
   function select(value){
@@ -99,5 +123,5 @@
     for(const picker of document.querySelectorAll('.theme-picker[open]'))if(!picker.contains(event.target))picker.open=false;
   });
   new MutationObserver(syncControls).observe(root,{attributes:true,attributeFilter:['lang']});
-  document.addEventListener('DOMContentLoaded',()=>mount(document.querySelector('header')),{once:true});
+  document.addEventListener('DOMContentLoaded',()=>{syncCaptures();mount(document.querySelector('header'));},{once:true});
 })();

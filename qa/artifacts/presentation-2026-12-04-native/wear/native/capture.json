@@ -1,0 +1,22 @@
+{
+  "kind": "Native unmodified full-display PNGs; not mockups, not an end-to-end pairing test",
+  "sourceCommit": "ee1219dbe84a48e81dee81bea8893b359bc1f623",
+  "package": "com.kova.budget.wearqa",
+  "appApkSha256": "22ba91fdb5b100b9b6b7159ae867225aa7a8bb89c8b68e0d710cbd1cfbc24108",
+  "instrumentationApkSha256": "0546fa7bf99db5363a0cc9cf9f74dd631d1a3f17e1cd1a072f0400c5cf4e5c77",
+  "instrumentation": "com.kova.budget.wear.WatchGalleryCaptureTest.photographMatchingHome",
+  "instrumentationSourceSha256": "3b018aa23ace5ac1354a58d6f4b398063b704a515170e44b44bf8614a013d6e0",
+  "device": "Wear_OS_Small_Round (read-only Android Emulator, API 37, build CP2A.260330.028.E2)",
+  "width": 384,
+  "height": 384,
+  "dpi": 320,
+  "locale": "en-US",
+  "currency": "USD",
+  "fixture": "projection.json",
+  "fixtureSha256": "8c64c1b38cd4cea2495ee9971a29ff6f9cfa4ed98651c09ce0bc2c0c41e37105",
+  "method": "Decode the synthetic weekly ledger projection into the actual watch summary cache on a fresh isolated QA install; launch MainActivity and verify accessible display balance, Add button and each category percentage. Capture UiAutomation.takeScreenshot after expected colored markers appear. Pull PNG bytes with adb, without post-processing.",
+  "screenshots": [
+    { "theme": "light", "path": "../../wear/light/home.png", "bytes": 87080, "sha256": "5b00d0eb0481e1abef001e92bc4b4bc4542ab15e060e75ed51379c35f87a2da1", "result": "light.log" },
+    { "theme": "dark", "path": "../../wear/dark/home.png", "bytes": 85242, "sha256": "791f62aad6f2f8a78885774e1272524d49311fb777ad73a02845827cbe758c9c", "result": "dark.log" }
+  ]
+}

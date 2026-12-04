@@ -7,7 +7,7 @@
   "appVersionCode": 17,
   "appVersionScope": "DEVELOPMENT_SOURCE_NOT_PUBLIC_PLAY",
   "appVersionSource": "../KOVA-App/release.properties",
-  "appVersionSourceRevision": "35855f1d",
+  "appVersionSourceRevision": "ee1219db",
   "lastDocumentedReleaseCandidate": {
     "date": "2026-11-29",
     "versionCode": 14,
@@ -130,10 +130,10 @@
   "factSource": "../KOVA-App/docs/release/KOVA_LOCAL_FREEMIUM_V1_READINESS.json",
   "publisherFactSource": "../KOVA-App/docs/release/OWNER_CONFIRMED_LEGAL_FACTS.json",
   "legalDocumentSource": "../KOVA-App/docs/release/local-freemium-legal",
-  "presentationEvidence": "qa/artifacts/presentation-2026-12-02-native/provenance.json",
-  "presentationLanguage": "pl",
+  "presentationEvidence": "qa/artifacts/presentation-2026-12-04-native/provenance.json",
+  "presentationLanguage": "en",
   "presentationScreens": 14,
   "presentationVersionName": "1.0.9.0.2.0",
-  "presentationVersionCode": 16,
-  "presentationSource": "f25b9dc484ca96368107fdd3b6195874384133e5"
+  "presentationVersionCode": 17,
+  "presentationSource": "ee1219dbe84a48e81dee81bea8893b359bc1f623"
 }

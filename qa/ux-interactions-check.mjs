@@ -21,11 +21,14 @@ function keyEvent(key){return {key,prevented:false,stopped:false,preventDefault(
 // Phone selection, nested views, failure and superseded requests.
 {
   const host=element(),gallery=element(),stage=host.querySelector('.phone-display');
-  const pending=[];
+  const pending=[],listeners=new Map();let captureMode='dark';
   const names=['home','accounts','transactions','budgets','recurring','reports','calendar','notes'];
   const slides=names.map(id=>({title:{en:id},caption:{en:id},image:`assets/screenshots/test-${id}.png`}));
   const copy={featureWork:'work',featureWorkCopy:'work',featureGoalsCopy:'goals',previous:'Back',galleryHint:'Explore',tourChapters:'Screens'};
   const window={KOVA_PREVIEW_CONTENT:()=>({language:'en',copy,slides,demo:'Test only',error:'Image failed'}),KOVA_LANGUAGES:{rtl:new Set()},KOVA_PHONE_DATA:{ui:{en:{more:'More',more_subtitle:'Screens',detail:'Detail'}},screens:[{id:'detail',titleKey:'detail',image:'assets/screenshots/test-detail.png',icon:'file',catalog:false,hotspots:[{target:'back',bounds:[0,0,100,100]}]}],overrides:{more:{image:'assets/screenshots/test-more.png',hotspots:[{target:'transactions',bounds:[0,0,100,100]}]},transactions:{hotspots:[{target:'detail',bounds:[0,0,100,100]}]}}},addEventListener(){},removeEventListener(){}};
+  window.KOVA_CAPTURES={theme:()=>captureMode,url:path=>path.replace('test-','test-'+captureMode+'-')};
+  window.addEventListener=(name,fn)=>listeners.set(name,fn);
+  window.KOVA_PHONE_DATA.overrides.more.lightHotspots=[{target:'accounts',bounds:[108,240,100,100]}];
   const context={window,document:{querySelector:()=>host,getElementById:()=>gallery,createElement:()=>element()},URL,location:new URL('https://example.test/'),innerHeight:900,matchMedia:()=>({matches:false}),performance:{getEntriesByType:()=>[]},requestAnimationFrame:fn=>fn(),Image:class{decode(){return pending.shift()?.promise||Promise.resolve();}}};
   vm.runInNewContext(await read('phone-preview.js'),context);await tick();
   const back=host.querySelector('[data-phone-shortcut="back"]'),more=host.querySelector('[data-phone-shortcut="more"]'),home=host.querySelector('[data-phone-shortcut="home"]');
@@ -49,6 +52,17 @@ function keyEvent(key){return {key,prevented:false,stopped:false,preventDefault(
   const delayed=deferred();pending.push(delayed);const old=back.fire('click');
   await home.fire('click');delayed.resolve();await old;assert.equal(current(),'home');
   await back.fire('click');assert.equal(current(),'more');
+  await back.fire('click');assert.equal(current(),'home');assert.equal(back.disabled,true);
+  // A palette switch during a navigation commits only the latest palette, once,
+  // with the intended destination/history and that capture's own native bounds.
+  const slow=deferred();pending.push(slow);const navigation=more.fire('click');
+  captureMode='light';listeners.get('kova:capture-theme')();await tick();
+  slow.resolve();await navigation;
+  assert.equal(current(),'more');assert.match(host.querySelector('[data-phone-image]').src,/test-light-more-720\.webp$/);
+  assert.match(host.querySelector('[data-phone-original]').href,/test-light-more\.png$/);
+  assert.equal(hotspots.children[0].dataset.phoneTarget,'accounts');assert.equal(hotspots.children[0].style.left,'10%');
+  captureMode='dark';listeners.get('kova:capture-theme')();await tick();
+  assert.equal(hotspots.children[0].dataset.phoneTarget,'transactions');
   await back.fire('click');assert.equal(current(),'home');assert.equal(back.disabled,true);
 }
 
@@ -87,4 +101,4 @@ function keyEvent(key){return {key,prevented:false,stopped:false,preventDefault(
   requests.get('locales/fr.json').resolve(valid);await first;assert.equal(doc.documentElement.lang,'de');assert.equal(select.getAttribute('aria-busy'),'true');
   requests.get('locales/uk.json').resolve(valid);await second;assert.equal(doc.documentElement.lang,'uk');assert.equal(select.hasAttribute('aria-busy'),false);
 }
-console.log(JSON.stringify({result:'PASS',scenarios:['phone native nested navigation, root and reset, failure, stale transition','mobile menu destination focus and Escape','locale failure, retry and overlapping requests']}));
+console.log(JSON.stringify({result:'PASS',scenarios:['phone native nested navigation, root and reset, failure, stale transition, inverse-theme switch during navigation with theme-specific hotspots','mobile menu destination focus and Escape','locale failure, retry and overlapping requests']}));

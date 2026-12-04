@@ -1,0 +1,293 @@
+{
+  "status": "PASS",
+  "sourceCommit": "ee1219dbe84a48e81dee81bea8893b359bc1f623",
+  "locale": "en-US",
+  "currency": "USD",
+  "package": "com.kova.budget.wearqa",
+  "instrumentation": "com.kova.budget.wear.WatchOtherScreensCaptureTest.photographRealRoutes",
+  "instrumentationSourceSha256": "ce8fd7ad0da1919abdf3ed831e7da168aeaeeb257a679547e026109db1e58e11",
+  "appApkSha256": "22ba91fdb5b100b9b6b7159ae867225aa7a8bb89c8b68e0d710cbd1cfbc24108",
+  "instrumentationApkSha256": "43cc50f60dce288c53e8cf9040da705c2974fd6c237ad3c542640de33c215cd0",
+  "projectionSha256": "e6c1d344c6ca55513943764b6e2a5b9c85e295909623621354c25a4b661029b3",
+  "fixture": "routes-projection.json",
+  "width": 384,
+  "height": 384,
+  "result": {
+    "dark": "routes-dark.log",
+    "light": "routes-light.log"
+  },
+  "verifiedPhoneInputs": {
+    "activeCategories": 112,
+    "roomCategoriesSha256": "4becc55f2f10f0585c047fbaa4ef454c4855d2d88d8bbfd67d27a2ad4ddbd6e5",
+    "budgetXmlSha256": "907c79bfdbbbf9e12ee6bad8acfe08baa7dfa2732d22827b1d2e9fbe70311b54",
+    "incomeXmlSha256": "cebcc12e69e59ac36c8044608e65c3ad9e3cdf8739ce77b9a15e4910a5919ac2",
+    "workXmlSha256": "037cc21cd0eadd654d1451e4b8078baaa649cd2104def309388afd020a5f237a"
+  },
+  "captureMethod": "Real stock Wear emulator, isolated QA app, ordinary MainActivity navigation and synthetic phone cache; native UiAutomation screenshot + visible accessibility tree. adb hashes checked; original PNG bytes unchanged.",
+  "screenshots": [
+    {
+      "id": "add-expense",
+      "theme": "light",
+      "sha256": "2195d2c1f90d19723a94a594af6650de5550847b274ff7712e64d04d38263a6a",
+      "uiSha256": "849c4e423994a779ac62688d51b0681bafae78c9b33f4bd2671584d3fc175a84",
+      "bytes": 73766,
+      "width": 384,
+      "height": 384,
+      "source": "wear/light/add-expense.png",
+      "uiEvidence": "evidence/wear/light/add-expense.xml"
+    },
+    {
+      "id": "add-income",
+      "theme": "light",
+      "sha256": "274f1d99a4c558ca600f30b3d9a03948a2490613f0146320b01781e4b116c804",
+      "uiSha256": "aa1076659cd78b658aace3728fadc8a1f589dfc9eccfbe461687da26a507bdff",
+      "bytes": 72049,
+      "width": 384,
+      "height": 384,
+      "source": "wear/light/add-income.png",
+      "uiEvidence": "evidence/wear/light/add-income.xml"
+    },
+    {
+      "id": "goals",
+      "theme": "light",
+      "sha256": "f65e36a5cd0d56e167d5f9e0b5574c2bd9588b0ecd511d2db0ec2c1a346b440d",
+      "uiSha256": "28ee824ed461b2f08be7320ac731afa60c1ac4beccebbc458151f1bb7907adae",
+      "bytes": 49695,
+      "width": 384,
+      "height": 384,
+      "source": "wear/light/goals.png",
+      "uiEvidence": "evidence/wear/light/goals.xml"
+    },
+    {
+      "id": "work",
+      "theme": "light",
+      "sha256": "a060d05a30a18306205c3c78d23aaf96d7e84afcb16ccdc9cfcbe41827d967cc",
+      "uiSha256": "726f4fd9885a3516f6a29a58ef924544c75f1e15a08ddf10facb125c1e660f13",
+      "bytes": 61930,
+      "width": 384,
+      "height": 384,
+      "source": "wear/light/work.png",
+      "uiEvidence": "evidence/wear/light/work.xml"
+    },
+    {
+      "id": "work-active",
+      "theme": "light",
+      "sha256": "6ed931c7fbbd7026e31ef9d269bd5d834ff8fd51dd2da16b64e240b3120cd1cd",
+      "uiSha256": "1e12d7d8bb78a92345a972356f2a2b16de275a0e184297c6bdfb88e4c8a24cd6",
+      "bytes": 56137,
+      "width": 384,
+      "height": 384,
+      "source": "wear/light/work-active.png",
+      "uiEvidence": "evidence/wear/light/work-active.xml"
+    },
+    {
+      "id": "work-break",
+      "theme": "light",
+      "sha256": "d80bbaaeef156f60483b6f37dea174c02fe307e86d352a68827dfa7fd9f81306",
+      "uiSha256": "5ecf9bf4788313cdf54b94c1f1e473f8567824962124d61781f00e16cb82e43f",
+      "bytes": 54299,
+      "width": 384,
+      "height": 384,
+      "source": "wear/light/work-break.png",
+      "uiEvidence": "evidence/wear/light/work-break.xml"
+    },
+    {
+      "id": "shopping",
+      "theme": "light",
+      "sha256": "00c59b3d2583f625d161246d1d890ef6b8376e21b674b41c53f9e4696f977899",
+      "uiSha256": "e8b20f0d09eca321fda5d6ba7adcf2af8e0ab62cc2f704c56367b670e8f111c7",
+      "bytes": 61459,
+      "width": 384,
+      "height": 384,
+      "source": "wear/light/shopping.png",
+      "uiEvidence": "evidence/wear/light/shopping.xml"
+    },
+    {
+      "id": "tasks",
+      "theme": "light",
+      "sha256": "64b488fbb80c08e92caf7bd38849542a5dc8fffd01a672fb0fd63c6243f05d41",
+      "uiSha256": "8b8822e5f0c7933f89baaf0d7749877ba069740a365ae69bf353667baf1b3f28",
+      "bytes": 52085,
+      "width": 384,
+      "height": 384,
+      "source": "wear/light/tasks.png",
+      "uiEvidence": "evidence/wear/light/tasks.xml"
+    },
+    {
+      "id": "overview",
+      "theme": "light",
+      "sha256": "544bd7ded74706e92fb481257e5c6870aff8631df9adc3c306480aebb62a16ab",
+      "uiSha256": "40cf505039b6ef5af5ba8146844d66099265c8c8fddad2da8b55d15e074c025b",
+      "bytes": 38278,
+      "width": 384,
+      "height": 384,
+      "source": "wear/light/overview.png",
+      "uiEvidence": "evidence/wear/light/overview.xml"
+    },
+    {
+      "id": "category",
+      "theme": "light",
+      "sha256": "a9cde621dbaab8b756091c17bd954e3228e712c1d462ce863c748e5e08f747db",
+      "uiSha256": "af0d85f2fd327d5e1d99fde887a6584b929ae3c43603cd0063e58923ac5de8ed",
+      "bytes": 50284,
+      "width": 384,
+      "height": 384,
+      "source": "wear/light/category.png",
+      "uiEvidence": "evidence/wear/light/category.xml"
+    },
+    {
+      "id": "accounts",
+      "theme": "light",
+      "sha256": "1b6c69f9e46019e5f6141ddf2f3272437ffa32d3fdc6ff64b528798a2117ab9a",
+      "uiSha256": "a952b0f8660efcc8825c45935050d9214ae659be2b8b93690d07a64afc342483",
+      "bytes": 48052,
+      "width": 384,
+      "height": 384,
+      "source": "wear/light/accounts.png",
+      "uiEvidence": "evidence/wear/light/accounts.xml"
+    },
+    {
+      "id": "categories",
+      "theme": "light",
+      "sha256": "bcd159abb4ada868399ed67101dc3e58217bbf650b6d05b749feb0ef0ea6c999",
+      "uiSha256": "6f8e6dd2a549649980f0d46937562b13a28ed66ef77e296fb221ab34489c7351",
+      "bytes": 50027,
+      "width": 384,
+      "height": 384,
+      "source": "wear/light/categories.png",
+      "uiEvidence": "evidence/wear/light/categories.xml"
+    },
+    {
+      "id": "add-expense",
+      "theme": "dark",
+      "sha256": "0bf232d83d56b7a6bf48d49370299d15bb0ee5445701724ff19d2c709f007a4a",
+      "uiSha256": "e86ddd2968d4535c1439e389ec85de41e4205517294191e346e19e7f2f9c0344",
+      "bytes": 67261,
+      "width": 384,
+      "height": 384,
+      "source": "wear/dark/add-expense.png",
+      "uiEvidence": "evidence/wear/dark/add-expense.xml"
+    },
+    {
+      "id": "add-income",
+      "theme": "dark",
+      "sha256": "5430a45e0716d3db6b1c1a14aed6bfbf941492e75ba9b6ee8098703f4b7799a0",
+      "uiSha256": "9ee6202c083bf1bf53cd7df07247b5fa065f436855efddc8352b389c37f492b1",
+      "bytes": 65026,
+      "width": 384,
+      "height": 384,
+      "source": "wear/dark/add-income.png",
+      "uiEvidence": "evidence/wear/dark/add-income.xml"
+    },
+    {
+      "id": "goals",
+      "theme": "dark",
+      "sha256": "bb203ec77be0bb5a1fc970e651dcd5cb25a32692cfc55c434cd7307db1e8d135",
+      "uiSha256": "28ee824ed461b2f08be7320ac731afa60c1ac4beccebbc458151f1bb7907adae",
+      "bytes": 44004,
+      "width": 384,
+      "height": 384,
+      "source": "wear/dark/goals.png",
+      "uiEvidence": "evidence/wear/dark/goals.xml"
+    },
+    {
+      "id": "work",
+      "theme": "dark",
+      "sha256": "8994851727e12017598132bd260a8230ebfe853c36287b0d276f8f241609f1b0",
+      "uiSha256": "726f4fd9885a3516f6a29a58ef924544c75f1e15a08ddf10facb125c1e660f13",
+      "bytes": 54250,
+      "width": 384,
+      "height": 384,
+      "source": "wear/dark/work.png",
+      "uiEvidence": "evidence/wear/dark/work.xml"
+    },
+    {
+      "id": "work-active",
+      "theme": "dark",
+      "sha256": "eadae7c2e8fce1b4a03689300acc04da3a34f63a57a02b37831436dd12823b3e",
+      "uiSha256": "8ff62151b9150a78d0f351f09e05aa969a075fcecbc668dd9af1d2fef686e1aa",
+      "bytes": 48130,
+      "width": 384,
+      "height": 384,
+      "source": "wear/dark/work-active.png",
+      "uiEvidence": "evidence/wear/dark/work-active.xml"
+    },
+    {
+      "id": "work-break",
+      "theme": "dark",
+      "sha256": "04a3dbbcaa6314ea60033eac940db7d0e3416ff7a091dcccf647d392684cb6d1",
+      "uiSha256": "c5a3711e11f2729f374c9575d177a102a789f97655bb90ad8d26f10105a52b44",
+      "bytes": 47365,
+      "width": 384,
+      "height": 384,
+      "source": "wear/dark/work-break.png",
+      "uiEvidence": "evidence/wear/dark/work-break.xml"
+    },
+    {
+      "id": "shopping",
+      "theme": "dark",
+      "sha256": "8fd1e54cd39e35a3201f4b5bd052497a2ebf9989ff03c2e34f1de16b60288f35",
+      "uiSha256": "e8b20f0d09eca321fda5d6ba7adcf2af8e0ab62cc2f704c56367b670e8f111c7",
+      "bytes": 54347,
+      "width": 384,
+      "height": 384,
+      "source": "wear/dark/shopping.png",
+      "uiEvidence": "evidence/wear/dark/shopping.xml"
+    },
+    {
+      "id": "tasks",
+      "theme": "dark",
+      "sha256": "5af3f8051a5d32e71b0653a71fd8f150228e58dadca5b643ff9fb15783a9d771",
+      "uiSha256": "8b8822e5f0c7933f89baaf0d7749877ba069740a365ae69bf353667baf1b3f28",
+      "bytes": 46359,
+      "width": 384,
+      "height": 384,
+      "source": "wear/dark/tasks.png",
+      "uiEvidence": "evidence/wear/dark/tasks.xml"
+    },
+    {
+      "id": "overview",
+      "theme": "dark",
+      "sha256": "bc20291872fe78c30ab75e559b128bad92e17410b6ab09e836db287339e04c45",
+      "uiSha256": "40cf505039b6ef5af5ba8146844d66099265c8c8fddad2da8b55d15e074c025b",
+      "bytes": 32995,
+      "width": 384,
+      "height": 384,
+      "source": "wear/dark/overview.png",
+      "uiEvidence": "evidence/wear/dark/overview.xml"
+    },
+    {
+      "id": "category",
+      "theme": "dark",
+      "sha256": "27df74a3fb6e314aad84cefe28590b099e0080bde28d3011b2343583b7e2393b",
+      "uiSha256": "af0d85f2fd327d5e1d99fde887a6584b929ae3c43603cd0063e58923ac5de8ed",
+      "bytes": 44019,
+      "width": 384,
+      "height": 384,
+      "source": "wear/dark/category.png",
+      "uiEvidence": "evidence/wear/dark/category.xml"
+    },
+    {
+      "id": "accounts",
+      "theme": "dark",
+      "sha256": "068402103da0665b0550113579b4b560a1d49298a00708397ad7b2a1357a9df0",
+      "uiSha256": "f28fc26915590c08da4dc6d04b56a57478d4ca5e4f6552d23def0ea52177f5da",
+      "bytes": 41333,
+      "width": 384,
+      "height": 384,
+      "source": "wear/dark/accounts.png",
+      "uiEvidence": "evidence/wear/dark/accounts.xml"
+    },
+    {
+      "id": "categories",
+      "theme": "dark",
+      "sha256": "f679369721fac0fc025f6ce27dad578ec50500d6c789bef26fab7101e17e0b27",
+      "uiSha256": "949b476c0a871208318fca94b9f4b5a31a7654185d0407daa921ded76439bff3",
+      "bytes": 43031,
+      "width": 384,
+      "height": 384,
+      "source": "wear/dark/categories.png",
+      "uiEvidence": "evidence/wear/dark/categories.xml"
+    }
+  ]
+}

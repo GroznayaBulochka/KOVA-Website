@@ -68,7 +68,8 @@ for(const lang of Object.keys(registry)){
  const h=locale?.home||base[lang];const p=locale?.projects||Object.fromEntries(Object.entries(projects).map(([k,v])=>[k,v[lang]]));
  const s=await currentAppProductStrings(lang);
  const [heroTitle,heroCopy,storyGoalCopy,demo,storyMotion,betaVersionLabel,featurePaymentSuggestions,featurePaymentSuggestionsCopy]=rows[lang];
- const storyDemo=demo+' · '+testScope[lang];
+ // Capture captions (date, fixture currency and language) belong to the native presentation import.
+ const storyDemo=h.storyDemo||demo+' · '+testScope[lang];
  const currentBackup=(await readFile(new URL('../../KOVA-App/docs/release/local-freemium-legal/terms-of-service-'+lang+'.md',import.meta.url),'utf8')).replace(/\r\n/g,'\n');
  const section=currentBackup.match(/\n## 6[^\n]*\n([\s\S]+?)\n## 7/)?.[1];
  const backupParas=section?.trim().split(/\n\s*\n/);

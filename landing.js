@@ -57,7 +57,7 @@
     "screenFeatures": "Jasny motyw",
     "screenFeaturesCopy": "Te same dane, inny wygląd",
     "screenWork": "Lokalne notatki",
-    "screenWorkCopy": "Fikcyjne dane demonstracyjne · 2026-12-02",
+    "screenWorkCopy": "Fikcyjne dane demonstracyjne · EN · USD · 2026-12-04",
     "securityKicker": "Prywatność",
     "securityTitle": "Dane finansowe na urządzeniu.",
     "securityCopy": "Twoje dane finansowe pozostają na tym urządzeniu. Nie potrzebujesz konta KOVA w chmurze, rejestracji ani synchronizacji finansów z chmurą. Premium może działać offline do 48 h po sprawdzeniu w Google Play. Restart lub istotna zmiana zegara wymaga kolejnego sprawdzenia. Dane i podstawowe funkcje Free pozostają dostępne.",
@@ -107,6 +107,8 @@
     "faqWebsiteQ": "Czy ta strona ma dostęp do moich finansów?",
     "faqWebsiteA": "Analityka strony i analityczne cookies są wyłączone. Witryna nie ma dostępu do finansów w aplikacji.",
     "altHome": "KOVA: Finanse na dziś — Fikcyjne dane demonstracyjne",
+    "deviceTablet": "Tablet",
+    "altTablet": "Tablet — KOVA: Finanse na dziś — Fikcyjne dane demonstracyjne",
     "altProfile": "KOVA: Konta — Fikcyjne dane demonstracyjne",
     "altFeatures": "KOVA: Finanse na dziś — Fikcyjne dane demonstracyjne",
     "altWork": "KOVA: Praca i dochód · Pro — Fikcyjne dane demonstracyjne",
@@ -144,7 +146,7 @@
     "followLaunch": "Dołącz do testów alfa",
     "downloadApp": "Pobierz z Google Play",
     "launchChannel": "contact@kovacompass.app",
-    "workScreenNote": "Fikcyjne dane demonstracyjne · Pro · 2026-12-02",
+    "workScreenNote": "Fikcyjne dane demonstracyjne · Pro · EN · USD · 2026-12-04",
     "plansKicker": "Planowane na pierwsze wydanie",
     "plansTitle": "Zakres Free i Premium",
     "plansCopy": "Beta — możliwe błędy. Prawa konsumenta pozostają bez zmian. Analizy wymagają danych. Podatki: tylko obsługiwane kraje i lata. Bez synchronizacji w chmurze.",
@@ -169,7 +171,7 @@
     "faqDataA": "<p>Wydatki i budżety możesz zapisywać od początku. Podstawowe raporty potrzebują 5 transakcji z co najmniej 3 różnych dni.</p><ul><li>Szacowanie zmiennych wydatków: minimum 7 dni obserwacji i 2 wydatki z ostatnich 3 miesięcy. To próg jednego składnika obliczeń, a nie całego Premium.</li><li>Rozszerzone raporty: minimum 60 dni historii, 75 transakcji, 20 dni z transakcjami oraz co najmniej 1 budżet lub cel. Wszystkie te warunki muszą być spełnione.</li><li>Prognozy: minimum 90 dni historii, 100 transakcji z 3 różnych miesięcy oraz regularny dochód lub płatność cykliczna (zapisana albo wykryta). Wszystkie te warunki muszą być spełnione.</li></ul><p>Zakup Premium nie zastępuje wymaganej historii. Liczą się dane zapisane w profilu, również prawidłowo zaimportowane; sama data instalacji nie wystarcza. Prognozy pozostają szacunkami.</p>",
     "storyGoalTitle": "Cel przychodu",
     "storyGoalCopy": "Ustal cel przychodu i śledź wpływy w wybranym okresie. To osobna funkcja — wydatki nie zwiększają realizacji tego celu.",
-    "storyDemo": "Fikcyjne dane demonstracyjne · Wersja rozwojowa · 2026-12-01 – 2026-12-02",
+    "storyDemo": "Fikcyjne dane demonstracyjne · Wersja rozwojowa · EN · USD · 2026-12-04",
     "storyMotion": "Animacje przewijania",
     "betaVersionLabel": "Wersja rozwojowa",
     "featurePaymentSuggestions": "Podpowiedzi płatności",
@@ -184,6 +186,20 @@
     "wearActions": "Zapis wydatku lub przychodu potwierdza telefon. Na zegarku można odhaczać zakupy i zadania, a z Premium — rozpocząć lub zakończyć zmianę w pracy.",
     "wearAppearance": "Zegarek może używać gradientu telefonu lub własnej pary kolorów. Jasny i ciemny motyw zależą od ustawień Wear OS.",
     "wearAvailability": "To podgląd wersji rozwojowej. Zamknięte testy w Google Play dotyczą aplikacji na telefon. Wersja na zegarek nie jest dostępna do publicznego pobrania.",
+    "wearMoreScreens": "Pokaż więcej",
+    "wearShotAccounts": "Wybierz konto",
+    "wearShotActive": "Praca w toku",
+    "wearShotBreak": "Przerwa",
+    "wearShotCategories": "Wybierz kategorię",
+    "wearShotCategory": "Kategoria",
+    "wearShotExpense": "Dodaj wydatek",
+    "wearShotGoals": "Cele i limity",
+    "wearShotHome": "Łączne saldo",
+    "wearShotIncome": "Dodaj przychód",
+    "wearShotOverview": "Podgląd",
+    "wearShotShopping": "Lista zakupów",
+    "wearShotTasks": "Zadania",
+    "wearShotWork": "Praca",
     "wearHomeAlt": "Ekran główny KOVA na zegarku z Wear OS"
   },
   "en": {
@@ -241,7 +257,7 @@
     "screenFeatures": "Light theme",
     "screenFeaturesCopy": "The same data, a different look",
     "screenWork": "Local notes",
-    "screenWorkCopy": "Fictional demo data · 2026-12-02",
+    "screenWorkCopy": "Fictional demo data · EN · USD · 2026-12-04",
     "securityKicker": "Privacy",
     "securityTitle": "Financial data on your device.",
     "securityCopy": "Your financial records stay on this device. No KOVA cloud account, registration or financial cloud sync is required. Premium can remain available offline for up to 48 h after a Google Play check. A restart or significant clock change requires another check. Financial records and basic Free features remain available.",
@@ -291,6 +307,8 @@
     "faqWebsiteQ": "Can this website access my finances?",
     "faqWebsiteA": "Website analytics and analytics cookies are disabled. The site cannot access financial records in the app.",
     "altHome": "KOVA: Your finances today — Fictional demo data",
+    "deviceTablet": "Tablet",
+    "altTablet": "Tablet — KOVA: Your finances today — Fictional demo data",
     "altProfile": "KOVA: Accounts — Fictional demo data",
     "altFeatures": "KOVA: Your finances today — Fictional demo data",
     "altWork": "KOVA: Work & Income · Pro — Fictional demo data",
@@ -328,7 +346,7 @@
     "followLaunch": "Join the alpha test",
     "downloadApp": "Get it on Google Play",
     "launchChannel": "contact@kovacompass.app",
-    "workScreenNote": "Fictional demo data · Pro · 2026-12-02",
+    "workScreenNote": "Fictional demo data · Pro · EN · USD · 2026-12-04",
     "plansKicker": "Planned for the first release",
     "plansTitle": "Free and Premium features",
     "plansCopy": "Beta — errors may occur. Consumer rights remain unchanged. Analyses need sufficient data. Tax tools cover supported countries and years only. No cloud sync.",
@@ -353,7 +371,7 @@
     "faqDataA": "<p>You can record expenses and budgets from the start. Basic reports need 5 transactions across at least 3 different days.</p><ul><li>Variable spending estimate: at least 7 observation days and 2 expenses from the last 3 months. This is the threshold for one calculation component, not all of Premium.</li><li>Advanced reports: at least 60 days of history, 75 transactions, 20 days with transactions, and at least 1 budget or goal. All these conditions must be met.</li><li>Forecasts: at least 90 days of history, 100 transactions across 3 different months, and regular income or a recurring payment (recorded or detected). All these conditions must be met.</li></ul><p>Buying Premium does not replace the required history. Records in the profile count, including correctly imported data; the installation date alone is not enough. Forecasts remain estimates.</p>",
     "storyGoalTitle": "Income goal",
     "storyGoalCopy": "Set an income target and track incoming funds over your chosen period. This is separate from spending: expenses do not increase its progress.",
-    "storyDemo": "Fictional demo data · Development version · 2026-12-01 – 2026-12-02",
+    "storyDemo": "Fictional demo data · Development version · EN · USD · 2026-12-04",
     "storyMotion": "Scroll animations",
     "betaVersionLabel": "Development version",
     "featurePaymentSuggestions": "Payment suggestions",
@@ -368,6 +386,20 @@
     "wearActions": "Enter an expense or income on the watch; the phone confirms when it’s saved. Check off shopping items and tasks, or start and end a work shift with Premium.",
     "wearAppearance": "Use the phone’s gradient or choose two colors just for the watch. Wear OS controls light and dark mode.",
     "wearAvailability": "This is a development preview. The closed Google Play test is for phones only. There’s no public watch download.",
+    "wearMoreScreens": "Show more",
+    "wearShotAccounts": "Choose account",
+    "wearShotActive": "Working",
+    "wearShotBreak": "On break",
+    "wearShotCategories": "Choose category",
+    "wearShotCategory": "Category",
+    "wearShotExpense": "Add expense",
+    "wearShotGoals": "Goals & limits",
+    "wearShotHome": "Total balance",
+    "wearShotIncome": "Add income",
+    "wearShotOverview": "Overview",
+    "wearShotShopping": "Shopping list",
+    "wearShotTasks": "Tasks",
+    "wearShotWork": "Work",
     "wearHomeAlt": "KOVA home screen on a Wear OS watch"
   },
   "ru": {
@@ -425,7 +457,7 @@
     "screenFeatures": "Светлая тема",
     "screenFeaturesCopy": "Те же данные, другое оформление",
     "screenWork": "Локальные заметки",
-    "screenWorkCopy": "Вымышленные демонстрационные данные · 2026-12-02",
+    "screenWorkCopy": "Вымышленные демонстрационные данные · EN · USD · 2026-12-04",
     "securityKicker": "Приватность",
     "securityTitle": "Финансовые данные на вашем устройстве.",
     "securityCopy": "Финансовые данные остаются на этом устройстве. Облачный аккаунт KOVA, регистрация и облачная синхронизация финансов не требуются. Доступ к Premium может сохраняться без интернета до 48 ч после проверки в Google Play. Перезапуск или существенное изменение времени требуют новой проверки. Записи и базовые функции Free остаются доступны.",
@@ -475,6 +507,8 @@
     "faqWebsiteQ": "Есть ли у сайта доступ к моим финансам?",
     "faqWebsiteA": "Аналитика сайта и аналитические cookies отключены. Сайт не имеет доступа к финансовым записям приложения.",
     "altHome": "KOVA: Финансы сегодня — Вымышленные демонстрационные данные",
+    "deviceTablet": "Планшет",
+    "altTablet": "Планшет — KOVA: Финансы сегодня — Вымышленные демонстрационные данные",
     "altProfile": "KOVA: Счета — Вымышленные демонстрационные данные",
     "altFeatures": "KOVA: Финансы сегодня — Вымышленные демонстрационные данные",
     "altWork": "KOVA: Работа и доход · Pro — Вымышленные демонстрационные данные",
@@ -512,7 +546,7 @@
     "followLaunch": "Присоединиться к альфа-тесту",
     "downloadApp": "Скачать в Google Play",
     "launchChannel": "contact@kovacompass.app",
-    "workScreenNote": "Вымышленные демонстрационные данные · Pro · 2026-12-02",
+    "workScreenNote": "Вымышленные демонстрационные данные · Pro · EN · USD · 2026-12-04",
     "plansKicker": "Планируется к первому выпуску",
     "plansTitle": "Функции Free и Premium",
     "plansCopy": "Бета — возможны ошибки. Права потребителя сохраняются. Для анализа нужны данные. Налоги: только поддерживаемые страны и годы. Без облачной синхронизации.",
@@ -537,7 +571,7 @@
     "faqDataA": "<p>Записывать расходы и бюджеты можно с самого начала. Для базовых отчётов нужны 5 транзакций за минимум 3 разных дня.</p><ul><li>Оценка переменных расходов: минимум 7 дней наблюдения и 2 расхода за последние 3 месяца. Это порог одного компонента расчёта, а не всего Premium.</li><li>Расширенные отчёты: минимум 60 дней истории, 75 транзакций, 20 дней с транзакциями и хотя бы 1 бюджет или цель. Все условия должны выполняться одновременно.</li><li>Прогнозы: минимум 90 дней истории, 100 транзакций за 3 разных месяца и регулярный доход или повторяющийся платёж (записанный либо обнаруженный). Все условия должны выполняться одновременно.</li></ul><p>Покупка Premium не заменяет нужную историю. Учитываются записи профиля, включая корректно импортированные данные; одной даты установки недостаточно. Прогнозы остаются оценками.</p>",
     "storyGoalTitle": "Цель дохода",
     "storyGoalCopy": "Установите цель по доходу и отслеживайте поступления за выбранный период. Это отдельная функция: расходы не приближают достижение цели.",
-    "storyDemo": "Вымышленные демонстрационные данные · Версия в разработке · 2026-12-01 – 2026-12-02",
+    "storyDemo": "Вымышленные демонстрационные данные · Версия в разработке · EN · USD · 2026-12-04",
     "storyMotion": "Анимация при прокрутке",
     "betaVersionLabel": "Версия в разработке",
     "featurePaymentSuggestions": "Подсказки о платежах",
@@ -552,13 +586,27 @@
     "wearActions": "Введите расход или доход на часах — сохранение подтвердит телефон. На часах можно отмечать покупки и задачи, а с Premium — начинать и завершать рабочую смену.",
     "wearAppearance": "Можно использовать градиент телефона или выбрать для часов два других цвета. Светлая и тёмная темы зависят от настроек Wear OS.",
     "wearAvailability": "Это предварительный показ версии в разработке. Закрытое тестирование в Google Play касается только телефонов. Версии для часов в открытом доступе нет.",
+    "wearMoreScreens": "Показать ещё",
+    "wearShotAccounts": "Выберите счёт",
+    "wearShotActive": "Рабочая смена идёт",
+    "wearShotBreak": "Перерыв",
+    "wearShotCategories": "Выберите категорию",
+    "wearShotCategory": "Категория",
+    "wearShotExpense": "Добавить расход",
+    "wearShotGoals": "Цели и лимиты",
+    "wearShotHome": "Общий баланс",
+    "wearShotIncome": "Добавить доход",
+    "wearShotOverview": "Обзор",
+    "wearShotShopping": "Список покупок",
+    "wearShotTasks": "Задачи",
+    "wearShotWork": "Работа",
     "wearHomeAlt": "Главный экран KOVA на часах с Wear OS"
   }
 };
   const videoSlides = [
   {
     "id": "home",
-    "image": "assets/screenshots/current-20261201-home.png",
+    "image": "assets/screenshots/current-20261204-dark-home.png",
     "title": {
       "pl": "Finanse na dziś",
       "en": "Your finances today",
@@ -577,7 +625,7 @@
   },
   {
     "id": "accounts",
-    "image": "assets/screenshots/current-20261201-accounts.png",
+    "image": "assets/screenshots/current-20261204-dark-accounts.png",
     "title": {
       "pl": "Konta",
       "en": "Accounts",
@@ -596,7 +644,7 @@
   },
   {
     "id": "transactions",
-    "image": "assets/screenshots/current-20261201-transactions.png",
+    "image": "assets/screenshots/current-20261204-dark-transactions.png",
     "title": {
       "pl": "Transakcje",
       "en": "Transactions",
@@ -615,7 +663,7 @@
   },
   {
     "id": "budgets",
-    "image": "assets/screenshots/current-20261201-budgets.png",
+    "image": "assets/screenshots/current-20261204-dark-budgets.png",
     "title": {
       "pl": "Budżety i limity",
       "en": "Budgets and limits",
@@ -634,7 +682,7 @@
   },
   {
     "id": "recurring",
-    "image": "assets/screenshots/current-20261201-recurring.png",
+    "image": "assets/screenshots/current-20261204-dark-recurring.png",
     "title": {
       "pl": "Stałe opłaty",
       "en": "Recurring payments",
@@ -653,7 +701,7 @@
   },
   {
     "id": "reports",
-    "image": "assets/screenshots/current-20261202-reports.png",
+    "image": "assets/screenshots/current-20261204-dark-reports.png",
     "title": {
       "pl": "Raporty · Pro",
       "en": "Reports · Pro",
@@ -672,7 +720,7 @@
   },
   {
     "id": "calendar",
-    "image": "assets/screenshots/current-20261201-calendar.png",
+    "image": "assets/screenshots/current-20261204-dark-calendar.png",
     "title": {
       "pl": "Kalendarz finansowy · Pro",
       "en": "Financial calendar · Pro",
@@ -691,7 +739,7 @@
   },
   {
     "id": "notes",
-    "image": "assets/screenshots/current-20261201-notes.png",
+    "image": "assets/screenshots/current-20261204-dark-notes.png",
     "title": {
       "pl": "Notatki",
       "en": "Notes",
@@ -754,17 +802,19 @@
   document.querySelectorAll('[data-local-workspace]').forEach(node => { node.hidden = !isLocalOwner; });
   document.querySelector('#site-language').addEventListener('change', event => { language = event.target.value; applyLanguage(); });
 
+  const capture=path=>window.KOVA_CAPTURES?.url(path)||path;
   const lightbox = document.querySelector('.lightbox');
   const lightboxImage = lightbox.querySelector('img');
   const galleryLinks = [...document.querySelectorAll('[data-lightbox]')];
   // The same native screen can appear in the story and gallery. Count only
   // unique images; preserve direct image links for no-JS and modified clicks.
-  const galleryButtons = [...new Map(galleryLinks.map(link=>[link.dataset.lightbox,link])).values()];
+  const groupButtons=link=>[...new Map(galleryLinks.filter(candidate=>(candidate.dataset.lightboxGroup||'phone')===(link.dataset.lightboxGroup||'phone')).map(item=>[item.dataset.lightbox,item])).values()];
+  let galleryButtons=[];
   let lightboxIndex=0,lightboxOpener;
   function showLightbox(index){
     lightboxIndex=(index+galleryButtons.length)%galleryButtons.length;
     const button=galleryButtons[lightboxIndex];
-    lightboxImage.src=button.dataset.lightbox;lightboxImage.alt=button.querySelector('img').alt;
+    lightboxImage.src=capture(button.dataset.lightbox);lightboxImage.alt=button.querySelector('img').alt;
     lightbox.querySelector('[data-lightbox-counter]').textContent=`${lightboxIndex+1} / ${galleryButtons.length}`;
     lightbox.querySelector('[data-lightbox-prev]').setAttribute('aria-label',copy().previous);
     lightbox.querySelector('[data-lightbox-next]').setAttribute('aria-label',copy().next);
@@ -773,6 +823,7 @@
     if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button!==0||typeof lightbox.showModal!=='function')return;
     event.preventDefault();
     lightboxOpener=link;
+    galleryButtons=groupButtons(link);
     showLightbox(galleryButtons.findIndex(item=>item.dataset.lightbox===link.dataset.lightbox));
     lightbox.showModal();
   }));
@@ -813,7 +864,7 @@
   function renderVideoSlide() {
     const slide = videoSlides[videoIndex];
     if (!slide || !videoImage) return;
-    if (videoDialog.open) videoImage.src = slide.image;
+    if (videoDialog.open) videoImage.src = capture(slide.image);
     videoImage.alt = slide.title[language];
     videoTitle.textContent = slide.title[language];
     videoCopy.textContent = slide.copy[language];
@@ -837,6 +888,10 @@
       renderVideoSlide();
     }, 7000);
   }
+  window.addEventListener?.('kova:capture-theme',()=>{
+    if(lightbox.open)showLightbox(lightboxIndex);
+    if(videoDialog.open)renderVideoSlide();
+  });
   function changeVideo(direction) { videoIndex = (videoIndex + direction + videoSlides.length) % videoSlides.length; videoPlaying = false; renderVideoSlide(); scheduleVideo(); }
   document.querySelectorAll('[data-video-open]').forEach(button => button.addEventListener('click', async event => {
     if(button.tagName==='A'&&(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||event.button!==0))return;

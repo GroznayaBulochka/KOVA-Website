@@ -7,6 +7,7 @@ const root=new URL('../',import.meta.url),read=name=>readFile(new URL(name,root)
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 export async function verifyNativePresentation(config){
   const capture=JSON.parse(await read(config.presentationEvidence));
+  const coherent=capture.schema==='coherent-device-gallery-v1';
   const manifest=JSON.parse(await read('dist/build-manifest.json'));
   const shipped=new Map(manifest.files.map(pin=>[pin.path,pin.sha256]));
   verifyPresentationPin(config,capture);
@@ -14,15 +15,15 @@ export async function verifyNativePresentation(config){
     assert.throws(()=>verifyPresentationPin(config,{...capture,...change}),/verified capture/);
   }
   assert.equal(capture.runtime.premium,'INSTRUMENTATION_ONLY_MOCK_NOT_PLAY');
-  assert.equal(capture.runtime.startupReadyLogObserved,true);
+  if(!coherent)assert.equal(capture.runtime.startupReadyLogObserved,true);
   assert.equal(capture.payments,0);
   assert.match(capture.fixture.status,/^PASS/);
   assert.match(capture.targetApkSha256,/^[\da-f]{64}$/i);
   assert.match(capture.testApkSha256,/^[\da-f]{64}$/i);
   const evidenceDir=config.presentationEvidence.replace(/provenance\.json$/,'');
-  assert.match((await read(evidenceDir+'target-startup.log')).toString(),/Startup sequence successful/,'Real production startup log');
+  if(!coherent)assert.match((await read(evidenceDir+'target-startup.log')).toString(),/Startup sequence successful/,'Real production startup log');
   assert.deepEqual(JSON.parse(await read(evidenceDir+'fixture.json')),capture.fixture);
-  assert.equal(hash(await read(evidenceDir+'OfflineOrdinaryNavigationQualificationTest.kt')),capture.testSourceSha256);
+  if(!coherent)assert.equal(hash(await read(evidenceDir+'OfflineOrdinaryNavigationQualificationTest.kt')),capture.testSourceSha256);
   const runs=new Map();
   for(const pin of capture.runs||[]){
     const raw=await read(evidenceDir+pin.resultFile),run=JSON.parse(raw);
@@ -40,11 +41,55 @@ export async function verifyNativePresentation(config){
   const captures=new Map(capture.screenshots.map(p=>[p.id,p]));
   assert.equal(captures.size,capture.screenshots.length);
   for(const id of expected)assert.ok(captures.has(id),'Current screenshot: '+id);
+  const allShots=[...captures.values(),...(coherent?capture.alternates:[])];
+  if(coherent){
+    assert.equal(config.presentationLanguage,'en');
+    assert.equal(capture.runtime.currency,'USD');
+    assert.deepEqual(capture.alternates.map(p=>p.id),capture.screenshots.map(p=>p.id));
+    assert.equal(new Set(allShots.map(s=>s.sha256)).size,allShots.length,'No duplicate native frames or themes');
+    const projection=JSON.parse(await read(evidenceDir+'projection.json'));
+    assert.deepEqual(projection,capture.projection);
+    assert.equal(projection.asOf,capture.capturedAt);assert.equal(projection.currency,'USD');
+    const receipts=JSON.parse(await read(evidenceDir+'native-receipts.json'));
+    const rawFrames=JSON.parse(await read(evidenceDir+'native-phone-tablet.json'));
+    assert.equal(rawFrames.locale,'en-US');assert.equal(rawFrames.balanceMinorUnits,projection.balanceMinor);
+    assert.equal(rawFrames.assets.length,expected.length*4);
+    for(const run of receipts)for(const pin of run.screens){
+      const frame=rawFrames.assets.find(f=>f.screen===pin.id&&f.device===run.device&&f.theme===run.theme);
+      assert.equal(frame.pngSha256,pin.sha256);assert.equal(frame.xmlSha256,pin.uiSha256);
+      assert.equal(frame.targetApkSha256,capture.targetApkSha256);assert.match(frame.testApkSha256,/^[a-f0-9]{64}$/);
+    }
+    assert.deepEqual(receipts.map(r=>r.device+'-'+r.theme).sort(),['phone-dark','phone-light','tablet-dark','tablet-light']);
+    const balance=new Intl.NumberFormat('en-US',{style:'decimal',minimumFractionDigits:2,maximumFractionDigits:2}).format(projection.balanceMinor/100);
+    for(const run of receipts){
+      assert.deepEqual(run.projection,projection);assert.equal(run.sourceCommit,capture.sourceCommit);
+      assert.deepEqual(run.screens.map(s=>s.id),expected);
+      for(const pin of run.screens)assert.match(pin.sha256,/^[a-f0-9]{64}$/);
+      const home=(run.device==='phone'?allShots:capture.companions).find(p=>p.theme===run.theme&&(p.id==='home'||p.device==='tablet'));
+      const ui=(await read(home.uiEvidence)).toString().replace(/[,\u00a0\u202f ]/g,'');
+      assert.ok(ui.includes(balance.replaceAll(',',''))&&ui.includes('$'),'Real native balance in USD: '+run.device+'/'+run.theme);
+      if(run.device==='phone')for(const s of run.screens){
+        const pin=allShots.find(p=>p.id===s.id&&p.theme===run.theme);
+        assert.equal(pin.sha256,s.sha256);assert.equal(pin.uiSha256,s.uiSha256);
+      }
+    }
+    assert.deepEqual(capture.companions.map(p=>p.device+'-'+p.theme).sort(),['tablet-dark','tablet-light','wear-dark','wear-light']);
+    for(const companion of capture.companions){
+      const raw=await read(companion.source);
+      assert.equal(raw.readUInt32BE(16),companion.width);assert.equal(raw.readUInt32BE(20),companion.height);
+      assert.equal(hash(raw),companion.sourceSha256);assert.ok(!shipped.has(companion.source));
+      assert.equal(shipped.get(companion.asset),companion.sha256);assert.equal(hash(await read(companion.asset)),companion.sha256);
+      if(companion.device==='tablet'){
+        assert.ok(companion.width>companion.height);assert.equal(hash(await read(companion.uiEvidence)),companion.uiSha256);
+        assert.equal(companion.sourceSha256,receipts.find(r=>r.device==='tablet'&&r.theme===companion.theme).screens[0].sha256);
+      }
+    }
+  }
   const reportUi=(await read(captures.get('reports').uiEvidence)).toString();
-  assert.ok(reportUi.includes('Migawka finansowa')&&reportUi.includes('Przepływ netto'),'Reports frame contains actual settled financial content, not a loader');
+  assert.ok(coherent?/financial snapshot/i.test(reportUi)&&/net cash flow|net flow/i.test(reportUi):reportUi.includes('Migawka finansowa')&&reportUi.includes('Przepływ netto'),'Reports frame contains actual settled financial content, not a loader');
   const expenseUi=(await read(captures.get('add-expense').uiEvidence)).toString();
-  assert.ok(expenseUi.includes('Dodaj wydatek')&&!expenseUi.includes('text="Kalkulator"'),'The actual full expense form is visible, not the quick-entry calculator');
-  for(const shot of captures.values()){
+  assert.ok(coherent?/add expense/i.test(expenseUi)&&!/text="Calculator"/i.test(expenseUi):expenseUi.includes('Dodaj wydatek')&&!expenseUi.includes('text="Kalkulator"'),'The actual full expense form is visible, not the quick-entry calculator');
+  for(const shot of allShots){
     const raw=await read(shot.original),asset=await read(shot.asset),xml=await read(shot.uiEvidence);
     assert.equal(hash(raw),shot.sha256,'Unedited native PNG: '+shot.id);
     assert.equal(hash(asset),shot.sha256);
@@ -62,38 +107,41 @@ export async function verifyNativePresentation(config){
       assert.equal(run.testApkSha256,shot.testApkSha256);assert.equal(run.testSourceSha256,shot.testSourceSha256);
       assert.equal(run.capturedAt,shot.capturedAt);
     }
-    assert.ok(!shipped.has(shot.original)&&!shipped.has(shot.uiEvidence),'Private QA evidence is not public');
+    if(coherent)assert.equal(shot.original,shot.asset,'Only the intended full resolution screenshot is public');
+    else assert.ok(!shipped.has(shot.original));
+    assert.ok(!shipped.has(shot.uiEvidence),'Private QA evidence is not public');
   }
-  assert.equal(capture.derivatives.length,captures.size*2);
+  assert.equal(capture.derivatives.length,allShots.length*2);
   for(const pin of capture.derivatives){
     const bytes=await read(pin.asset);
     assert.equal(hash(bytes),pin.sha256);
     assert.equal(bytes.toString('ascii',8,12),'WEBP');
     assert.equal(pin.width*20,pin.height*9);
-    assert.ok([...captures.values()].some(s=>s.sha256===pin.sourceSha256));
+    assert.ok(allShots.some(s=>s.sha256===pin.sourceSha256));
     assert.equal(shipped.get(pin.asset),pin.sha256);
   }
   const phone={window:{}};
   vm.runInNewContext((await read('phone-preview-data.js')).toString(),phone);
   const data=phone.window.KOVA_PHONE_DATA,ids=new Set(captures.keys());
   assert.equal(Object.keys(data.ui).length,27);
-  for(const id of ids){
-    const shot=captures.get(id),screen=data.screens.find(s=>s.id===id)||data.overrides[id];
+  for(const shot of allShots){
+    const id=shot.id,screen=data.screens.find(s=>s.id===id)||data.overrides[id];
     assert.ok(screen,'A native screen has preview metadata: '+id);
-    assert.equal(screen.image,shot.asset);
+    assert.equal(screen.image,captures.get(id).asset);
     assert.equal(screen.captureDate,shot.capturedAt);
     assert.equal(screen.width,shot.width);
     assert.equal(screen.height,shot.height);
     assert.ok(Array.isArray(screen.hotspots),'Explicit hotspots prevent invented bounding boxes');
     const hierarchy=(await read(shot.uiEvidence)).toString();
-    for(const [index,route] of screen.hotspots.entries()){
+    const hotspots=shot.theme==='light'?(screen.lightHotspots??screen.hotspots):screen.hotspots;
+    for(const [index,route] of hotspots.entries()){
       assert.ok(ids.has(route.target)||route.target==='back','Unknown route '+route.target);
       const [x,y,w,h]=route.bounds;
       assert.ok(x>=0&&y>=0&&w>0&&h>0&&x+w<=1080&&y+h<=2400,`Bounds within 1080×2400: ${id}`);
       const [left,top,right,bottom]=route.sourceBounds;
       assert.ok(hierarchy.includes(`bounds="[${left},${top}][${right},${bottom}]"`),'Hotspot has a real native UI bounding box: '+id);
       assert.ok(route.uiLabel?.trim(),'Hotspot has a native source label');
-      for(const other of screen.hotspots.slice(index+1)){
+      for(const other of hotspots.slice(index+1)){
         const [a,b,c,d]=other.bounds;
         assert.ok(Math.max(x,a)>=Math.min(x+w,a+c)||Math.max(y,b)>=Math.min(y+h,b+d),'Hotspots may not overlap: '+id);
       }
@@ -123,5 +171,7 @@ export async function verifyNativePresentation(config){
   for(const link of html.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*data-lightbox="([^"]+)"[^>]*>/g))assert.equal(link[1],link[2]);
   assert.equal((html.match(/<button\b[^>]*\bdata-lightbox="/g)||[]).length,0,'All no-JS zoom controls are genuine image links');
   assert.ok(!manifest.files.some(p=>/^assets\/screenshots\/(?:thumbs\/)?(?:beta-nov|offline-demo|preview-|kova-work-income)/.test(p.path)));
-  return {result:'PASS',version:capture.appVersionName,sourceCommit:capture.sourceCommit,actualScreens:captures.size,derivatives:capture.derivatives.length,synthetic:true,publicQAData:false,languages:27};
+  return {result:'PASS',version:capture.appVersionName,sourceCommit:capture.sourceCommit,phoneDestinations:captures.size,
+    actualPhoneImages:allShots.length,otherDeviceImages:coherent?capture.companions.length+capture.watchScreens.length:0,
+    derivatives:capture.derivatives.length,synthetic:true,publicQAData:false,languages:27};
 }

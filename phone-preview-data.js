@@ -413,8 +413,8 @@ window.KOVA_PHONE_DATA = Object.freeze({
       "titleKey": "income_goal_tab",
       "captionKey": "income_goal_description",
       "icon": "chart",
-      "image": "assets/screenshots/current-20261201-income-goal.png",
-      "captureDate": "2026-12-01",
+      "image": "assets/screenshots/current-20261204-dark-income-goal.png",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400,
       "hotspots": [
@@ -432,23 +432,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             163,
             210
           ],
-          "uiLabel": "Wstecz"
-        },
-        {
-          "target": "budgets",
-          "bounds": [
-            42,
-            236,
-            490,
-            126
-          ],
-          "sourceBounds": [
-            42,
-            236,
-            532,
-            362
-          ],
-          "uiLabel": "Limit wydatków"
+          "uiLabel": "Back"
         },
         {
           "target": "income-detail",
@@ -464,7 +448,23 @@ window.KOVA_PHONE_DATA = Object.freeze({
             1038,
             1381
           ],
-          "uiLabel": "Wynagrodzenie"
+          "uiLabel": "Salary"
+        },
+        {
+          "target": "budgets",
+          "bounds": [
+            42,
+            236,
+            490,
+            126
+          ],
+          "sourceBounds": [
+            42,
+            236,
+            532,
+            362
+          ],
+          "uiLabel": "Expense limit"
         },
         {
           "target": "home",
@@ -496,7 +496,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             539,
             2295
           ],
-          "uiLabel": "Notatki"
+          "uiLabel": "Notes"
         },
         {
           "target": "more",
@@ -512,7 +512,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             1017,
             2295
           ],
-          "uiLabel": "Więcej"
+          "uiLabel": "More"
         }
       ]
     },
@@ -520,7 +520,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
       "id": "settings",
       "titleKey": "settings",
       "captionKey": "settings_subtitle",
-      "image": "assets/screenshots/current-20261201-settings.png",
+      "image": "assets/screenshots/current-20261204-dark-settings.png",
       "icon": "workspace",
       "hotspots": [
         {
@@ -537,7 +537,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             168,
             210
           ],
-          "uiLabel": "Wstecz"
+          "uiLabel": "Back"
         },
         {
           "target": "home",
@@ -569,7 +569,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             539,
             2295
           ],
-          "uiLabel": "Notatki"
+          "uiLabel": "Notes"
         },
         {
           "target": "more",
@@ -585,10 +585,10 @@ window.KOVA_PHONE_DATA = Object.freeze({
             1017,
             2295
           ],
-          "uiLabel": "Więcej"
+          "uiLabel": "More"
         }
       ],
-      "captureDate": "2026-12-01",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400
     },
@@ -599,8 +599,8 @@ window.KOVA_PHONE_DATA = Object.freeze({
       "captionKey": "income_goal_description",
       "catalog": false,
       "icon": "chart",
-      "image": "assets/screenshots/current-20261201-income-detail.png",
-      "captureDate": "2026-12-01",
+      "image": "assets/screenshots/current-20261204-dark-income-detail.png",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400,
       "hotspots": [
@@ -608,17 +608,17 @@ window.KOVA_PHONE_DATA = Object.freeze({
           "target": "back",
           "bounds": [
             933,
-            1334,
+            1449,
             126,
             126
           ],
           "sourceBounds": [
             933,
-            1334,
+            1449,
             1059,
-            1460
+            1575
           ],
-          "uiLabel": "Zamknij"
+          "uiLabel": "Close"
         }
       ]
     },
@@ -628,8 +628,8 @@ window.KOVA_PHONE_DATA = Object.freeze({
       "captionCopyKey": "featureExpensesCopy",
       "catalog": false,
       "icon": "wallet",
-      "image": "assets/screenshots/current-20261202-add-expense.png",
-      "captureDate": "2026-12-02",
+      "image": "assets/screenshots/current-20261204-dark-add-expense.png",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400,
       "hotspots": [
@@ -647,15 +647,15 @@ window.KOVA_PHONE_DATA = Object.freeze({
             168,
             231
           ],
-          "uiLabel": "Wstecz"
+          "uiLabel": "Back"
         }
       ]
     }
   ],
   "overrides": {
     "home": {
-      "image": "assets/screenshots/current-20261201-home.png",
-      "captureDate": "2026-12-01",
+      "image": "assets/screenshots/current-20261204-dark-home.png",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400,
       "hotspots": [
@@ -673,7 +673,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             1038,
             2064
           ],
-          "uiLabel": "Dodaj transakcję"
+          "uiLabel": "Add transaction"
         },
         {
           "target": "notes",
@@ -689,7 +689,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             539,
             2295
           ],
-          "uiLabel": "Notatki"
+          "uiLabel": "Notes"
         },
         {
           "target": "more",
@@ -705,13 +705,13 @@ window.KOVA_PHONE_DATA = Object.freeze({
             1017,
             2295
           ],
-          "uiLabel": "Więcej"
+          "uiLabel": "More"
         }
       ]
     },
     "accounts": {
-      "image": "assets/screenshots/current-20261201-accounts.png",
-      "captureDate": "2026-12-01",
+      "image": "assets/screenshots/current-20261204-dark-accounts.png",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400,
       "hotspots": [
@@ -729,7 +729,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             168,
             225
           ],
-          "uiLabel": "Wstecz"
+          "uiLabel": "Back"
         },
         {
           "target": "home",
@@ -761,7 +761,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             539,
             2295
           ],
-          "uiLabel": "Notatki"
+          "uiLabel": "Notes"
         },
         {
           "target": "more",
@@ -777,13 +777,13 @@ window.KOVA_PHONE_DATA = Object.freeze({
             1017,
             2295
           ],
-          "uiLabel": "Więcej"
+          "uiLabel": "More"
         }
       ]
     },
     "transactions": {
-      "image": "assets/screenshots/current-20261201-transactions.png",
-      "captureDate": "2026-12-01",
+      "image": "assets/screenshots/current-20261204-dark-transactions.png",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400,
       "hotspots": [
@@ -801,23 +801,23 @@ window.KOVA_PHONE_DATA = Object.freeze({
             189,
             231
           ],
-          "uiLabel": "Wstecz"
+          "uiLabel": "Back"
         },
         {
           "target": "add-expense",
           "bounds": [
-            760,
+            788,
             942,
-            257,
+            229,
             126
           ],
           "sourceBounds": [
-            760,
+            788,
             942,
             1017,
             1068
           ],
-          "uiLabel": "Dodaj"
+          "uiLabel": "Add"
         },
         {
           "target": "home",
@@ -849,7 +849,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             539,
             2295
           ],
-          "uiLabel": "Notatki"
+          "uiLabel": "Notes"
         },
         {
           "target": "more",
@@ -865,13 +865,13 @@ window.KOVA_PHONE_DATA = Object.freeze({
             1017,
             2295
           ],
-          "uiLabel": "Więcej"
+          "uiLabel": "More"
         }
       ]
     },
     "budgets": {
-      "image": "assets/screenshots/current-20261201-budgets.png",
-      "captureDate": "2026-12-01",
+      "image": "assets/screenshots/current-20261204-dark-budgets.png",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400,
       "hotspots": [
@@ -889,7 +889,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             163,
             210
           ],
-          "uiLabel": "Wstecz"
+          "uiLabel": "Back"
         },
         {
           "target": "income-goal",
@@ -905,7 +905,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             1038,
             362
           ],
-          "uiLabel": "Cel przychodu"
+          "uiLabel": "Income goal"
         },
         {
           "target": "home",
@@ -937,7 +937,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             539,
             2295
           ],
-          "uiLabel": "Notatki"
+          "uiLabel": "Notes"
         },
         {
           "target": "more",
@@ -953,13 +953,13 @@ window.KOVA_PHONE_DATA = Object.freeze({
             1017,
             2295
           ],
-          "uiLabel": "Więcej"
+          "uiLabel": "More"
         }
       ]
     },
     "recurring": {
-      "image": "assets/screenshots/current-20261201-recurring.png",
-      "captureDate": "2026-12-01",
+      "image": "assets/screenshots/current-20261204-dark-recurring.png",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400,
       "hotspots": [
@@ -977,7 +977,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             163,
             210
           ],
-          "uiLabel": "Wstecz"
+          "uiLabel": "Back"
         },
         {
           "target": "home",
@@ -1009,7 +1009,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             539,
             2295
           ],
-          "uiLabel": "Notatki"
+          "uiLabel": "Notes"
         },
         {
           "target": "more",
@@ -1025,13 +1025,13 @@ window.KOVA_PHONE_DATA = Object.freeze({
             1017,
             2295
           ],
-          "uiLabel": "Więcej"
+          "uiLabel": "More"
         }
       ]
     },
     "reports": {
-      "image": "assets/screenshots/current-20261202-reports.png",
-      "captureDate": "2026-12-02",
+      "image": "assets/screenshots/current-20261204-dark-reports.png",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400,
       "hotspots": [
@@ -1049,7 +1049,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             168,
             235
           ],
-          "uiLabel": "Wstecz"
+          "uiLabel": "Back"
         },
         {
           "target": "home",
@@ -1081,7 +1081,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             539,
             2295
           ],
-          "uiLabel": "Notatki"
+          "uiLabel": "Notes"
         },
         {
           "target": "more",
@@ -1097,13 +1097,13 @@ window.KOVA_PHONE_DATA = Object.freeze({
             1017,
             2295
           ],
-          "uiLabel": "Więcej"
+          "uiLabel": "More"
         }
       ]
     },
     "calendar": {
-      "image": "assets/screenshots/current-20261201-calendar.png",
-      "captureDate": "2026-12-01",
+      "image": "assets/screenshots/current-20261204-dark-calendar.png",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400,
       "hotspots": [
@@ -1121,7 +1121,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             163,
             213
           ],
-          "uiLabel": "Wstecz"
+          "uiLabel": "Back"
         },
         {
           "target": "home",
@@ -1153,7 +1153,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             539,
             2295
           ],
-          "uiLabel": "Notatki"
+          "uiLabel": "Notes"
         },
         {
           "target": "more",
@@ -1169,13 +1169,13 @@ window.KOVA_PHONE_DATA = Object.freeze({
             1017,
             2295
           ],
-          "uiLabel": "Więcej"
+          "uiLabel": "More"
         }
       ]
     },
     "notes": {
-      "image": "assets/screenshots/current-20261201-notes.png",
-      "captureDate": "2026-12-01",
+      "image": "assets/screenshots/current-20261204-dark-notes.png",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400,
       "hotspots": [
@@ -1209,13 +1209,13 @@ window.KOVA_PHONE_DATA = Object.freeze({
             1017,
             2295
           ],
-          "uiLabel": "Więcej"
+          "uiLabel": "More"
         }
       ]
     },
     "work": {
-      "image": "assets/screenshots/current-20261202-work.png",
-      "captureDate": "2026-12-02",
+      "image": "assets/screenshots/current-20261204-dark-work.png",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400,
       "hotspots": [
@@ -1233,79 +1233,79 @@ window.KOVA_PHONE_DATA = Object.freeze({
             158,
             210
           ],
-          "uiLabel": "Wstecz"
+          "uiLabel": "Back"
         }
       ]
     },
     "more": {
-      "image": "assets/screenshots/current-20261201-more.png",
-      "captureDate": "2026-12-01",
+      "image": "assets/screenshots/current-20261204-dark-more.png",
+      "captureDate": "2026-12-04",
       "width": 1080,
       "height": 2400,
       "hotspots": [
         {
-          "target": "work",
-          "bounds": [
-            42,
-            580,
-            996,
-            240
-          ],
-          "sourceBounds": [
-            42,
-            580,
-            1038,
-            820
-          ],
-          "uiLabel": "Praca i dochód"
-        },
-        {
           "target": "accounts",
           "bounds": [
             42,
-            852,
+            921,
             996,
             241
           ],
           "sourceBounds": [
             42,
-            852,
+            921,
             1038,
-            1093
+            1162
           ],
-          "uiLabel": "Konta"
+          "uiLabel": "Accounts"
         },
         {
-          "target": "reports",
+          "target": "work",
           "bounds": [
             42,
-            1397,
-            996,
-            293
-          ],
-          "sourceBounds": [
-            42,
-            1397,
-            1038,
-            1690
-          ],
-          "uiLabel": "Raporty"
-        },
-        {
-          "target": "calendar",
-          "bounds": [
-            42,
-            1722,
+            649,
             996,
             240
           ],
           "sourceBounds": [
             42,
-            1722,
+            649,
             1038,
-            1962
+            889
           ],
-          "uiLabel": "Kalendarz finansowy"
+          "uiLabel": "Work & Income"
+        },
+        {
+          "target": "reports",
+          "bounds": [
+            42,
+            1466,
+            996,
+            293
+          ],
+          "sourceBounds": [
+            42,
+            1466,
+            1038,
+            1759
+          ],
+          "uiLabel": "Reports"
+        },
+        {
+          "target": "calendar",
+          "bounds": [
+            42,
+            1791,
+            996,
+            240
+          ],
+          "sourceBounds": [
+            42,
+            1791,
+            1038,
+            2031
+          ],
+          "uiLabel": "Financial Calendar"
         },
         {
           "target": "home",
@@ -1337,7 +1337,7 @@ window.KOVA_PHONE_DATA = Object.freeze({
             539,
             2295
           ],
-          "uiLabel": "Notatki"
+          "uiLabel": "Notes"
         }
       ]
     }

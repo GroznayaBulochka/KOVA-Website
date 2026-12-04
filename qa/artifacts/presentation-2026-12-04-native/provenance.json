@@ -1,0 +1,1232 @@
+{
+  "schema": "coherent-device-gallery-v1",
+  "status": "PASS",
+  "data": "FICTIONAL_SYNTHETIC_ONLY",
+  "payments": 0,
+  "sourceCommit": "ee1219dbe84a48e81dee81bea8893b359bc1f623",
+  "appVersionName": "1.0.9.0.2.0",
+  "appVersionCode": 17,
+  "targetApkSha256": "9413f05dd08547627ac1c60b2722ad271179db53b331b214e3cef05bd414604c",
+  "testApkSha256": "409ac646b2cb4ebe2bda82ad480ceeafa04710c304776e66849510f2d6e1f9fc",
+  "testApkScope": "phone/dark/home; see native-phone-tablet.json for each frame",
+  "capturedAt": "2026-12-04",
+  "fixture": {
+    "status": "PASS",
+    "data": "FICTIONAL_SYNTHETIC_ONLY",
+    "dataset": "kova-demo-v1",
+    "asOf": "2026-12-04",
+    "accounts": 3,
+    "transactions": 198,
+    "explicitTodayRecords": 6,
+    "occurrences": 25,
+    "budgets": 3,
+    "incomeGoals": 1,
+    "workProfiles": 1,
+    "workShifts": 5,
+    "balanceReconciliation": "PASS",
+    "occurrenceLinks": "PASS",
+    "accountBalancesMinorUnits": {
+      "demo-current": 830808,
+      "demo-savings": 1120000,
+      "demo-cash": 25871
+    },
+    "totalBalanceMinorUnits": 1976679,
+    "matchesMainFixtureOracle": false,
+    "canonicalCategoryContract": "PASS",
+    "canonicalCategoryMappings": 3,
+    "historicFixtureConflict": "Category names must be unique within their type",
+    "premium": "INSTRUMENTATION_ONLY_MOCK_ACTIVE_NOT_PLAY"
+  },
+  "projection": {
+    "currency": "USD",
+    "asOf": "2026-12-04",
+    "balanceMinor": 1976679,
+    "accounts": [
+      {
+        "id": "demo-current",
+        "name": "Everyday checking"
+      },
+      {
+        "id": "demo-savings",
+        "name": "Rainy day savings"
+      },
+      {
+        "id": "demo-cash",
+        "name": "Cash wallet"
+      }
+    ],
+    "orbit": [
+      {
+        "name": "Salary",
+        "iconName": "Work",
+        "colorArgb": -13648015,
+        "percent": 75,
+        "isIncome": true
+      },
+      {
+        "name": "Groceries",
+        "iconName": "Restaurant",
+        "colorArgb": -13648015,
+        "percent": 16,
+        "isIncome": false
+      },
+      {
+        "name": "Clothing",
+        "iconName": "ShoppingBag",
+        "colorArgb": -1668427,
+        "percent": 4,
+        "isIncome": false
+      },
+      {
+        "name": "Entertainment",
+        "iconName": "Movie",
+        "colorArgb": -6591013,
+        "percent": 2,
+        "isIncome": false
+      },
+      {
+        "name": "Transit",
+        "iconName": "DirectionsBus",
+        "colorArgb": -13723937,
+        "percent": 1,
+        "isIncome": false
+      },
+      {
+        "name": "Health",
+        "iconName": "Favorite",
+        "colorArgb": -1739917,
+        "percent": 1,
+        "isIncome": false
+      }
+    ]
+  },
+  "runtime": {
+    "packageName": "com.kova.budget.offlinequalification",
+    "language": "en",
+    "currency": "USD",
+    "premium": "INSTRUMENTATION_ONLY_MOCK_NOT_PLAY",
+    "captureMethod": "Actual isolated Android UI, synthetic Room ledger; watch uses verified phone projection."
+  },
+  "screenshots": [
+    {
+      "id": "home",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-home.png",
+      "original": "assets/screenshots/current-20261204-dark-home.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "bb8532b89130981aa965b166cf0a01c0c6e476945e315e5932f29f9876aaaba4",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/home.xml",
+      "uiSha256": "d2b6447542d77d243a0777b97cbacfa8e5b0ffe0eab9842b6f6913cbe7b1fa5d",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "accounts",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-accounts.png",
+      "original": "assets/screenshots/current-20261204-dark-accounts.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "6aa19602db21c5ad8baec341c88ebe6cc4cf205065657d897f9aecd77f661f49",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/accounts.xml",
+      "uiSha256": "fee53af985b1f330780bb372d9475ed4d3e8e6eac57372bc53cb6178d4d34b1a",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "transactions",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-transactions.png",
+      "original": "assets/screenshots/current-20261204-dark-transactions.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "178cce18b7da5d716bc9246462dad00dc44908b699f0cf278d8750f58695fe8d",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/transactions.xml",
+      "uiSha256": "2944afa3f4caf1fb6d4695ec6090b80214e74063c95b45267516b4e4c4c2dff5",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "budgets",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-budgets.png",
+      "original": "assets/screenshots/current-20261204-dark-budgets.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "6d33fa4558ed4718a1aff3745c1dc58c20b76cbcf2f3d3954197a0d4620dda40",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/budgets.xml",
+      "uiSha256": "2d0330bfc4a437c40fa42c8ef6374aab45edf1ec1ba8ce4d7eadb4365a5399c5",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "recurring",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-recurring.png",
+      "original": "assets/screenshots/current-20261204-dark-recurring.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "e4c3dc7d1efc872ea5efa218cff62350e4fadf308d790d74ea713d031d4d9fdc",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/recurring.xml",
+      "uiSha256": "cfeabbed15fc305f302fb91ee3902b1ef4d1523402f057f61d70f2d533381071",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "reports",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-reports.png",
+      "original": "assets/screenshots/current-20261204-dark-reports.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "7ecceb05c3e90b43f02a13ed7ec2aa4d2598019a0feecf5c5485f4648a70a7de",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/reports.xml",
+      "uiSha256": "1cc6bfe386712907f8b8c36655b89120db47c3a321d10ff710d4276c3c8e05ed",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "calendar",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-calendar.png",
+      "original": "assets/screenshots/current-20261204-dark-calendar.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "6203a93493d9a5be16c7d82fe1233b232a88dbdaaecf90683b1d84820a87ac31",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/calendar.xml",
+      "uiSha256": "d299f6650f995e999d82122f4126499ed0eb0481170f4cc6170a2ad2c0684a56",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "notes",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-notes.png",
+      "original": "assets/screenshots/current-20261204-dark-notes.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "8e88ce638a9029fefa4f36d51b3d623914d6b4c5bc8cbdcb504fee7ddc36fcf4",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/notes.xml",
+      "uiSha256": "31d1efd17d1f01e3778fe9bef75c46622ac6c929ba483014417aed39b5395c11",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "work",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-work.png",
+      "original": "assets/screenshots/current-20261204-dark-work.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "b8d1375c88275f3f1c62c698811cc3cbe314fcfd1eb25506c44c7ae3a59131a5",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/work.xml",
+      "uiSha256": "03f50e0d5c53fed7408691af80a67f834237bb4807b087517aa699ac239fd4cb",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "income-goal",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-income-goal.png",
+      "original": "assets/screenshots/current-20261204-dark-income-goal.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "ca207e00fa1c4856a555429bc9e2f6369010fb14535ca4fc16c3ffb08e8aea69",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/income-goal.xml",
+      "uiSha256": "ba04a613721c483d9e88e157e46d973dd9f5b54578d53e941d3ce8cc70e5e1c1",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "income-detail",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-income-detail.png",
+      "original": "assets/screenshots/current-20261204-dark-income-detail.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "1b117563e720a8a92d9d3596f804b30942fe41d52c38a0cf2eda429121fd24cb",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/income-detail.xml",
+      "uiSha256": "76e1bd9e4df44b39f60ca14095b7e091068edf32f8e001176a644414d1de00b5",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "add-expense",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-add-expense.png",
+      "original": "assets/screenshots/current-20261204-dark-add-expense.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "80ee8e4984f49c7a5e6a770a0c55b175e2292d1ea40c89759879cd98774ccbef",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/add-expense.xml",
+      "uiSha256": "2a2e1899cbc2f2ede39ae30b286fe0b7397a1a86bac5ca2ad70372a8f4f48428",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "settings",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-settings.png",
+      "original": "assets/screenshots/current-20261204-dark-settings.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "6473a34a9854bcdc0e505c3cb40fcb0610b72b49ab7723e054ab71bb37477c5c",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/settings.xml",
+      "uiSha256": "1e20a44708908c6319d52924ec50b65f07145dc43f69042ebd2224a1421b3028",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "more",
+      "theme": "dark",
+      "asset": "assets/screenshots/current-20261204-dark-more.png",
+      "original": "assets/screenshots/current-20261204-dark-more.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "6f819f82772202183dae7ce03f06dbcc84c468dd36e3096e5635237f5a042382",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/dark/more.xml",
+      "uiSha256": "ce91558e76b8ec56b99e08ffa862fbef27a9248b7ae06bdc94a2e8c8d098dcaf",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    }
+  ],
+  "alternates": [
+    {
+      "id": "home",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-home.png",
+      "original": "assets/screenshots/current-20261204-light-home.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "aed2bf606e650016b66fbc164202454f61f47f7f1d8ab6b56b0e89d45bced140",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/home.xml",
+      "uiSha256": "1e39051ec871d147291d9ab462af2378b3fe38c511f066c6c185c36da124ebec",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "accounts",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-accounts.png",
+      "original": "assets/screenshots/current-20261204-light-accounts.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "96725d8f90d852e4ba6d815ef2e9ea5ee940bfc5b2abbb9e615564ceb083237d",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/accounts.xml",
+      "uiSha256": "4f308a945dbea82bdb36c5ab1715a56c0bff2d6a98b6442ac3ad7dd24e30469a",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "transactions",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-transactions.png",
+      "original": "assets/screenshots/current-20261204-light-transactions.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "c93f454ab119ed151163e1a2d8bbb45ec73ae83d920ca13107924b5b04b5e83e",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/transactions.xml",
+      "uiSha256": "8aca4f2a6f606b246706233387dedd94bec58b9c53831856a2ebb83340e1fff7",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "budgets",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-budgets.png",
+      "original": "assets/screenshots/current-20261204-light-budgets.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "17c1615bfd52950a704a5912dd2130259f25d2465d14515f1e0415542aec1967",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/budgets.xml",
+      "uiSha256": "2bc83ff3d233e78d3126869dba78517062f5db1071a53ae9452075c03553298f",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "recurring",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-recurring.png",
+      "original": "assets/screenshots/current-20261204-light-recurring.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "1a7df441ce41d1a3b14e194d42b6a87212185b412bc3bc2469f9844aeae75260",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/recurring.xml",
+      "uiSha256": "d7576872b7db327ce136c25c7e8114987ceb68aaa7f499ff602f56702e73f8dc",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "reports",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-reports.png",
+      "original": "assets/screenshots/current-20261204-light-reports.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "2e41b8ea6aa46694818d1f28404094facdeacca340339d2e87e1a70c15d71d0e",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/reports.xml",
+      "uiSha256": "c2e3b98fad21a54819c371e91cf011ceb28802b8d1707c23ab013bdfdf9faa4a",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "calendar",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-calendar.png",
+      "original": "assets/screenshots/current-20261204-light-calendar.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "8ca9cec697c987947c97bdce46f169445c7dc0cb4d749dbb7083e38813bfb2a7",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/calendar.xml",
+      "uiSha256": "24e71b6d1c52f64ab8ec21ec25efd63b64542968867d9ec27519e54833548169",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "notes",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-notes.png",
+      "original": "assets/screenshots/current-20261204-light-notes.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "3f4e4e410e0ccad40231e331e1eb3b01ac24654502bdaeb35faa54b22ce0950f",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/notes.xml",
+      "uiSha256": "98ab83fb83ec97870019b35fb2db2fc37e0dbbf2bd080396781067f8bcd98a41",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "work",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-work.png",
+      "original": "assets/screenshots/current-20261204-light-work.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "f08d4d86b60ba4cb05585b00ba7215babbdf6cfa98ddcfac47d98cdbfa414da2",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/work.xml",
+      "uiSha256": "6a28146aace4f4e9f37540fddb38be0c0efad8b4911a20bf1186104115a9ddaa",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "income-goal",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-income-goal.png",
+      "original": "assets/screenshots/current-20261204-light-income-goal.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "778b3f88c02548fc961fc3266c409eec4748f3b5dcca99a3aaf43cc1f338a7e4",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/income-goal.xml",
+      "uiSha256": "6e3b26bd3d788b3463779ab5c1e01592aa7976da2a0b98cc19278656c1963c04",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "income-detail",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-income-detail.png",
+      "original": "assets/screenshots/current-20261204-light-income-detail.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "33ab6871ca86c49f8e221c861f705b4ec8ac85db9f55fffaac409b39519db5ae",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/income-detail.xml",
+      "uiSha256": "00ac73f91876fd96d4fb88ee89f6a9bb55d2f0558712ae82ef20f2b6072e2a73",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "add-expense",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-add-expense.png",
+      "original": "assets/screenshots/current-20261204-light-add-expense.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "a9c01fe92a6e0f3b779b0971292affee726282477dda6e60b4716eb758729cfc",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/add-expense.xml",
+      "uiSha256": "79fb146045760fe811eb15f8c09c54475b39b083ba541d71db157a6a9d52af72",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "settings",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-settings.png",
+      "original": "assets/screenshots/current-20261204-light-settings.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "7ba28d91f6dec2e71e0cb996db52cef5c7bdbbdc91017eac15c6c3fcb45881b6",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/settings.xml",
+      "uiSha256": "cf2ff301ffef94cbde11cf282a51e277daf144372dc94c2f0cef13f57ba65c51",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    },
+    {
+      "id": "more",
+      "theme": "light",
+      "asset": "assets/screenshots/current-20261204-light-more.png",
+      "original": "assets/screenshots/current-20261204-light-more.png",
+      "width": 1080,
+      "height": 2400,
+      "sha256": "9190e4d2532bc80a8f1dce38eb5006665dd071a4b2856e83c03e7254f2ff4cea",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/ui/light/more.xml",
+      "uiSha256": "e08a136fae117265b8c033fad40713a64ca6b92b915c70db7efbcd95999e173f",
+      "edited": false,
+      "capturedAt": "2026-12-04"
+    }
+  ],
+  "derivatives": [
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-home-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "bb8532b89130981aa965b166cf0a01c0c6e476945e315e5932f29f9876aaaba4",
+      "sha256": "c88e991798fd91b9b39b909ee71e484d2828b83fe1706994245945d2b9d9951a"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-home-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "bb8532b89130981aa965b166cf0a01c0c6e476945e315e5932f29f9876aaaba4",
+      "sha256": "44066b367bfa42c2b38d67abb34f68e9939c406a4e344eb0f0600c39951fda4e"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-accounts-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "6aa19602db21c5ad8baec341c88ebe6cc4cf205065657d897f9aecd77f661f49",
+      "sha256": "05f3bfcaafec8b2d75785519e5632d5a9f467922b0cbb8616bab987dfdc6608b"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-accounts-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "6aa19602db21c5ad8baec341c88ebe6cc4cf205065657d897f9aecd77f661f49",
+      "sha256": "6e175859e1ad62e7fdf7edc9982471ad495978ea5f8ec31f40a9e61d37f6d48b"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-transactions-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "178cce18b7da5d716bc9246462dad00dc44908b699f0cf278d8750f58695fe8d",
+      "sha256": "7d950303dc0a0c38eb2e5dce8ddebb0fe46823f66b0587c9325eb3ce4a7edaae"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-transactions-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "178cce18b7da5d716bc9246462dad00dc44908b699f0cf278d8750f58695fe8d",
+      "sha256": "07567dc729bc74015ce1117b599de133affdba0e4577688b48dda1e64d714054"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-budgets-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "6d33fa4558ed4718a1aff3745c1dc58c20b76cbcf2f3d3954197a0d4620dda40",
+      "sha256": "5ec1cdfaf8cda107239f22422e8f00489d8dac6c17e2def17c49f699c5ab63ca"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-budgets-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "6d33fa4558ed4718a1aff3745c1dc58c20b76cbcf2f3d3954197a0d4620dda40",
+      "sha256": "65b0c2aa3be073227437070c38f5ffc78e88ee6964669112a441d1e20c842674"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-recurring-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "e4c3dc7d1efc872ea5efa218cff62350e4fadf308d790d74ea713d031d4d9fdc",
+      "sha256": "49f562c581aa28a3eac558b75041776e822df556ad527403e6c8a546092a6227"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-recurring-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "e4c3dc7d1efc872ea5efa218cff62350e4fadf308d790d74ea713d031d4d9fdc",
+      "sha256": "846f75cf3108928f653f33d582e141e0967e3018d6da8e6acfb70848525052dc"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-reports-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "7ecceb05c3e90b43f02a13ed7ec2aa4d2598019a0feecf5c5485f4648a70a7de",
+      "sha256": "7f82ab9ab86d12ac6550d611c2514b8f085475ab41972b585e4a3e98ea920dbf"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-reports-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "7ecceb05c3e90b43f02a13ed7ec2aa4d2598019a0feecf5c5485f4648a70a7de",
+      "sha256": "0aaf9708a3c2aacfe61dbf5ef6816c305f39cbcdabe38eb4b220c04618331302"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-calendar-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "6203a93493d9a5be16c7d82fe1233b232a88dbdaaecf90683b1d84820a87ac31",
+      "sha256": "6c0ec3842ccf386a0847d0a83e6bacb4d7518e3e9bea26087637fc898f6697d7"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-calendar-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "6203a93493d9a5be16c7d82fe1233b232a88dbdaaecf90683b1d84820a87ac31",
+      "sha256": "46edb9183ffdf73d4812fe46e005c76640005216ef6b3cb6d9b289f2f137f4d5"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-notes-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "8e88ce638a9029fefa4f36d51b3d623914d6b4c5bc8cbdcb504fee7ddc36fcf4",
+      "sha256": "c6b3eb7003600d9f8e95af73e83106cbe72f9a750a2d7c5f48d57402dbab1e70"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-notes-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "8e88ce638a9029fefa4f36d51b3d623914d6b4c5bc8cbdcb504fee7ddc36fcf4",
+      "sha256": "844e098f4e6f05517a041a1ce6e0181ff916f004c0ba171cf5c5e79d6fb38588"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-work-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "b8d1375c88275f3f1c62c698811cc3cbe314fcfd1eb25506c44c7ae3a59131a5",
+      "sha256": "67de0606dc0c29ed9c6c0c1376a81612673a3549b0f7725c2514791737f7c06c"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-work-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "b8d1375c88275f3f1c62c698811cc3cbe314fcfd1eb25506c44c7ae3a59131a5",
+      "sha256": "8366f089e2ffe816e1ca2a649b60f9f70c1512e369d7acba753b184c14bff746"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-income-goal-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "ca207e00fa1c4856a555429bc9e2f6369010fb14535ca4fc16c3ffb08e8aea69",
+      "sha256": "12bd80cf32834f077621488a78dc54b4350e8e654459c4762fc1aaf3cff78cab"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-income-goal-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "ca207e00fa1c4856a555429bc9e2f6369010fb14535ca4fc16c3ffb08e8aea69",
+      "sha256": "18a7bdbedef3f049750353d195cebc144aa9cf5820549dc6299a878f1bf73983"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-income-detail-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "1b117563e720a8a92d9d3596f804b30942fe41d52c38a0cf2eda429121fd24cb",
+      "sha256": "c02e5fc14eaf8dfd12ad2f8eaec6f9aeb83fa6dc70dd5ed998b7abcf90d9c1a9"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-income-detail-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "1b117563e720a8a92d9d3596f804b30942fe41d52c38a0cf2eda429121fd24cb",
+      "sha256": "2f9ac47b394e6137117fd1188623d3eff24a40e1e9798646a22467ed49444d5a"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-add-expense-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "80ee8e4984f49c7a5e6a770a0c55b175e2292d1ea40c89759879cd98774ccbef",
+      "sha256": "b323401333c37e31bc7cb6d249d656c064f5c9858538716f4ea35cebbf2ee075"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-add-expense-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "80ee8e4984f49c7a5e6a770a0c55b175e2292d1ea40c89759879cd98774ccbef",
+      "sha256": "cc7c5d730d97d132e29e71307e09d5f8780ac6e08db2cdb7f89f748fc7041e79"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-settings-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "6473a34a9854bcdc0e505c3cb40fcb0610b72b49ab7723e054ab71bb37477c5c",
+      "sha256": "d3a55c1aa9fc1afdcec3e45a0678d1af731cd3c4bd29c35ab58c0bd6e6c31251"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-settings-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "6473a34a9854bcdc0e505c3cb40fcb0610b72b49ab7723e054ab71bb37477c5c",
+      "sha256": "28dbf23f018697e51d3fb3b796fd14247ff898ceb040a16d0148b4f3a73a0522"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-more-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "6f819f82772202183dae7ce03f06dbcc84c468dd36e3096e5635237f5a042382",
+      "sha256": "623c6d3eee37a69811f99e4a4d64dbcdb1b0629fd3619d656af5d8ee6caaf1b8"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-dark-more-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "6f819f82772202183dae7ce03f06dbcc84c468dd36e3096e5635237f5a042382",
+      "sha256": "47242e7f8c272fcd3774075ca1e90cf167bfc438edfa5e096aed0d12376f64d7"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-home-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "aed2bf606e650016b66fbc164202454f61f47f7f1d8ab6b56b0e89d45bced140",
+      "sha256": "068fc80e2fb918e9fd8fe2615409f1a586c435b82c5d36a849429f33d51768cf"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-home-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "aed2bf606e650016b66fbc164202454f61f47f7f1d8ab6b56b0e89d45bced140",
+      "sha256": "46d3e2e6e8c1b7e0fafcae83e4d302c8bb1d3788b368f475ac4d0c70feb5d9a1"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-accounts-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "96725d8f90d852e4ba6d815ef2e9ea5ee940bfc5b2abbb9e615564ceb083237d",
+      "sha256": "ebcd16d6d8b3555f429499391e831d2245f3b6f72dcf4df0606e51f725070085"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-accounts-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "96725d8f90d852e4ba6d815ef2e9ea5ee940bfc5b2abbb9e615564ceb083237d",
+      "sha256": "91ca36ded6e8ade942815d6aa335e1120dd2404f57c23f086188bbc20b2c5d38"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-transactions-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "c93f454ab119ed151163e1a2d8bbb45ec73ae83d920ca13107924b5b04b5e83e",
+      "sha256": "626f96b597d5114ec17f2699a76a023463bd98879d050a0dc816286ae2856de1"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-transactions-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "c93f454ab119ed151163e1a2d8bbb45ec73ae83d920ca13107924b5b04b5e83e",
+      "sha256": "f87f829bb5ae035b93d6d0abe0a532a29c090015d2efbdcac3ac3c430e628333"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-budgets-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "17c1615bfd52950a704a5912dd2130259f25d2465d14515f1e0415542aec1967",
+      "sha256": "27161f42d8044196a44a82878f527540e7f091349d23c12673137938dc87699b"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-budgets-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "17c1615bfd52950a704a5912dd2130259f25d2465d14515f1e0415542aec1967",
+      "sha256": "9839d03c76e62e563b565eb74dca4e4434d9df404ddcd0e6ae1ae751eb86ea5f"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-recurring-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "1a7df441ce41d1a3b14e194d42b6a87212185b412bc3bc2469f9844aeae75260",
+      "sha256": "251874d6d043e71f67a4eb7eec0f4e4c8fadf7a6c991a08b817852b9905153f1"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-recurring-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "1a7df441ce41d1a3b14e194d42b6a87212185b412bc3bc2469f9844aeae75260",
+      "sha256": "aad529103be222aa1554c1ea7d4458280648e5c11763f45cd7edfc4a6ba84185"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-reports-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "2e41b8ea6aa46694818d1f28404094facdeacca340339d2e87e1a70c15d71d0e",
+      "sha256": "d4f3e988e4bc9a5b86264544c069a8853caf791b23290538a87c9324e1e0203b"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-reports-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "2e41b8ea6aa46694818d1f28404094facdeacca340339d2e87e1a70c15d71d0e",
+      "sha256": "89cb28dc46d935824dc8915f35c3f7a33cbb5df5b3fc4c8528cf1083c01e4165"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-calendar-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "8ca9cec697c987947c97bdce46f169445c7dc0cb4d749dbb7083e38813bfb2a7",
+      "sha256": "081577120b782760aa095442d88659b4298717154fdf1656e7f180a2cd1f8cea"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-calendar-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "8ca9cec697c987947c97bdce46f169445c7dc0cb4d749dbb7083e38813bfb2a7",
+      "sha256": "ff5af5218eda26527e6a37021fe9dc404bb654750c667380820ca95f09f88fc2"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-notes-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "3f4e4e410e0ccad40231e331e1eb3b01ac24654502bdaeb35faa54b22ce0950f",
+      "sha256": "652557a5cf3ddc569cef22e28a47e7dce87fb7c72a7a4426f9c05e9d4c540a37"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-notes-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "3f4e4e410e0ccad40231e331e1eb3b01ac24654502bdaeb35faa54b22ce0950f",
+      "sha256": "4104cc1c40bfd0a0e37edea0820e288e1182c3932c8d35dff46e1aba259e5326"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-work-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "f08d4d86b60ba4cb05585b00ba7215babbdf6cfa98ddcfac47d98cdbfa414da2",
+      "sha256": "0125bb7723caa69a3ab18c63c20be18d9a880dae68562f45c70df9271d43e3f1"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-work-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "f08d4d86b60ba4cb05585b00ba7215babbdf6cfa98ddcfac47d98cdbfa414da2",
+      "sha256": "4cc06931a232cb88a4069d86c908fc2c80b5c3dcadf3846e57aca3543f4a9688"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-income-goal-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "778b3f88c02548fc961fc3266c409eec4748f3b5dcca99a3aaf43cc1f338a7e4",
+      "sha256": "36ab7fd9a35f8a382f39af3f6695b7a5437bae5d0087d6c2852e2e6c1862d2a5"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-income-goal-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "778b3f88c02548fc961fc3266c409eec4748f3b5dcca99a3aaf43cc1f338a7e4",
+      "sha256": "bb7cf005488c9d9c8205ba5c708ad1119407e08ae6847aef5133fcf817b7a2a9"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-income-detail-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "33ab6871ca86c49f8e221c861f705b4ec8ac85db9f55fffaac409b39519db5ae",
+      "sha256": "e63ed529bb31fd45582f14200fbf1da2f1e714b0c507f7aa45b254c90b3527f3"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-income-detail-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "33ab6871ca86c49f8e221c861f705b4ec8ac85db9f55fffaac409b39519db5ae",
+      "sha256": "aee2aef96c3b57c3be9261faac9894dcc857cfc26c9a9a56c724453a218a425f"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-add-expense-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "a9c01fe92a6e0f3b779b0971292affee726282477dda6e60b4716eb758729cfc",
+      "sha256": "1f9dcf70faed4ff29dd471ca65ac7b34d232b356964ec5ffdc9df28602e5903d"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-add-expense-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "a9c01fe92a6e0f3b779b0971292affee726282477dda6e60b4716eb758729cfc",
+      "sha256": "b35d89336ce469ab16a5de393005b862fbc04ffff4976a4de3afa1dfb921e7b5"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-settings-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "7ba28d91f6dec2e71e0cb996db52cef5c7bdbbdc91017eac15c6c3fcb45881b6",
+      "sha256": "57fee425e6ad92d2f5af4c260775760ee3e7cde4e0fe2fd59811d3a7900a483f"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-settings-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "7ba28d91f6dec2e71e0cb996db52cef5c7bdbbdc91017eac15c6c3fcb45881b6",
+      "sha256": "67a5ff46c93f8c5a6f9809eb76d4b55453c96fa679541cc357ea0293e6409fdc"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-more-360.webp",
+      "width": 360,
+      "height": 800,
+      "sourceSha256": "9190e4d2532bc80a8f1dce38eb5006665dd071a4b2856e83c03e7254f2ff4cea",
+      "sha256": "436920b01dccfd8f4fa761a6d5ca1a84e9ba319582227aad7fb94a5c777a2393"
+    },
+    {
+      "asset": "assets/screenshots/thumbs/current-20261204-light-more-720.webp",
+      "width": 720,
+      "height": 1600,
+      "sourceSha256": "9190e4d2532bc80a8f1dce38eb5006665dd071a4b2856e83c03e7254f2ff4cea",
+      "sha256": "e01c5551718e6cca5051e89d6867c601030a082262018dba0ac52f36883b1323"
+    }
+  ],
+  "companions": [
+    {
+      "device": "tablet",
+      "theme": "dark",
+      "source": "qa/artifacts/presentation-2026-12-04-native/tablet/dark.png",
+      "asset": "assets/tablet/home-dark.webp",
+      "width": 1920,
+      "height": 1200,
+      "sourceSha256": "e54ee920b8413c2131d5c7fb2ae8c3b5e5e60cefadff641d354869628eeb40ee",
+      "sha256": "42ace0ba5cca68c1181313e0189904636e61dbc7e88e164212fbb56b8e9b910b",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/tablet/dark.xml",
+      "uiSha256": "a8d57767f82f931e1d733bf2e6bf1ca869a02f725f30623d4e283f7f0c40500f"
+    },
+    {
+      "device": "wear",
+      "theme": "dark",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/dark.png",
+      "asset": "assets/wear/home-dark.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "791f62aad6f2f8a78885774e1272524d49311fb777ad73a02845827cbe758c9c",
+      "sha256": "7fa7435c469a6032573210004ba660a9d0ba8df7e96c0b0791a6d34d9c695bca"
+    },
+    {
+      "device": "tablet",
+      "theme": "light",
+      "source": "qa/artifacts/presentation-2026-12-04-native/tablet/light.png",
+      "asset": "assets/tablet/home-light.webp",
+      "width": 1920,
+      "height": 1200,
+      "sourceSha256": "c39ffcfd63cc9ad1b1126fdeea0f433f1bf206f92558a6193b8960f366bb4be8",
+      "sha256": "f6839bbbfbe094d31171d8db3cd411ff0d2bb58cedec52cc164dc2666789e74b",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/tablet/light.xml",
+      "uiSha256": "6c00d3cc9497f51c299c3696fc7b3b4106afdb128ca8e5ee5ccd4e1a654888e6"
+    },
+    {
+      "device": "wear",
+      "theme": "light",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/light.png",
+      "asset": "assets/wear/home-light.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "5b00d0eb0481e1abef001e92bc4b4bc4542ab15e060e75ed51379c35f87a2da1",
+      "sha256": "c4bf6c647dc0ec835cf3c5d73eef2f681ac21f6e05aede161bbc227ae55efabb"
+    }
+  ],
+  "watchScreens": [
+    {
+      "id": "add-expense",
+      "theme": "light",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/light/add-expense.png",
+      "asset": "assets/wear/add-expense-light.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "2195d2c1f90d19723a94a594af6650de5550847b274ff7712e64d04d38263a6a",
+      "sha256": "8f0abe31bdf76a43efcd8cc4dedb4608c7775411beb0f88bfafc6f11c3775708",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/light/add-expense.xml",
+      "uiSha256": "849c4e423994a779ac62688d51b0681bafae78c9b33f4bd2671584d3fc175a84"
+    },
+    {
+      "id": "add-income",
+      "theme": "light",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/light/add-income.png",
+      "asset": "assets/wear/add-income-light.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "274f1d99a4c558ca600f30b3d9a03948a2490613f0146320b01781e4b116c804",
+      "sha256": "54cfb9d3addf90508dcdf97dc2bc75c9ba176edcd53e79b678248dfb0c95d717",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/light/add-income.xml",
+      "uiSha256": "aa1076659cd78b658aace3728fadc8a1f589dfc9eccfbe461687da26a507bdff"
+    },
+    {
+      "id": "goals",
+      "theme": "light",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/light/goals.png",
+      "asset": "assets/wear/goals-light.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "f65e36a5cd0d56e167d5f9e0b5574c2bd9588b0ecd511d2db0ec2c1a346b440d",
+      "sha256": "d83dbdedaf2b7039c25bdb857ba566f109c0748a058cc624c145c565a57d601a",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/light/goals.xml",
+      "uiSha256": "28ee824ed461b2f08be7320ac731afa60c1ac4beccebbc458151f1bb7907adae"
+    },
+    {
+      "id": "work",
+      "theme": "light",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/light/work.png",
+      "asset": "assets/wear/work-light.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "a060d05a30a18306205c3c78d23aaf96d7e84afcb16ccdc9cfcbe41827d967cc",
+      "sha256": "aa850b0a60d2a48d1d529b2dc9ddaa39c97c2aa8fe078a19ea1131fc2f6fbcb9",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/light/work.xml",
+      "uiSha256": "726f4fd9885a3516f6a29a58ef924544c75f1e15a08ddf10facb125c1e660f13"
+    },
+    {
+      "id": "work-active",
+      "theme": "light",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/light/work-active.png",
+      "asset": "assets/wear/work-active-light.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "6ed931c7fbbd7026e31ef9d269bd5d834ff8fd51dd2da16b64e240b3120cd1cd",
+      "sha256": "9b41418f39406094d6022b179608a23625a84da779e2154390888e113b93cf96",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/light/work-active.xml",
+      "uiSha256": "1e12d7d8bb78a92345a972356f2a2b16de275a0e184297c6bdfb88e4c8a24cd6"
+    },
+    {
+      "id": "work-break",
+      "theme": "light",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/light/work-break.png",
+      "asset": "assets/wear/work-break-light.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "d80bbaaeef156f60483b6f37dea174c02fe307e86d352a68827dfa7fd9f81306",
+      "sha256": "300e46912b8d71b68807cbbd35beb9cd93f922a4159ce8ae442c6057c3190658",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/light/work-break.xml",
+      "uiSha256": "5ecf9bf4788313cdf54b94c1f1e473f8567824962124d61781f00e16cb82e43f"
+    },
+    {
+      "id": "shopping",
+      "theme": "light",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/light/shopping.png",
+      "asset": "assets/wear/shopping-light.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "00c59b3d2583f625d161246d1d890ef6b8376e21b674b41c53f9e4696f977899",
+      "sha256": "53dbf23ad2c51663f8e91144437ab28b7345f5d26788915cbbe23bac7e8ac144",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/light/shopping.xml",
+      "uiSha256": "e8b20f0d09eca321fda5d6ba7adcf2af8e0ab62cc2f704c56367b670e8f111c7"
+    },
+    {
+      "id": "tasks",
+      "theme": "light",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/light/tasks.png",
+      "asset": "assets/wear/tasks-light.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "64b488fbb80c08e92caf7bd38849542a5dc8fffd01a672fb0fd63c6243f05d41",
+      "sha256": "390bdf50ae22c3e8573e80d84ec8b85925db225ec8dcf03fb503b4d5c5377443",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/light/tasks.xml",
+      "uiSha256": "8b8822e5f0c7933f89baaf0d7749877ba069740a365ae69bf353667baf1b3f28"
+    },
+    {
+      "id": "overview",
+      "theme": "light",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/light/overview.png",
+      "asset": "assets/wear/overview-light.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "544bd7ded74706e92fb481257e5c6870aff8631df9adc3c306480aebb62a16ab",
+      "sha256": "1770396b793318b144e48463e2a40c4142f036b27a01a9f5b99e12272588d1b1",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/light/overview.xml",
+      "uiSha256": "40cf505039b6ef5af5ba8146844d66099265c8c8fddad2da8b55d15e074c025b"
+    },
+    {
+      "id": "category",
+      "theme": "light",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/light/category.png",
+      "asset": "assets/wear/category-light.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "a9cde621dbaab8b756091c17bd954e3228e712c1d462ce863c748e5e08f747db",
+      "sha256": "294942e9a8a7be19c381647b66236eeb5d9ed1c3cbf4d5500650d5b8f27b8464",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/light/category.xml",
+      "uiSha256": "af0d85f2fd327d5e1d99fde887a6584b929ae3c43603cd0063e58923ac5de8ed"
+    },
+    {
+      "id": "accounts",
+      "theme": "light",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/light/accounts.png",
+      "asset": "assets/wear/accounts-light.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "1b6c69f9e46019e5f6141ddf2f3272437ffa32d3fdc6ff64b528798a2117ab9a",
+      "sha256": "bcd8321ec607841bff34d0e14cba04a4b6208e53fc5af5b11f84bec366cf33c5",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/light/accounts.xml",
+      "uiSha256": "a952b0f8660efcc8825c45935050d9214ae659be2b8b93690d07a64afc342483"
+    },
+    {
+      "id": "categories",
+      "theme": "light",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/light/categories.png",
+      "asset": "assets/wear/categories-light.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "bcd159abb4ada868399ed67101dc3e58217bbf650b6d05b749feb0ef0ea6c999",
+      "sha256": "942851562f0fafba752e868feaee3691280ea67d8f7a386d5f8622c26371b5c1",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/light/categories.xml",
+      "uiSha256": "6f8e6dd2a549649980f0d46937562b13a28ed66ef77e296fb221ab34489c7351"
+    },
+    {
+      "id": "add-expense",
+      "theme": "dark",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/dark/add-expense.png",
+      "asset": "assets/wear/add-expense-dark.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "0bf232d83d56b7a6bf48d49370299d15bb0ee5445701724ff19d2c709f007a4a",
+      "sha256": "9cf332e675f63431682fb795b8d781e464d5a4220a501cc54cb7503b34a28d87",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/dark/add-expense.xml",
+      "uiSha256": "e86ddd2968d4535c1439e389ec85de41e4205517294191e346e19e7f2f9c0344"
+    },
+    {
+      "id": "add-income",
+      "theme": "dark",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/dark/add-income.png",
+      "asset": "assets/wear/add-income-dark.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "5430a45e0716d3db6b1c1a14aed6bfbf941492e75ba9b6ee8098703f4b7799a0",
+      "sha256": "a9003a480e0cbc6bfb39be30271a7bbed266abef864f241495e305b250ef3571",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/dark/add-income.xml",
+      "uiSha256": "9ee6202c083bf1bf53cd7df07247b5fa065f436855efddc8352b389c37f492b1"
+    },
+    {
+      "id": "goals",
+      "theme": "dark",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/dark/goals.png",
+      "asset": "assets/wear/goals-dark.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "bb203ec77be0bb5a1fc970e651dcd5cb25a32692cfc55c434cd7307db1e8d135",
+      "sha256": "39aa056b472aa8d85b024197dc318dcc1f1f715690eff109f26ef64c728f0f25",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/dark/goals.xml",
+      "uiSha256": "28ee824ed461b2f08be7320ac731afa60c1ac4beccebbc458151f1bb7907adae"
+    },
+    {
+      "id": "work",
+      "theme": "dark",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/dark/work.png",
+      "asset": "assets/wear/work-dark.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "8994851727e12017598132bd260a8230ebfe853c36287b0d276f8f241609f1b0",
+      "sha256": "62dd78055c912221346c7dbcb4d65ca6c91ddcdbb4c15c10f85fef9ae1ea7b24",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/dark/work.xml",
+      "uiSha256": "726f4fd9885a3516f6a29a58ef924544c75f1e15a08ddf10facb125c1e660f13"
+    },
+    {
+      "id": "work-active",
+      "theme": "dark",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/dark/work-active.png",
+      "asset": "assets/wear/work-active-dark.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "eadae7c2e8fce1b4a03689300acc04da3a34f63a57a02b37831436dd12823b3e",
+      "sha256": "ab909ad5428fb6938524588acd1b33f9a6d1675b9280e2f921251cf3cb069d51",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/dark/work-active.xml",
+      "uiSha256": "8ff62151b9150a78d0f351f09e05aa969a075fcecbc668dd9af1d2fef686e1aa"
+    },
+    {
+      "id": "work-break",
+      "theme": "dark",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/dark/work-break.png",
+      "asset": "assets/wear/work-break-dark.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "04a3dbbcaa6314ea60033eac940db7d0e3416ff7a091dcccf647d392684cb6d1",
+      "sha256": "bea4b00817a27862b94dedb1e39e6cb803c99d2e305fe2ab4a7376d989f9c5c3",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/dark/work-break.xml",
+      "uiSha256": "c5a3711e11f2729f374c9575d177a102a789f97655bb90ad8d26f10105a52b44"
+    },
+    {
+      "id": "shopping",
+      "theme": "dark",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/dark/shopping.png",
+      "asset": "assets/wear/shopping-dark.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "8fd1e54cd39e35a3201f4b5bd052497a2ebf9989ff03c2e34f1de16b60288f35",
+      "sha256": "fdbf7548a6963dfb6c2a22610921a135e0f01eaf0f5c91464029c0a8a8101b00",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/dark/shopping.xml",
+      "uiSha256": "e8b20f0d09eca321fda5d6ba7adcf2af8e0ab62cc2f704c56367b670e8f111c7"
+    },
+    {
+      "id": "tasks",
+      "theme": "dark",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/dark/tasks.png",
+      "asset": "assets/wear/tasks-dark.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "5af3f8051a5d32e71b0653a71fd8f150228e58dadca5b643ff9fb15783a9d771",
+      "sha256": "d55bdce39263591826a0b422484d13bc17a82269187dc4ae11fe6ab23f0763b8",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/dark/tasks.xml",
+      "uiSha256": "8b8822e5f0c7933f89baaf0d7749877ba069740a365ae69bf353667baf1b3f28"
+    },
+    {
+      "id": "overview",
+      "theme": "dark",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/dark/overview.png",
+      "asset": "assets/wear/overview-dark.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "bc20291872fe78c30ab75e559b128bad92e17410b6ab09e836db287339e04c45",
+      "sha256": "92f9ed0d43b043fc851b27b48718f25507491370d2c06b6edc310d33126d5877",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/dark/overview.xml",
+      "uiSha256": "40cf505039b6ef5af5ba8146844d66099265c8c8fddad2da8b55d15e074c025b"
+    },
+    {
+      "id": "category",
+      "theme": "dark",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/dark/category.png",
+      "asset": "assets/wear/category-dark.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "27df74a3fb6e314aad84cefe28590b099e0080bde28d3011b2343583b7e2393b",
+      "sha256": "ee24a1065551562142c1c8c4389cc2e69bbae7efc3f23a9654035250e79a2c13",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/dark/category.xml",
+      "uiSha256": "af0d85f2fd327d5e1d99fde887a6584b929ae3c43603cd0063e58923ac5de8ed"
+    },
+    {
+      "id": "accounts",
+      "theme": "dark",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/dark/accounts.png",
+      "asset": "assets/wear/accounts-dark.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "068402103da0665b0550113579b4b560a1d49298a00708397ad7b2a1357a9df0",
+      "sha256": "23368cdb45725980069a10b180608097307c9b5701c85da4a119e22161d0c101",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/dark/accounts.xml",
+      "uiSha256": "f28fc26915590c08da4dc6d04b56a57478d4ca5e4f6552d23def0ea52177f5da"
+    },
+    {
+      "id": "categories",
+      "theme": "dark",
+      "device": "wear",
+      "source": "qa/artifacts/presentation-2026-12-04-native/wear/dark/categories.png",
+      "asset": "assets/wear/categories-dark.webp",
+      "width": 384,
+      "height": 384,
+      "sourceSha256": "f679369721fac0fc025f6ce27dad578ec50500d6c789bef26fab7101e17e0b27",
+      "sha256": "ad3f8cc80dfb47ed668bfe2e66d188e9ce012df8161c699f29977ef56a3f3f2e",
+      "uiEvidence": "qa/artifacts/presentation-2026-12-04-native/wear/dark/categories.xml",
+      "uiSha256": "949b476c0a871208318fca94b9f4b5a31a7654185d0407daa921ded76439bff3"
+    }
+  ]
+}

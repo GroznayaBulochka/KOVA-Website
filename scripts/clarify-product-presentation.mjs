@@ -118,9 +118,9 @@ for (const code of codes) {
   if (!base.includes(code)) locale.seo.descriptions.index = description;
   if (screens) {
     home.galleryHint = screenHints[code];
-    home.storyDemo = demo + ' · ' + home.betaVersionLabel + ' · ' + date;
-    home.workScreenNote = demo + ' · Pro · ' + workDate;
-    home.screenWorkCopy = demo + ' · ' + workDate;
+    home.storyDemo = demo + ' · ' + home.betaVersionLabel + ' · EN · USD · ' + date;
+    home.workScreenNote = demo + ' · Pro · EN · USD · ' + workDate;
+    home.screenWorkCopy = demo + ' · EN · USD · ' + workDate;
     home.tourNote = home.clarityCopy;
     home.altHome = 'KOVA: ' + localized[0].title + ' — ' + demo;
     home.altFeatures = home.altHome;

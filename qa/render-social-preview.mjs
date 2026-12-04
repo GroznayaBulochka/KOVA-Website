@@ -17,8 +17,9 @@ const alpha=Boolean(config.closedTest?.testingUrl);
 const native=config.presentationEvidence.endsWith('-native/provenance.json');
 const evidence=native?config.presentationEvidence:'qa/artifacts/phone-refresh-2026-12-01/provenance.json';
 const provenance=JSON.parse(await readFile(join(root,evidence),'utf8'));
-const screenshot=provenance.screenshots.find(s=>s.id==='home').asset;
-const pin=provenance.screenshots.find(s=>s.asset===screenshot);
+// Social previews have a fixed dark background even for a light-mode viewer.
+const pin=(provenance.alternates??provenance.screenshots).find(s=>s.id==='home');
+const screenshot=pin.asset;
 const original=await readFile(join(root,screenshot));
 assert.ok(pin,'Capture must have documented provenance');
 assert.equal(hash(original),pin.sha256);

@@ -174,3 +174,15 @@
 }
 @media(prefers-reduced-motion:reduce){.hero-device,.story-device{transform:none!important}.story-image{transition:none!important}}
 .product-motion-off .hero-device{transform:none;transition:none}
+
+/* Keep the devices alongside the primary message, before secondary support
+   links on narrow screens. DOM order matches the visual and keyboard order. */
+.product-hero .hero-grid { grid-template-areas:"intro devices" "support devices"; row-gap:0; align-content:center; }
+.product-hero .hero-copy { grid-area:intro; align-self:end; }
+.product-hero .product-stage { grid-area:devices; align-self:center; }
+.product-hero .hero-support { grid-area:support; align-self:start; min-width:0; }
+@media(max-width:800px){
+  .product-hero .hero-grid { grid-template-areas:"intro" "devices" "support"; row-gap:16px; }
+  .product-hero .hero-support { padding-top:10px; border-top:1px solid var(--theme-line); }
+  .product-hero .hero-support-links { margin-inline-start:0; }
+}

@@ -1,0 +1,25 @@
+{
+  "result": "PASS_CODE_NATIVE_COMPOSITE",
+  "asset": "assets/social/kova.png",
+  "width": 1200,
+  "height": 630,
+  "bytes": 162780,
+  "sha256": "16d4f4b9c71217271539a1b46b79a33ee683c951da103fb81370ec96794d245b",
+  "sourceScreenshot": "assets/screenshots/current-20261204-light-home.png",
+  "sourceSha256": "aed2bf606e650016b66fbc164202454f61f47f7f1d8ab6b56b0e89d45bced140",
+  "sourceDate": "2026-12-04",
+  "sourceEvidence": "qa/artifacts/presentation-2026-12-04-native/provenance.json",
+  "sourceAppPixelsUnchanged": true,
+  "composition": "Aspect-preserving resized screenshot, with only outer device-corner mask; real vector logo; local text and vector decoration",
+  "palette": {
+    "paper": "#0B0C09",
+    "ink": "#F8F4EC",
+    "muted": "#C5BAA8",
+    "accent": "#F8BB45",
+    "tint": "#34290F",
+    "surface": "#16160F",
+    "line": "#343126",
+    "lineStrong": "#504638"
+  },
+  "published": false
+}

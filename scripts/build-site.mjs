@@ -25,12 +25,23 @@ const legacyScreens=[
   ...['offline-demo-home','offline-demo-accounts','offline-demo-transactions','offline-demo-budgets','offline-demo-recurring','offline-demo-reports','offline-demo-calendar','offline-demo-notes','kova-work-income'].flatMap(id=>[360,720].map(width=>`assets/screenshots/thumbs/${id}-${width}.webp`))
 ];
 let publicScreens=legacyScreens;
+let publicTablets=[];
+let publicWatchScreens=[];
 const nativeScreenPath=/^assets\/screenshots\/(?:current-\d{8}-[a-z0-9-]+\.png|thumbs\/current-\d{8}-[a-z0-9-]+-(?:360|720)\.webp)$/;
 const nativeCapture=/^qa\/artifacts\/presentation-\d{4}-\d{2}-\d{2}-native\/provenance\.json$/.test(config.presentationEvidence);
 if(nativeCapture){
   const capture=JSON.parse(await readFile(resolve(root,config.presentationEvidence),'utf8'));
   verifyPresentationPin(config,capture);
-  publicScreens=[...capture.screenshots,...capture.derivatives].map(pin=>pin.asset);
+  publicScreens=[...capture.screenshots,...(capture.alternates??[]),...capture.derivatives].map(pin=>pin.asset);
+  if(capture.schema==='coherent-device-gallery-v1'){
+    publicTablets=['assets/tablet/home-dark.webp','assets/tablet/home-light.webp'];
+    if(!publicTablets.every(path=>capture.companions.some(pin=>pin.asset===path)))
+      throw Error('Both native tablet themes are required.');
+    const watchPages='add-expense add-income goals work work-active work-break shopping tasks overview category accounts categories'.split(' ');
+    publicWatchScreens=watchPages.flatMap(id=>['light','dark'].map(theme=>'assets/wear/'+id+'-'+theme+'.webp'));
+    if(capture.watchScreens?.length!==publicWatchScreens.length||!publicWatchScreens.every(asset=>capture.watchScreens.some(pin=>pin.asset===asset)))
+      throw Error('The wearable gallery requires a verified native shot for each view and theme.');
+  }
   if(publicScreens.length!==new Set(publicScreens).size||publicScreens.some(path=>!nativeScreenPath.test(path)))
     throw Error('Unexpected public native screenshot path.');
 }
@@ -40,7 +51,7 @@ const files=[
   'phone-preview-data.js','phone-preview.js','site-theme.js','language-config.js','language-options.js','translations.js','landing.js','site-shell.js','site-consent.js','site-seo.js','language-picker.js','project-content.js','project-pages.js','legal-document.js','document-language.js','runtime-bootstrap.js','release-public.js','site-release.js',
   'site.webmanifest','CNAME','assets/logo.svg','assets/icons.svg','assets/hero-visual.webp','assets/social/kova.png',
   'assets/wear/home-dark.webp','assets/wear/home-light.webp',
-  ...publicScreens,
+  ...publicWatchScreens,...publicTablets,...publicScreens,
   ...languages.filter(l=>!['pl','en','ru'].includes(l)).map(l=>`locales/${l}.json`),
   ...['privacy-policy','terms-of-service'].flatMap(k=>languages.map(l=>`legal/${k}-${l}.md`))
 ];
@@ -49,7 +60,7 @@ const out=resolve(root,'dist');
 const generated=['robots.txt','_headers','sitemap.xml','build-manifest.json',...pages.flatMap(p=>languages.filter(l=>l!=='pl').map(l=>file(p,l)))];
 const permitted=new Set([...files,...generated]);
 const assets=new Set(files.filter(name=>!name.endsWith('.html')&&name!=='CNAME'));
-const inputs=await Promise.all([...files,'release-config.json','scripts/seo.mjs','scripts/build-site.mjs','scripts/publication-policy.mjs','scripts/asset-versioning.mjs','scripts/release-data.mjs'].map(async name=>[name,await readFile(resolve(root,name))]));
+const inputs=await Promise.all([...files,'release-config.json','scripts/seo.mjs','scripts/render-screen-gallery.mjs','scripts/build-site.mjs','scripts/publication-policy.mjs','scripts/asset-versioning.mjs','scripts/release-data.mjs'].map(async name=>[name,await readFile(resolve(root,name))]));
 const version=buildVersion([...inputs,['mode',isRelease?'release':'preview']]);
 async function list(dir,prefix='') {
   let entries; try { entries=await readdir(dir,{withFileTypes:true}); } catch(e) { if(e.code==='ENOENT')return []; throw e; }

@@ -6,4 +6,5 @@ qa/artifacts/presentation-2026-10-29-source54/*.xml -text whitespace=cr-at-eol
 # Native capture evidence (including the run manifests and test sources) is
 # SHA-256 pinned. Preserve exact bytes across Windows and Linux checkouts.
 qa/artifacts/presentation-2026-12-02-native/** -text whitespace=cr-at-eol,-blank-at-eof
+qa/artifacts/presentation-2026-12-04-native/** -text whitespace=cr-at-eol,-blank-at-eof
 qa/artifacts/phone-refresh-2026-12-01/** -text whitespace=cr-at-eol,-blank-at-eof

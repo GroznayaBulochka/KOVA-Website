@@ -1,0 +1,63 @@
+{
+  "currency": "USD",
+  "asOf": "2026-12-04",
+  "balanceMinor": 1976679,
+  "accounts": [
+    {
+      "id": "demo-current",
+      "name": "Everyday checking"
+    },
+    {
+      "id": "demo-savings",
+      "name": "Rainy day savings"
+    },
+    {
+      "id": "demo-cash",
+      "name": "Cash wallet"
+    }
+  ],
+  "orbit": [
+    {
+      "name": "Salary",
+      "iconName": "Work",
+      "colorArgb": -13648015,
+      "percent": 75,
+      "isIncome": true
+    },
+    {
+      "name": "Groceries",
+      "iconName": "Restaurant",
+      "colorArgb": -13648015,
+      "percent": 16,
+      "isIncome": false
+    },
+    {
+      "name": "Clothing",
+      "iconName": "ShoppingBag",
+      "colorArgb": -1668427,
+      "percent": 4,
+      "isIncome": false
+    },
+    {
+      "name": "Entertainment",
+      "iconName": "Movie",
+      "colorArgb": -6591013,
+      "percent": 2,
+      "isIncome": false
+    },
+    {
+      "name": "Transit",
+      "iconName": "DirectionsBus",
+      "colorArgb": -13723937,
+      "percent": 1,
+      "isIncome": false
+    },
+    {
+      "name": "Health",
+      "iconName": "Favorite",
+      "colorArgb": -1739917,
+      "percent": 1,
+      "isIncome": false
+    }
+  ]
+}

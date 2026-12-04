@@ -5,18 +5,30 @@ const source=await readFile('site-theme.js','utf8');
 let checks=0;
 function start(saved,{dark=false,blocked=false}={}){
   const attributes=new Map(),listeners={},mediaListeners={},storage=new Map(saved==null?[]:[['kova_site_theme',saved]]);
+  const sourceTag={media:''},link={dataset:{lightbox:'assets/screenshots/current-20261204-dark-home.png?v=test'},getAttribute:()=>link.href,setAttribute:(_,v)=>link.href=v};
+  const media={matches:dark,addEventListener:(name,fn)=>mediaListeners[name]=fn};
+  let captureEvents=0;
   const metas=['light','dark'].map(mode=>({media:`(prefers-color-scheme: ${mode})`,content:''}));
   const root={lang:'pl',setAttribute:(k,v)=>attributes.set(k,v),removeAttribute:k=>attributes.delete(k)};
-  const context={document:{documentElement:root,querySelectorAll:s=>s.startsWith('meta')?metas:[],addEventListener(){}},localStorage:{getItem:k=>{if(blocked)throw Error('blocked storage');return storage.get(k);}},MutationObserver:class{observe(){}},window:{matchMedia:()=>({matches:dark,addEventListener:(name,fn)=>mediaListeners[name]=fn}),addEventListener:(name,fn)=>listeners[name]=fn}};
+  const context={Event,document:{documentElement:root,querySelectorAll:s=>s.startsWith('meta')?metas:s.startsWith('source')?[sourceTag]:s.startsWith('a[')?[link]:[],addEventListener(){}},localStorage:{getItem:k=>{if(blocked)throw Error('blocked storage');return storage.get(k);}},MutationObserver:class{observe(){}},window:{matchMedia:()=>media,dispatchEvent:event=>{if(event.type==='kova:capture-theme')captureEvents++;},addEventListener:(name,fn)=>listeners[name]=fn}};
   vm.runInNewContext(source,context);
-  return {attributes,metas,listeners,mediaListeners,storage};
+  return {attributes,metas,listeners,mediaListeners,storage,sourceTag,link,media,captures:context.window.KOVA_CAPTURES,events:()=>captureEvents};
 }
 for(const dark of [false,true]){
   for(const saved of [null,'auto','invalid','light','dark']){
     const app=start(saved,{dark}),manual=['light','dark'].includes(saved);
     assert.equal(app.attributes.get('data-theme'),manual?saved:undefined);
     assert.deepEqual(app.metas.map(m=>m.content),manual?[1,2].map(()=>saved==='dark'?'#0b0c09':'#fafaf8'):['#fafaf8','#0b0c09']);
+    const themed=(manual?saved==='dark':dark)?'light':'dark';
+    assert.equal(app.captures.theme(),themed);
+    assert.equal(app.sourceTag.media,manual?(saved==='dark'?'all':'not all'):'(prefers-color-scheme: dark)');
+    assert.equal(app.link.href,'assets/screenshots/current-20261204-'+themed+'-home.png?v=test');
+    assert.equal(app.captures.url('/root/assets/tablet/home-dark.webp?v=test'),'/root/assets/tablet/home-'+themed+'.webp?v=test');
+    assert.equal(app.captures.url('assets/wear/work-break-dark.webp?v=test'),'assets/wear/work-break-'+themed+'.webp?v=test');
+    app.media.matches=!dark;
     app.mediaListeners.change();
+    assert.equal(app.events(),manual?0:1);
+    assert.equal(app.captures.theme(),manual?themed:(themed==='dark'?'light':'dark'));
     assert.equal(app.attributes.get('data-theme'),manual?saved:undefined,'OS change must not override a manual choice');checks++;
   }
 }

@@ -1,3 +1,4 @@
+import {renderScreen,renderWearHome,renderWearGallery} from './render-screen-gallery.mjs';
 import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
 import {publicRelease} from './release-data.mjs';
@@ -203,10 +204,10 @@ export async function prepareRenderer(root){
    html=html.replace(/<span\b[^>]*\sdata-primary-cta-label(?=\s|>)[^>]*>/g,label=>label.replace(/\bdata-i18n="[^"]*"/,`data-i18n="${primaryLabel}"`));
    html=html.replace(/<([a-z][a-z0-9]*)\b([^>]*\bdata-i18n(?:-html)?="([^"]+)"[^>]*)>[\s\S]*?<\/\1>/g,(all,tag,attrs,key)=>copy[key]===undefined?all:`<${tag}${attrs}>${attrs.includes('data-i18n-html')?copy[key]:escape(copy[key])}</${tag}>`);
    html=html.replace(/<img\b[^>]*data-i18n-alt="([^"]+)"[^>]*>/g,(all,key)=>all.replace(/ alt="[^"]*"/,` alt="${escape(copy[key])}"`));
+   html=html.replace(/<figure class="wear-preview-model">[\s\S]*?<\/figure>/,()=>renderWearHome(copy))
+     .replace(/<section class="wear-gallery"[^>]*>[\s\S]*?<\/section>/,()=>renderWearGallery(copy));
    const demo=translations[lang]?.extra.demo || {pl:'fikcyjne dane demonstracyjne',en:'fictional demo data',ru:'вымышленные данные'}[lang];
-   html=html.replace(/<figure data-screen-index="(\d+)">[\s\S]*?<\/figure>/g,(_,n)=>{
-    const s=content.slides[Number(n)];return `<figure data-screen-index="${n}"><a href="${s.image}" data-lightbox="${s.image}" aria-label="${escape(s.title[lang])}"><img src="assets/screenshots/thumbs/${s.image.split('/').pop().replace('.png','-360.webp')}" srcset="assets/screenshots/thumbs/${s.image.split('/').pop().replace('.png','-360.webp')} 360w, assets/screenshots/thumbs/${s.image.split('/').pop().replace('.png','-720.webp')} 720w" sizes="(max-width:600px) 68vw, (max-width:900px) 28vw, 250px" alt="${escape(s.title[lang]+' — KOVA, '+demo)}" loading="lazy" width="1080" height="2400"></a><figcaption><b>${escape(s.title[lang])}</b><span>${escape(s.caption[lang])}</span></figcaption></figure>`;
-   });
+   html=html.replace(/<figure data-screen-index="(\d+)">[\s\S]*?<\/figure>/g,(_,n)=>renderScreen(content.slides[Number(n)],Number(n),lang,demo));
   }else if(content.KOVA_PROJECT_PAGES[page]){
    html=html.replace(/<div data-project-content>[\s\S]*<\/div>\s*<\/main>/,`<div data-project-content>${content.renderProject(content.KOVA_PROJECT_PAGES[page][lang])}</div>\n</main>`);
   }else if(page==='cookies'){

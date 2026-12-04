@@ -62,7 +62,8 @@ for(const page of pages)for(const lang of languages){
   assert.ok(main.length>500);
   if(page==='index'){
    if(['pl','en','ru'].includes(lang)) assert.ok(main.includes({pl:'Wydatki',en:'Expenses',ru:'Расходы'}[lang]));
-   assert.equal((main.match(/<details\b/g)||[]).length,10);
+   const faq=main.match(/<section\b[^>]*\bid="faq"[^>]*>[\s\S]*?<\/section>/)?.[0]??'';
+   assert.equal((faq.match(/<details\b/g)||[]).length,10);
   }else if(['privacy','terms'].includes(page)){
    assert.ok(main.includes('contact@kovacompass.app'));
    assert.ok((main.match(/<h2\b/g)||[]).length>=10);

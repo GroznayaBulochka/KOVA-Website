@@ -38,7 +38,8 @@ vm.runInNewContext(landing.slice(landing.indexOf('  const dictionaries'),landing
 for (const key of new Set([...home.matchAll(/data-i18n(?:-html|-alt)?="([^"]+)"/g)].map(match=>match[1]))) {
   for (const lang of ['pl','en','ru']) assert.ok(copyContext.window.copy[lang][key], `Missing landing copy: ${lang}/${key}`);
 }
-assert.equal((home.match(/<details\b/g) || []).length, 10, 'All ten FAQ answers must remain available without JS');
+const faqSection=home.match(/<section\b[^>]*\bid="faq"[^>]*>[\s\S]*?<\/section>/)?.[0]??'';
+assert.equal((faqSection.match(/<details\b/g) || []).length, 10, 'All ten FAQ answers must remain available without JS');
 const pages = (await readdir(root)).filter(name=>name.endsWith('.html') && name !== 'workspace.html');
 for (const page of pages) {
   const html = await read(page);

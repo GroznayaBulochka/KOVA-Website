@@ -1,0 +1,570 @@
+[
+  {
+    "device": "phone",
+    "theme": "dark",
+    "versionCode": 17,
+    "sdk": "37",
+    "sourceCommit": "ee1219dbe84a48e81dee81bea8893b359bc1f623",
+    "projection": {
+      "currency": "USD",
+      "asOf": "2026-12-04",
+      "balanceMinor": 1976679,
+      "accounts": [
+        {
+          "id": "demo-current",
+          "name": "Everyday checking"
+        },
+        {
+          "id": "demo-savings",
+          "name": "Rainy day savings"
+        },
+        {
+          "id": "demo-cash",
+          "name": "Cash wallet"
+        }
+      ],
+      "orbit": [
+        {
+          "name": "Salary",
+          "iconName": "Work",
+          "colorArgb": -13648015,
+          "percent": 75,
+          "isIncome": true
+        },
+        {
+          "name": "Groceries",
+          "iconName": "Restaurant",
+          "colorArgb": -13648015,
+          "percent": 16,
+          "isIncome": false
+        },
+        {
+          "name": "Clothing",
+          "iconName": "ShoppingBag",
+          "colorArgb": -1668427,
+          "percent": 4,
+          "isIncome": false
+        },
+        {
+          "name": "Entertainment",
+          "iconName": "Movie",
+          "colorArgb": -6591013,
+          "percent": 2,
+          "isIncome": false
+        },
+        {
+          "name": "Transit",
+          "iconName": "DirectionsBus",
+          "colorArgb": -13723937,
+          "percent": 1,
+          "isIncome": false
+        },
+        {
+          "name": "Health",
+          "iconName": "Favorite",
+          "colorArgb": -1739917,
+          "percent": 1,
+          "isIncome": false
+        }
+      ]
+    },
+    "screens": [
+      {
+        "id": "home",
+        "sha256": "bb8532b89130981aa965b166cf0a01c0c6e476945e315e5932f29f9876aaaba4",
+        "uiSha256": "d2b6447542d77d243a0777b97cbacfa8e5b0ffe0eab9842b6f6913cbe7b1fa5d"
+      },
+      {
+        "id": "accounts",
+        "sha256": "6aa19602db21c5ad8baec341c88ebe6cc4cf205065657d897f9aecd77f661f49",
+        "uiSha256": "fee53af985b1f330780bb372d9475ed4d3e8e6eac57372bc53cb6178d4d34b1a"
+      },
+      {
+        "id": "transactions",
+        "sha256": "178cce18b7da5d716bc9246462dad00dc44908b699f0cf278d8750f58695fe8d",
+        "uiSha256": "2944afa3f4caf1fb6d4695ec6090b80214e74063c95b45267516b4e4c4c2dff5"
+      },
+      {
+        "id": "budgets",
+        "sha256": "6d33fa4558ed4718a1aff3745c1dc58c20b76cbcf2f3d3954197a0d4620dda40",
+        "uiSha256": "2d0330bfc4a437c40fa42c8ef6374aab45edf1ec1ba8ce4d7eadb4365a5399c5"
+      },
+      {
+        "id": "recurring",
+        "sha256": "e4c3dc7d1efc872ea5efa218cff62350e4fadf308d790d74ea713d031d4d9fdc",
+        "uiSha256": "cfeabbed15fc305f302fb91ee3902b1ef4d1523402f057f61d70f2d533381071"
+      },
+      {
+        "id": "reports",
+        "sha256": "7ecceb05c3e90b43f02a13ed7ec2aa4d2598019a0feecf5c5485f4648a70a7de",
+        "uiSha256": "1cc6bfe386712907f8b8c36655b89120db47c3a321d10ff710d4276c3c8e05ed"
+      },
+      {
+        "id": "calendar",
+        "sha256": "6203a93493d9a5be16c7d82fe1233b232a88dbdaaecf90683b1d84820a87ac31",
+        "uiSha256": "d299f6650f995e999d82122f4126499ed0eb0481170f4cc6170a2ad2c0684a56"
+      },
+      {
+        "id": "notes",
+        "sha256": "8e88ce638a9029fefa4f36d51b3d623914d6b4c5bc8cbdcb504fee7ddc36fcf4",
+        "uiSha256": "31d1efd17d1f01e3778fe9bef75c46622ac6c929ba483014417aed39b5395c11"
+      },
+      {
+        "id": "work",
+        "sha256": "b8d1375c88275f3f1c62c698811cc3cbe314fcfd1eb25506c44c7ae3a59131a5",
+        "uiSha256": "03f50e0d5c53fed7408691af80a67f834237bb4807b087517aa699ac239fd4cb"
+      },
+      {
+        "id": "income-goal",
+        "sha256": "ca207e00fa1c4856a555429bc9e2f6369010fb14535ca4fc16c3ffb08e8aea69",
+        "uiSha256": "ba04a613721c483d9e88e157e46d973dd9f5b54578d53e941d3ce8cc70e5e1c1"
+      },
+      {
+        "id": "income-detail",
+        "sha256": "1b117563e720a8a92d9d3596f804b30942fe41d52c38a0cf2eda429121fd24cb",
+        "uiSha256": "76e1bd9e4df44b39f60ca14095b7e091068edf32f8e001176a644414d1de00b5"
+      },
+      {
+        "id": "add-expense",
+        "sha256": "80ee8e4984f49c7a5e6a770a0c55b175e2292d1ea40c89759879cd98774ccbef",
+        "uiSha256": "2a2e1899cbc2f2ede39ae30b286fe0b7397a1a86bac5ca2ad70372a8f4f48428"
+      },
+      {
+        "id": "settings",
+        "sha256": "6473a34a9854bcdc0e505c3cb40fcb0610b72b49ab7723e054ab71bb37477c5c",
+        "uiSha256": "1e20a44708908c6319d52924ec50b65f07145dc43f69042ebd2224a1421b3028"
+      },
+      {
+        "id": "more",
+        "sha256": "6f819f82772202183dae7ce03f06dbcc84c468dd36e3096e5635237f5a042382",
+        "uiSha256": "ce91558e76b8ec56b99e08ffa862fbef27a9248b7ae06bdc94a2e8c8d098dcaf"
+      }
+    ]
+  },
+  {
+    "device": "phone",
+    "theme": "light",
+    "versionCode": 17,
+    "sdk": "37",
+    "sourceCommit": "ee1219dbe84a48e81dee81bea8893b359bc1f623",
+    "projection": {
+      "currency": "USD",
+      "asOf": "2026-12-04",
+      "balanceMinor": 1976679,
+      "accounts": [
+        {
+          "id": "demo-current",
+          "name": "Everyday checking"
+        },
+        {
+          "id": "demo-savings",
+          "name": "Rainy day savings"
+        },
+        {
+          "id": "demo-cash",
+          "name": "Cash wallet"
+        }
+      ],
+      "orbit": [
+        {
+          "name": "Salary",
+          "iconName": "Work",
+          "colorArgb": -13648015,
+          "percent": 75,
+          "isIncome": true
+        },
+        {
+          "name": "Groceries",
+          "iconName": "Restaurant",
+          "colorArgb": -13648015,
+          "percent": 16,
+          "isIncome": false
+        },
+        {
+          "name": "Clothing",
+          "iconName": "ShoppingBag",
+          "colorArgb": -1668427,
+          "percent": 4,
+          "isIncome": false
+        },
+        {
+          "name": "Entertainment",
+          "iconName": "Movie",
+          "colorArgb": -6591013,
+          "percent": 2,
+          "isIncome": false
+        },
+        {
+          "name": "Transit",
+          "iconName": "DirectionsBus",
+          "colorArgb": -13723937,
+          "percent": 1,
+          "isIncome": false
+        },
+        {
+          "name": "Health",
+          "iconName": "Favorite",
+          "colorArgb": -1739917,
+          "percent": 1,
+          "isIncome": false
+        }
+      ]
+    },
+    "screens": [
+      {
+        "id": "home",
+        "sha256": "aed2bf606e650016b66fbc164202454f61f47f7f1d8ab6b56b0e89d45bced140",
+        "uiSha256": "1e39051ec871d147291d9ab462af2378b3fe38c511f066c6c185c36da124ebec"
+      },
+      {
+        "id": "accounts",
+        "sha256": "96725d8f90d852e4ba6d815ef2e9ea5ee940bfc5b2abbb9e615564ceb083237d",
+        "uiSha256": "4f308a945dbea82bdb36c5ab1715a56c0bff2d6a98b6442ac3ad7dd24e30469a"
+      },
+      {
+        "id": "transactions",
+        "sha256": "c93f454ab119ed151163e1a2d8bbb45ec73ae83d920ca13107924b5b04b5e83e",
+        "uiSha256": "8aca4f2a6f606b246706233387dedd94bec58b9c53831856a2ebb83340e1fff7"
+      },
+      {
+        "id": "budgets",
+        "sha256": "17c1615bfd52950a704a5912dd2130259f25d2465d14515f1e0415542aec1967",
+        "uiSha256": "2bc83ff3d233e78d3126869dba78517062f5db1071a53ae9452075c03553298f"
+      },
+      {
+        "id": "recurring",
+        "sha256": "1a7df441ce41d1a3b14e194d42b6a87212185b412bc3bc2469f9844aeae75260",
+        "uiSha256": "d7576872b7db327ce136c25c7e8114987ceb68aaa7f499ff602f56702e73f8dc"
+      },
+      {
+        "id": "reports",
+        "sha256": "2e41b8ea6aa46694818d1f28404094facdeacca340339d2e87e1a70c15d71d0e",
+        "uiSha256": "c2e3b98fad21a54819c371e91cf011ceb28802b8d1707c23ab013bdfdf9faa4a"
+      },
+      {
+        "id": "calendar",
+        "sha256": "8ca9cec697c987947c97bdce46f169445c7dc0cb4d749dbb7083e38813bfb2a7",
+        "uiSha256": "24e71b6d1c52f64ab8ec21ec25efd63b64542968867d9ec27519e54833548169"
+      },
+      {
+        "id": "notes",
+        "sha256": "3f4e4e410e0ccad40231e331e1eb3b01ac24654502bdaeb35faa54b22ce0950f",
+        "uiSha256": "98ab83fb83ec97870019b35fb2db2fc37e0dbbf2bd080396781067f8bcd98a41"
+      },
+      {
+        "id": "work",
+        "sha256": "f08d4d86b60ba4cb05585b00ba7215babbdf6cfa98ddcfac47d98cdbfa414da2",
+        "uiSha256": "6a28146aace4f4e9f37540fddb38be0c0efad8b4911a20bf1186104115a9ddaa"
+      },
+      {
+        "id": "income-goal",
+        "sha256": "778b3f88c02548fc961fc3266c409eec4748f3b5dcca99a3aaf43cc1f338a7e4",
+        "uiSha256": "6e3b26bd3d788b3463779ab5c1e01592aa7976da2a0b98cc19278656c1963c04"
+      },
+      {
+        "id": "income-detail",
+        "sha256": "33ab6871ca86c49f8e221c861f705b4ec8ac85db9f55fffaac409b39519db5ae",
+        "uiSha256": "00ac73f91876fd96d4fb88ee89f6a9bb55d2f0558712ae82ef20f2b6072e2a73"
+      },
+      {
+        "id": "add-expense",
+        "sha256": "a9c01fe92a6e0f3b779b0971292affee726282477dda6e60b4716eb758729cfc",
+        "uiSha256": "79fb146045760fe811eb15f8c09c54475b39b083ba541d71db157a6a9d52af72"
+      },
+      {
+        "id": "settings",
+        "sha256": "7ba28d91f6dec2e71e0cb996db52cef5c7bdbbdc91017eac15c6c3fcb45881b6",
+        "uiSha256": "cf2ff301ffef94cbde11cf282a51e277daf144372dc94c2f0cef13f57ba65c51"
+      },
+      {
+        "id": "more",
+        "sha256": "9190e4d2532bc80a8f1dce38eb5006665dd071a4b2856e83c03e7254f2ff4cea",
+        "uiSha256": "e08a136fae117265b8c033fad40713a64ca6b92b915c70db7efbcd95999e173f"
+      }
+    ]
+  },
+  {
+    "device": "tablet",
+    "theme": "dark",
+    "versionCode": 17,
+    "sdk": "37",
+    "sourceCommit": "ee1219dbe84a48e81dee81bea8893b359bc1f623",
+    "projection": {
+      "currency": "USD",
+      "asOf": "2026-12-04",
+      "balanceMinor": 1976679,
+      "accounts": [
+        {
+          "id": "demo-current",
+          "name": "Everyday checking"
+        },
+        {
+          "id": "demo-savings",
+          "name": "Rainy day savings"
+        },
+        {
+          "id": "demo-cash",
+          "name": "Cash wallet"
+        }
+      ],
+      "orbit": [
+        {
+          "name": "Salary",
+          "iconName": "Work",
+          "colorArgb": -13648015,
+          "percent": 75,
+          "isIncome": true
+        },
+        {
+          "name": "Groceries",
+          "iconName": "Restaurant",
+          "colorArgb": -13648015,
+          "percent": 16,
+          "isIncome": false
+        },
+        {
+          "name": "Clothing",
+          "iconName": "ShoppingBag",
+          "colorArgb": -1668427,
+          "percent": 4,
+          "isIncome": false
+        },
+        {
+          "name": "Entertainment",
+          "iconName": "Movie",
+          "colorArgb": -6591013,
+          "percent": 2,
+          "isIncome": false
+        },
+        {
+          "name": "Transit",
+          "iconName": "DirectionsBus",
+          "colorArgb": -13723937,
+          "percent": 1,
+          "isIncome": false
+        },
+        {
+          "name": "Health",
+          "iconName": "Favorite",
+          "colorArgb": -1739917,
+          "percent": 1,
+          "isIncome": false
+        }
+      ]
+    },
+    "screens": [
+      {
+        "id": "home",
+        "sha256": "e54ee920b8413c2131d5c7fb2ae8c3b5e5e60cefadff641d354869628eeb40ee",
+        "uiSha256": "a8d57767f82f931e1d733bf2e6bf1ca869a02f725f30623d4e283f7f0c40500f"
+      },
+      {
+        "id": "accounts",
+        "sha256": "bbfda2b4c45f6f8c73339ab04125b9cda812c4055edb491ddb52b715c0f042a1",
+        "uiSha256": "6be2447725ab24d2b4ac9e24649211e6f4f25d92680703a6a0825fabb404369d"
+      },
+      {
+        "id": "transactions",
+        "sha256": "554e545ad0f945c21627122bf8215a320dfe60ea9927dc78469d37be877ace60",
+        "uiSha256": "c65bb348c587bf750dd63350aab99e689a6afad342a7efbc53f8d1afd53a9f78"
+      },
+      {
+        "id": "budgets",
+        "sha256": "1a959d6c205f0687fd9802c7df94a1e3a3359e6715e04ea8f86a5490435d19a2",
+        "uiSha256": "907c79bfdbbbf9e12ee6bad8acfe08baa7dfa2732d22827b1d2e9fbe70311b54"
+      },
+      {
+        "id": "recurring",
+        "sha256": "d711d4a7dfd23ddf0b688ec033fb2d1fcc86c68a0e4a67e43c3eea4f6d0a9292",
+        "uiSha256": "de9ec6e5089d437c392ad10692174caa81e812f6e4ed9dc7098db26ec95b3324"
+      },
+      {
+        "id": "reports",
+        "sha256": "f69000e2568dca37238084d6e13edc46d1e3bc19c0652fe6117f887da2b9ce84",
+        "uiSha256": "4be06563931751a87f9e588bee65e0765f496323e0377e66addda6bbab811cc7"
+      },
+      {
+        "id": "calendar",
+        "sha256": "7fd4a117f012f5687d821b13c68edbac9c302ab4fbe92eb6de78c4a9ae9a9305",
+        "uiSha256": "63da84bbd487ef8e962baacce8044875e655a16db6365b69040c2c972f96f901"
+      },
+      {
+        "id": "notes",
+        "sha256": "48cf732a9f8f195bd744e5db98c9d7b06c569b08b48112215da58bf4feeb1a49",
+        "uiSha256": "5d5bba3805b5f38d2084d0a5a85a48a9081f8a9d3cb80266fae53f8206ccdc98"
+      },
+      {
+        "id": "work",
+        "sha256": "d48e19714de788eb48f471adba15be11a596785bce19b5f707b0bf8a40065fba",
+        "uiSha256": "037cc21cd0eadd654d1451e4b8078baaa649cd2104def309388afd020a5f237a"
+      },
+      {
+        "id": "income-goal",
+        "sha256": "04ed3fea7a88540bb4c819c85acc1fabf1fc4d8e0cda2f19707815bc21b0cebe",
+        "uiSha256": "baa4136b24220c9d5c252976d4fd3a65356cbfce19edad6610672e507bb1eaea"
+      },
+      {
+        "id": "income-detail",
+        "sha256": "4de26ffefffeb398c2bd275bfadda150623985d1e49db2275ef7d8edde7f4f0f",
+        "uiSha256": "cebcc12e69e59ac36c8044608e65c3ad9e3cdf8739ce77b9a15e4910a5919ac2"
+      },
+      {
+        "id": "add-expense",
+        "sha256": "17ab276213a90382bee33a99efaa0fa41f62a59cb8d384cfec3f1eb688f9df44",
+        "uiSha256": "c4216bf6275fffbc85fc27ebbfe1c00ba0665c4300cd63c8f3363c0d77e1f2ac"
+      },
+      {
+        "id": "settings",
+        "sha256": "dbbcc5b7d115d6a7b433cef85574e812bf913246367a238e664bb4bb4c90c8b5",
+        "uiSha256": "ea28556d18f56ef42515572864533a175c79285c36f255f515571d458caf00e0"
+      },
+      {
+        "id": "more",
+        "sha256": "24588209dd23654e41dcc5b994f3aaed5698bcae009318db529b86e0c9db721e",
+        "uiSha256": "06303b13c5a8216d07b3b38a0d005bcbbaa12b2e42aadfd42c14ebc6f3e144b3"
+      }
+    ]
+  },
+  {
+    "device": "tablet",
+    "theme": "light",
+    "versionCode": 17,
+    "sdk": "37",
+    "sourceCommit": "ee1219dbe84a48e81dee81bea8893b359bc1f623",
+    "projection": {
+      "currency": "USD",
+      "asOf": "2026-12-04",
+      "balanceMinor": 1976679,
+      "accounts": [
+        {
+          "id": "demo-current",
+          "name": "Everyday checking"
+        },
+        {
+          "id": "demo-savings",
+          "name": "Rainy day savings"
+        },
+        {
+          "id": "demo-cash",
+          "name": "Cash wallet"
+        }
+      ],
+      "orbit": [
+        {
+          "name": "Salary",
+          "iconName": "Work",
+          "colorArgb": -13648015,
+          "percent": 75,
+          "isIncome": true
+        },
+        {
+          "name": "Groceries",
+          "iconName": "Restaurant",
+          "colorArgb": -13648015,
+          "percent": 16,
+          "isIncome": false
+        },
+        {
+          "name": "Clothing",
+          "iconName": "ShoppingBag",
+          "colorArgb": -1668427,
+          "percent": 4,
+          "isIncome": false
+        },
+        {
+          "name": "Entertainment",
+          "iconName": "Movie",
+          "colorArgb": -6591013,
+          "percent": 2,
+          "isIncome": false
+        },
+        {
+          "name": "Transit",
+          "iconName": "DirectionsBus",
+          "colorArgb": -13723937,
+          "percent": 1,
+          "isIncome": false
+        },
+        {
+          "name": "Health",
+          "iconName": "Favorite",
+          "colorArgb": -1739917,
+          "percent": 1,
+          "isIncome": false
+        }
+      ]
+    },
+    "screens": [
+      {
+        "id": "home",
+        "sha256": "c39ffcfd63cc9ad1b1126fdeea0f433f1bf206f92558a6193b8960f366bb4be8",
+        "uiSha256": "6c00d3cc9497f51c299c3696fc7b3b4106afdb128ca8e5ee5ccd4e1a654888e6"
+      },
+      {
+        "id": "accounts",
+        "sha256": "9fc7957f2a6a5139420ea1d6d175ec6ec92cbf3f1350eb80d4f3dad26b219499",
+        "uiSha256": "2c284b388c2bc274d54e2e69dd8558a48a89f04c77aef942a9272fc7dcaff44c"
+      },
+      {
+        "id": "transactions",
+        "sha256": "225791f250f8fabc6ae69e6e3ef6a4142faf2041d13ebb34fc5128b5f129be8f",
+        "uiSha256": "1c48ec127d4e775e112a0ba6babcb9f58ce38b3ea5037391fdb62492bff41749"
+      },
+      {
+        "id": "budgets",
+        "sha256": "50a0f3cdf06f6ec5bef0b62d34dbd8cbc3da7b0c8599ddd7eb32e7259e86ae5e",
+        "uiSha256": "81fee0fffffcfa76c0f55ee4c92bf854ef858403949e303f245999679253913e"
+      },
+      {
+        "id": "recurring",
+        "sha256": "becfbd4a37575300f8e7497cb4ecc8171db6a0e4f40134e87ba7808d7924c8a1",
+        "uiSha256": "946a3b66f406228999a5226bedc0528d17d1af3ea7d599110475a7900f74335a"
+      },
+      {
+        "id": "reports",
+        "sha256": "68925a66b686fd46a343786f4311ddb87334682eafb1b75e158135191b30ebfc",
+        "uiSha256": "006637e19c6de5717fc8b551a50a57994638ccb867663e278f820fd9ebcd1ef3"
+      },
+      {
+        "id": "calendar",
+        "sha256": "4da375bab6defa7bb6025119cf63ccc71489516247a3d780f3629ccba65f49fe",
+        "uiSha256": "4ce6af5086549c1be992778d6dd64465bfe3061fc04776b293b4bff2a89d8a0f"
+      },
+      {
+        "id": "notes",
+        "sha256": "e67dce804a32ef118253cd2bb9d8eb469847490822632f511853c6c2a584f39a",
+        "uiSha256": "13de887dffd76122864c4d34e389a9855bef045e2d0ad1446a0a10bd6c0e98a6"
+      },
+      {
+        "id": "work",
+        "sha256": "fa72ffb533a1b83ccb7337127c1809be84a743ca5dedb8612f960959ce5579fc",
+        "uiSha256": "85b51befc085e7a31dc7fc69ce0376a8c6e4e03efa301d78148539578fcda149"
+      },
+      {
+        "id": "income-goal",
+        "sha256": "889d3fe771519f7ae184c0a13d85f3beabd790886bacd902155561b1b3ac1094",
+        "uiSha256": "25c8ed762d17752bb38c2e35178363385f462c4d8d424b2fa16f1b5bfb3a39ce"
+      },
+      {
+        "id": "income-detail",
+        "sha256": "17b9447a685a05a4a84fbaba370ba33ad7e48b0ff23e3fe21bd415914deb8bd7",
+        "uiSha256": "b9ffcdccdc94e147e8c5d82392e3cd3be296d54930bcb7180d7553cc7a7f76b0"
+      },
+      {
+        "id": "add-expense",
+        "sha256": "c2f4c1880088a09c4f773bb4a6209705f169cac6fb0000ff2a8eb861c4eba2c1",
+        "uiSha256": "912c08650addfd52453cf90dfa9aa0299e4864bf2529b4658d91e02e0ef1b489"
+      },
+      {
+        "id": "settings",
+        "sha256": "44fb61d023990f88c6d538378ce3187be36c1ed466371a043633f0f5cf19e961",
+        "uiSha256": "0a9af30ff569e34de65b663d5f4af039cee7b9c733ed33c14b27c7013e26c6f5"
+      },
+      {
+        "id": "more",
+        "sha256": "55eec1fe0b8ae085a4d92d28e77b3973ac75a0f4d72556e7c006f382e78123b2",
+        "uiSha256": "62936cdf833c206849fd7bf8e2096f05648aa6bb02a0f38b2c33c98db44639b2"
+      }
+    ]
+  }
+]
