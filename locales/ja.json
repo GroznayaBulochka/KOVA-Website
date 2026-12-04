@@ -17,7 +17,7 @@
     "projectStatus": "プロジェクトのステータスを確認する",
     "watchVideo": "アプリを見る",
     "pauseVideo": "一時停止",
-    "playVideo": "遊ぶ",
+    "playVideo": "再生",
     "releaseNote": "KOVA スマートフォン版の Google Play クローズドアルファテストには、承認されたアカウントで参加できます。",
     "trustPrivacy": "プライバシー第一",
     "trustPrivacyCopy": "ローカルデータベース、自動アップロードなし",
@@ -73,11 +73,11 @@
     "privacyCopy": "地方財政、Google Playの購入とサポート。",
     "termsTitle": "利用規約",
     "termsCopy": "無料の基本、オプションの Premium およびサブスクリプション条件。",
-    "cookiesTitle": "クッキー",
+    "cookiesTitle": "Cookie",
     "cookiesCopy": "ブラウザの設定とストレージ。",
     "privacyShort": "プライバシー",
     "termsShort": "規約",
-    "cookiesShort": "クッキー",
+    "cookiesShort": "Cookie",
     "activeDevelopment": "無料の基本 + オプションの Premium · 発売前",
     "cookieSettings": "設定",
     "navFaq": "よくある質問",
@@ -85,8 +85,8 @@
     "galleryHint": "画面の有効なボタンをタップするか、一覧から画面を選択してください。",
     "secureLocalCopy": "デバイス上の暗号化されたデータベース",
     "projectKicker": "最初のリリース",
-    "projectHeading": "フリーベースです。 Premiumの詳細。",
-    "projectCopy": "KOVA: Money & Budget は、無料のベースとオプションの Premium とともに Android に登場します。一般向けのダウンロードと販売はまだ利用できません。",
+    "projectHeading": "基本機能は無料。Premium でさらに便利に。",
+    "projectCopy": "KOVA: Money & Budget は Android 向けに開発中です。基本機能は無料で、Premium はオプションです。一般公開のダウンロードと販売はまだ開始されていません。",
     "availability": "アプリの可用性",
     "roadmapLink": "私たちが取り組んでいること",
     "updatesLink": "最近の更新",
@@ -102,7 +102,7 @@
     "faqEstimateQ": "予測と純支払額は保証されていますか?",
     "faqEstimateA": "いいえ。これらは記録されたデータと構成に基づいた推定値です。これらは実際の支払いとは異なる場合があり、雇用主の文書や個別のアドバイスに代わるものではありません。",
     "faqWebsiteQ": "この Web サイトは私の財務にアクセスできますか?",
-    "faqWebsiteA": "サイトのアクセス解析と解析用Cookieは無効です。アプリ内の財務記録にはアクセスできません。",
+    "faqWebsiteA": "サイトのアクセス解析と解析用Cookieは無効です。アプリ内の財務記録にはアクセスできません。 ボタンを押した後にのみ、YouTube プレーヤーが Google に接続します。その後、YouTube が Cookie を使用したり、ブラウザーにデータを保存したりする場合があります。",
     "altHome": "KOVA: 今日のあなたの財政 — 架空のデモデータ",
     "deviceTablet": "タブレット",
     "altTablet": "タブレット — KOVA: 今日のあなたの財政 — 架空のデモデータ",
@@ -114,12 +114,12 @@
     "navigation": "メインナビゲーション",
     "pageTitle": "KOVA — 財務を 1 か所で管理",
     "faqFreeQ": "KOVA は無料になりますか?",
-    "faqFreeA": "KOVA Premium · 高度なローカル ツールのオプションのサブスクリプション。毎日の財務、記録、バックアップは無料のままです。 KOVA アカウントは必要ありません。 Pro が終了しても、記録、基本機能、バックアップ、および通常のエクスポートは引き続き利用できます。",
+    "faqFreeA": "はい。日常の家計管理の基本機能、バックアップ、エクスポートは無料で、KOVA アカウントも不要です。オプションの KOVA Premium（Pro とも表記）は高度なローカルツールを提供します。サブスクリプション終了後も、保存済みの記録、基本機能、バックアップ、通常のエクスポートは利用できます。",
     "tourNote": "実際のアプリ画面を架空のデータで表示しています。プレビューでは一部の画面移動のみ可能で、データは保存できません。",
     "tourChapters": "ツアー画面を選択してください",
     "factAndroid": "Android 7.0+",
-    "factOffline": "フリーベース",
-    "factAccount": "オプション Premium",
+    "factOffline": "基本機能は無料",
+    "factAccount": "Premium はオプション",
     "faqBackupQ": "データを保護したり、携帯電話を変更するにはどうすればよいですか?",
     "faqBackupA": "パスワード付きの手動バックアップには、対応する記録とメモに埋め込んだ画像・ファイルが含まれます。インストール固有の鍵、ウィジェット設定、通知受信箱は含まれません。保管庫の添付資料やレシート写真へのリンクは元ファイルではありません。原本を別途保存してください。個別に書き出したメモ（TXT、ZIPなど）やレシートのPDFはバックアップのパスワードでは保護されません。共有前に内容、添付資料、送信先をご確認ください。 確認後、インポートにより、選択したプロファイルのサポートされているデータが置き換えられます。",
     "faqOcrQ": "レシートのスキャンはオフラインでも機能しますか?",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "カテゴリーごとに上限を設定します。今の期間で使った額と残りの額を確認できます。",
     "aboutIncomeTitle": "勤務時間の記録",
     "aboutIncomeCopy": "Pro · 勤務時間と賃金単価を記録して収入を見積もります。見積もりは実際の給与と異なる場合があります。",
-    "aboutPrivacy": "財務記録はこの端末に保存されます。KOVA のクラウドアカウント、登録、財務データのクラウド同期は不要です。 Google Play で購入した小切手を復元します。財務記録の復元や同期は行いません。 Premium は、このインストールのローカル プロファイル全体に適用されます。再インストールおよび別のデバイスには、別途購入確認が必要です。プランの変更は Google Play から行えます。",
+    "aboutPrivacy": "家計の記録はお使いの端末内に残ります。KOVA のクラウドアカウントや登録は不要です。Google Play は購入を確認し、Premium の利用権限を復元しますが、家計の記録を復元・同期することはありません。Premium はこのインストール内のローカルプロフィールに適用されます。再インストールや別の端末では購入の確認が別途必要です。プランは Google Play で管理できます。",
     "aboutAction": "画面プレビューを開く",
     "gmailCompose": "Gmail で作成",
     "followLaunch": "アルファテストに参加",
@@ -146,7 +146,7 @@
     "workScreenNote": "架空のデモデータ · Pro · EN · USD · 2026-12-04",
     "plansKicker": "初回リリース予定",
     "plansTitle": "Free と Premium の機能",
-    "plansCopy": "ベータ版のため、不具合が生じる場合があります。消費者の権利は変わりません。 分析には十分なデータが必要です。税務機能は対応する国・年度のみ。クラウド同期はありません。",
+    "plansCopy": "テスト版のため、不具合が生じる場合があります。 消費者の権利は変わりません。 分析には十分なデータが必要です。税務機能は対応する国・年度のみ。クラウド同期はありません。",
     "planFreeTitle": "KOVA Free",
     "planFreeCopy": "自分のデータを毎日記録し、管理します。 任意で Android の通知アクセスを許可すると、KOVA は一部の支払いを端末上で検出します。候補は一つずつ自分で確認・確定します。",
     "planFreeOne": "アカウント、トランザクション、カテゴリ",
@@ -197,7 +197,22 @@
     "wearShotShopping": "買い物リスト",
     "wearShotTasks": "タスク",
     "wearShotWork": "仕事",
-    "wearHomeAlt": "Wear OS 搭載時計に表示された KOVA のホーム画面"
+    "wearHomeAlt": "Wear OS 搭載時計に表示された KOVA のホーム画面",
+    "videoPlay": "動画を再生",
+    "videoPrivacy": "ボタンを押した後にのみ、YouTube プレーヤーが Google に接続します。その後、YouTube が Cookie を使用したり、ブラウザーにデータを保存したりする場合があります。",
+    "videoWatch": "YouTube で見る",
+    "videoFrameTitle": "KOVA — YouTube のアプリ紹介動画",
+    "wearGalleryTitle": "画面",
+    "galleryTitle": "アプリの画面",
+    "videoStop": "プレーヤーを閉じる",
+    "videoKicker": "動画",
+    "videoTitle": "KOVA の使い方を見る",
+    "videoCopy": "KOVA アプリの短い紹介動画をご覧ください。",
+    "videoAction": "動画を見る",
+    "featurePreviewHint": "機能にカーソルを合わせるか選択すると、その画面と説明が表示されます。",
+    "featurePreviewNote": "架空のデモデータ",
+    "featurePaymentPreviewNote": "支払い提案画面の例 · 架空のデータ · EN · PLN",
+    "videoUnavailable": "現在、このサイト上では動画を再生できません。YouTube でご覧いただけます。"
   },
   "slides": [
     {
@@ -257,7 +272,7 @@
     "deletion": "あなたのデータ",
     "privacy": "プライバシーポリシー",
     "terms": "利用規約",
-    "cookies": "クッキー",
+    "cookies": "Cookie",
     "settings": "クッキーの設定",
     "tagline": "日々のお金。一か所で。",
     "note": "無料の基本 + オプションの Premium · 発売前",
@@ -352,7 +367,7 @@
         ],
         [
           "打ち上げを共有する",
-          "既存の KOVA チャネルでアプリのプレビューと進行状況を公開します。リリースが承認され利用可能になったら、起動リンクを公式の Google Play リンクに置き換えます。"
+          "KOVA のチャンネルでアプリのプレビューや開発状況をお知らせします。一般公開版が承認され、利用可能になったら、アルファテストのリンクを Google Play の一般公開ページへのリンクに変更します。"
         ],
         [
           "腕時計で見る KOVA",
@@ -394,7 +409,7 @@
         ],
         [
           "このウェブサイトは別です",
-          "サイトのアクセス解析と解析用Cookieは無効です。言語設定を保存する場合はありますが、アプリ内の財務記録にはアクセスできません。 ライトまたはダークモードを手動で選択すると、その設定がブラウザー内にローカル保存されます。自動モードではテーマ設定を保存しません。"
+          "サイトのアクセス解析と解析用Cookieは無効です。言語設定を保存する場合はありますが、アプリ内の財務記録にはアクセスできません。 ライトまたはダークモードを手動で選択すると、その設定がブラウザー内にローカル保存されます。自動モードではテーマ設定を保存しません。 ボタンを押した後にのみ、YouTube プレーヤーが Google に接続します。その後、YouTube が Cookie を使用したり、ブラウザーにデータを保存したりする場合があります。"
         ],
         [
           "無事に報告",
@@ -586,9 +601,9 @@
     "error": "ドキュメントをロードできませんでした。",
     "privacy": "プライバシー",
     "terms": "利用規約",
-    "cookies": "クッキー",
+    "cookies": "Cookie",
     "analyticsTitle": "このウェブサイトにおけるプライバシー",
-    "analyticsCopy": "サイトのアクセス解析と解析用Cookieは無効です。言語設定を保存する場合はありますが、アプリ内の財務記録にはアクセスできません。 Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app."
+    "analyticsCopy": "サイトのアクセス解析と解析用Cookieは無効です。言語設定を保存する場合はありますが、アプリ内の財務記録にはアクセスできません。 Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. ボタンを押した後にのみ、YouTube プレーヤーが Google に接続します。その後、YouTube が Cookie を使用したり、ブラウザーにデータを保存したりする場合があります。"
   },
   "review": "KOVA · DRAFT · 公開前に所有者の確認待ち. Free と Pro の範囲、Google Play の定期購入と解約、ベータ版の制限と権利。",
   "seo": {
@@ -627,5 +642,5 @@
     "language": "サイトの言語",
     "pendingDecision": "公開前に所有者の確認待ち"
   },
-  "cookies": "<section data-doc-lang=\"ja\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>アクセス解析は停止中です。</h1><p>以前に同意した場合も、サイトは Google Analytics や解析用 Cookie を使用しません。</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>選択した言語を記憶します。技術的な Cookie は解析の無効化を記憶する場合もあります。</p><p data-theme-preference-disclosure>ライトまたはダークモードを手動で選択すると、その設定がブラウザー内にローカル保存されます。自動モードではテーマ設定を保存しません。</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>以前の解析用 Cookie は次回の訪問時に削除されます。Google に送信済みのデータは削除されません。</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=ja\" data-shell-label=\"privacy\">プライバシーポリシー</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"ja\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>アクセス解析は停止中です。</h1><p>以前に同意した場合も、サイトは Google Analytics や解析用 Cookie を使用しません。</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>選択した言語を記憶します。技術的な Cookie は解析の無効化を記憶する場合もあります。</p><p data-theme-preference-disclosure>ライトまたはダークモードを手動で選択すると、その設定がブラウザー内にローカル保存されます。自動モードではテーマ設定を保存しません。</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>以前の解析用 Cookie は次回の訪問時に削除されます。Google に送信済みのデータは削除されません。</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>ボタンを押した後にのみ、YouTube プレーヤーが Google に接続します。その後、YouTube が Cookie を使用したり、ブラウザーにデータを保存したりする場合があります。</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=ja\" data-shell-label=\"privacy\">プライバシーポリシー</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

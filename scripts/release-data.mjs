@@ -1,4 +1,5 @@
 // Only this validated, public subset may be shipped to the browser.
+import {sha256} from './asset-versioning.mjs';
 export const officialTestingUrl='https://play.google.com/apps/testing/com.kova.budget';
 
 // Gallery images describe one dated QA run, not necessarily today's development build.
@@ -8,6 +9,19 @@ export function verifyPresentationPin(config,capture) {
     !Number.isSafeInteger(config.presentationVersionCode)||config.presentationVersionCode<1||Number(capture.appVersionCode)!==config.presentationVersionCode||
     capture.data!=='FICTIONAL_SYNTHETIC_ONLY'||capture.status!=='PASS')
   throw Error('Native presentation must match its verified capture version, source commit and synthetic-data evidence.');
+}
+
+// Every selected public app capture must have exactly one evidence pin, and
+// its published bytes must still be identical to the reviewed source asset.
+export async function verifyPublicAssetPins(pins,expectedPaths,readAsset,label='Public capture') {
+ const indexed=new Map(pins.map(pin=>[pin.asset,pin.sha256]));
+ if(indexed.size!==pins.length||indexed.size!==expectedPaths.length||new Set(expectedPaths).size!==expectedPaths.length||expectedPaths.some(path=>!indexed.has(path)))
+  throw Error(label+' evidence does not match the exact asset allowlist');
+ for(const path of expectedPaths){
+  const expected=indexed.get(path);
+  if(!/^[a-f0-9]{64}$/.test(expected)||sha256(await readAsset(path))!==expected)
+   throw Error(label+' SHA-256 pin mismatch: '+path);
+ }
 }
 
 export function validClosedTestingUrl(url) {

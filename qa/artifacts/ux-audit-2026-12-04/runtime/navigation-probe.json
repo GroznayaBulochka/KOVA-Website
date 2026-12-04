@@ -1,0 +1,106 @@
+{
+  "build": "d659b7fc4f1b1f88f6f7",
+  "result": "PASS",
+  "cases": 0,
+  "findings": [],
+  "navigation": [
+    {
+      "lang": "yue",
+      "width": 1440,
+      "timeline": [
+        {
+          "phase": "initial",
+          "hash": "#features",
+          "active": "product",
+          "top": 100,
+          "headerBottom": 80,
+          "y": 3759,
+          "ready": false,
+          "phone": null
+        },
+        {
+          "phase": "enhanced",
+          "hash": "#features",
+          "active": "features",
+          "top": 100,
+          "headerBottom": 80,
+          "y": 3759,
+          "ready": true,
+          "phone": "home"
+        },
+        {
+          "phase": "200ms",
+          "hash": "#features",
+          "active": "features",
+          "top": 100,
+          "headerBottom": 80,
+          "y": 3759,
+          "ready": true,
+          "phone": "home"
+        },
+        {
+          "phase": "1s",
+          "hash": "#features",
+          "active": "features",
+          "top": 100,
+          "headerBottom": 80,
+          "y": 3759,
+          "ready": true,
+          "phone": "home"
+        }
+      ]
+    },
+    {
+      "lang": "yue",
+      "width": 390,
+      "timeline": [
+        {
+          "phase": "initial",
+          "hash": "#features",
+          "active": "product",
+          "top": 100,
+          "headerBottom": 76,
+          "y": 4493,
+          "ready": false,
+          "phone": null
+        },
+        {
+          "phase": "enhanced",
+          "hash": "#features",
+          "active": "features",
+          "top": 100,
+          "headerBottom": 76,
+          "y": 4493,
+          "ready": true,
+          "phone": "home"
+        },
+        {
+          "phase": "200ms",
+          "hash": "#features",
+          "active": "features",
+          "top": 100,
+          "headerBottom": 76,
+          "y": 4493,
+          "ready": true,
+          "phone": "home"
+        },
+        {
+          "phase": "1s",
+          "hash": "#features",
+          "active": "features",
+          "top": 100,
+          "headerBottom": 76,
+          "y": 4493,
+          "ready": true,
+          "phone": "home"
+        }
+      ]
+    }
+  ],
+  "screenshots": [],
+  "errors": [],
+  "missing": [],
+  "external": [],
+  "details": [],
+  "scope": "Real Chromium isolated contexts; public artifact served locally with generated CSP; no third-party playback, no real device or screen-reader certification."
+}

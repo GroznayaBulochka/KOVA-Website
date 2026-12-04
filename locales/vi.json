@@ -17,7 +17,7 @@
     "projectStatus": "Kiểm tra trạng thái dự án",
     "watchVideo": "Xem ứng dụng",
     "pauseVideo": "Tạm dừng",
-    "playVideo": "Chơi",
+    "playVideo": "Phát",
     "releaseNote": "Đợt thử nghiệm alpha kín của KOVA trên Google Play dành cho điện thoại và chỉ mở cho các tài khoản đã được duyệt.",
     "trustPrivacy": "Quyền riêng tư là trên hết",
     "trustPrivacyCopy": "Cơ sở dữ liệu cục bộ, không tải lên tự động",
@@ -85,8 +85,8 @@
     "galleryHint": "Chạm vào nút đang hoạt động trên màn hình hoặc chọn một màn hình trong danh sách.",
     "secureLocalCopy": "Cơ sở dữ liệu được mã hóa trên thiết bị của bạn",
     "projectKicker": "Bản phát hành đầu tiên",
-    "projectHeading": "Một cơ sở miễn phí. Thêm với Premium.",
-    "projectCopy": "KOVA: Money & Budget sắp có mặt trên Android với đế miễn phí và Premium tùy chọn. Tải xuống và bán hàng công khai chưa có sẵn.",
+    "projectHeading": "Tính năng cơ bản miễn phí. Nhiều hơn với Premium.",
+    "projectCopy": "KOVA: Money & Budget đang được phát triển cho Android với các tính năng cơ bản miễn phí và Premium tùy chọn. Tải xuống công khai và bán ứng dụng chưa được triển khai.",
     "availability": "Tính khả dụng của ứng dụng",
     "roadmapLink": "Những gì chúng tôi đang làm",
     "updatesLink": "Cập nhật gần đây",
@@ -102,7 +102,7 @@
     "faqEstimateQ": "Các dự báo và số tiền lương ròng có được đảm bảo không?",
     "faqEstimateA": "Không. Chúng là những ước tính dựa trên dữ liệu và cấu hình được ghi lại. Chúng có thể khác với các khoản thanh toán thực tế và không thay thế các tài liệu của người sử dụng lao động hoặc lời khuyên cá nhân.",
     "faqWebsiteQ": "Trang web này có thể truy cập tài chính của tôi không?",
-    "faqWebsiteA": "Phân tích trang web và cookie phân tích đã bị tắt. Trang web không thể truy cập dữ liệu tài chính trong ứng dụng.",
+    "faqWebsiteA": "Phân tích trang web và cookie phân tích đã bị tắt. Trang web không thể truy cập dữ liệu tài chính trong ứng dụng. Trình phát YouTube chỉ kết nối với Google sau khi bạn nhấn nút. Sau đó, YouTube có thể sử dụng cookie hoặc lưu dữ liệu trong trình duyệt của bạn.",
     "altHome": "KOVA: Tài chính của bạn hôm nay — Dữ liệu minh họa hư cấu",
     "deviceTablet": "Máy tính bảng",
     "altTablet": "Máy tính bảng — KOVA: Tài chính của bạn hôm nay — Dữ liệu minh họa hư cấu",
@@ -114,12 +114,12 @@
     "navigation": "Điều hướng chính",
     "pageTitle": "KOVA — tài chính ở một nơi",
     "faqFreeQ": "KOVA có miễn phí không?",
-    "faqFreeA": "KOVA Premium · Đăng ký tùy chọn cho các công cụ cục bộ nâng cao. Tài chính hàng ngày, hồ sơ và bản sao lưu của bạn vẫn miễn phí. Không cần tài khoản KOVA. Các bản ghi, tính năng cơ bản, bản sao lưu và xuất thông thường của bạn vẫn có sẵn khi Pro kết thúc.",
+    "faqFreeA": "Có. Các tính năng quản lý tài chính hằng ngày cơ bản, sao lưu và xuất dữ liệu đều miễn phí, không cần tài khoản KOVA. KOVA Premium tùy chọn (còn được gọi là Pro) cung cấp các công cụ cục bộ nâng cao. Khi gói đăng ký kết thúc, bạn vẫn có thể truy cập dữ liệu đã lưu, các tính năng cơ bản, sao lưu và xuất dữ liệu thông thường.",
     "tourNote": "Các màn hình thật của ứng dụng với dữ liệu hư cấu. Bản xem trước chỉ hỗ trợ một số thao tác chuyển màn hình và không lưu dữ liệu.",
     "tourChapters": "Chọn màn hình tham quan",
     "factAndroid": "Android 7.0+",
-    "factOffline": "Cơ sở miễn phí",
-    "factAccount": "Tùy chọn Premium",
+    "factOffline": "Tính năng cơ bản miễn phí",
+    "factAccount": "Premium tùy chọn",
     "faqBackupQ": "Làm cách nào để bảo vệ dữ liệu của tôi hoặc thay đổi điện thoại?",
     "faqBackupA": "Bản sao lưu thủ công có mật khẩu chứa các bản ghi được hỗ trợ và ghi chú cùng ảnh, tệp được nhúng. Khóa cài đặt, cài đặt tiện ích và hộp thông báo không được sao lưu. Liên kết tới tệp trong kho hoặc ảnh hóa đơn không chứa bản gốc; hãy lưu riêng. Ghi chú xuất riêng (ví dụ TXT hoặc ZIP) hay hóa đơn PDF không được bảo vệ bằng mật khẩu sao lưu. Kiểm tra nội dung, tệp đính kèm và người nhận trước khi chia sẻ. Sau khi xác nhận, quá trình nhập sẽ thay thế dữ liệu được hỗ trợ của cấu hình đã chọn; giữ một bản sao trước đó và kiểm tra tệp cũng như hồ sơ đích.",
     "faqOcrQ": "Quét biên nhận có hoạt động ngoại tuyến không?",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "Đặt giới hạn cho từng danh mục. Kiểm tra số tiền đã dùng và còn lại trong kỳ hiện tại.",
     "aboutIncomeTitle": "Ghi chép giờ làm",
     "aboutIncomeCopy": "Pro · Ghi giờ làm và mức lương để ước tính thu nhập. Số tiền ước tính có thể khác với lương thực tế.",
-    "aboutPrivacy": "Dữ liệu tài chính nằm trên thiết bị này. Không cần tài khoản đám mây KOVA, đăng ký hay đồng bộ tài chính lên đám mây. Khôi phục séc mua hàng bằng Google Play. Nó không khôi phục hoặc đồng bộ hóa hồ sơ tài chính. Premium áp dụng trên các cấu hình cục bộ trong quá trình cài đặt này. Việc cài đặt lại và thiết bị khác yêu cầu kiểm tra mua hàng riêng. Thay đổi gói của bạn có sẵn thông qua Google Play.",
+    "aboutPrivacy": "Dữ liệu tài chính lưu trên thiết bị của bạn. Không cần tài khoản đám mây KOVA hoặc đăng ký tài khoản. Google Play xác minh giao dịch mua và khôi phục quyền truy cập Premium, nhưng không khôi phục hoặc đồng bộ dữ liệu tài chính. Premium áp dụng cho các hồ sơ cục bộ trong lần cài đặt này. Cài đặt lại hoặc dùng thiết bị khác cần xác minh giao dịch mua riêng. Quản lý gói đăng ký trong Google Play.",
     "aboutAction": "Mở bản xem trước các màn hình",
     "gmailCompose": "Soạn thư trong Gmail",
     "followLaunch": "Tham gia thử nghiệm alpha",
@@ -146,7 +146,7 @@
     "workScreenNote": "Dữ liệu minh họa hư cấu · Pro · EN · USD · 2026-12-04",
     "plansKicker": "Dự kiến phát hành lần đầu",
     "plansTitle": "Chức năng Free và Premium",
-    "plansCopy": "Bản beta có thể có lỗi. Quyền của người tiêu dùng được bảo đảm. Phân tích cần đủ dữ liệu. Thuế chỉ áp dụng cho quốc gia và năm được hỗ trợ. Không đồng bộ đám mây.",
+    "plansCopy": "Phiên bản thử nghiệm có thể có lỗi. Quyền của người tiêu dùng được bảo đảm. Phân tích cần đủ dữ liệu. Thuế chỉ áp dụng cho quốc gia và năm được hỗ trợ. Không đồng bộ đám mây.",
     "planFreeTitle": "KOVA Free",
     "planFreeCopy": "Ghi lại hàng ngày và kiểm soát dữ liệu của riêng bạn. Khi được cấp quyền tùy chọn truy cập thông báo Android, KOVA nhận diện một số khoản thanh toán ngay trên thiết bị. Bạn tự kiểm tra và xác nhận từng đề xuất.",
     "planFreeOne": "Tài khoản, giao dịch và danh mục",
@@ -197,7 +197,22 @@
     "wearShotShopping": "Danh sách mua sắm",
     "wearShotTasks": "Công việc",
     "wearShotWork": "Công việc",
-    "wearHomeAlt": "Màn hình chính của KOVA trên đồng hồ Wear OS"
+    "wearHomeAlt": "Màn hình chính của KOVA trên đồng hồ Wear OS",
+    "videoPlay": "Phát video",
+    "videoPrivacy": "Trình phát YouTube chỉ kết nối với Google sau khi bạn nhấn nút. Sau đó, YouTube có thể sử dụng cookie hoặc lưu dữ liệu trong trình duyệt của bạn.",
+    "videoWatch": "Xem trên YouTube",
+    "videoFrameTitle": "KOVA — video giới thiệu ứng dụng trên YouTube",
+    "wearGalleryTitle": "Màn hình",
+    "galleryTitle": "Màn hình ứng dụng",
+    "videoStop": "Đóng trình phát",
+    "videoKicker": "Video",
+    "videoTitle": "Xem KOVA hoạt động như thế nào",
+    "videoCopy": "Xem video giới thiệu ngắn về ứng dụng KOVA.",
+    "videoAction": "Xem video",
+    "featurePreviewHint": "Di chuột qua hoặc chọn một tính năng để xem màn hình và mô tả của tính năng đó.",
+    "featurePreviewNote": "Dữ liệu minh họa hư cấu",
+    "featurePaymentPreviewNote": "Màn hình mẫu gợi ý thanh toán · Dữ liệu hư cấu · EN · PLN",
+    "videoUnavailable": "Hiện chưa thể phát video trực tiếp trên trang web này. Bạn có thể xem video trên YouTube."
   },
   "slides": [
     {
@@ -352,7 +367,7 @@
         ],
         [
           "Chia sẻ buổi ra mắt",
-          "Xuất bản bản xem trước và tiến trình ứng dụng trên các kênh KOVA hiện có. Khi bản phát hành được phê duyệt và có sẵn, hãy thay thế liên kết khởi chạy bằng liên kết Google Play chính thức."
+          "Chúng tôi chia sẻ bản xem trước ứng dụng và tiến độ phát triển trên các kênh của KOVA. Khi bản phát hành công khai được phê duyệt và có sẵn, liên kết thử nghiệm alpha sẽ được thay bằng liên kết trang ứng dụng công khai trên Google Play."
         ],
         [
           "KOVA trên đồng hồ",
@@ -394,7 +409,7 @@
         ],
         [
           "Trang web này là riêng biệt",
-          "Phân tích trang web và cookie phân tích đã tắt. Trang có thể ghi nhớ ngôn ngữ nhưng không truy cập được hồ sơ tài chính trong ứng dụng. Nếu bạn tự chọn chế độ sáng hoặc tối, tùy chọn đó được lưu cục bộ trong trình duyệt. Chế độ tự động không lưu tùy chọn giao diện."
+          "Phân tích trang web và cookie phân tích đã tắt. Trang có thể ghi nhớ ngôn ngữ nhưng không truy cập được hồ sơ tài chính trong ứng dụng. Nếu bạn tự chọn chế độ sáng hoặc tối, tùy chọn đó được lưu cục bộ trong trình duyệt. Chế độ tự động không lưu tùy chọn giao diện. Trình phát YouTube chỉ kết nối với Google sau khi bạn nhấn nút. Sau đó, YouTube có thể sử dụng cookie hoặc lưu dữ liệu trong trình duyệt của bạn."
         ],
         [
           "Báo cáo an toàn",
@@ -588,7 +603,7 @@
     "terms": "Điều khoản sử dụng",
     "cookies": "Cookie",
     "analyticsTitle": "Quyền riêng tư trên trang web này",
-    "analyticsCopy": "Phân tích trang web và cookie phân tích đã tắt. Trang có thể ghi nhớ ngôn ngữ nhưng không truy cập được hồ sơ tài chính trong ứng dụng. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app."
+    "analyticsCopy": "Phân tích trang web và cookie phân tích đã tắt. Trang có thể ghi nhớ ngôn ngữ nhưng không truy cập được hồ sơ tài chính trong ứng dụng. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. Trình phát YouTube chỉ kết nối với Google sau khi bạn nhấn nút. Sau đó, YouTube có thể sử dụng cookie hoặc lưu dữ liệu trong trình duyệt của bạn."
   },
   "review": "KOVA · DRAFT · Đang chờ xác nhận của chủ sở hữu trước khi xuất bản. Phạm vi Free và Pro, đăng ký và hủy Google Play, giới hạn beta và quyền của bạn.",
   "seo": {
@@ -627,5 +642,5 @@
     "language": "Ngôn ngữ trang web",
     "pendingDecision": "Đang chờ xác nhận của chủ sở hữu trước khi xuất bản"
   },
-  "cookies": "<section data-doc-lang=\"vi\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Tính năng phân tích đã tắt.</h1><p>Trang web không chạy Google Analytics hoặc cookie phân tích, ngay cả khi bạn đã đồng ý trước đó.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Chúng tôi ghi nhớ ngôn ngữ bạn chọn. Cookie kỹ thuật cũng có thể ghi nhớ rằng tính năng phân tích đã tắt.</p><p data-theme-preference-disclosure>Nếu bạn tự chọn chế độ sáng hoặc tối, tùy chọn đó được lưu cục bộ trong trình duyệt. Chế độ tự động không lưu tùy chọn giao diện.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Cookie phân tích cũ được xóa vào lần truy cập tiếp theo. Việc này không xóa dữ liệu đã gửi cho Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=vi\" data-shell-label=\"privacy\">Chính sách bảo mật</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"vi\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Tính năng phân tích đã tắt.</h1><p>Trang web không chạy Google Analytics hoặc cookie phân tích, ngay cả khi bạn đã đồng ý trước đó.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Chúng tôi ghi nhớ ngôn ngữ bạn chọn. Cookie kỹ thuật cũng có thể ghi nhớ rằng tính năng phân tích đã tắt.</p><p data-theme-preference-disclosure>Nếu bạn tự chọn chế độ sáng hoặc tối, tùy chọn đó được lưu cục bộ trong trình duyệt. Chế độ tự động không lưu tùy chọn giao diện.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Cookie phân tích cũ được xóa vào lần truy cập tiếp theo. Việc này không xóa dữ liệu đã gửi cho Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>Trình phát YouTube chỉ kết nối với Google sau khi bạn nhấn nút. Sau đó, YouTube có thể sử dụng cookie hoặc lưu dữ liệu trong trình duyệt của bạn.</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=vi\" data-shell-label=\"privacy\">Chính sách bảo mật</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

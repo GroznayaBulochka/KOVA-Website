@@ -1,0 +1,56 @@
+{
+  "schema": "native-component-preview-v1",
+  "status": "PASS",
+  "data": "FICTIONAL_SYNTHETIC_ONLY",
+  "capturedAt": "2026-12-04",
+  "scope": "Independent DetectedPaymentsContent component render on an Android QA emulator. Not the ordinary main-activity route or the coherent EN/USD demonstration ledger; theme examples intentionally differ in their fictional entries and font scale.",
+  "captureMethod": "Compose captureToImage() of payment-test-viewport; original PNG bytes retained",
+  "component": "com.kova.budget.ui.Budget.DetectedPaymentsContent",
+  "language": "en-US",
+  "exampleCurrency": "PLN",
+  "actualDeviceNotificationsRead": false,
+  "financialRecordsWritten": false,
+  "paymentsExecuted": 0,
+  "fixture": "Constructed in-memory pending DetectedPaymentEntity records with qa-* IDs and fictional merchant names; click callbacks only update test-local lists and in-memory state.",
+  "appEvidence": {
+    "artifactDirectory": "KOVA-App/.artifacts/detected-payments-ui-1796344794003",
+    "testSource": "KOVA-App/app/src/androidTest/java/com/kova/budget/automation/DetectedPaymentLayoutDeviceTest.kt",
+    "testSourceSha256": "04eaeb20854626c4d9cb7c7273a66197941acfd51dc7d440770bb648fdc03794",
+    "testLog": "test-20261204T010212.log",
+    "testLogSha256": "22f23096038e31617c1d2013335a572566355d02727f8463218463e95ecbaef3",
+    "testResult": "OK (2 tests)",
+    "appApkSha256": "656252d4291b0c97b2d9e460b23bf754e98f5289b6edcac6cccf3af9a169cd7b",
+    "testApkSha256": "eb68d6518f2aa9d1064df2adda931d01b6b0028be3e02c97e84f0b8087d91d9d"
+  },
+  "screenshots": [
+    {
+      "theme": "dark",
+      "source": "dark-large.png",
+      "asset": "assets/features/current-20261204-dark-payment-suggestions.png",
+      "sha256": "cf263e893dbce3c43941c2fe66b5f3ed7cd5dce2ca54afbb6335a69cf23376f9",
+      "width": 800,
+      "height": 1920,
+      "fontScale": 1.6,
+      "pendingFixtureCount": 1,
+      "edited": false
+    },
+    {
+      "theme": "light",
+      "source": "light-narrow.png",
+      "asset": "assets/features/current-20261204-light-payment-suggestions.png",
+      "sha256": "0648687b8e21f556353252191afeb7d9345499931ac83162c5f6c2171c35ac3f",
+      "width": 800,
+      "height": 1920,
+      "fontScale": 1,
+      "pendingFixtureCount": 3,
+      "edited": false
+    }
+  ],
+  "derivativeMethod": "Sharp proportional resize, WebP quality 90, original unchanged",
+  "derivatives": [
+    {"asset":"assets/features/thumbs/current-20261204-dark-payment-suggestions-360.webp","theme":"dark","width":360,"height":864,"sha256":"589ab4707b1793190459d6f6da128667f3c863ad407e372732de60c5579ef892"},
+    {"asset":"assets/features/thumbs/current-20261204-dark-payment-suggestions-720.webp","theme":"dark","width":720,"height":1728,"sha256":"d9af0568cd23f32f8b943136d94512505ac34305a4beb0db97267bab756532a6"},
+    {"asset":"assets/features/thumbs/current-20261204-light-payment-suggestions-360.webp","theme":"light","width":360,"height":864,"sha256":"306fadb40d8ee40da1babaaf77b7d159d933ab8ce730a7c62371a4b9b47d9c01"},
+    {"asset":"assets/features/thumbs/current-20261204-light-payment-suggestions-720.webp","theme":"light","width":720,"height":1728,"sha256":"f5fd3156ff294710a67a2213d5012e73861a416aef8f2460f3e707fae44ccfc6"}
+  ]
+}

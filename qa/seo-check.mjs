@@ -4,7 +4,7 @@ import {resolve} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {createHash} from 'node:crypto';
 import vm from 'node:vm';
-import {pages,languages,file,urlPath,prepareRenderer,sitemap,robots,noindexPages,seoLocales,hreflang} from '../scripts/seo.mjs';
+import {pages,languages,file,urlPath,prepareRenderer,sitemap,robots,noindexPages,seoLocales,hreflang,escape} from '../scripts/seo.mjs';
 const root=fileURLToPath(new URL('..',import.meta.url));
 const read=name=>readFile(resolve(root,name),'utf8');
 const origin=JSON.parse(await read('release-config.json')).canonicalOrigin;
@@ -15,6 +15,9 @@ const output=resolve(root,'qa/artifacts/seo-2026-10-22');await mkdir(output,{rec
 const results=[],pins=[];let localReferences=0;
 const check=(name,fn)=>{fn();results.push(name);};
 const productionRenderer=await prepareRenderer(new URL('../',import.meta.url));
+const landingSource=await read('landing.js'),homeContext={window:{}};
+vm.runInNewContext(landingSource.slice(landingSource.indexOf('  const dictionaries'),landingSource.indexOf('  const videoSlides'))+';this.home=dictionaries;',homeContext);
+const homeCopy=Object.fromEntries(await Promise.all(languages.map(async lang=>[lang,homeContext.home[lang]||JSON.parse(await read('locales/'+lang+'.json')).home])));
 const titles=new Set(),descriptions=new Set();
 const find=(html,pattern)=>{const m=pattern.exec(html);assert.ok(m,pattern.toString());return m[1];};
 for(const page of pages)for(const lang of languages){
@@ -56,6 +59,15 @@ for(const page of pages)for(const lang of languages){
   assert.ok(schema['@graph'].some(n=>n.url===origin+urlPath(page,lang)&&n.inLanguage===lang));
   assert.ok(!/aggregateRating|ratingValue|downloadUrl|offers|SearchAction/.test(JSON.stringify(schema)));
   assert.ok(!html.includes('rel="preconnect"'));
+ });
+ if(page==='index')check(name+': source-marked accessible labels are localized before JS',()=>{
+  const labels=[...html.matchAll(/<[a-z][a-z0-9]*\b[^>]*\bdata-i18n-aria="([^"]+)"[^>]*>/g)];
+  assert.ok(labels.length>0,'Expected accessible presentation control labels');
+  for(const [tag,key] of labels){
+   const expected=homeCopy[lang][key];
+   assert.ok(expected?.trim(),`${lang}/${key}: localized label`);
+   assert.ok(tag.includes(`aria-label="${escape(expected)}"`),`${lang}/${key}: correctly rendered accessible label`);
+  }
  });
  check(name+': visible content exists without JS',()=>{
   const main=find(html,/<main\b[^>]*>([\s\S]*?)<\/main>/);

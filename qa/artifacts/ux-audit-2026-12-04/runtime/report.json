@@ -1,0 +1,5445 @@
+{
+  "build": "663e73da000bc67f0738",
+  "result": "PASS",
+  "cases": 85,
+  "featurePanels": 248,
+  "featureDetails": [
+    {
+      "lang": "pl",
+      "width": 320,
+      "id": "expenses",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5353,
+        280,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pl",
+      "width": 320,
+      "id": "budgets",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5353,
+        280,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pl",
+      "width": 320,
+      "id": "goals",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5353,
+        280,
+        693.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pl",
+      "width": 320,
+      "id": "accounts",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5353,
+        280,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pl",
+      "width": 320,
+      "id": "payments",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5353,
+        280,
+        758.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pl",
+      "width": 320,
+      "id": "work",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5353,
+        280,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pl",
+      "width": 320,
+      "id": "calendar",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5353,
+        280,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pl",
+      "width": 320,
+      "id": "reports",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5353,
+        280,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "zh",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5032.6,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "zh",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5032.6,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "zh",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5032.6,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "zh",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5032.6,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "zh",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5032.6,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "zh",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5032.6,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "zh",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5032.6,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "zh",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5032.6,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "yue",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        4998.4,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "yue",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        4998.4,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "yue",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        4998.4,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "yue",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        4998.4,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "yue",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        4998.4,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "yue",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        4998.4,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "yue",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        4998.4,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "yue",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        4998.4,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "es",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5435,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "es",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5435,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "es",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5435,
+        320,
+        683.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "es",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5435,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "es",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5435,
+        320,
+        699.5
+      ],
+      "valid": true
+    },
+    {
+      "lang": "es",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5435,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "es",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5435,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "es",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5435,
+        320,
+        683.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "id": "expenses",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5211.2,
+        280,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "id": "budgets",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5211.2,
+        280,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "id": "goals",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5211.2,
+        280,
+        693.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "id": "accounts",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5211.2,
+        280,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "id": "payments",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5211.2,
+        280,
+        732
+      ],
+      "valid": true
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "id": "work",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5211.2,
+        280,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "id": "calendar",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5211.2,
+        280,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "en",
+      "width": 320,
+      "id": "reports",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5211.2,
+        280,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ar",
+      "width": 320,
+      "id": "expenses",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        4944.5,
+        280,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ar",
+      "width": 320,
+      "id": "budgets",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        4944.5,
+        280,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ar",
+      "width": 320,
+      "id": "goals",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        4944.5,
+        280,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ar",
+      "width": 320,
+      "id": "accounts",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        4944.5,
+        280,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ar",
+      "width": 320,
+      "id": "payments",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        4944.5,
+        280,
+        683.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ar",
+      "width": 320,
+      "id": "work",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        4944.5,
+        280,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ar",
+      "width": 320,
+      "id": "calendar",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        4944.5,
+        280,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ar",
+      "width": 320,
+      "id": "reports",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        4944.5,
+        280,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "hi",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5223.9,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "hi",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5223.9,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "hi",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5223.9,
+        320,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "hi",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5223.9,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "hi",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5223.9,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "hi",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5223.9,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "hi",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5223.9,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "hi",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5223.9,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "bn",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5270.6,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "bn",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5270.6,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "bn",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5270.6,
+        320,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "bn",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5270.6,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "bn",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5270.6,
+        320,
+        683.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "bn",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5270.6,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "bn",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5270.6,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "bn",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5270.6,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pt",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pt",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pt",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        683.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pt",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pt",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        732
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pt",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pt",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pt",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        683.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ru",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5509.1,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ru",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5509.1,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ru",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5509.1,
+        320,
+        683.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ru",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5509.1,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ru",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5509.1,
+        320,
+        758.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ru",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5509.1,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ru",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5509.1,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ru",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5509.1,
+        320,
+        683.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "uk",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5423.1,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "uk",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5423.1,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "uk",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5423.1,
+        320,
+        683.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "uk",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5423.1,
+        320,
+        683.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "uk",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5423.1,
+        320,
+        699.5
+      ],
+      "valid": true
+    },
+    {
+      "lang": "uk",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5423.1,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "uk",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5423.1,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "uk",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5423.1,
+        320,
+        683.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ja",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5235.3,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ja",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5235.3,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ja",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5235.3,
+        320,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ja",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5235.3,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ja",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5235.3,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ja",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5235.3,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ja",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5235.3,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ja",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5235.3,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pnb",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5170.6,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pnb",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5170.6,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pnb",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5170.6,
+        320,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pnb",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5170.6,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pnb",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5170.6,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pnb",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5170.6,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pnb",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5170.6,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "pnb",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5170.6,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "jv",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5381.5,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "jv",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5381.5,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "jv",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5381.5,
+        320,
+        693.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "jv",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5381.5,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "jv",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5381.5,
+        320,
+        683.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "jv",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5381.5,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "jv",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5381.5,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "jv",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5381.5,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ko",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5157.8,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ko",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5157.8,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ko",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5157.8,
+        320,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ko",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5157.8,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ko",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5157.8,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ko",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5157.8,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ko",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5157.8,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ko",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5157.8,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "de",
+      "width": 320,
+      "id": "expenses",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5474.5,
+        280,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "de",
+      "width": 320,
+      "id": "budgets",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5474.5,
+        280,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "de",
+      "width": 320,
+      "id": "goals",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5474.5,
+        280,
+        693.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "de",
+      "width": 320,
+      "id": "accounts",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5474.5,
+        280,
+        693.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "de",
+      "width": 320,
+      "id": "payments",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5474.5,
+        280,
+        758.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "de",
+      "width": 320,
+      "id": "work",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5474.5,
+        280,
+        673.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "de",
+      "width": 320,
+      "id": "calendar",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5474.5,
+        280,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "de",
+      "width": 320,
+      "id": "reports",
+      "layout": [
+        320,
+        320
+      ],
+      "geometry": [
+        20,
+        5474.5,
+        280,
+        693.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5456.8,
+        320,
+        604.8
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5456.8,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5456.8,
+        320,
+        709.8
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5456.8,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5456.8,
+        320,
+        732
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5456.8,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5456.8,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5456.8,
+        320,
+        709.8
+      ],
+      "valid": true
+    },
+    {
+      "lang": "te",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5452,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "te",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5452,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "te",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5452,
+        320,
+        693.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "te",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5452,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "te",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5452,
+        320,
+        683.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "te",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5452,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "te",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5452,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "te",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5452,
+        320,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5205.9,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5205.9,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5205.9,
+        320,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5205.9,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5205.9,
+        320,
+        631.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5205.9,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5205.9,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5205.9,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "tr",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5342.4,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "tr",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5342.4,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "tr",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5342.4,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "tr",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5342.4,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "tr",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5342.4,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "tr",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5342.4,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "tr",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5342.4,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "tr",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5342.4,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ur",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5197.8,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ur",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5197.8,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ur",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5197.8,
+        320,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ur",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5197.8,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ur",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5197.8,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ur",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5197.8,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ur",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5197.8,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ur",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5197.8,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "vi",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5357.4,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "vi",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5357.4,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "vi",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5357.4,
+        320,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "vi",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5357.4,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "vi",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5357.4,
+        320,
+        699.5
+      ],
+      "valid": true
+    },
+    {
+      "lang": "vi",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5357.4,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "vi",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5357.4,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "vi",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5357.4,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        6187.8,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        6187.8,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        6187.8,
+        320,
+        762.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        6187.8,
+        320,
+        736.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        6187.8,
+        320,
+        842.6
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        6187.8,
+        320,
+        716.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        6187.8,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        6187.8,
+        320,
+        762.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        732
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5350,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fa",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5242.2,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fa",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5242.2,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fa",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5242.2,
+        320,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fa",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5242.2,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fa",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5242.2,
+        320,
+        657.3
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fa",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5242.2,
+        320,
+        588.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fa",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5242.2,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fa",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5242.2,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "sw",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5398.2,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "sw",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5398.2,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "sw",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5398.2,
+        320,
+        693.9
+      ],
+      "valid": true
+    },
+    {
+      "lang": "sw",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5398.2,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "sw",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5398.2,
+        320,
+        732
+      ],
+      "valid": true
+    },
+    {
+      "lang": "sw",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5398.2,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "sw",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5398.2,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "sw",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5398.2,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ms",
+      "width": 360,
+      "id": "expenses",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5412.2,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ms",
+      "width": 360,
+      "id": "budgets",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5412.2,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ms",
+      "width": 360,
+      "id": "goals",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5412.2,
+        320,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ms",
+      "width": 360,
+      "id": "accounts",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5412.2,
+        320,
+        641.4
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ms",
+      "width": 360,
+      "id": "payments",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5412.2,
+        320,
+        732
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ms",
+      "width": 360,
+      "id": "work",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5412.2,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ms",
+      "width": 360,
+      "id": "calendar",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5412.2,
+        320,
+        615.2
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ms",
+      "width": 360,
+      "id": "reports",
+      "layout": [
+        360,
+        360
+      ],
+      "geometry": [
+        20,
+        5412.2,
+        320,
+        667.7
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 1440,
+      "id": "expenses",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 1440,
+      "id": "budgets",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 1440,
+      "id": "goals",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 1440,
+      "id": "accounts",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 1440,
+      "id": "payments",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 1440,
+      "id": "work",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 1440,
+      "id": "calendar",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "it",
+      "width": 1440,
+      "id": "reports",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 1440,
+      "id": "expenses",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 1440,
+      "id": "budgets",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 1440,
+      "id": "goals",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 1440,
+      "id": "accounts",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 1440,
+      "id": "payments",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 1440,
+      "id": "work",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 1440,
+      "id": "calendar",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "fr",
+      "width": 1440,
+      "id": "reports",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4154.1,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 1440,
+      "id": "expenses",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4421.6,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 1440,
+      "id": "budgets",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4421.6,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 1440,
+      "id": "goals",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4421.6,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 1440,
+      "id": "accounts",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4421.6,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 1440,
+      "id": "payments",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4421.6,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 1440,
+      "id": "work",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4421.6,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 1440,
+      "id": "calendar",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4421.6,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "ta",
+      "width": 1440,
+      "id": "reports",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4421.6,
+        733.2,
+        591.1
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 1440,
+      "id": "expenses",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4125.3,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 1440,
+      "id": "budgets",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4125.3,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 1440,
+      "id": "goals",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4125.3,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 1440,
+      "id": "accounts",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4125.3,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 1440,
+      "id": "payments",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4125.3,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 1440,
+      "id": "work",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4125.3,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 1440,
+      "id": "calendar",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4125.3,
+        733.2,
+        570
+      ],
+      "valid": true
+    },
+    {
+      "lang": "mr",
+      "width": 1440,
+      "id": "reports",
+      "layout": [
+        1440,
+        1440
+      ],
+      "geometry": [
+        606.8,
+        4125.3,
+        733.2,
+        570
+      ],
+      "valid": true
+    }
+  ],
+  "findings": [],
+  "navigation": [
+    {
+      "lang": "yue",
+      "width": 1440,
+      "timeline": [
+        {
+          "phase": "initial",
+          "hash": "#features",
+          "active": "product",
+          "top": 100,
+          "headerBottom": 80,
+          "y": 3759,
+          "ready": false,
+          "phone": null
+        },
+        {
+          "phase": "enhanced",
+          "hash": "#features",
+          "active": "features",
+          "top": 100,
+          "headerBottom": 80,
+          "y": 3759,
+          "ready": true,
+          "phone": "home"
+        },
+        {
+          "phase": "200ms",
+          "hash": "#features",
+          "active": "features",
+          "top": 100,
+          "headerBottom": 80,
+          "y": 3759,
+          "ready": true,
+          "phone": "home"
+        },
+        {
+          "phase": "1s",
+          "hash": "#features",
+          "active": "features",
+          "top": 100,
+          "headerBottom": 80,
+          "y": 3759,
+          "ready": true,
+          "phone": "home"
+        }
+      ]
+    },
+    {
+      "lang": "yue",
+      "width": 390,
+      "timeline": [
+        {
+          "phase": "initial",
+          "hash": "#features",
+          "active": "product",
+          "top": 100,
+          "headerBottom": 76,
+          "y": 4497,
+          "ready": false,
+          "phone": null
+        },
+        {
+          "phase": "enhanced",
+          "hash": "#features",
+          "active": "features",
+          "top": 100,
+          "headerBottom": 76,
+          "y": 4497,
+          "ready": true,
+          "phone": "home"
+        },
+        {
+          "phase": "200ms",
+          "hash": "#features",
+          "active": "features",
+          "top": 100,
+          "headerBottom": 76,
+          "y": 4497,
+          "ready": true,
+          "phone": "home"
+        },
+        {
+          "phase": "1s",
+          "hash": "#features",
+          "active": "features",
+          "top": 100,
+          "headerBottom": 76,
+          "y": 4497,
+          "ready": true,
+          "phone": "home"
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    "qa/artifacts/ux-audit-2026-12-04/runtime/privacy-360-pl.png",
+    "qa/artifacts/ux-audit-2026-12-04/runtime/contact-768-en.png",
+    "qa/artifacts/ux-audit-2026-12-04/runtime/project-1440-ru.png",
+    "qa/artifacts/ux-audit-2026-12-04/runtime/features-1440-pl.png",
+    "qa/artifacts/ux-audit-2026-12-04/runtime/video-demo-1440-pl.png",
+    "qa/artifacts/ux-audit-2026-12-04/runtime/plans-1440-pl.png",
+    "qa/artifacts/ux-audit-2026-12-04/runtime/features-390-pl.png",
+    "qa/artifacts/ux-audit-2026-12-04/runtime/video-demo-390-pl.png",
+    "qa/artifacts/ux-audit-2026-12-04/runtime/plans-390-pl.png"
+  ],
+  "errors": [],
+  "missing": [],
+  "external": [],
+  "details": [
+    {
+      "page": "index",
+      "lang": "pl",
+      "width": 360,
+      "scripts": true,
+      "h1": "Budżet i wydatki\nw telefonie.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "status",
+      "lang": "pl",
+      "width": 360,
+      "scripts": true,
+      "h1": "Zamknięte testy alfa KOVA",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/status.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "roadmap",
+      "lang": "pl",
+      "width": 360,
+      "scripts": true,
+      "h1": "Plan pierwszego wydania",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/roadmap.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "updates",
+      "lang": "pl",
+      "width": 360,
+      "scripts": true,
+      "h1": "Zmiany w aplikacji",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/updates.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "security",
+      "lang": "pl",
+      "width": 360,
+      "scripts": true,
+      "h1": "Dane finansowe na urządzeniu.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/security.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "contact",
+      "lang": "pl",
+      "width": 360,
+      "scripts": true,
+      "h1": "Kontakt z zespołem",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/contact.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "delete-account",
+      "lang": "pl",
+      "width": 360,
+      "scripts": true,
+      "h1": "Eksport i usuwanie danych lokalnych.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/delete-account.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "privacy",
+      "lang": "pl",
+      "width": 360,
+      "scripts": true,
+      "h1": "Polityka prywatności KOVA — LOCAL FREEMIUM V1 — DRAFT",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/privacy.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "terms",
+      "lang": "pl",
+      "width": 360,
+      "scripts": true,
+      "h1": "Regulamin KOVA — LOCAL FREEMIUM V1 — DRAFT",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/terms.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "cookies",
+      "lang": "pl",
+      "width": 360,
+      "scripts": true,
+      "h1": "Analityka jest wyłączona.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/cookies.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "404",
+      "lang": "pl",
+      "width": 360,
+      "scripts": true,
+      "h1": "Tego adresu nie ma.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "alternates": 0
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "en",
+      "width": 768,
+      "scripts": true,
+      "h1": "Budgets and spending\non your phone.",
+      "layout": [
+        768,
+        768
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "status",
+      "lang": "en",
+      "width": 768,
+      "scripts": true,
+      "h1": "KOVA closed alpha test",
+      "layout": [
+        768,
+        768
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/status-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "roadmap",
+      "lang": "en",
+      "width": 768,
+      "scripts": true,
+      "h1": "Plan for the first release",
+      "layout": [
+        768,
+        768
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/roadmap-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "updates",
+      "lang": "en",
+      "width": 768,
+      "scripts": true,
+      "h1": "Changes in the app",
+      "layout": [
+        768,
+        768
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/updates-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "security",
+      "lang": "en",
+      "width": 768,
+      "scripts": true,
+      "h1": "Financial data on your device.",
+      "layout": [
+        768,
+        768
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/security-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "contact",
+      "lang": "en",
+      "width": 768,
+      "scripts": true,
+      "h1": "Contact the team",
+      "layout": [
+        768,
+        768
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/contact-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "delete-account",
+      "lang": "en",
+      "width": 768,
+      "scripts": true,
+      "h1": "Export and delete local data.",
+      "layout": [
+        768,
+        768
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/delete-account-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "privacy",
+      "lang": "en",
+      "width": 768,
+      "scripts": true,
+      "h1": "KOVA Privacy Policy — LOCAL FREEMIUM V1 — DRAFT",
+      "layout": [
+        768,
+        768
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/privacy-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "terms",
+      "lang": "en",
+      "width": 768,
+      "scripts": true,
+      "h1": "KOVA Terms — LOCAL FREEMIUM V1 — DRAFT",
+      "layout": [
+        768,
+        768
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/terms-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "cookies",
+      "lang": "en",
+      "width": 768,
+      "scripts": true,
+      "h1": "Analityka jest wyłączona.",
+      "layout": [
+        768,
+        768
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/cookies-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "404",
+      "lang": "en",
+      "width": 768,
+      "scripts": true,
+      "h1": "This page isn’t here.",
+      "layout": [
+        768,
+        768
+      ],
+      "metadata": {
+        "alternates": 0
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "ru",
+      "width": 1440,
+      "scripts": true,
+      "h1": "Бюджет и расходы\nв телефоне.",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-ru.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "status",
+      "lang": "ru",
+      "width": 1440,
+      "scripts": true,
+      "h1": "Закрытое альфа-тестирование KOVA",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/status-ru.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "roadmap",
+      "lang": "ru",
+      "width": 1440,
+      "scripts": true,
+      "h1": "План первого выпуска",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/roadmap-ru.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "updates",
+      "lang": "ru",
+      "width": 1440,
+      "scripts": true,
+      "h1": "Изменения в приложении",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/updates-ru.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "security",
+      "lang": "ru",
+      "width": 1440,
+      "scripts": true,
+      "h1": "Финансовые данные на вашем устройстве.",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/security-ru.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "contact",
+      "lang": "ru",
+      "width": 1440,
+      "scripts": true,
+      "h1": "Связь с командой",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/contact-ru.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "delete-account",
+      "lang": "ru",
+      "width": 1440,
+      "scripts": true,
+      "h1": "Экспорт и удаление локальных данных.",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/delete-account-ru.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "privacy",
+      "lang": "ru",
+      "width": 1440,
+      "scripts": true,
+      "h1": "Политика конфиденциальности KOVA — LOCAL FREEMIUM V1 — DRAFT",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/privacy-ru.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "terms",
+      "lang": "ru",
+      "width": 1440,
+      "scripts": true,
+      "h1": "Условия KOVA — LOCAL FREEMIUM V1 — DRAFT",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/terms-ru.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "cookies",
+      "lang": "ru",
+      "width": 1440,
+      "scripts": true,
+      "h1": "Analityka jest wyłączona.",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/cookies-ru.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "404",
+      "lang": "ru",
+      "width": 1440,
+      "scripts": true,
+      "h1": "Такой страницы нет.",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "alternates": 0
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "pl",
+      "width": 320,
+      "scripts": true,
+      "h1": "Budżet i wydatki\nw telefonie.",
+      "layout": [
+        320,
+        320
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "zh",
+      "width": 360,
+      "scripts": true,
+      "h1": "预算与支出\n在手机上管理。",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-zh.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "yue",
+      "width": 360,
+      "scripts": true,
+      "h1": "預算同開支\n喺手機管理。",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-yue.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "es",
+      "width": 360,
+      "scripts": true,
+      "h1": "Presupuestos y gastos\nen tu teléfono.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-es.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "en",
+      "width": 320,
+      "scripts": true,
+      "h1": "Budgets and spending\non your phone.",
+      "layout": [
+        320,
+        320
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "ar",
+      "width": 320,
+      "scripts": true,
+      "h1": "الميزانية والنفقات\nعلى هاتفك.",
+      "layout": [
+        320,
+        320
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-ar.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "hi",
+      "width": 360,
+      "scripts": true,
+      "h1": "बजट और खर्च\nआपके फोन पर।",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-hi.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "bn",
+      "width": 360,
+      "scripts": true,
+      "h1": "বাজেট ও খরচ\nআপনার ফোনে।",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-bn.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "pt",
+      "width": 360,
+      "scripts": true,
+      "h1": "Orçamentos e despesas\nno seu celular.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-pt.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "ru",
+      "width": 360,
+      "scripts": true,
+      "h1": "Бюджет и расходы\nв телефоне.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-ru.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "uk",
+      "width": 360,
+      "scripts": true,
+      "h1": "Бюджет і витрати\nв телефоні.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-uk.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "ja",
+      "width": 360,
+      "scripts": true,
+      "h1": "予算と支出を\nスマートフォンで。",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-ja.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "pnb",
+      "width": 360,
+      "scripts": true,
+      "h1": "بجٹ تے خرچے\nتہاڈے فون وچ۔",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-pnb.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "jv",
+      "width": 360,
+      "scripts": true,
+      "h1": "Anggaran lan pengeluaran\ning telponmu.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-jv.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "ko",
+      "width": 360,
+      "scripts": true,
+      "h1": "예산과 지출\n휴대전화에서.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-ko.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "de",
+      "width": 320,
+      "scripts": true,
+      "h1": "Budgets und Ausgaben\nauf Ihrem Handy.",
+      "layout": [
+        320,
+        320
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-de.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "fr",
+      "width": 360,
+      "scripts": true,
+      "h1": "Budgets et dépenses\nsur votre téléphone.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-fr.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "te",
+      "width": 360,
+      "scripts": true,
+      "h1": "బడ్జెట్, ఖర్చులు\nమీ ఫోన్‌లో.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-te.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "mr",
+      "width": 360,
+      "scripts": true,
+      "h1": "बजेट आणि खर्च\nतुमच्या फोनवर.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-mr.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "tr",
+      "width": 360,
+      "scripts": true,
+      "h1": "Bütçeler ve harcamalar\ntelefonunuzda.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-tr.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "ur",
+      "width": 360,
+      "scripts": true,
+      "h1": "بجٹ اور اخراجات\nآپ کے فون میں۔",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-ur.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "vi",
+      "width": 360,
+      "scripts": true,
+      "h1": "Ngân sách và chi tiêu\ntrên điện thoại.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-vi.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "ta",
+      "width": 360,
+      "scripts": true,
+      "h1": "பட்ஜெட் மற்றும் செலவுகள்\nஉங்கள் தொலைபேசியில்.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-ta.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "it",
+      "width": 360,
+      "scripts": true,
+      "h1": "Budget e spese\nsul tuo telefono.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-it.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "fa",
+      "width": 360,
+      "scripts": true,
+      "h1": "بودجه و هزینه‌ها\nدر گوشی شما.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-fa.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "sw",
+      "width": 360,
+      "scripts": true,
+      "h1": "Bajeti na matumizi\nkwenye simu yako.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-sw.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "ms",
+      "width": 360,
+      "scripts": true,
+      "h1": "Bajet dan perbelanjaan\ndi telefon anda.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-ms.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "it",
+      "width": 1440,
+      "scripts": true,
+      "h1": "Budget e spese\nsul tuo telefono.",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-it.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "fr",
+      "width": 1440,
+      "scripts": true,
+      "h1": "Budgets et dépenses\nsur votre téléphone.",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-fr.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "ta",
+      "width": 1440,
+      "scripts": true,
+      "h1": "பட்ஜெட் மற்றும் செலவுகள்\nஉங்கள் தொலைபேசியில்.",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-ta.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "mr",
+      "width": 1440,
+      "scripts": true,
+      "h1": "बजेट आणि खर्च\nतुमच्या फोनवर.",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-mr.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "pl",
+      "width": 1440,
+      "scripts": true,
+      "h1": "Budżet i wydatki\nw telefonie.",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "pl",
+      "width": 390,
+      "scripts": true,
+      "h1": "Budżet i wydatki\nw telefonie.",
+      "layout": [
+        390,
+        390
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "ar",
+      "width": 320,
+      "scripts": true,
+      "h1": "الميزانية والنفقات\nعلى هاتفك.",
+      "layout": [
+        320,
+        320
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-ar.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "pl",
+      "width": 360,
+      "scripts": false,
+      "h1": "Budżet i wydatki\nw telefonie.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "status",
+      "lang": "pl",
+      "width": 360,
+      "scripts": false,
+      "h1": "Zamknięte testy alfa KOVA",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/status.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "privacy",
+      "lang": "pl",
+      "width": 360,
+      "scripts": false,
+      "h1": "Polityka prywatności KOVA — LOCAL FREEMIUM V1 — DRAFT",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/privacy.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "terms",
+      "lang": "pl",
+      "width": 360,
+      "scripts": false,
+      "h1": "Regulamin KOVA — LOCAL FREEMIUM V1 — DRAFT",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/terms.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "contact",
+      "lang": "pl",
+      "width": 360,
+      "scripts": false,
+      "h1": "Kontakt z zespołem",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/contact.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "cookies",
+      "lang": "pl",
+      "width": 360,
+      "scripts": false,
+      "h1": "Analityka jest wyłączona.",
+      "layout": [
+        360,
+        360
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/cookies.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "ar",
+      "width": 320,
+      "scripts": false,
+      "h1": "الميزانية والنفقات\nعلى هاتفك.",
+      "layout": [
+        320,
+        320
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-ar.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "status",
+      "lang": "ar",
+      "width": 320,
+      "scripts": false,
+      "h1": "اختبار ألفا المغلق لتطبيق KOVA",
+      "layout": [
+        320,
+        320
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/status-ar.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "privacy",
+      "lang": "ar",
+      "width": 320,
+      "scripts": false,
+      "h1": "KOVA سياسة الخصوصية — فريميوم المحلي V1 — DRAFT",
+      "layout": [
+        320,
+        320
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/privacy-ar.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "terms",
+      "lang": "ar",
+      "width": 320,
+      "scripts": false,
+      "h1": "شروط KOVA — فريميوم محلي V1 — DRAFT",
+      "layout": [
+        320,
+        320
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/terms-ar.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "contact",
+      "lang": "ar",
+      "width": 320,
+      "scripts": false,
+      "h1": "التواصل مع الفريق",
+      "layout": [
+        320,
+        320
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/contact-ar.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "cookies",
+      "lang": "ar",
+      "width": 320,
+      "scripts": false,
+      "h1": "Analityka jest wyłączona.",
+      "layout": [
+        320,
+        320
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/cookies-ar.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "index",
+      "lang": "en",
+      "width": 1440,
+      "scripts": false,
+      "h1": "Budgets and spending\non your phone.",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/index-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "status",
+      "lang": "en",
+      "width": 1440,
+      "scripts": false,
+      "h1": "KOVA closed alpha test",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/status-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "privacy",
+      "lang": "en",
+      "width": 1440,
+      "scripts": false,
+      "h1": "KOVA Privacy Policy — LOCAL FREEMIUM V1 — DRAFT",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/privacy-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "terms",
+      "lang": "en",
+      "width": 1440,
+      "scripts": false,
+      "h1": "KOVA Terms — LOCAL FREEMIUM V1 — DRAFT",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/terms-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "contact",
+      "lang": "en",
+      "width": 1440,
+      "scripts": false,
+      "h1": "Contact the team",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/contact-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    },
+    {
+      "page": "cookies",
+      "lang": "en",
+      "width": 1440,
+      "scripts": false,
+      "h1": "Analityka jest wyłączona.",
+      "layout": [
+        1440,
+        1440
+      ],
+      "metadata": {
+        "canonical": "https://kovacompass.app/cookies-en.html",
+        "alternates": 28
+      },
+      "findings": 0
+    }
+  ],
+  "scope": "Real Chromium isolated contexts; public artifact served locally with generated CSP; no third-party playback, no real device or screen-reader certification."
+}

@@ -1,0 +1,58 @@
+{
+  "label": "after-2026-12-04",
+  "measuredAt": "2026-12-04T20:37:57.204Z",
+  "environment": "Isolated headless Edge on Windows; local HTTP static preview; cold browser cache; 390x844; simulated 150ms latency / 1.6Mbps down / 750Kbps up / 4x CPU slowdown; EN; analytics rejected; three runs. Not Lighthouse or field/Core Web Vitals data.",
+  "runs": [
+    {
+      "lcp": 2252,
+      "cls": 0.0023123631083919486,
+      "fcp": 2252,
+      "domContentLoaded": 4239.5,
+      "load": 6202,
+      "transferBytes": 765460,
+      "resources": 38,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0"
+    },
+    {
+      "lcp": 1496,
+      "cls": 0.0023123631083919486,
+      "fcp": 1496,
+      "domContentLoaded": 3045.300000190735,
+      "load": 4847.5,
+      "transferBytes": 769819,
+      "resources": 39,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0"
+    },
+    {
+      "lcp": 1436,
+      "cls": 0.0023123631083919486,
+      "fcp": 1436,
+      "domContentLoaded": 3019.300000190735,
+      "load": 4973.200000047684,
+      "transferBytes": 769819,
+      "resources": 39,
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/154.0.0.0 Safari/537.36 Edg/154.0.0.0"
+    }
+  ],
+  "median": {
+    "lcp": 1496,
+    "cls": 0.0023123631083919486,
+    "fcp": 1496,
+    "domContentLoaded": 3045.300000190735,
+    "load": 4973.200000047684,
+    "transferBytes": 769819,
+    "resources": 39
+  }
+}

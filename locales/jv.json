@@ -17,7 +17,7 @@
     "projectStatus": "Priksa status proyek",
     "watchVideo": "Ndeleng app",
     "pauseVideo": "ngaso",
-    "playVideo": "Dolanan",
+    "playVideo": "Puter",
     "releaseNote": "Tes alfa tertutup KOVA kanggo telpon ing Google Play mung bisa diakses nganggo akun sing wis disetujoni.",
     "trustPrivacy": "Privasi dhisik",
     "trustPrivacyCopy": "Database lokal, ora ana unggahan otomatis",
@@ -73,11 +73,11 @@
     "privacyCopy": "Keuangan lokal, tuku lan dhukungan Google Play.",
     "termsTitle": "Katentuan Pangginaan supados langkung",
     "termsCopy": "Dasar gratis, opsional Premium lan syarat langganan.",
-    "cookiesTitle": "cookie",
+    "cookiesTitle": "Kuki",
     "cookiesCopy": "Setelan browser lan panyimpenan.",
     "privacyShort": "Privasi",
     "termsShort": "Syarat",
-    "cookiesShort": "cookie",
+    "cookiesShort": "Kuki",
     "activeDevelopment": "Dasar gratis + opsional Premium · sadurunge diluncurake",
     "cookieSettings": "Setelan",
     "navFaq": "FAQ",
@@ -85,8 +85,8 @@
     "galleryHint": "Tutul tombol aktif ing layar utawa pilih layar saka dhaptar.",
     "secureLocalCopy": "Database sing dienkripsi ing piranti sampeyan",
     "projectKicker": "Rilis pisanan",
-    "projectHeading": "Dasar gratis. Liyane karo Premium.",
-    "projectCopy": "KOVA: Money & Budget teka ing Android kanthi basis gratis lan Premium opsional. Download umum lan dodolan durung kasedhiya.",
+    "projectHeading": "Fitur dhasar gratis. Luwih akeh karo Premium.",
+    "projectCopy": "KOVA: Money & Budget lagi dikembangake kanggo Android kanthi fitur dhasar gratis lan Premium opsional. Undhuhan lan dodolan umum durung kasedhiya.",
     "availability": "kasedhiyan app",
     "roadmapLink": "Apa sing lagi digarap",
     "updatesLink": "Nganyari paling anyar",
@@ -102,7 +102,7 @@
     "faqEstimateQ": "Apa ramalan lan jumlah bayaran net dijamin?",
     "faqEstimateA": "Ora. Iki minangka perkiraan adhedhasar data lan konfigurasi sing direkam. Bisa uga beda karo pembayaran nyata lan ora ngganti dokumen majikan utawa saran individu.",
     "faqWebsiteQ": "Apa situs web iki bisa ngakses keuanganku?",
-    "faqWebsiteA": "Analitik situs lan kuki analitik dipateni. Situs ora bisa ngakses cathetan keuangan ing aplikasi.",
+    "faqWebsiteA": "Analitik situs lan kuki analitik dipateni. Situs ora bisa ngakses cathetan keuangan ing aplikasi. Pamuter YouTube nyambung menyang Google mung sawise tombol diklik. Sawise kuwi, YouTube bisa nggunakake kuki utawa nyimpen data ing browser.",
     "altHome": "KOVA: Keuangan sampeyan dina iki — Data demo rekaan",
     "deviceTablet": "Tablet",
     "altTablet": "Tablet — KOVA: Keuangan sampeyan dina iki — Data demo rekaan",
@@ -114,12 +114,12 @@
     "navigation": "Pandhu arah utama",
     "pageTitle": "KOVA — keuangan ing sak panggonan",
     "faqFreeQ": "Apa KOVA bakal gratis?",
-    "faqFreeA": "KOVA Premium · Langganan opsional kanggo piranti lokal canggih. Keuangan saben dina, cathetan lan serep sampeyan tetep gratis. Ora ana akun KOVA sing dibutuhake. Cathetan, fitur dhasar, serep lan ekspor biasa tetep kasedhiya nalika Pro rampung.",
+    "faqFreeA": "Ya. Fitur dhasar kanggo keuangan saben dina, serep lan ekspor gratis lan ora mbutuhake akun KOVA. KOVA Premium opsional (uga diarani Pro) menehi piranti lokal sing luwih canggih. Yen langganan rampung, cathetan sing wis disimpen, fitur dhasar, serep lan ekspor biasa isih kasedhiya.",
     "tourNote": "Layar aplikasi nyata nganggo data rekaan. Mung sawetara perpindahan layar sing bisa digunakake ing pratinjau, lan data ora bisa disimpen.",
     "tourChapters": "Pilih layar tur",
     "factAndroid": "Android 7.0+",
-    "factOffline": "Dasar gratis",
-    "factAccount": "Opsional Premium",
+    "factOffline": "Fitur dhasar gratis",
+    "factAccount": "Premium opsional",
     "faqBackupQ": "Kepiye carane nglindhungi data utawa ngganti telpon?",
     "faqBackupA": "Serep manual nganggo tembung sandhi nyakup cathetan sing didhukung lan gambar utawa berkas sing ditempel ing cathetan. Kunci instalasi, setelan widget lan kothak notifikasi ora kalebu. Pranala menyang lampiran brankas utawa foto struk dudu salinan berkas; simpen asline kanthi kapisah. Ekspor cathetan kapisah (kayata TXT utawa ZIP) utawa struk PDF ora direksa tembung sandhi serep. Priksa isi, lampiran lan sing nampa sadurunge mbagekake. Sawise konfirmasi, ngimpor ngganti data sing didhukung profil sing dipilih; simpen salinan sadurungé lan priksa file lan profil tujuan.",
     "faqOcrQ": "Apa pindai resi bisa digunakake ing offline?",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "Atur wates saben kategori. Priksa sepira sing wis digunakake lan sisane ing wektu saiki.",
     "aboutIncomeTitle": "Nyathet jam kerja",
     "aboutIncomeCopy": "Pro · Cathet jam lan tarif kanggo ngira pemasukan saka kerja. Perkiraan bisa beda karo bayaran nyata.",
-    "aboutPrivacy": "Cathetan keuangan tetep ana ing piranti iki. Ora perlu akun awan KOVA, registrasi utawa sinkronisasi keuangan awan. Mulihake mriksa tumbas karo Google Play. Ora mulihake utawa nyinkronake cathetan finansial. Premium ditrapake ing profil lokal ing instalasi iki. Instalasi maneh lan piranti liyane mbutuhake pamriksa tuku kapisah. Ngganti rencana sampeyan kasedhiya liwat Google Play.",
+    "aboutPrivacy": "Cathetan keuangan tetep ana ing piranti sampeyan. Ora perlu akun awan KOVA utawa ndhaptar. Google Play mriksa tuku lan mbalekake akses Premium, nanging ora mbalekake utawa nyinkronake cathetan keuangan. Premium ditrapake kanggo profil lokal ing instalasi iki. Nginstal maneh utawa nggunakake piranti liya mbutuhake pamriksan tuku dhewe. Atur langganan sampeyan ing Google Play.",
     "aboutAction": "Bukak pratinjau layar",
     "gmailCompose": "Tulis ing Gmail",
     "followLaunch": "Melu tes alfa",
@@ -146,7 +146,7 @@
     "workScreenNote": "Data demo rekaan · Pro · EN · USD · 2026-12-04",
     "plansKicker": "Dirancang kanggo release pisanan",
     "plansTitle": "Fitur Free lan Premium",
-    "plansCopy": "Beta — bisa ana kesalahan. Hak konsumen tetep dijaga. Analisis mbutuhake data sing cukup. Pajak mung kanggo negara lan taun sing didhukung. Ora ana sinkronisasi awan.",
+    "plansCopy": "Versi tes bisa ngemot kesalahan. Hak konsumen tetep dijaga. Analisis mbutuhake data sing cukup. Pajak mung kanggo negara lan taun sing didhukung. Ora ana sinkronisasi awan.",
     "planFreeTitle": "KOVA Free",
     "planFreeCopy": "Ngrekam saben dina lan ngontrol data sampeyan dhewe. Kanthi akses notifikasi Android sing opsional, KOVA ngenali pembayaran tartamtu ing piranti. Sampeyan dhewe sing mriksa lan ngonfirmasi saben saran.",
     "planFreeOne": "Akun, transaksi lan kategori",
@@ -197,7 +197,22 @@
     "wearShotShopping": "Dhaptar blanja",
     "wearShotTasks": "Tugas",
     "wearShotWork": "Kerja",
-    "wearHomeAlt": "Layar utama KOVA ing jam tangan Wear OS"
+    "wearHomeAlt": "Layar utama KOVA ing jam tangan Wear OS",
+    "videoPlay": "Puter video",
+    "videoPrivacy": "Pamuter YouTube nyambung menyang Google mung sawise tombol diklik. Sawise kuwi, YouTube bisa nggunakake kuki utawa nyimpen data ing browser.",
+    "videoWatch": "Tonton ing YouTube",
+    "videoFrameTitle": "KOVA — presentasi aplikasi ing YouTube",
+    "wearGalleryTitle": "Layar",
+    "galleryTitle": "Layar aplikasi",
+    "videoStop": "Tutup pamuter",
+    "videoKicker": "Video",
+    "videoTitle": "Delengen KOVA nalika digunakake",
+    "videoCopy": "Tonton presentasi cekak aplikasi KOVA.",
+    "videoAction": "Delengen video",
+    "featurePreviewHint": "Arahake kursor menyang fitur utawa pilih fitur kanggo ndeleng layar lan katrangane.",
+    "featurePreviewNote": "Data demo rekaan",
+    "featurePaymentPreviewNote": "Conto layar saran pambayaran · Data rekaan · EN · PLN",
+    "videoUnavailable": "Saiki video ora bisa diputer langsung ing situs iki. Sampeyan bisa nonton video ing YouTube."
   },
   "slides": [
     {
@@ -242,7 +257,7 @@
     }
   ],
   "shell": {
-    "home": "Ngarep",
+    "home": "Kaca utama",
     "product": "Aplikasi kasebut",
     "project": "Proyek",
     "legal": "Informasi",
@@ -257,7 +272,7 @@
     "deletion": "Data sampeyan",
     "privacy": "Kebijakan Privasi",
     "terms": "Katentuan Pangginaan supados langkung",
-    "cookies": "cookie",
+    "cookies": "Kuki",
     "settings": "Setelan cookie",
     "tagline": "Keuangan saben dina. Ing sak panggonan.",
     "note": "Dasar gratis + opsional Premium · sadurunge diluncurake",
@@ -265,7 +280,7 @@
     "skip": "Lumpat menyang isi",
     "language": "Basa situs",
     "menu": "Menu",
-    "back": "Ngarep",
+    "back": "Kaca utama",
     "official": "KOVA Development · situs web resmi"
   },
   "projects": {
@@ -352,7 +367,7 @@
         ],
         [
           "Nuduhake peluncuran",
-          "Nerbitake pratinjau app lan kemajuan ing saluran KOVA sing wis ana. Nalika release disetujoni lan kasedhiya, ngganti link Bukak karo link resmi Google Play."
+          "Kita nuduhake pratinjau aplikasi lan kabar pangembangane ing saluran KOVA. Yen versi umum disetujoni lan wis kasedhiya, pranala tes alfa bakal diganti pranala kaca aplikasi umum ing Google Play."
         ],
         [
           "KOVA ing jam tangan",
@@ -394,7 +409,7 @@
         ],
         [
           "Situs web iki kapisah",
-          "Analitik situs lan kuki analitik dipateni. Situs bisa ngelingi basa, nanging ora bisa ngakses cathetan keuangan ing aplikasi. Yen sampeyan milih mode padhang utawa peteng kanthi manual, pilihan kasebut disimpen lokal ing browser. Mode otomatis ora nyimpen pilihan tema."
+          "Analitik situs lan kuki analitik dipateni. Situs bisa ngelingi basa, nanging ora bisa ngakses cathetan keuangan ing aplikasi. Yen sampeyan milih mode padhang utawa peteng kanthi manual, pilihan kasebut disimpen lokal ing browser. Mode otomatis ora nyimpen pilihan tema. Pamuter YouTube nyambung menyang Google mung sawise tombol diklik. Sawise kuwi, YouTube bisa nggunakake kuki utawa nyimpen data ing browser."
         ],
         [
           "Laporan kanthi aman",
@@ -580,15 +595,15 @@
   },
   "legal": {
     "language": "Basa",
-    "back": "Ngarep",
+    "back": "Kaca utama",
     "source": "Draf dokumen situs sadurunge",
     "loading": "Memuat dokumen…",
     "error": "Dokumen ora bisa dimuat.",
     "privacy": "Privasi",
     "terms": "Katentuan Pangginaan supados langkung",
-    "cookies": "cookie",
+    "cookies": "Kuki",
     "analyticsTitle": "Privasi ing situs web iki",
-    "analyticsCopy": "Analitik situs lan kuki analitik dipateni. Situs bisa ngelingi basa, nanging ora bisa ngakses cathetan keuangan ing aplikasi. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app."
+    "analyticsCopy": "Analitik situs lan kuki analitik dipateni. Situs bisa ngelingi basa, nanging ora bisa ngakses cathetan keuangan ing aplikasi. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. Pamuter YouTube nyambung menyang Google mung sawise tombol diklik. Sawise kuwi, YouTube bisa nggunakake kuki utawa nyimpen data ing browser."
   },
   "review": "KOVA · DRAFT · Nunggu konfirmasi pemilik sadurunge diterbitake. Lingkup Free lan Pro, langganan lan pembatalan Google Play, wates beta lan hakmu.",
   "seo": {
@@ -627,5 +642,5 @@
     "language": "Basa situs",
     "pendingDecision": "Nunggu konfirmasi pemilik sadurunge diterbitake"
   },
-  "cookies": "<section data-doc-lang=\"jv\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analitik dipateni.</h1><p>Situs ora nglakokake Google Analytics utawa cookie analitik, senajan sampeyan wis menehi idin sadurunge.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Kita ngelingi basa sing sampeyan pilih. Cookie teknis uga bisa ngelingi manawa analitik dipateni.</p><p data-theme-preference-disclosure>Yen sampeyan milih mode padhang utawa peteng kanthi manual, pilihan kasebut disimpen lokal ing browser. Mode otomatis ora nyimpen pilihan tema.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Cookie analitik lawas dibusak nalika kunjungan sabanjure. Iki ora mbusak data sing wis dikirim menyang Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=jv\" data-shell-label=\"privacy\">Kebijakan Privasi</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"jv\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analitik dipateni.</h1><p>Situs ora nglakokake Google Analytics utawa cookie analitik, senajan sampeyan wis menehi idin sadurunge.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Kita ngelingi basa sing sampeyan pilih. Cookie teknis uga bisa ngelingi manawa analitik dipateni.</p><p data-theme-preference-disclosure>Yen sampeyan milih mode padhang utawa peteng kanthi manual, pilihan kasebut disimpen lokal ing browser. Mode otomatis ora nyimpen pilihan tema.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Cookie analitik lawas dibusak nalika kunjungan sabanjure. Iki ora mbusak data sing wis dikirim menyang Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>Pamuter YouTube nyambung menyang Google mung sawise tombol diklik. Sawise kuwi, YouTube bisa nggunakake kuki utawa nyimpen data ing browser.</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=jv\" data-shell-label=\"privacy\">Kebijakan Privasi</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

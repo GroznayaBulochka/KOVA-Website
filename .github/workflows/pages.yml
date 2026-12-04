@@ -26,6 +26,10 @@ jobs:
       - name: Build approved production artifact
         # Owner-approved prelaunch site; product launch has separate stricter gates.
         run: npm run build:public
+      - name: Check the exact release artifact before upload
+        # Preview tests alone cannot prove the production sitemap, metadata,
+        # manifest, localization and public file allowlist were emitted intact.
+        run: npm test -- --website-only
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

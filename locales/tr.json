@@ -17,7 +17,7 @@
     "projectStatus": "Proje durumunu kontrol edin",
     "watchVideo": "Uygulamayı görün",
     "pauseVideo": "Duraklat",
-    "playVideo": "Oyna",
+    "playVideo": "Oynat",
     "releaseNote": "KOVA telefon uygulamasının Google Play’deki kapalı alfa testine yalnızca onaylı hesaplar katılabilir.",
     "trustPrivacy": "Önce gizlilik",
     "trustPrivacyCopy": "Yerel veritabanı, otomatik yükleme yok",
@@ -85,8 +85,8 @@
     "galleryHint": "Ekrandaki etkin bir düğmeye dokunun veya listeden bir ekran seçin.",
     "secureLocalCopy": "Cihazınızdaki şifreli veritabanı",
     "projectKicker": "İlk sürüm",
-    "projectHeading": "Ücretsiz bir üs. Premium ile daha fazlası.",
-    "projectCopy": "KOVA: Money & Budget, ücretsiz bir taban ve isteğe bağlı Premium ile Android'ye geliyor. Herkese açık indirmeler ve satışlar henüz mevcut değildir.",
+    "projectHeading": "Temel özellikler ücretsiz. Premium ile daha fazlası.",
+    "projectCopy": "KOVA: Money & Budget Android için geliştiriliyor. Temel özellikler ücretsiz, Premium ise isteğe bağlıdır. Herkese açık indirme ve satış henüz başlamadı.",
     "availability": "Uygulama kullanılabilirliği",
     "roadmapLink": "Ne üzerinde çalışıyoruz?",
     "updatesLink": "Son güncellemeler",
@@ -102,7 +102,7 @@
     "faqEstimateQ": "Tahminler ve net ücret tutarları garanti ediliyor mu?",
     "faqEstimateA": "Hayır. Bunlar kayıtlı verilere ve konfigürasyona dayalı tahminlerdir. Bunlar gerçek ödemelerden farklı olabilir ve işveren belgelerinin veya bireysel tavsiyelerin yerine geçmez.",
     "faqWebsiteQ": "Bu web sitesi mali durumuma erişebilir mi?",
-    "faqWebsiteA": "Web sitesi analizi ve analiz çerezleri devre dışıdır. Site uygulamadaki finansal kayıtlara erişemez.",
+    "faqWebsiteA": "Web sitesi analizi ve analiz çerezleri devre dışıdır. Site uygulamadaki finansal kayıtlara erişemez. YouTube oynatıcısı yalnızca düğmeye tıkladığınızda Google’a bağlanır. Bundan sonra YouTube çerez kullanabilir veya tarayıcınızda veri depolayabilir.",
     "altHome": "KOVA: Bugünkü mali durumunuz — Hayalî demo verileri",
     "deviceTablet": "Tablet",
     "altTablet": "Tablet — KOVA: Bugünkü mali durumunuz — Hayalî demo verileri",
@@ -114,11 +114,11 @@
     "navigation": "Ana gezinme",
     "pageTitle": "KOVA — tek bir yerden finans",
     "faqFreeQ": "KOVA ücretsiz olacak mı?",
-    "faqFreeA": "KOVA Premium · Gelişmiş yerel araçlar için isteğe bağlı abonelik. Günlük finans, kayıtlarınız ve yedeklemeniz ücretsiz kalır. KOVA hesabı gerekmez. Kayıtlarınız, temel özellikleriniz, yedeklemeniz ve normal dışa aktarma işlemleriniz, Pro sona erdiğinde kullanılabilir durumda kalır.",
+    "faqFreeA": "Evet. Günlük finans yönetiminin temel özellikleri, yedekleme ve dışa aktarma ücretsizdir ve KOVA hesabı gerektirmez. İsteğe bağlı KOVA Premium (Pro olarak da adlandırılır) gelişmiş yerel araçlar sunar. Aboneliğiniz sona erdiğinde kayıtlı verileriniz, temel özellikler, yedekleme ve normal dışa aktarma kullanılabilir durumda kalır.",
     "tourNote": "Hayalî veriler içeren gerçek uygulama ekranları. Önizlemede yalnızca belirli geçişler mümkündür; veriler kaydedilemez.",
     "tourChapters": "Bir tur ekranı seçin",
     "factAndroid": "Android 7,0+",
-    "factOffline": "Serbest taban",
+    "factOffline": "Temel özellikler ücretsiz",
     "factAccount": "İsteğe bağlı Premium",
     "faqBackupQ": "Verilerimi nasıl koruyabilirim veya telefonları nasıl değiştirebilirim?",
     "faqBackupA": "Parolalı el ile yedekleme, desteklenen kayıtları ve notlara gömülü resim ve dosyaları içerir; kurulum anahtarlarını, widget ayarlarını veya bildirim kutusunu içermez. Kasa ekinin ya da fiş fotoğrafının bağlantısı dosyanın kendisi değildir; aslını ayrı saklayın. Ayrı dışa aktarılan not (ör. TXT veya ZIP) ya da PDF fiş yedek parolasıyla korunmaz. Paylaşmadan önce içeriği, ekleri ve alıcıyı kontrol edin. Onaylandıktan sonra içe aktarma, seçilen profilin desteklenen verilerinin yerini alır; daha önceki bir kopyayı saklayın ve dosyayı ve hedef profilini kontrol edin.",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "Kategori limitleri belirleyin. Mevcut dönemde limitin ne kadarını kullandığınızı ve ne kadar kaldığını görün.",
     "aboutIncomeTitle": "Çalışma saati kaydı",
     "aboutIncomeCopy": "Pro · İş gelirini tahmin etmek için saatleri ve ücretleri kaydedin. Tahmin, gerçek ödemenizden farklı olabilir.",
-    "aboutPrivacy": "Finans kayıtlarınız bu cihazda kalır. KOVA bulut hesabı, kayıt veya finansal bulut eşitlemesi gerekmez. Geri yükleme, satın alma işlemlerini Google Play ile kontrol eder. Mali kayıtları geri yüklemez veya senkronize etmez. Premium, bu kurulumdaki yerel profiller genelinde geçerlidir. Yeniden kurulum ve başka bir cihaz ayrı bir satın alma kontrolü gerektirir. Planınızı değiştirmek Google Play aracılığıyla yapılabilir.",
+    "aboutPrivacy": "Finansal kayıtlar cihazınızda kalır. KOVA bulut hesabı veya kayıt olmanız gerekmez. Google Play satın alımları doğrular ve Premium erişimini geri yükler ancak finansal kayıtları geri yüklemez veya eşitlemez. Premium bu kurulumdaki yerel profilleri kapsar. Uygulamayı yeniden yüklemek veya başka bir cihaz kullanmak ayrı satın alma doğrulaması gerektirir. Aboneliğinizi Google Play üzerinden yönetin.",
     "aboutAction": "Ekran önizlemesini aç",
     "gmailCompose": "Gmail’de yaz",
     "followLaunch": "Alfa testine katıl",
@@ -146,7 +146,7 @@
     "workScreenNote": "Hayalî demo verileri · Pro · EN · USD · 2026-12-04",
     "plansKicker": "İlk sürüm için planlandı",
     "plansTitle": "Free ve Premium işlevleri",
-    "plansCopy": "Beta: hatalar oluşabilir. Tüketici hakları saklıdır. Analizler yeterli veri gerektirir. Vergiler yalnızca desteklenen ülke ve yılları kapsar. Bulut eşitleme yoktur.",
+    "plansCopy": "Test sürümünde hatalar olabilir. Tüketici hakları saklıdır. Analizler yeterli veri gerektirir. Vergiler yalnızca desteklenen ülke ve yılları kapsar. Bulut eşitleme yoktur.",
     "planFreeTitle": "KOVA Free",
     "planFreeCopy": "Kendi verilerinizin günlük kaydı ve kontrolü. İsteğe bağlı Android bildirim erişimiyle KOVA belirli ödemeleri cihazda algılar. Her öneriyi siz kontrol eder ve onaylarsınız.",
     "planFreeOne": "Hesaplar, işlemler ve kategoriler",
@@ -197,7 +197,22 @@
     "wearShotShopping": "Alışveriş listesi",
     "wearShotTasks": "Görevler",
     "wearShotWork": "İş",
-    "wearHomeAlt": "Wear OS yüklü bir saatte KOVA ana ekranı"
+    "wearHomeAlt": "Wear OS yüklü bir saatte KOVA ana ekranı",
+    "videoPlay": "Videoyu oynat",
+    "videoPrivacy": "YouTube oynatıcısı yalnızca düğmeye tıkladığınızda Google’a bağlanır. Bundan sonra YouTube çerez kullanabilir veya tarayıcınızda veri depolayabilir.",
+    "videoWatch": "YouTube’da izle",
+    "videoFrameTitle": "KOVA — YouTube uygulama tanıtımı",
+    "wearGalleryTitle": "Ekranlar",
+    "galleryTitle": "Uygulama ekranları",
+    "videoStop": "Oynatıcıyı kapat",
+    "videoKicker": "Video",
+    "videoTitle": "KOVA’yı iş başında görün",
+    "videoCopy": "KOVA uygulamasının kısa tanıtımını izleyin.",
+    "videoAction": "Videoyu izle",
+    "featurePreviewHint": "Ekranını ve açıklamasını görmek için imleci bir özelliğin üzerine getirin veya özelliği seçin.",
+    "featurePreviewNote": "Hayalî demo verileri",
+    "featurePaymentPreviewNote": "Örnek ödeme önerileri ekranı · Hayalî veriler · EN · PLN",
+    "videoUnavailable": "Şu anda bu web sitesinde doğrudan oynatma kullanılamıyor. Videoyu YouTube’da izleyebilirsiniz."
   },
   "slides": [
     {
@@ -352,7 +367,7 @@
         ],
         [
           "Lansmanı paylaş",
-          "Uygulama önizlemelerini ve ilerleme durumunu mevcut KOVA kanallarında yayınlayın. Sürüm onaylandığında ve mevcut olduğunda başlatma bağlantısını resmi Google Play bağlantısıyla değiştirin."
+          "KOVA kanallarında uygulama önizlemelerini ve geliştirme ilerlemesini paylaşıyoruz. Herkese açık sürüm onaylanıp kullanıma sunulduğunda alfa testi bağlantısının yerini Google Play’deki herkese açık uygulama sayfası bağlantısı alacak."
         ],
         [
           "KOVA bileğinizde",
@@ -394,7 +409,7 @@
         ],
         [
           "Bu web sitesi ayrı",
-          "Web sitesi analizi ve analiz çerezleri devre dışıdır. Site dili hatırlayabilir ancak uygulamadaki finansal kayıtlara erişemez. Açık veya koyu modu elle seçerseniz tercihiniz tarayıcıda yerel olarak saklanır. Otomatik mod tema tercihini saklamaz."
+          "Web sitesi analizi ve analiz çerezleri devre dışıdır. Site dili hatırlayabilir ancak uygulamadaki finansal kayıtlara erişemez. Açık veya koyu modu elle seçerseniz tercihiniz tarayıcıda yerel olarak saklanır. Otomatik mod tema tercihini saklamaz. YouTube oynatıcısı yalnızca düğmeye tıkladığınızda Google’a bağlanır. Bundan sonra YouTube çerez kullanabilir veya tarayıcınızda veri depolayabilir."
         ],
         [
           "Güvenli bir şekilde raporlayın",
@@ -588,7 +603,7 @@
     "terms": "Kullanım Koşulları",
     "cookies": "Çerezler",
     "analyticsTitle": "Bu web sitesinde gizlilik",
-    "analyticsCopy": "Web sitesi analizi ve analiz çerezleri devre dışıdır. Site dili hatırlayabilir ancak uygulamadaki finansal kayıtlara erişemez. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app."
+    "analyticsCopy": "Web sitesi analizi ve analiz çerezleri devre dışıdır. Site dili hatırlayabilir ancak uygulamadaki finansal kayıtlara erişemez. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. YouTube oynatıcısı yalnızca düğmeye tıkladığınızda Google’a bağlanır. Bundan sonra YouTube çerez kullanabilir veya tarayıcınızda veri depolayabilir."
   },
   "review": "KOVA · DRAFT · Yayınlanmadan önce sahip onayı bekleniyor. Free ve Pro kapsamı, Google Play abonelikleri ve iptal, beta sınırlamaları ve haklarınız.",
   "seo": {
@@ -627,5 +642,5 @@
     "language": "Site dili",
     "pendingDecision": "Yayınlanmadan önce sahip onayı bekleniyor"
   },
-  "cookies": "<section data-doc-lang=\"tr\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analiz duraklatıldı.</h1><p>Daha önce izin vermiş olsanız bile site Google Analytics veya analiz çerezlerini çalıştırmaz.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Seçtiğiniz dili hatırlarız. Teknik çerezler analizin devre dışı olduğunu da hatırlayabilir.</p><p data-theme-preference-disclosure>Açık veya koyu modu elle seçerseniz tercihiniz tarayıcıda yerel olarak saklanır. Otomatik mod tema tercihini saklamaz.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Önceki analiz çerezleri bir sonraki ziyaretinizde silinir. Bu işlem Google’a daha önce gönderilen verileri silmez.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=tr\" data-shell-label=\"privacy\">Gizlilik Politikası</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"tr\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analiz duraklatıldı.</h1><p>Daha önce izin vermiş olsanız bile site Google Analytics veya analiz çerezlerini çalıştırmaz.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Seçtiğiniz dili hatırlarız. Teknik çerezler analizin devre dışı olduğunu da hatırlayabilir.</p><p data-theme-preference-disclosure>Açık veya koyu modu elle seçerseniz tercihiniz tarayıcıda yerel olarak saklanır. Otomatik mod tema tercihini saklamaz.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Önceki analiz çerezleri bir sonraki ziyaretinizde silinir. Bu işlem Google’a daha önce gönderilen verileri silmez.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>YouTube oynatıcısı yalnızca düğmeye tıkladığınızda Google’a bağlanır. Bundan sonra YouTube çerez kullanabilir veya tarayıcınızda veri depolayabilir.</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=tr\" data-shell-label=\"privacy\">Gizlilik Politikası</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

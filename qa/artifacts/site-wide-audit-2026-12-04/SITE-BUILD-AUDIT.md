@@ -1,0 +1,23 @@
+# Website build, publication, SEO and privacy audit — 2026-12-04
+
+## Source versus deployed site
+
+- HTTP audit of `https://kovacompass.app` observed deployed build `0c3a7b7d7b47e5a35f83`, not the locally prepared revision.
+- All 297 public static page/language combinations across 27 languages passed `qa/indexing-audit.mjs --report qa/artifacts/site-wide-audit-2026-12-04/live-indexing.json`: 189 indexable canonical URLs, complete reciprocal hreflang, one heading, matching social metadata and usable static main content. The report checks crawlability, not inclusion in Google's index or actual search rankings.
+- `/robots.txt` and `/sitemap.xml` answered HTTP 200; the latter contained all 189 canonical URLs. The draft privacy, terms, cookies and 404 pages remain intentionally noindex. The directly served raw legal draft had `X-Robots-Tag: noindex, nofollow`.
+- `www.kovacompass.app` and HTTP redirected to the HTTPS apex. Root and localized HTML responses advertised `Cache-Control: no-cache`; a versioned script was revalidated. QA/workspace and an unknown page returned HTTP 404. No response was a browser challenge.
+- The live strict CSP has no external `frame-src`. Its classification is `BLOCKED_FALLBACK`; the owner requested no hosting changes for now. This is **not proof of live video embedding**. The next revision must show its localized unavailable notice and direct YouTube watch link on this host. A host whose actual header permits only `https://www.youtube-nocookie.com` may instead show the privacy-enhanced embedded player after the visitor deliberately activates it.
+
+## Local changes and checks
+
+1. Retired the unused combined ~1.35 MB `translations.js` from the generated public build; it remains a source-only generated script for local preview. The static locale loader requests only the chosen non-base locale. Retirement accepts only an exact generated artifact previously pinned by its manifest; no source files are removed.
+2. The deterministic build version now includes the language and SEO registries plus native and supplemental capture evidence. The build verifies the SHA-256 pins and exact asset sets for 84 phone originals/derivatives, four companion images, 24 Wear images and six supplemental, synthetic-only payment-review images before publication.
+3. The publishing workflow now runs the same static test suite against the actual release artifact after the preview tests. Deployment verification checks byte-exact files, enforced HTTP CSP/security headers, raw legal draft noindex, indexable-page HTTP noindex regressions, CDN challenges, and HEAD-only unpublished/unknown path HTTP 404 probes. It explicitly reports inline-embed capability versus strict fallback, without broadening any CSP directives.
+4. Local preview build `c4c8844a4496c3a7676e`: 530 pinned files excluding the manifest, 39,453,770 pinned bytes; `translations.js` is absent. Local static QA passed 856 asset/version/header/negative checks, all 27 video fallback variants, all 27 × 8 feature controls and 48 relevant image pins, and native capture provenance. All 297 current-source production pages were also rendered in memory without modifying `dist`, including 189 translated marked accessibility labels and 189 indexable URLs.
+5. Homepage HTML in that preview is 161–194 KB uncompressed, 23,954 bytes for a local gzip calculation on Polish HTML; its twelve deferred scripts total 58,673 bytes gzip-calculated locally. Those are artifact sizes, not a Lighthouse run, measured CDN transfer, or field Core Web Vitals. Responsive/lazy-loaded screenshots and the local video poster remain; no YouTube iframe or third-party request is initiated merely by opening the page.
+
+## Unchanged boundaries
+
+- Website informational prelaunch approval remains separate from public download, premium sales, verified Google Play eligibility and legal approval. No flags, terms approvals or analytics account settings were changed. Analytics is disabled.
+- Site capture evidence remains version code 17, source revision `ee1219db`, version name 1.0.9.0.2.0. The sibling local app's `release.properties` was observed at code 19 with the same version name during this audit; no claim was made that the code-17 gallery validates newer unqualified app bytes or a public Play release. The CI-equivalent `npm test -- --website-only` verifies the pinned website, while default cross-repository tests still identify app drift.
+- No changes were made to the hosting account, app repository, deployment, search-console account or Google Analytics. An HSTS header was not observed on the live HEAD sample; HTTP already redirects to HTTPS. Any further hosting policy choice requires owner review, and is not included in this work.

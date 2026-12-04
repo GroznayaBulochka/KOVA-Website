@@ -59,7 +59,7 @@ window.KOVA_PROJECT_PAGES = {
       "cards": [
         [
           "Co przyniesie pierwsze wydanie",
-          "Planer życia · Pro. Historia cen · Pro. Premium obejmuje Work & Income, Kalendarz finansowy, wszystkie raporty, skanowanie paragonów, Centrum podatkowe i Vault. Podstawowa ewidencja finansów, Notatki, szyfrowanie, backup, przywracanie i eksport danych pozostają bezpłatne. Funkcje pojawiają się wraz z używaniem KOVA i dodawaniem potrzebnych danych. Dotyczy to również Pro: subskrypcja nie pokaże analiz wymagających danych, dopóki nie będzie wystarczającej odpowiedniej historii."
+          "Premium (Pro) obejmuje pracę i dochód, kalendarz finansowy, raporty i prognozy, skanowanie paragonów, centrum podatkowe, skarbiec, planer życia i historię cen. Podstawowa ewidencja finansów, notatki, szyfrowanie, kopie, przywracanie i eksport danych pozostają bez opłat. Do części analiz nadal potrzebna jest odpowiednia historia danych."
         ],
         [
           "Na jakim jesteśmy etapie",
@@ -106,7 +106,7 @@ window.KOVA_PROJECT_PAGES = {
       "cards": [
         [
           "What the first release brings",
-          "Life Planner · Pro. Price History · Pro. Premium includes Work & Income, Financial Calendar, all reports, receipt scanning, Tax Center and Vault. Basic money tracking, Notes, encryption, backup, restore and data export remain free. Features appear as you use KOVA and add the data they need. This also applies to Pro: a subscription does not reveal data-dependent analyses before enough relevant data is available."
+          "Premium (Pro) includes Work & Income, Financial Calendar, reports and forecasts, receipt scanning, Tax Center, Vault, Life Planner and Price History. Basic finance tracking, notes, encryption, backup, restore and export remain free. Some analyses still require sufficient data history."
         ],
         [
           "Where we are now",
@@ -206,7 +206,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Opcjonalne lokalne Premium",
-          "Planer życia · Pro. Historia cen · Pro. Premium obejmuje Work & Income, Kalendarz finansowy, wszystkie raporty, skanowanie paragonów, Centrum podatkowe i Vault. Podstawowa ewidencja finansów, Notatki, szyfrowanie, backup, przywracanie i eksport danych pozostają bezpłatne. Narzędzia Pro są ukryte bez Premium. Po aktywacji analizy pojawiają się dopiero po spełnieniu wymagań dotyczących danych. Narzędzia wprowadzania danych są dostępne od początku. Obliczenia podatkowe obejmują wyłącznie obsługiwane kraje i lata podatkowe. Premium nie dodaje synchronizacji z chmurą."
+          "Premium (Pro) obejmuje pracę i dochód, kalendarz finansowy, raporty i prognozy, skanowanie paragonów, centrum podatkowe, skarbiec, planer życia i historię cen. Podstawowa ewidencja finansów, notatki, szyfrowanie, kopie, przywracanie i eksport danych pozostają bez opłat. Narzędzia Pro są ukryte bez Premium. Po aktywacji dostępność analiz zależy od historii danych, a narzędzia wprowadzania danych są dostępne od początku. Obliczenia podatkowe obejmują tylko obsługiwane kraje i lata podatkowe. Premium nie dodaje synchronizacji z chmurą."
         ],
         [
           "Przygotowanie do Google Play",
@@ -214,7 +214,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Informacja o premierze",
-          "Prezentacje aplikacji i postępów w istniejących kanałach KOVA. Gdy wydanie zostanie zatwierdzone i udostępnione, link do śledzenia premiery zastąpi oficjalny link Google Play."
+          "Prezentacje aplikacji i informacje o postępach publikujemy w kanałach KOVA. Po zatwierdzeniu i udostępnieniu publicznego wydania link do testów alfa zastąpi link do publicznej karty aplikacji w Google Play."
         ],
         [
           "KOVA na zegarku",
@@ -244,7 +244,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Optional local Premium",
-          "Life Planner · Pro. Price History · Pro. Premium includes Work & Income, Financial Calendar, all reports, receipt scanning, Tax Center and Vault. Basic money tracking, Notes, encryption, backup, restore and data export remain free. Pro tools are hidden without Premium. After activation, analyses appear only when their data requirements are met. Tools for entering data remain available to get started. Tax calculations cover only supported countries and tax years. Premium does not add cloud sync."
+          "Premium (Pro) includes Work & Income, Financial Calendar, reports and forecasts, receipt scanning, Tax Center, Vault, Life Planner and Price History. Basic finance tracking, notes, encryption, backup, restore and export remain free. Pro tools are hidden without Premium. Once activated, analyses still depend on data requirements; data-entry tools are available from the start. Tax calculations cover only supported countries and tax years. Premium does not add cloud sync."
         ],
         [
           "Prepare for Google Play",
@@ -252,7 +252,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Share the launch",
-          "Publish app previews and progress on the existing KOVA channels. When the release is approved and available, replace the launch link with the official Google Play link."
+          "We share app previews and progress on KOVA’s channels. Once the public release is approved and available, the alpha-test link will be replaced by a link to the public Google Play listing."
         ],
         [
           "KOVA on your watch",
@@ -290,7 +290,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Новости о выпуске",
-          "Показываем приложение и рассказываем о прогрессе в каналах KOVA. Когда выпуск будет одобрен и доступен, на сайте появится официальная ссылка на Google Play."
+          "Мы публикуем презентации приложения и новости в каналах KOVA. Когда публичный выпуск будет одобрен и доступен, ссылку на альфа-тест заменит ссылка на общедоступную страницу приложения в Google Play."
         ],
         [
           "KOVA на часах",
@@ -317,16 +317,16 @@ window.KOVA_PROJECT_PAGES = {
       "badge": "Lokalne finanse · oddzielne opcjonalne zakupy",
       "cards": [
         [
-          "Dane finansowe na urządzeniu",
+          "Lokalne szyfrowanie i profile",
           "Główna baza korzysta z SQLCipher i rozdzielenia lokalnych profili. Chroń telefon i hasło kopii. Szyfrowanie nie gwarantuje ochrony przed każdym ryzykiem utraty urządzenia, dostępu czy danych."
         ],
         [
           "Opcjonalne Premium przez Google Play",
-          "Obecny kandydat korzysta z interfejsu płatności Play, bez serwera weryfikacyjnego KOVA. Play używa własnej sieci do zakupu, przywracania i odświeżania dostępu. KOVA otrzymuje status i podpisane informacje o zakupie, bez danych karty. Dane finansowe nie są wysyłane przez Play."
+          "Obecna wersja aplikacji korzysta z mechanizmu zakupów Google Play, bez serwera weryfikacyjnego KOVA. Google Play używa własnej sieci do zakupu, przywracania i odświeżania dostępu. KOVA otrzymuje status i podpisane informacje o zakupie, bez danych karty. Dane finansowe nie są wysyłane przez Play."
         ],
         [
           "Lokalny dostęp i przywracanie",
-          "Obecny dostęp Premium może wymagać kolejnego sprawdzenia z połączeniem Play po maksymalnie 48 godzinach lub restarcie telefonu. Przywracanie zakupu jest oddzielne od przywracania danych finansowych. Darmowa baza, zapisane dane i kopia/eksport pozostają dostępne; pełna kwalifikacja publicznej sprzedaży nadal trwa."
+          "Dostęp Premium może wymagać ponownego połączenia z Google Play po upływie maksymalnie 48 godzin lub restarcie telefonu. Przywracanie zakupu jest oddzielne od przywracania danych finansowych. Podstawowe funkcje, zapisane dane, kopie i eksport pozostają dostępne; przygotowania do publicznej sprzedaży nadal trwają."
         ],
         [
           "Kopia to Twoja decyzja",
@@ -334,7 +334,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Strona jest osobną usługą",
-          "Analityka strony i analityczne cookies są wyłączone. Witryna może zapamiętać język, ale nie ma dostępu do finansów w aplikacji. Ręcznie wybrany jasny lub ciemny motyw jest zapisywany lokalnie w przeglądarce. Tryb automatyczny nie zapisuje tej preferencji."
+          "Analityka strony i analityczne cookies są wyłączone. Witryna może zapamiętać język, ale nie ma dostępu do finansów w aplikacji. Ręcznie wybrany jasny lub ciemny motyw jest zapisywany lokalnie w przeglądarce. Tryb automatyczny nie zapisuje tej preferencji. Odtwarzacz YouTube łączy się z Google dopiero po kliknięciu przycisku. YouTube może wtedy używać plików cookie lub zapisywać dane w przeglądarce."
         ],
         [
           "Bezpieczne zgłoszenie",
@@ -367,16 +367,16 @@ window.KOVA_PROJECT_PAGES = {
       "badge": "Local finances · separate optional purchases",
       "cards": [
         [
-          "Financial data on your device",
+          "Local encryption and profiles",
           "The main database uses SQLCipher with local profile isolation. Protect your phone and backup password. Encryption is not a guarantee against every device, access or data-loss risk."
         ],
         [
           "Optional Premium through Google Play",
-          "The current candidate uses the Play billing interface, without a KOVA verification server. Play uses its own network for purchase, restore and access refresh. KOVA receives purchase status and signed purchase details, not card details. Your financial records are not sent through Play."
+          "The current app version uses Google Play billing without a KOVA verification server. Google Play uses its own network for purchases, restoring access and access checks. KOVA receives purchase status and signed purchase details, not card details. Financial records are not sent through Play."
         ],
         [
           "Local access and restore",
-          "Current Premium access may need another connected Play check after up to 48 hours or a phone restart. Restoring purchases is separate from restoring financial data. The Free base, saved records and backup/export remain available; full public-sales qualification is pending."
+          "Premium access may require another Google Play check after up to 48 hours or a phone restart. Restoring a purchase is separate from restoring financial records. Core features, saved records, backups and export remain available; preparations for public sales are ongoing."
         ],
         [
           "Your backup is your choice",
@@ -384,7 +384,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "This website is separate",
-          "Website analytics and analytics cookies are disabled. The site may remember your language but cannot access financial records in the app. If you choose light or dark mode manually, your preference is stored locally in the browser. Automatic mode does not store a theme preference."
+          "Website analytics and analytics cookies are disabled. The site may remember your language but cannot access financial records in the app. If you choose light or dark mode manually, your preference is stored locally in the browser. Automatic mode does not store a theme preference. The YouTube player connects to Google only when you click the play button. YouTube may then use cookies or store data in your browser."
         ],
         [
           "Report safely",
@@ -434,7 +434,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Этот сайт работает отдельно",
-          "Аналитика сайта и аналитические cookies отключены. Сайт может запомнить язык, но не имеет доступа к финансовым записям приложения. Выбранная вручную светлая или тёмная тема сохраняется локально в браузере. Автоматический режим не сохраняет настройку темы."
+          "Аналитика сайта и аналитические cookies отключены. Сайт может запомнить язык, но не имеет доступа к финансовым записям приложения. Выбранная вручную светлая или тёмная тема сохраняется локально в браузере. Автоматический режим не сохраняет настройку темы. Проигрыватель YouTube связывается с Google только после нажатия кнопки воспроизведения. После этого YouTube может использовать файлы cookie или сохранять данные в браузере."
         ],
         [
           "Как безопасно сообщить о проблеме",
@@ -644,7 +644,7 @@ window.KOVA_PROJECT_PAGES = {
     "pl": {
       "label": "Kontakt",
       "title": "Kontakt z zespołem",
-      "intro": "Pytania o aplikację, problem lub prywatność? Napisz na kontakt poniżej. Wieści o premierze znajdziesz w istniejących kanałach KOVA.",
+      "intro": "Masz pytanie o aplikację, chcesz zgłosić problem lub skontaktować się w sprawie prywatności? Napisz na adres poniżej. Informacje o premierze publikujemy w kanałach KOVA.",
       "badge": "KOVA Development · marka projektu",
       "cards": [
         [
@@ -687,7 +687,7 @@ window.KOVA_PROJECT_PAGES = {
     "en": {
       "label": "Contact",
       "title": "Contact the team",
-      "intro": "Questions about the app, a problem or privacy? Write to the contact below. Follow the existing KOVA channels for launch news.",
+      "intro": "Have a question about the app, need to report a problem or get in touch about privacy? Write to the address below. We share launch news on KOVA’s channels.",
       "badge": "KOVA Development · project brand",
       "cards": [
         [

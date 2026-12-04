@@ -1,7 +1,7 @@
 {
-  "recordedAt": "2026-10-24T19:34:07.572Z",
+  "recordedAt": "2026-12-04T20:40:51.817Z",
   "result": "PASS",
-  "cases": 70,
+  "cases": 84,
   "results": [
     {
       "path": "/?lang=pl",
@@ -38,7 +38,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status.html?lang=pl",
       "dir": "ltr",
       "loaded": true,
@@ -61,7 +61,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap.html?lang=pl",
       "dir": "ltr",
       "loaded": true,
@@ -74,7 +74,7 @@
       "expected": "pl",
       "kind": "navigation",
       "page": "index",
-      "ready": "complete",
+      "ready": "interactive",
       "lang": "pl",
       "selected": "pl",
       "browser": [
@@ -84,7 +84,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/?lang=pl#features",
       "dir": "ltr",
       "loaded": true,
@@ -107,8 +107,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/?lang=pl#screens",
+      "dir": "ltr",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "pl",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "pl",
+      "selected": "pl",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/?lang=pl#video-demo",
       "dir": "ltr",
       "loaded": true,
       "visibleCookieSections": 0,
@@ -151,7 +174,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status.html?lang=pl",
       "dir": "ltr",
       "loaded": true,
@@ -174,7 +197,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap.html?lang=pl",
       "dir": "ltr",
       "loaded": true,
@@ -187,7 +210,7 @@
       "expected": "pl",
       "kind": "navigation",
       "page": "index",
-      "ready": "interactive",
+      "ready": "complete",
       "lang": "pl",
       "selected": "pl",
       "browser": [
@@ -197,7 +220,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/?lang=pl#features",
       "dir": "ltr",
       "loaded": true,
@@ -220,8 +243,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/?lang=pl#screens",
+      "dir": "ltr",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "pl",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "pl",
+      "selected": "pl",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/?lang=pl#video-demo",
       "dir": "ltr",
       "loaded": true,
       "visibleCookieSections": 0,
@@ -264,7 +310,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status-en.html?lang=en",
       "dir": "ltr",
       "loaded": true,
@@ -287,7 +333,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap-en.html?lang=en",
       "dir": "ltr",
       "loaded": true,
@@ -310,7 +356,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-en.html?lang=en#features",
       "dir": "ltr",
       "loaded": true,
@@ -333,8 +379,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-en.html?lang=en#screens",
+      "dir": "ltr",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "en",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "en",
+      "selected": "en",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/index-en.html?lang=en#video-demo",
       "dir": "ltr",
       "loaded": true,
       "visibleCookieSections": 0,
@@ -377,7 +446,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status-en.html?lang=en",
       "dir": "ltr",
       "loaded": true,
@@ -400,7 +469,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap-en.html?lang=en",
       "dir": "ltr",
       "loaded": true,
@@ -423,7 +492,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-en.html?lang=en#features",
       "dir": "ltr",
       "loaded": true,
@@ -446,8 +515,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-en.html?lang=en#screens",
+      "dir": "ltr",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "en",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "en",
+      "selected": "en",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/index-en.html?lang=en#video-demo",
       "dir": "ltr",
       "loaded": true,
       "visibleCookieSections": 0,
@@ -490,7 +582,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status-uk.html?lang=uk",
       "dir": "ltr",
       "loaded": true,
@@ -513,7 +605,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap-uk.html?lang=uk",
       "dir": "ltr",
       "loaded": true,
@@ -536,7 +628,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-uk.html?lang=uk#features",
       "dir": "ltr",
       "loaded": true,
@@ -559,8 +651,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-uk.html?lang=uk#screens",
+      "dir": "ltr",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "uk",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "uk",
+      "selected": "uk",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/index-uk.html?lang=uk#video-demo",
       "dir": "ltr",
       "loaded": true,
       "visibleCookieSections": 0,
@@ -603,7 +718,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status-uk.html?lang=uk",
       "dir": "ltr",
       "loaded": true,
@@ -626,7 +741,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap-uk.html?lang=uk",
       "dir": "ltr",
       "loaded": true,
@@ -649,7 +764,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-uk.html?lang=uk#features",
       "dir": "ltr",
       "loaded": true,
@@ -672,8 +787,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-uk.html?lang=uk#screens",
+      "dir": "ltr",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "uk",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "uk",
+      "selected": "uk",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/index-uk.html?lang=uk#video-demo",
       "dir": "ltr",
       "loaded": true,
       "visibleCookieSections": 0,
@@ -716,7 +854,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status-yue.html?lang=yue",
       "dir": "ltr",
       "loaded": true,
@@ -739,7 +877,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap-yue.html?lang=yue",
       "dir": "ltr",
       "loaded": true,
@@ -762,7 +900,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-yue.html?lang=yue#features",
       "dir": "ltr",
       "loaded": true,
@@ -785,8 +923,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-yue.html?lang=yue#screens",
+      "dir": "ltr",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "yue",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "yue",
+      "selected": "yue",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/index-yue.html?lang=yue#video-demo",
       "dir": "ltr",
       "loaded": true,
       "visibleCookieSections": 0,
@@ -829,7 +990,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status-yue.html?lang=yue",
       "dir": "ltr",
       "loaded": true,
@@ -852,7 +1013,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap-yue.html?lang=yue",
       "dir": "ltr",
       "loaded": true,
@@ -875,7 +1036,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-yue.html?lang=yue#features",
       "dir": "ltr",
       "loaded": true,
@@ -898,8 +1059,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-yue.html?lang=yue#screens",
+      "dir": "ltr",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "yue",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "yue",
+      "selected": "yue",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/index-yue.html?lang=yue#video-demo",
       "dir": "ltr",
       "loaded": true,
       "visibleCookieSections": 0,
@@ -942,7 +1126,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status-ar.html?lang=ar",
       "dir": "rtl",
       "loaded": true,
@@ -965,7 +1149,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap-ar.html?lang=ar",
       "dir": "rtl",
       "loaded": true,
@@ -988,7 +1172,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-ar.html?lang=ar#features",
       "dir": "rtl",
       "loaded": true,
@@ -1011,8 +1195,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-ar.html?lang=ar#screens",
+      "dir": "rtl",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "ar",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "ar",
+      "selected": "ar",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/index-ar.html?lang=ar#video-demo",
       "dir": "rtl",
       "loaded": true,
       "visibleCookieSections": 0,
@@ -1055,7 +1262,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status-ar.html?lang=ar",
       "dir": "rtl",
       "loaded": true,
@@ -1078,7 +1285,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap-ar.html?lang=ar",
       "dir": "rtl",
       "loaded": true,
@@ -1101,7 +1308,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-ar.html?lang=ar#features",
       "dir": "rtl",
       "loaded": true,
@@ -1124,8 +1331,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-ar.html?lang=ar#screens",
+      "dir": "rtl",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "ar",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "ar",
+      "selected": "ar",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/index-ar.html?lang=ar#video-demo",
       "dir": "rtl",
       "loaded": true,
       "visibleCookieSections": 0,
@@ -1168,7 +1398,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status-de.html?lang=de",
       "dir": "ltr",
       "loaded": true,
@@ -1191,7 +1421,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap-de.html?lang=de",
       "dir": "ltr",
       "loaded": true,
@@ -1214,7 +1444,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-de.html?lang=de#features",
       "dir": "ltr",
       "loaded": true,
@@ -1237,8 +1467,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-de.html?lang=de#screens",
+      "dir": "ltr",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "de",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "de",
+      "selected": "de",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/index-de.html?lang=de#video-demo",
       "dir": "ltr",
       "loaded": true,
       "visibleCookieSections": 0,
@@ -1281,7 +1534,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status-de.html?lang=de",
       "dir": "ltr",
       "loaded": true,
@@ -1304,7 +1557,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap-de.html?lang=de",
       "dir": "ltr",
       "loaded": true,
@@ -1327,7 +1580,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-de.html?lang=de#features",
       "dir": "ltr",
       "loaded": true,
@@ -1350,8 +1603,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-de.html?lang=de#screens",
+      "dir": "ltr",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "de",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "de",
+      "selected": "de",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/index-de.html?lang=de#video-demo",
       "dir": "ltr",
       "loaded": true,
       "visibleCookieSections": 0,
@@ -1394,7 +1670,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status-ta.html?lang=ta",
       "dir": "ltr",
       "loaded": true,
@@ -1417,7 +1693,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap-ta.html?lang=ta",
       "dir": "ltr",
       "loaded": true,
@@ -1440,7 +1716,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-ta.html?lang=ta#features",
       "dir": "ltr",
       "loaded": true,
@@ -1463,8 +1739,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-ta.html?lang=ta#screens",
+      "dir": "ltr",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "ta",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "ta",
+      "selected": "ta",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/index-ta.html?lang=ta#video-demo",
       "dir": "ltr",
       "loaded": true,
       "visibleCookieSections": 0,
@@ -1507,7 +1806,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/status-ta.html?lang=ta",
       "dir": "ltr",
       "loaded": true,
@@ -1530,7 +1829,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/roadmap-ta.html?lang=ta",
       "dir": "ltr",
       "loaded": true,
@@ -1553,7 +1852,7 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-ta.html?lang=ta#features",
       "dir": "ltr",
       "loaded": true,
@@ -1576,8 +1875,31 @@
         "en-US"
       ],
       "stored": "fr",
-      "cookie": "kova_cookie_consent_v2=essential",
+      "cookie": "",
       "url": "http://127.0.0.1:4174/index-ta.html?lang=ta#screens",
+      "dir": "ltr",
+      "loaded": true,
+      "visibleCookieSections": 0,
+      "seo": true,
+      "errors": [],
+      "passed": true
+    },
+    {
+      "expected": "ta",
+      "kind": "navigation",
+      "page": "index",
+      "ready": "complete",
+      "lang": "ta",
+      "selected": "ta",
+      "browser": [
+        "pl",
+        "en",
+        "en-GB",
+        "en-US"
+      ],
+      "stored": "fr",
+      "cookie": "",
+      "url": "http://127.0.0.1:4174/index-ta.html?lang=ta#video-demo",
       "dir": "ltr",
       "loaded": true,
       "visibleCookieSections": 0,

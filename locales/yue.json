@@ -17,7 +17,7 @@
     "projectStatus": "檢查項目狀態",
     "watchVideo": "睇下個應用程式",
     "pauseVideo": "暫停",
-    "playVideo": "玩",
+    "playVideo": "播放",
     "releaseNote": "KOVA 手機版正喺 Google Play 做封閉 Alpha 測試，只限獲批嘅帳戶參加。",
     "trustPrivacy": "私隱第一",
     "trustPrivacyCopy": "本地資料庫，冇自動上載",
@@ -73,11 +73,11 @@
     "privacyCopy": "地方財政， Google Play 購買和支持。",
     "termsTitle": "使用條款",
     "termsCopy": "免費底座，可選 Premium 和訂閱條件。",
-    "cookiesTitle": "曲奇餅",
+    "cookiesTitle": "Cookie",
     "cookiesCopy": "瀏覽器設定同儲存空間。",
     "privacyShort": "私隱",
     "termsShort": "條款",
-    "cookiesShort": "曲奇餅",
+    "cookiesShort": "Cookie",
     "activeDevelopment": "免費底座 + 可選 Premium · 推出前",
     "cookieSettings": "設定",
     "navFaq": "常見問題",
@@ -85,8 +85,8 @@
     "galleryHint": "撳畫面上嘅可用按鈕，或者喺列表揀一個畫面。",
     "secureLocalCopy": "你部裝置上面嘅加密資料庫",
     "projectKicker": "第一個發佈",
-    "projectHeading": "一個免費嘅基地。更多關於 Premium 。",
-    "projectCopy": "KOVA: Money & Budget 即將推出 Android ，提供免費底座和可選 Premium 。仲未有公開下載同銷售。",
+    "projectHeading": "核心功能免費，Premium 提供更多功能。",
+    "projectCopy": "KOVA: Money & Budget 係一款開發緊嘅 Android 應用程式，核心功能免費，Premium 可以自行選擇。目前未開放公眾下載同購買。",
     "availability": "應用程式可用性",
     "roadmapLink": "我哋做緊嘅嘢",
     "updatesLink": "最近嘅更新",
@@ -102,7 +102,7 @@
     "faqEstimateQ": "預測同淨薪酬金額係咪有保證？",
     "faqEstimateA": "唔係。佢哋係根據記錄咗嘅數據同配置進行嘅估計。佢哋可能同實際嘅付款唔同，亦都唔會取代僱主文件或者個人建議。",
     "faqWebsiteQ": "呢個網站可唔可以存取我嘅財務？",
-    "faqWebsiteA": "網站分析同分析 Cookie 已停用。網站無法存取應用程式入面嘅財務記錄。",
+    "faqWebsiteA": "網站分析同分析 Cookie 已停用。網站無法存取應用程式入面嘅財務記錄。 撳掣之後，YouTube 播放器先會連接 Google。之後 YouTube 可能會使用 Cookie 或喺瀏覽器儲存資料。",
     "altHome": "KOVA: 你今日嘅財務狀況 — 虛構示範數據",
     "deviceTablet": "平板電腦",
     "altTablet": "平板電腦 — KOVA: 你今日嘅財務狀況 — 虛構示範數據",
@@ -114,12 +114,12 @@
     "navigation": "主要導航",
     "pageTitle": "KOVA — 財務集中喺一個地方",
     "faqFreeQ": "KOVA 會唔會免費？",
-    "faqFreeA": "KOVA Premium · 可選擇訂閱高級本地工具。日常財務、你嘅記錄同備份都係免費嘅。唔需要 KOVA 戶口。 當 Pro 結束嗰陣，你嘅記錄、基本功能、備份同普通匯出仍然可以使用。",
+    "faqFreeA": "係。日常財務核心功能、備份同匯出都免費，唔使有 KOVA 帳戶。可選嘅 KOVA Premium（又叫 Pro）提供進階本機工具。訂閱結束後，你仍然可以使用已儲存嘅記錄、核心功能、備份同普通匯出。",
     "tourNote": "真實應用程式畫面，使用虛構數據。預覽只可以跳去部分畫面，唔可以儲存數據。",
     "tourChapters": "揀個導覽畫面",
     "factAndroid": "Android 7.0 +",
-    "factOffline": "自由基地",
-    "factAccount": "可選嘅 Premium",
+    "factOffline": "核心功能免費",
+    "factAccount": "可選 Premium",
     "faqBackupQ": "我點樣保護我嘅數據或者換手機？",
     "faqBackupA": "手動設定密碼嘅備份包括支援嘅紀錄，同埋嵌入筆記嘅圖片及檔案；唔包括安裝金鑰、小工具設定或通知收件匣。保險庫附件或收據相片嘅連結唔包含檔案本身，要另外保存原件。獨立匯出嘅筆記（例如 TXT 或 ZIP）或收據 PDF 唔受備份密碼保護。分享前請核對內容、附件同收件人。 確認後，匯入會取代所選設定檔嘅支援資料；保留一份較早嘅副本，同埋檢查檔案同目的地設定檔。",
     "faqOcrQ": "收據掃描係咪可以離線運作？",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "設定各個類別嘅限額，睇下今期用咗幾多同剩低幾多。",
     "aboutIncomeTitle": "工時記錄",
     "aboutIncomeCopy": "Pro · 記錄工時同工資率去估算收入。估算同實際出糧金額可能唔同。",
-    "aboutPrivacy": "你嘅財務記錄會留喺呢部裝置。唔需要 KOVA 雲端帳戶、註冊或者財務雲端同步。 用 Google Play 還原支票購物。佢唔會還原或者同步財務記錄。 Premium 喺呢個安裝上面適用於跨本地設定檔。重新安裝同另一部裝置需要另外進行購買檢查。你可以透過 Google Play 更改你嘅計劃。",
+    "aboutPrivacy": "財務記錄留喺你嘅裝置，唔使註冊或使用 KOVA 雲端帳戶。Google Play 會驗證購買同恢復 Premium 使用權，但唔會恢復或同步財務記錄。Premium 適用於今次安裝入面嘅本機個人檔案。重新安裝應用程式或使用其他裝置時，需要另外驗證購買。你可以喺 Google Play 管理訂閱。",
     "aboutAction": "開啟畫面預覽",
     "gmailCompose": "用 Gmail 寫電郵",
     "followLaunch": "加入 Alpha 測試",
@@ -197,7 +197,22 @@
     "wearShotShopping": "購物清單",
     "wearShotTasks": "待辦事項",
     "wearShotWork": "工作",
-    "wearHomeAlt": "Wear OS 手錶上嘅 KOVA 主畫面"
+    "wearHomeAlt": "Wear OS 手錶上嘅 KOVA 主畫面",
+    "videoPlay": "播放影片",
+    "videoPrivacy": "撳掣之後，YouTube 播放器先會連接 Google。之後 YouTube 可能會使用 Cookie 或喺瀏覽器儲存資料。",
+    "videoWatch": "喺 YouTube 觀看",
+    "videoFrameTitle": "KOVA 應用程式嘅 YouTube 介紹影片",
+    "wearGalleryTitle": "畫面",
+    "galleryTitle": "應用程式畫面",
+    "videoStop": "關閉播放器",
+    "videoKicker": "影片",
+    "videoTitle": "睇吓 KOVA 點樣運作",
+    "videoCopy": "睇吓 KOVA 應用程式嘅簡短介紹。",
+    "videoAction": "睇影片",
+    "featurePreviewHint": "將滑鼠移到功能上或者揀選功能，就可以睇到相關畫面同介紹。",
+    "featurePreviewNote": "虛構示範數據",
+    "featurePaymentPreviewNote": "付款建議示範畫面 · 虛構數據 · EN · PLN",
+    "videoUnavailable": "目前未可以直接喺呢個網站播放影片。你可以去 YouTube 觀看。"
   },
   "slides": [
     {
@@ -242,7 +257,7 @@
     }
   ],
   "shell": {
-    "home": "屋企",
+    "home": "主頁",
     "product": "個應用程式",
     "project": "項目",
     "legal": "資訊",
@@ -257,7 +272,7 @@
     "deletion": "你嘅數據",
     "privacy": "私隱政策",
     "terms": "使用條款",
-    "cookies": "曲奇餅",
+    "cookies": "Cookie",
     "settings": "Cookie 設定",
     "tagline": "日常財務。喺一個地方。",
     "note": "免費底座 + 可選 Premium · 推出前",
@@ -265,7 +280,7 @@
     "skip": "跳到內容",
     "language": "網站語言",
     "menu": "菜單",
-    "back": "屋企",
+    "back": "主頁",
     "official": "KOVA Development · 官方網站"
   },
   "projects": {
@@ -352,7 +367,7 @@
         ],
         [
           "分享推出",
-          "喺現有嘅 KOVA 頻道發佈應用程式預覽同進度。當發佈版本獲得批准同可用嗰陣，用官方嘅 Google Play 連結取代啟動連結。"
+          "我哋會喺 KOVA 嘅渠道分享應用程式預覽同開發進度。公開版本獲批同上架之後，Alpha 測試連結就會換成 Google Play 公開應用程式頁面嘅連結。"
         ],
         [
           "手腕上嘅 KOVA",
@@ -394,7 +409,7 @@
         ],
         [
           "呢個網站係獨立嘅",
-          "網站分析同分析 Cookie 已停用。網站可以記住語言，但無法存取應用程式入面嘅財務記錄。 如果你手動揀淺色或者深色模式，呢個偏好會儲存喺本機嘅瀏覽器入面。自動模式唔會儲存主題偏好。"
+          "網站分析同分析 Cookie 已停用。網站可以記住語言，但無法存取應用程式入面嘅財務記錄。 如果你手動揀淺色或者深色模式，呢個偏好會儲存喺本機嘅瀏覽器入面。自動模式唔會儲存主題偏好。 撳掣之後，YouTube 播放器先會連接 Google。之後 YouTube 可能會使用 Cookie 或喺瀏覽器儲存資料。"
         ],
         [
           "安全報告",
@@ -580,15 +595,15 @@
   },
   "legal": {
     "language": "語言",
-    "back": "屋企",
+    "back": "主頁",
     "source": "網站上較早嘅文件草案",
     "loading": "載入緊文件 …",
     "error": "個文件加載唔到。",
     "privacy": "私隱",
     "terms": "使用條款",
-    "cookies": "曲奇餅",
+    "cookies": "Cookie",
     "analyticsTitle": "呢個網站嘅私隱",
-    "analyticsCopy": "網站分析同分析 Cookie 已停用。網站可以記住語言，但無法存取應用程式入面嘅財務記錄。 Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app."
+    "analyticsCopy": "網站分析同分析 Cookie 已停用。網站可以記住語言，但無法存取應用程式入面嘅財務記錄。 Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. 撳掣之後，YouTube 播放器先會連接 Google。之後 YouTube 可能會使用 Cookie 或喺瀏覽器儲存資料。"
   },
   "review": "KOVA · DRAFT · 喺發佈之前等緊擁有者確認. Free 同 Pro 範圍、Google Play 訂閱及取消、測試版限制同你嘅權利。",
   "seo": {
@@ -627,5 +642,5 @@
     "language": "網站語言",
     "pendingDecision": "喺發佈之前等緊擁有者確認"
   },
-  "cookies": "<section data-doc-lang=\"yue\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>分析功能已停用。</h1><p>網站唔會啟動 Google Analytics 或分析 Cookie，就算你之前同意咗都一樣。</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>我哋會記住你揀嘅語言。技術 Cookie 亦可能用嚟記住分析功能已停用。</p><p data-theme-preference-disclosure>如果你手動揀淺色或者深色模式，呢個偏好會儲存喺本機嘅瀏覽器入面。自動模式唔會儲存主題偏好。</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>你下次瀏覽時，之前嘅分析 Cookie 會被刪除。呢個操作唔會刪除已經傳送畀 Google 嘅資料。</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=yue\" data-shell-label=\"privacy\">私隱政策</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"yue\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>分析功能已停用。</h1><p>網站唔會啟動 Google Analytics 或分析 Cookie，就算你之前同意咗都一樣。</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>我哋會記住你揀嘅語言。技術 Cookie 亦可能用嚟記住分析功能已停用。</p><p data-theme-preference-disclosure>如果你手動揀淺色或者深色模式，呢個偏好會儲存喺本機嘅瀏覽器入面。自動模式唔會儲存主題偏好。</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>你下次瀏覽時，之前嘅分析 Cookie 會被刪除。呢個操作唔會刪除已經傳送畀 Google 嘅資料。</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>撳掣之後，YouTube 播放器先會連接 Google。之後 YouTube 可能會使用 Cookie 或喺瀏覽器儲存資料。</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=yue\" data-shell-label=\"privacy\">私隱政策</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

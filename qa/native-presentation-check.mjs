@@ -159,12 +159,14 @@ export async function verifyNativePresentation(config){
   const languages=Object.keys(JSON.parse(await read('language-registry.json')));
   for(const lang of languages){
     const copy=dict.home[lang]||JSON.parse(await read('locales/'+lang+'.json')).home;
-    assert.ok(copy.storyDemo.includes(capture.capturedAt)&&copy.workScreenNote.includes(captures.get('work').capturedAt),'Current capture date visible in '+lang);
+    assert.ok(copy.storyDemo.includes(capture.capturedAt),'Current capture date disclosed in the story in '+lang);
+    assert.ok(copy.featurePreviewNote?.trim(),'Fictional-data disclosure in feature previews: '+lang);
   }
+  assert.equal(captures.get('work').capturedAt,capture.capturedAt,'Work feature screenshot remains part of the current native capture set');
   for(const [index,id] of expected.slice(0,8).entries())assert.equal(ctx.slides[index].image,captures.get(id).asset);
   const html=(await read('index.html')).toString();
   for(const id of ['home','add-expense','budgets','income-goal','work']){
-    assert.ok(html.includes(captures.get(id).asset.replace('/screenshots/','/screenshots/thumbs/').replace('.png','-720.webp')),'Current story/hero appearance: '+id);
+    assert.ok(html.includes(captures.get(id).asset.replace('/screenshots/','/screenshots/thumbs/').replace('.png','-720.webp')),'Current story/hero/feature appearance: '+id);
   }
   assert.equal((html.match(/<figure data-screen-index=/g)||[]).length,8);
   assert.ok(html.includes('aria-labelledby="lightbox-title"'));

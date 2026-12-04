@@ -35,7 +35,7 @@ const home = await read('index.html');
 const landing = await read('landing.js');
 const copyContext = {window:{}};
 vm.runInNewContext(landing.slice(landing.indexOf('  const dictionaries'),landing.indexOf('  const videoSlides'))+'\nwindow.copy = dictionaries;',copyContext);
-for (const key of new Set([...home.matchAll(/data-i18n(?:-html|-alt)?="([^"]+)"/g)].map(match=>match[1]))) {
+for (const key of new Set([...home.matchAll(/data-i18n(?:-html|-alt|-aria)?="([^"]+)"/g)].map(match=>match[1]))) {
   for (const lang of ['pl','en','ru']) assert.ok(copyContext.window.copy[lang][key], `Missing landing copy: ${lang}/${key}`);
 }
 const faqSection=home.match(/<section\b[^>]*\bid="faq"[^>]*>[\s\S]*?<\/section>/)?.[0]??'';

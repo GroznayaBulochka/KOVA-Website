@@ -5,22 +5,22 @@
   const copy = {
     pl: { language:'Język', back:'Strona główna', source:'Wcześniejszy projekt dokumentu na stronie', loading:'Ładowanie dokumentu…', error:'Nie udało się wczytać dokumentu.', privacy:'Prywatność', terms:'Warunki użycia', cookies:'Cookies' },
     en: { language:'Language', back:'Home', source:'Earlier website document draft', loading:'Loading document…', error:'The document could not be loaded.', privacy:'Privacy', terms:'Terms of Use', cookies:'Cookies' },
-    ru: { language:'Язык', back:'Главная', source:'Предыдущий проект документа на сайте', loading:'Загрузка документа…', error:'Не удалось загрузить документ.', privacy:'Конфиденциальность', terms:'Условия использования', cookies:'Cookies' }
+    ru: { language:'Язык', back:'Главная', source:'Предыдущий проект документа на сайте', loading:'Загрузка документа…', error:'Не удалось загрузить документ.', privacy:'Конфиденциальность', terms:'Условия использования', cookies:'Файлы cookie' }
   };
 
   const documentKind = document.body.dataset.legalDocument;
   const websiteCopy = {
   "pl": [
     "Prywatność na tej stronie",
-    "Analityka strony i analityczne cookies są wyłączone. Witryna może zapamiętać język, ale nie ma dostępu do finansów w aplikacji. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app."
+    "Analityka strony i analityczne cookies są wyłączone. Witryna może zapamiętać język, ale nie ma dostępu do finansów w aplikacji. Google Analytics 4: G-2LE3GWYDZM (OFF). Odtwarzacz YouTube łączy się z Google dopiero po kliknięciu przycisku. YouTube może wtedy używać plików cookie lub zapisywać dane w przeglądarce. contact@kovacompass.app."
   ],
   "en": [
     "Privacy on this website",
-    "Website analytics and analytics cookies are disabled. The site may remember your language but cannot access financial records in the app. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app."
+    "Website analytics and analytics cookies are disabled. The site may remember your language but cannot access financial records in the app. Google Analytics 4: G-2LE3GWYDZM (OFF). The YouTube player connects to Google only when you click the play button. YouTube may then use cookies or store data in your browser. contact@kovacompass.app."
   ],
   "ru": [
     "Приватность на этом сайте",
-    "Аналитика сайта и аналитические cookies отключены. Сайт может запомнить язык, но не имеет доступа к финансовым записям приложения. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app."
+    "Аналитика сайта и аналитические cookies отключены. Сайт может запомнить язык, но не имеет доступа к финансовым записям приложения. Google Analytics 4: G-2LE3GWYDZM (OFF). Проигрыватель YouTube связывается с Google только после нажатия кнопки воспроизведения. После этого YouTube может использовать файлы cookie или сохранять данные в браузере. contact@kovacompass.app."
   ]
 };
   const reviewCopy = {

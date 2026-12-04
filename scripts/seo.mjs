@@ -204,6 +204,11 @@ export async function prepareRenderer(root){
    html=html.replace(/<span\b[^>]*\sdata-primary-cta-label(?=\s|>)[^>]*>/g,label=>label.replace(/\bdata-i18n="[^"]*"/,`data-i18n="${primaryLabel}"`));
    html=html.replace(/<([a-z][a-z0-9]*)\b([^>]*\bdata-i18n(?:-html)?="([^"]+)"[^>]*)>[\s\S]*?<\/\1>/g,(all,tag,attrs,key)=>copy[key]===undefined?all:`<${tag}${attrs}>${attrs.includes('data-i18n-html')?copy[key]:escape(copy[key])}</${tag}>`);
    html=html.replace(/<img\b[^>]*data-i18n-alt="([^"]+)"[^>]*>/g,(all,key)=>all.replace(/ alt="[^"]*"/,` alt="${escape(copy[key])}"`));
+   html=html.replace(/<[a-z][a-z0-9]*\b[^>]*\bdata-i18n-aria="([^"]+)"[^>]*>/g,(tag,key)=>{
+    if(typeof copy[key]!=='string'||!copy[key].trim())throw Error('Missing accessible home label '+lang+'/'+key);
+    const aria=`aria-label="${escape(copy[key])}"`;
+    return /\saria-label="[^"]*"/.test(tag)?tag.replace(/\saria-label="[^"]*"/,' '+aria):tag.replace(/>$/,' '+aria+'>');
+   });
    html=html.replace(/<figure class="wear-preview-model">[\s\S]*?<\/figure>/,()=>renderWearHome(copy))
      .replace(/<section class="wear-gallery"[^>]*>[\s\S]*?<\/section>/,()=>renderWearGallery(copy));
    const demo=translations[lang]?.extra.demo || {pl:'fikcyjne dane demonstracyjne',en:'fictional demo data',ru:'вымышленные данные'}[lang];

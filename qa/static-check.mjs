@@ -50,7 +50,9 @@ for (const language of ['pl', 'en', 'ru']) if (!cookieDocument.includes(`data-do
 if (!cookieDocument.includes('_ga_2LE3GWYDZM') || !cookieDocument.includes('kova_cookie_consent_v2')) failures.push('cookies.html: missing analytics cookie inventory');
 if (home.includes('workspaceTitle') || home.includes('Workspace jest dostępny tylko lokalnie')) failures.push('index.html: obsolete local Workspace banner remains');
 const consentScript = await readFile(join(root, 'site-consent.js'), 'utf8');
-if (!home.includes('data-video-open') || !home.includes('src="site-consent.js"') || !consentScript.includes('data-cookie-accept-all')) failures.push('index.html: missing video or analytics consent controls');
+if (!home.includes('data-video-preview') || !home.includes('data-youtube-play') || !home.includes('data-video-watch') || !home.includes('src="site-video.js"')) failures.push('index.html: missing click-to-load video controls');
+if (!home.includes('data-video-open') || !home.includes('data-phone-preview') || !home.includes('src="phone-preview.js"')) failures.push('index.html: missing interactive phone presentation controls');
+if (!home.includes('src="site-consent.js"') || !consentScript.includes('data-cookie-accept-all')) failures.push('index.html: missing analytics consent controls');
 for (const kind of ['privacy-policy', 'terms-of-service']) for (const language of ['pl', 'en', 'ru']) {
   try { await access(join(root, 'legal', `${kind}-${language}.md`)); }
   catch { failures.push(`legal/${kind}-${language}.md: missing app legal source`); }

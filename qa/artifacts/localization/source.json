@@ -1,7 +1,7 @@
 {
   "home": {
     "skip": "Skip to content",
-    "tagline": "Personal finance records.",
+    "tagline": "Manage your everyday finances.",
     "language": "Language",
     "openMenu": "Open menu",
     "close": "Close",
@@ -25,7 +25,7 @@
     "trustReportsCopy": "Reports based on recorded data",
     "trustOffline": "Works offline",
     "trustOfflineCopy": "Core finances remain available",
-    "trustLife": "Built for real life",
+    "trustLife": "For everyday life",
     "trustLifeCopy": "Budgets, goals, work, and notes",
     "featureExpenses": "Expenses",
     "featureExpensesCopy": "Record expenses, organise them by category and see where your money goes.",
@@ -41,7 +41,7 @@
     "featureGoalsCopy": "Income goals and spending limits can run for a set period or stay open-ended. Choose “No period” to keep progress from resetting at the start of a new month.",
     "clarityKicker": "The app",
     "clarityTitle": "App preview",
-    "clarityCopy": "Actual app screens with fictional data. Only selected navigation is available in the preview, and data cannot be saved.",
+    "clarityCopy": "Explore real app screens with fictional data. Selected screens are interactive, but the preview does not save any data.",
     "clarityAccounts": "Accounts, transactions and categories",
     "clarityReports": "Reports and forecasts",
     "clarityWork": "Work & Income",
@@ -85,8 +85,8 @@
     "galleryHint": "Tap an active button on the screen or select a screen from the list.",
     "secureLocalCopy": "Encrypted database on your device",
     "projectKicker": "The first release",
-    "projectHeading": "A free base. More with Premium.",
-    "projectCopy": "KOVA: Money & Budget is coming to Android with a free base and optional Premium. Public downloads and sales are not available yet.",
+    "projectHeading": "Free core features. More with Premium.",
+    "projectCopy": "KOVA: Money & Budget is being developed for Android with free core features and optional Premium. Public downloads and sales are not available yet.",
     "availability": "App availability",
     "roadmapLink": "What we’re working on",
     "updatesLink": "Recent updates",
@@ -102,7 +102,7 @@
     "faqEstimateQ": "Are forecasts and net pay amounts guaranteed?",
     "faqEstimateA": "No. They are estimates based on recorded data and configuration. They may differ from actual payments and do not replace employer documents or individual advice.",
     "faqWebsiteQ": "Can this website access my finances?",
-    "faqWebsiteA": "Website analytics and analytics cookies are disabled. The site cannot access financial records in the app.",
+    "faqWebsiteA": "Website analytics and analytics cookies are disabled. The site cannot access financial records in the app. The YouTube player connects to Google only after you click the button. YouTube may then use cookies or store data in your browser.",
     "altHome": "KOVA: Your finances today — Fictional demo data",
     "deviceTablet": "Tablet",
     "altTablet": "Tablet — KOVA: Your finances today — Fictional demo data",
@@ -114,11 +114,11 @@
     "navigation": "Main navigation",
     "pageTitle": "KOVA — finances in one place",
     "faqFreeQ": "Will KOVA be free?",
-    "faqFreeA": "KOVA Premium · Optional subscription for advanced local tools. Everyday finance, your records and backup remain free. No KOVA account required. Your records, basic features, backup and ordinary export remain available when Pro ends.",
-    "tourNote": "Actual app screens with fictional data. Only selected navigation is available in the preview, and data cannot be saved.",
+    "faqFreeA": "Yes. Core everyday finance features, backups and exports are free and do not require a KOVA account. Optional KOVA Premium (also labeled Pro) unlocks advanced local tools. Your saved records, core features, backup and ordinary export remain available when your subscription ends.",
+    "tourNote": "Explore real app screens with fictional data. Selected screens are interactive, but the preview does not save any data.",
     "tourChapters": "Choose a tour screen",
     "factAndroid": "Android 7.0+",
-    "factOffline": "Free base",
+    "factOffline": "Free core features",
     "factAccount": "Optional Premium",
     "faqBackupQ": "How do I protect my data or change phones?",
     "faqBackupA": "A manual password-protected backup includes supported records and note content, including embedded images and files. It is not a device image: it excludes installation keys, widget settings and the notification inbox. A link to a Vault attachment or receipt photo does not contain its file; keep the original separately. A separate note export (such as TXT or ZIP) or receipt PDF is not protected by the backup password. Check the contents, attachments and recipient before sharing. After confirmation, import replaces the selected profile's supported data; keep an earlier copy and check the file and destination profile.",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "Set category limits. Check how much of a limit you have used and what remains in the current period.",
     "aboutIncomeTitle": "Tracking work hours",
     "aboutIncomeCopy": "Pro · Record hours and pay rates to estimate earnings from work. The estimate may differ from your actual pay.",
-    "aboutPrivacy": "Your financial records stay on this device. No KOVA cloud account, registration or financial cloud sync is required. Restore checks purchases with Google Play. It does not restore or synchronize financial records. Premium applies across local profiles on this installation. Reinstallation and another device require a separate purchase check. Changing your plan is available through Google Play.",
+    "aboutPrivacy": "Financial records stay on your device. No KOVA cloud account or sign-up is needed. Google Play verifies purchases and restores Premium access, but does not restore or synchronize financial records. Premium covers local profiles in this installation. Reinstalling the app or using another device requires a separate purchase check. Manage your plan in Google Play.",
     "aboutAction": "Open the screen preview",
     "gmailCompose": "Compose in Gmail",
     "followLaunch": "Join the alpha test",
@@ -146,7 +146,7 @@
     "workScreenNote": "Fictional demo data · Pro · EN · USD · 2026-12-04",
     "plansKicker": "Planned for the first release",
     "plansTitle": "Free and Premium features",
-    "plansCopy": "Beta — errors may occur. Consumer rights remain unchanged. Analyses need sufficient data. Tax tools cover supported countries and years only. No cloud sync.",
+    "plansCopy": "Test version — errors may occur. Consumer rights remain unchanged. Analyses need sufficient data. Tax tools cover supported countries and years only. No cloud sync.",
     "planFreeTitle": "KOVA Free",
     "planFreeCopy": "Everyday recording and control of your own data. With optional Android notification access, KOVA recognises selected payments locally. You review and confirm each suggestion yourself.",
     "planFreeOne": "Accounts, transactions and categories",
@@ -163,7 +163,7 @@
     "closingTitle": "KOVA closed alpha test",
     "closingCopy": "Open the Google Play testing link with an account that has access. If you cannot join, email contact@kovacompass.app with the address you use for Google Play. Do not send passwords or financial details. The app is not publicly available yet.",
     "closingSecondary": "You can also find KOVA on TikTok.",
-    "forecastNote": "Features appear as you use KOVA and add the data they need. This also applies to Pro: a subscription does not reveal data-dependent analyses before enough relevant data is available.",
+    "forecastNote": "KOVA’s data-dependent analyses need enough relevant history. A Premium subscription does not replace those data requirements.",
     "faqDataQ": "How much data does each analysis need?",
     "faqDataA": "<p>You can record expenses and budgets from the start. Basic reports need 5 transactions across at least 3 different days.</p><ul><li>Variable spending estimate: at least 7 observation days and 2 expenses from the last 3 months. This is the threshold for one calculation component, not all of Premium.</li><li>Advanced reports: at least 60 days of history, 75 transactions, 20 days with transactions, and at least 1 budget or goal. All these conditions must be met.</li><li>Forecasts: at least 90 days of history, 100 transactions across 3 different months, and regular income or a recurring payment (recorded or detected). All these conditions must be met.</li></ul><p>Buying Premium does not replace the required history. Records in the profile count, including correctly imported data; the installation date alone is not enough. Forecasts remain estimates.</p>",
     "storyGoalTitle": "Income goal",
@@ -197,7 +197,22 @@
     "wearShotShopping": "Shopping list",
     "wearShotTasks": "Tasks",
     "wearShotWork": "Work",
-    "wearHomeAlt": "KOVA home screen on a Wear OS watch"
+    "wearHomeAlt": "KOVA home screen on a Wear OS watch",
+    "videoPlay": "Play video",
+    "videoPrivacy": "The YouTube player connects to Google only after you click the button. YouTube may then use cookies or store data in your browser.",
+    "videoWatch": "Watch on YouTube",
+    "videoFrameTitle": "KOVA — app presentation on YouTube",
+    "wearGalleryTitle": "Screens",
+    "galleryTitle": "App screens",
+    "videoStop": "Close player",
+    "videoKicker": "Video",
+    "videoTitle": "See KOVA in action",
+    "videoCopy": "Watch a short introduction to KOVA.",
+    "videoAction": "See the video",
+    "featurePreviewHint": "Hover over or select a feature to see its screen and description.",
+    "featurePreviewNote": "Fictional demo data",
+    "featurePaymentPreviewNote": "Example payment-suggestion screen · Fictional data · EN · PLN",
+    "videoUnavailable": "Playback on this website is currently unavailable. You can watch the video on YouTube."
   },
   "slides": [
     {
@@ -293,7 +308,7 @@
       "cards": [
         [
           "What the first release brings",
-          "Life Planner · Pro. Price History · Pro. Premium includes Work & Income, Financial Calendar, all reports, receipt scanning, Tax Center and Vault. Basic money tracking, Notes, encryption, backup, restore and data export remain free. Features appear as you use KOVA and add the data they need. This also applies to Pro: a subscription does not reveal data-dependent analyses before enough relevant data is available."
+          "Premium (Pro) includes Work & Income, Financial Calendar, reports and forecasts, receipt scanning, Tax Center, Vault, Life Planner and Price History. Basic finance tracking, notes, encryption, backup, restore and export remain free. Some analyses still require sufficient data history."
         ],
         [
           "Where we are now",
@@ -344,7 +359,7 @@
         ],
         [
           "Optional local Premium",
-          "Life Planner · Pro. Price History · Pro. Premium includes Work & Income, Financial Calendar, all reports, receipt scanning, Tax Center and Vault. Basic money tracking, Notes, encryption, backup, restore and data export remain free. Pro tools are hidden without Premium. After activation, analyses appear only when their data requirements are met. Tools for entering data remain available to get started. Tax calculations cover only supported countries and tax years. Premium does not add cloud sync."
+          "Premium (Pro) includes Work & Income, Financial Calendar, reports and forecasts, receipt scanning, Tax Center, Vault, Life Planner and Price History. Basic finance tracking, notes, encryption, backup, restore and export remain free. Pro tools are hidden without Premium. Once activated, analyses still depend on data requirements; data-entry tools are available from the start. Tax calculations cover only supported countries and tax years. Premium does not add cloud sync."
         ],
         [
           "Prepare for Google Play",
@@ -352,7 +367,7 @@
         ],
         [
           "Share the launch",
-          "Publish app previews and progress on the existing KOVA channels. When the release is approved and available, replace the launch link with the official Google Play link."
+          "We share app previews and progress on KOVA’s channels. Once the public release is approved and available, the alpha-test link will be replaced by a link to the public Google Play listing."
         ],
         [
           "KOVA on your watch",
@@ -377,16 +392,16 @@
       "badge": "Local finances · separate optional purchases",
       "cards": [
         [
-          "Financial data on your device",
+          "Local encryption and profiles",
           "The main database uses SQLCipher with local profile isolation. Protect your phone and backup password. Encryption is not a guarantee against every device, access or data-loss risk."
         ],
         [
           "Optional Premium through Google Play",
-          "The current candidate uses the Play billing interface, without a KOVA verification server. Play uses its own network for purchase, restore and access refresh. KOVA receives purchase status and signed purchase details, not card details. Your financial records are not sent through Play."
+          "The current app version uses Google Play billing without a KOVA verification server. Google Play uses its own network for purchases, restoring access and access checks. KOVA receives purchase status and signed purchase details, not card details. Financial records are not sent through Play."
         ],
         [
           "Local access and restore",
-          "Current Premium access may need another connected Play check after up to 48 hours or a phone restart. Restoring purchases is separate from restoring financial data. The Free base, saved records and backup/export remain available; full public-sales qualification is pending."
+          "Premium access may require another Google Play check after up to 48 hours or a phone restart. Restoring a purchase is separate from restoring financial records. Core features, saved records, backups and export remain available; preparations for public sales are ongoing."
         ],
         [
           "Your backup is your choice",
@@ -394,7 +409,7 @@
         ],
         [
           "This website is separate",
-          "Website analytics and analytics cookies are disabled. The site may remember your language but cannot access financial records in the app. If you choose light or dark mode manually, your preference is stored locally in the browser. Automatic mode does not store a theme preference."
+          "Website analytics and analytics cookies are disabled. The site may remember your language but cannot access financial records in the app. If you choose light or dark mode manually, your preference is stored locally in the browser. Automatic mode does not store a theme preference. The YouTube player connects to Google only when you click the play button. YouTube may then use cookies or store data in your browser."
         ],
         [
           "Report safely",
@@ -482,7 +497,7 @@
     "contact": {
       "label": "Contact",
       "title": "Contact the team",
-      "intro": "Questions about the app, a problem or privacy? Write to the contact below. Follow the existing KOVA channels for launch news.",
+      "intro": "Have a question about the app, need to report a problem or get in touch about privacy? Write to the address below. We share launch news on KOVA’s channels.",
       "badge": "KOVA Development · project brand",
       "cards": [
         [
@@ -588,7 +603,7 @@
     "terms": "Terms of Use",
     "cookies": "Cookies",
     "analyticsTitle": "Privacy on this website",
-    "analyticsCopy": "Website analytics and analytics cookies are disabled. The site may remember your language but cannot access financial records in the app. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app."
+    "analyticsCopy": "Website analytics and analytics cookies are disabled. The site may remember your language but cannot access financial records in the app. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. The YouTube player connects to Google only after you click the button. YouTube may then use cookies or store data in your browser."
   },
   "review": "KOVA · DRAFT · Pending owner confirmation before publication. Free and Pro scope, Google Play subscriptions and cancellation, beta limitations and your rights.",
   "seo": {
@@ -627,5 +642,5 @@
     "language": "Site language",
     "pendingDecision": "Pending owner confirmation before publication"
   },
-  "cookies": "<section data-doc-lang=\"en\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analytics is paused.</h1><p>The website does not run Google Analytics or analytics cookies, even if you previously consented.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>We remember your chosen language. Technical cookies may also remember that analytics is disabled.</p><p data-theme-preference-disclosure>If you choose light or dark mode manually, your preference is stored locally in the browser. Automatic mode does not store a theme preference.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Previous analytics cookies are removed on your next visit. This does not delete data already sent to Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=en\" data-shell-label=\"privacy\">Privacy Policy</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"en\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analytics is paused.</h1><p>The website does not run Google Analytics or analytics cookies, even if you previously consented.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>We remember your chosen language. Technical cookies may also remember that analytics is disabled.</p><p data-theme-preference-disclosure>If you choose light or dark mode manually, your preference is stored locally in the browser. Automatic mode does not store a theme preference.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Previous analytics cookies are removed on your next visit. This does not delete data already sent to Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>The YouTube player connects to Google only after you click the button. YouTube may then use cookies or store data in your browser.</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=en\" data-shell-label=\"privacy\">Privacy Policy</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

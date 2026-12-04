@@ -2,7 +2,11 @@ import { spawnSync } from 'node:child_process';
 import { readdir, access } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 const cwd=fileURLToPath(new URL('..',import.meta.url));
-let appAvailable=true;try{await access(new URL('../../KOVA-App/docs/release/local-freemium-legal',import.meta.url));}catch{appAvailable=false;}
+// By default compare the live sibling app too, whenever available. A website
+// patch can also be validated against its already-reviewed, pinned release
+// contract (the same scope as CI, which checks out only this repository).
+let appAvailable=!process.argv.includes('--website-only');
+if(appAvailable)try{await access(new URL('../../KOVA-App/docs/release/local-freemium-legal',import.meta.url));}catch{appAvailable=false;}
 const commands=[
  ['qa/static-check.mjs'],
  ['qa/localization-check.mjs'],
@@ -13,6 +17,8 @@ const commands=[
  ['qa/offline-content-check.mjs'],
  ['qa/presentation-check.mjs'],
  ['qa/phone-preview-check.mjs'],
+ ['qa/video-preview-check.mjs'],
+ ['qa/feature-preview-check.mjs'],
  ['qa/wear-showcase-check.mjs'],
  ['qa/product-story-check.mjs'],
  ['qa/ux-interactions-check.mjs'],
@@ -34,5 +40,5 @@ for(const args of commands){
  console.log(JSON.stringify({command:['node',...args],exitCode:r.status,output:r.stdout.trim(),error:r.stderr.trim()}));
  if(r.status!==0)failed++;
 }
-console.log(JSON.stringify({checks:commands.length,failed,result:failed?'FAIL':'PASS'}));
+console.log(JSON.stringify({checks:commands.length,failed,result:failed?'FAIL':'PASS',scope:appAvailable?'WEBSITE_AND_SIBLING_APP':'WEBSITE_ONLY'}));
 process.exitCode=failed?1:0;

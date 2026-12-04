@@ -27,5 +27,5 @@ export function renderWearHome(copy){
 }
 export function renderWearGallery(copy){
   const cards=entries=>'<ul class="wear-cards">'+entries.map(([id,key])=>'<li>'+watchLinks(id,key,copy)+'</li>').join('')+'</ul>';
-  return '<section class="wear-gallery" aria-labelledby="wear-gallery-title"><header><div><p class="eyebrow">Wear OS</p><h3 id="wear-gallery-title" data-i18n="navScreens">'+esc(copy.navScreens)+'</h3></div><small dir="ltr">EN · USD</small></header>'+cards(wearMain)+'<details class="wear-other"><summary><span data-i18n="wearMoreScreens">'+esc(copy.wearMoreScreens)+'</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chevron-down"></use></svg></summary>'+cards(wearExtra)+'</details></section>';
+  return '<section class="wear-gallery" aria-labelledby="wear-gallery-title"><header><div><p class="eyebrow">Wear OS</p><h3 id="wear-gallery-title" data-i18n="wearGalleryTitle">'+esc(copy.wearGalleryTitle)+'</h3></div><small dir="ltr">EN · USD</small></header>'+cards(wearMain)+'<details class="wear-other"><summary><span data-i18n="wearMoreScreens">'+esc(copy.wearMoreScreens)+'</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chevron-down"></use></svg></summary>'+cards(wearExtra)+'</details></section>';
 }

@@ -17,7 +17,7 @@
     "projectStatus": "检查项目状态",
     "watchVideo": "查看应用程序",
     "pauseVideo": "暂停",
-    "playVideo": "玩",
+    "playVideo": "播放",
     "releaseNote": "KOVA 手机版正在 Google Play 进行封闭 Alpha 测试，仅限获准的账户参加。",
     "trustPrivacy": "隐私第一",
     "trustPrivacyCopy": "本地数据库，不自动上传",
@@ -73,11 +73,11 @@
     "privacyCopy": "地方财政，Google Play 采购支持。",
     "termsTitle": "使用条款",
     "termsCopy": "免费基础，可选 Premium 和订阅条件。",
-    "cookiesTitle": "饼干",
+    "cookiesTitle": "Cookie",
     "cookiesCopy": "浏览器设置和存储。",
     "privacyShort": "隐私",
     "termsShort": "条款",
-    "cookiesShort": "饼干",
+    "cookiesShort": "Cookie",
     "activeDevelopment": "免费底座 + 可选 Premium · 发布前",
     "cookieSettings": "设置",
     "navFaq": "常见问题解答",
@@ -85,8 +85,8 @@
     "galleryHint": "点击屏幕上的可用按钮，或从列表中选择界面。",
     "secureLocalCopy": "您设备上的加密数据库",
     "projectKicker": "第一次发布",
-    "projectHeading": "一个免费基地。 Premium 的更多内容。",
-    "projectCopy": "KOVA: Money & Budget 即将推出 Android，带有免费底座和可选的 Premium。尚未提供公开下载和销售。",
+    "projectHeading": "核心功能免费，Premium 提供更多功能。",
+    "projectCopy": "KOVA: Money & Budget 是一款正在开发的 Android 应用，核心功能免费，Premium 可选。目前尚未向公众开放下载或销售。",
     "availability": "应用程序可用性",
     "roadmapLink": "我们正在做什么",
     "updatesLink": "最近更新",
@@ -102,7 +102,7 @@
     "faqEstimateQ": "预测和净工资金额有保证吗？",
     "faqEstimateA": "不。它们是根据记录的数据和配置进行的估计。它们可能与实际付款不同，并且不能取代雇主文件或个人建议。",
     "faqWebsiteQ": "该网站可以访问我的财务状况吗？",
-    "faqWebsiteA": "网站分析和分析类 Cookie 已停用。网站无法访问应用中的财务记录。",
+    "faqWebsiteA": "网站分析和分析类 Cookie 已停用。网站无法访问应用中的财务记录。 只有点击按钮后，YouTube 播放器才会连接到 Google。届时 YouTube 可能会使用 Cookie 或在浏览器中存储数据。",
     "altHome": "KOVA: 您今天的财务状况 — 虚构演示数据",
     "deviceTablet": "平板电脑",
     "altTablet": "平板电脑 — KOVA: 您今天的财务状况 — 虚构演示数据",
@@ -114,12 +114,12 @@
     "navigation": "主导航",
     "pageTitle": "KOVA — 财务集中在一处",
     "faqFreeQ": "KOVA 是免费的吗？",
-    "faqFreeA": "KOVA Premium · 可选订阅提供高级本地工具。日常财务管理、您的记录和备份仍然免费。无需 KOVA 账号。 Pro 到期后，仍可访问记录、基本功能、备份和常规导出。",
+    "faqFreeA": "是的。日常财务的核心功能、备份和导出均免费，并且无需 KOVA 账户。可选的 KOVA Premium（也称 Pro）提供高级本地工具。订阅结束后，仍可访问已保存的记录、核心功能、备份和普通导出。",
     "tourNote": "真实应用界面，使用虚构数据。预览仅支持部分界面跳转，无法保存数据。",
     "tourChapters": "选择游览屏幕",
     "factAndroid": "Android 7.0+",
-    "factOffline": "自由碱",
-    "factAccount": "可选Premium",
+    "factOffline": "核心功能免费",
+    "factAccount": "可选 Premium",
     "faqBackupQ": "如何保护我的数据或更换手机？",
     "faqBackupA": "手动设置密码的备份包含支持的记录以及笔记内嵌的图片和文件，不包含安装密钥、小组件设置或通知收件箱。保险库附件或收据照片的链接不包含文件本身，请另存原件。单独导出的笔记（如 TXT 或 ZIP）或收据 PDF 不受备份密码保护。分享前请核对内容、附件和接收方。 确认后，导入替换所选配置文件支持的数据；保留较早的副本并检查文件和目标配置文件。",
     "faqOcrQ": "收据扫描可以离线使用吗？",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "设置各类别的限额，查看本期已使用和剩余的额度。",
     "aboutIncomeTitle": "工时记录",
     "aboutIncomeCopy": "Pro · 记录工时和工资费率，估算劳动收入。估算金额可能与实际工资不同。",
-    "aboutPrivacy": "财务记录保留在此设备上。无需 KOVA 云账户、注册或财务云同步。 恢复购买会通过 Google Play 验证购买，但不会恢复或同步财务记录。Premium 适用于本次安装中的本地个人资料。重新安装或使用其他设备时需要单独验证购买。您可以在 Google Play 中更改订阅方案。",
+    "aboutPrivacy": "财务记录保留在你的设备上，无需注册或使用 KOVA 云账户。Google Play 验证购买并恢复 Premium 使用权限，但不会恢复或同步财务记录。Premium 适用于本次安装的本地个人档案。重新安装应用或使用其他设备时，需要单独验证购买。你可以通过 Google Play 管理订阅。",
     "aboutAction": "打开屏幕预览",
     "gmailCompose": "使用 Gmail 写邮件",
     "followLaunch": "加入 Alpha 测试",
@@ -197,7 +197,22 @@
     "wearShotShopping": "购物清单",
     "wearShotTasks": "任务",
     "wearShotWork": "工作",
-    "wearHomeAlt": "Wear OS 手表上的 KOVA 主界面"
+    "wearHomeAlt": "Wear OS 手表上的 KOVA 主界面",
+    "videoPlay": "播放视频",
+    "videoPrivacy": "只有点击按钮后，YouTube 播放器才会连接到 Google。届时 YouTube 可能会使用 Cookie 或在浏览器中存储数据。",
+    "videoWatch": "在 YouTube 上观看",
+    "videoFrameTitle": "KOVA 应用的 YouTube 介绍视频",
+    "wearGalleryTitle": "界面",
+    "galleryTitle": "应用界面",
+    "videoStop": "关闭播放器",
+    "videoKicker": "视频",
+    "videoTitle": "看看 KOVA 如何运作",
+    "videoCopy": "观看 KOVA 应用的简短介绍。",
+    "videoAction": "观看视频",
+    "featurePreviewHint": "将鼠标悬停在功能上或选择该功能，即可查看其界面和说明。",
+    "featurePreviewNote": "虚构演示数据",
+    "featurePaymentPreviewNote": "付款建议示例界面 · 虚构数据 · EN · PLN",
+    "videoUnavailable": "目前无法直接在此网站播放视频。你可以在 YouTube 上观看。"
   },
   "slides": [
     {
@@ -257,7 +272,7 @@
     "deletion": "您的数据",
     "privacy": "隐私政策",
     "terms": "使用条款",
-    "cookies": "饼干",
+    "cookies": "Cookie",
     "settings": "Cookie 设置",
     "tagline": "日常财务。在一个地方。",
     "note": "免费底座 + 可选 Premium · 发布前",
@@ -352,7 +367,7 @@
         ],
         [
           "分享发布",
-          "在现有 KOVA 渠道上发布应用预览和进度。当版本获得批准并可用时，将启动链接替换为官方 Google Play 链接。"
+          "我们通过 KOVA 的渠道分享应用预览和开发进展。公开版本获批并上线后，Alpha 测试链接将替换为 Google Play 的公开应用详情页链接。"
         ],
         [
           "手腕上的 KOVA",
@@ -394,7 +409,7 @@
         ],
         [
           "这个网站是独立的",
-          "网站分析和分析类 Cookie 已停用。网站可以记住语言，但无法访问应用中的财务记录。 如果您手动选择浅色或深色模式，该偏好将保存在浏览器本地。自动模式不保存主题偏好。"
+          "网站分析和分析类 Cookie 已停用。网站可以记住语言，但无法访问应用中的财务记录。 如果您手动选择浅色或深色模式，该偏好将保存在浏览器本地。自动模式不保存主题偏好。 只有点击按钮后，YouTube 播放器才会连接到 Google。届时 YouTube 可能会使用 Cookie 或在浏览器中存储数据。"
         ],
         [
           "安全报告",
@@ -586,9 +601,9 @@
     "error": "无法加载文档。",
     "privacy": "隐私",
     "terms": "使用条款",
-    "cookies": "饼干",
+    "cookies": "Cookie",
     "analyticsTitle": "本网站的隐私",
-    "analyticsCopy": "网站分析和分析类 Cookie 已停用。网站可以记住语言，但无法访问应用中的财务记录。 Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app."
+    "analyticsCopy": "网站分析和分析类 Cookie 已停用。网站可以记住语言，但无法访问应用中的财务记录。 Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. 只有点击按钮后，YouTube 播放器才会连接到 Google。届时 YouTube 可能会使用 Cookie 或在浏览器中存储数据。"
   },
   "review": "KOVA · DRAFT · 发布前等待所有者确认. Free 和 Pro 范围、Google Play 订阅与取消、测试版限制以及您的权利。",
   "seo": {
@@ -627,5 +642,5 @@
     "language": "网站语言",
     "pendingDecision": "发布前等待所有者确认"
   },
-  "cookies": "<section data-doc-lang=\"zh\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>分析功能已停用。</h1><p>网站不会运行 Google Analytics 或分析 Cookie，即使您之前已同意。</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>我们会记住您选择的语言。技术 Cookie 也可能用于记住分析功能已停用。</p><p data-theme-preference-disclosure>如果您手动选择浅色或深色模式，该偏好将保存在浏览器本地。自动模式不保存主题偏好。</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>您下次访问时，之前的分析 Cookie 将被删除。这不会删除已发送给 Google 的数据。</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=zh\" data-shell-label=\"privacy\">隐私政策</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"zh\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>分析功能已停用。</h1><p>网站不会运行 Google Analytics 或分析 Cookie，即使您之前已同意。</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>我们会记住您选择的语言。技术 Cookie 也可能用于记住分析功能已停用。</p><p data-theme-preference-disclosure>如果您手动选择浅色或深色模式，该偏好将保存在浏览器本地。自动模式不保存主题偏好。</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>您下次访问时，之前的分析 Cookie 将被删除。这不会删除已发送给 Google 的数据。</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>只有点击按钮后，YouTube 播放器才会连接到 Google。届时 YouTube 可能会使用 Cookie 或在浏览器中存储数据。</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=zh\" data-shell-label=\"privacy\">隐私政策</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

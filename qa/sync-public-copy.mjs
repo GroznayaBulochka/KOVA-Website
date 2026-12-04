@@ -45,6 +45,12 @@ home = home.replace(/<([a-z][a-z0-9]*)\b([^>]*\bdata-i18n(?:-html)?="([^"]+)"[^>
   return value === undefined ? all : `<${tag}${attrs}>${attrs.includes('data-i18n-html') ? value : esc(value)}</${tag}>`;
 });
 home = home.replace(/<img\b[^>]*data-i18n-alt="([^"]+)"[^>]*>/g,(all,key)=>all.replace(/ alt="[^"]*"/,` alt="${esc(context.window.copy.pl[key])}"`));
+home = home.replace(/<[a-z][a-z0-9]*\b[^>]*\bdata-i18n-aria="([^"]+)"[^>]*>/g,(tag,key)=>{
+  const value=context.window.copy.pl[key];
+  if(typeof value!=='string'||!value.trim())throw Error('Missing accessible Polish home label '+key);
+  const aria=`aria-label="${esc(value)}"`;
+  return /\saria-label="[^"]*"/.test(tag)?tag.replace(/\saria-label="[^"]*"/,' '+aria):tag.replace(/>$/,' '+aria+'>');
+});
 await writeFile(resolve(root,'index.html'),home);
 console.log('Synchronized public Polish fallbacks and metadata.');
 for (const page of ['index','status','roadmap','updates','security','contact','delete-account','privacy','terms','cookies','404']) {

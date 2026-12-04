@@ -72,7 +72,11 @@ try {
  socket.addEventListener('message',event=>{const m=JSON.parse(event.data);if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text);});
  const snapshot=()=>evaluate(`(() => {const h=document.querySelector('.public-header'),r=h.getBoundingClientRect();return {labels:[...h.querySelectorAll('[data-header-key]')].map(a=>a.textContent),keys:[...h.querySelectorAll('[data-header-key]')].map(a=>a.dataset.headerKey),height:r.height,background:getComputedStyle(h).backgroundColor,overflow:document.documentElement.scrollWidth>innerWidth,active:h.querySelector('[aria-current]')?.dataset.headerKey,trail:document.querySelector('.page-trail')?.textContent,section:document.querySelector('.section-nav [aria-current]')?.getAttribute('href')};})()`);
  const follow=async(selector,expected,page,hash='')=>{
-  await evaluate(`document.querySelector('[data-cookie-essential]')?.click();const nav=document.querySelector('.public-nav');if(${JSON.stringify(selector)}.startsWith('.public-nav')&&getComputedStyle(nav).display==='none')document.querySelector('.public-menu').click();document.querySelector(${JSON.stringify(selector)}).click();`);
+  const point=await evaluate(`(()=>{document.querySelector('[data-cookie-essential]')?.click();const nav=document.querySelector('.public-nav');if(${JSON.stringify(selector)}.startsWith('.public-nav')&&getComputedStyle(nav).display==='none')document.querySelector('.public-menu').click();const link=document.querySelector(${JSON.stringify(selector)});link.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});const r=link.getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2};})()`);
+  // Dispatch a real pointer interaction, not an offscreen HTMLElement.click().
+  await send('Input.dispatchMouseEvent',{type:'mouseMoved',...point});
+  await send('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...point});
+  await send('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...point});
   let state;
   for(let n=0;n<80;n++) {
    await delay(100);state=await evaluate(probe);
@@ -81,6 +85,19 @@ try {
   }
   verify({expected,kind:'navigation',page},state);
   assert.equal(await evaluate('window.KOVA_ROUTES.parse().page'),page);
+  if(page==='index'&&hash){
+   // The loaded language picker alone can appear before asynchronous feature
+   // and phone enhancement has finished moving the document. Validate the
+   // actual fragment destination and active scrollspy after layout settles.
+   const active={'#features':'features','#screens':'screens','#video-demo':'screens'}[hash];
+   let anchor;
+   for(let n=0;n<60;n++){
+    anchor=await evaluate(`(() => {const target=document.getElementById(${JSON.stringify(hash.slice(1))}),header=document.querySelector('.public-header');return {hash:location.hash,top:target?.getBoundingClientRect().top,header:header?.getBoundingClientRect().bottom,active:header?.querySelector('[aria-current]')?.dataset.headerKey,ready:!!document.querySelector('[data-feature-ready]')&&!!document.querySelector('[data-phone-preview][data-phone-screen]')};})()`);
+    if(anchor.ready&&anchor.hash===hash&&anchor.active===active&&anchor.top>=anchor.header-6&&anchor.top<=anchor.header+150)break;
+    await delay(100);
+   }
+   assert.ok(anchor.ready&&anchor.hash===hash&&anchor.active===active&&anchor.top>=anchor.header-6&&anchor.top<=anchor.header+150,JSON.stringify({hash,anchor}));
+  }
   return snapshot();
  };
  for(const lang of ['pl','en','uk','yue','ar','de','ta'])for(const width of [1440,390]) {
@@ -99,6 +116,9 @@ try {
   await evaluate('window.__sameDocument=true');
   await follow('.public-nav [data-header-key="screens"]',lang,'index','#screens');
   assert.equal(await evaluate('window.__sameDocument'),true,'Same-page sections must not reload');
+  const video=await follow('#top a[href="#video-demo"]',lang,'index','#video-demo');
+  assert.equal(video.active,'screens','The adjacent video presentation belongs to the Screens navigation');
+  assert.equal(await evaluate('window.__sameDocument'),true,'Video anchor must not reload the homepage');
   assert.equal(await evaluate('Math.round(document.querySelector(".public-header").getBoundingClientRect().top)'),0,'Header must stay visible while scrolling');
   assert.equal(await evaluate('localStorage.getItem("kova_site_language")'),'fr','Navigation should not overwrite the saved choice');
   console.log(JSON.stringify({language:lang,width,result:'PASS'}));

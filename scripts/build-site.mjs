@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { resolve, dirname } from 'node:path';
 import { createHash } from 'node:crypto';
 import {pages,languages,file,prepareRenderer,sitemap,robots} from './seo.mjs';
-import {publicRelease,verifyPresentationPin} from './release-data.mjs';
+import {publicRelease,verifyPresentationPin,verifyPublicAssetPins} from './release-data.mjs';
 import {buildVersion,versionReferences,sha256} from './asset-versioning.mjs';
 import {publicationBlockers} from './publication-policy.mjs';
 const root = fileURLToPath(new URL('..',import.meta.url));
@@ -32,7 +32,8 @@ const nativeCapture=/^qa\/artifacts\/presentation-\d{4}-\d{2}-\d{2}-native\/prov
 if(nativeCapture){
   const capture=JSON.parse(await readFile(resolve(root,config.presentationEvidence),'utf8'));
   verifyPresentationPin(config,capture);
-  publicScreens=[...capture.screenshots,...(capture.alternates??[]),...capture.derivatives].map(pin=>pin.asset);
+  const phonePins=[...capture.screenshots,...(capture.alternates??[]),...capture.derivatives];
+  publicScreens=phonePins.map(pin=>pin.asset);
   if(capture.schema==='coherent-device-gallery-v1'){
     publicTablets=['assets/tablet/home-dark.webp','assets/tablet/home-light.webp'];
     if(!publicTablets.every(path=>capture.companions.some(pin=>pin.asset===path)))
@@ -41,17 +42,32 @@ if(nativeCapture){
     publicWatchScreens=watchPages.flatMap(id=>['light','dark'].map(theme=>'assets/wear/'+id+'-'+theme+'.webp'));
     if(capture.watchScreens?.length!==publicWatchScreens.length||!publicWatchScreens.every(asset=>capture.watchScreens.some(pin=>pin.asset===asset)))
       throw Error('The wearable gallery requires a verified native shot for each view and theme.');
+    await verifyPublicAssetPins(capture.companions,[...publicTablets,'assets/wear/home-dark.webp','assets/wear/home-light.webp'],name=>readFile(resolve(root,name)),'Native companion');
+    await verifyPublicAssetPins(capture.watchScreens,publicWatchScreens,name=>readFile(resolve(root,name)),'Native Wear');
   }
   if(publicScreens.length!==new Set(publicScreens).size||publicScreens.some(path=>!nativeScreenPath.test(path)))
     throw Error('Unexpected public native screenshot path.');
+  await verifyPublicAssetPins(phonePins,publicScreens,name=>readFile(resolve(root,name)),'Native phone');
 }
+// Supplemental, fictional-only component capture is not part of the coherent
+// phone/tablet ledger. Verify each exact source/derivative pin, then allowlist.
+const featureEvidence='qa/artifacts/feature-preview-2026-12-04/payment-suggestions-provenance.json';
+const featureProof=JSON.parse(await readFile(resolve(root,featureEvidence),'utf8'));
+const featureScreens=['dark','light'].flatMap(theme=>[
+  `assets/features/current-20261204-${theme}-payment-suggestions.png`,
+  ...[360,720].map(width=>`assets/features/thumbs/current-20261204-${theme}-payment-suggestions-${width}.webp`)
+]);
+const featurePins=[...featureProof.screenshots,...featureProof.derivatives];
+if(featureProof.schema!=='native-component-preview-v1'||featureProof.data!=='FICTIONAL_SYNTHETIC_ONLY'||featureProof.status!=='PASS'||featureProof.actualDeviceNotificationsRead!==false||featureProof.financialRecordsWritten!==false||featureProof.paymentsExecuted!==0)
+  throw Error('Payment feature capture lacks verified synthetic-only evidence');
+await verifyPublicAssetPins(featurePins,featureScreens,name=>readFile(resolve(root,name)),'Payment feature capture');
 const files=[
   ...pages.map(p=>p+'.html'),
   'product-story.css','product-story.js','phone-preview.css','landing.css','site-ui.css','theme.css','styles.css','workspace.css',
-  'phone-preview-data.js','phone-preview.js','site-theme.js','language-config.js','language-options.js','translations.js','landing.js','site-shell.js','site-consent.js','site-seo.js','language-picker.js','project-content.js','project-pages.js','legal-document.js','document-language.js','runtime-bootstrap.js','release-public.js','site-release.js',
-  'site.webmanifest','CNAME','assets/logo.svg','assets/icons.svg','assets/hero-visual.webp','assets/social/kova.png',
+  'phone-preview-data.js','phone-preview.js','site-video.js','feature-preview.js','site-theme.js','language-config.js','language-options.js','landing.js','site-shell.js','site-consent.js','site-seo.js','language-picker.js','project-content.js','project-pages.js','legal-document.js','document-language.js','runtime-bootstrap.js','release-public.js','site-release.js',
+  'site.webmanifest','CNAME','assets/logo.svg','assets/icons.svg','assets/hero-visual.webp','assets/social/kova.png','assets/video/kova-demo.jpg',
   'assets/wear/home-dark.webp','assets/wear/home-light.webp',
-  ...publicWatchScreens,...publicTablets,...publicScreens,
+  ...publicWatchScreens,...publicTablets,...publicScreens,...featureScreens,
   ...languages.filter(l=>!['pl','en','ru'].includes(l)).map(l=>`locales/${l}.json`),
   ...['privacy-policy','terms-of-service'].flatMap(k=>languages.map(l=>`legal/${k}-${l}.md`))
 ];
@@ -60,7 +76,7 @@ const out=resolve(root,'dist');
 const generated=['robots.txt','_headers','sitemap.xml','build-manifest.json',...pages.flatMap(p=>languages.filter(l=>l!=='pl').map(l=>file(p,l)))];
 const permitted=new Set([...files,...generated]);
 const assets=new Set(files.filter(name=>!name.endsWith('.html')&&name!=='CNAME'));
-const inputs=await Promise.all([...files,'release-config.json','scripts/seo.mjs','scripts/render-screen-gallery.mjs','scripts/build-site.mjs','scripts/publication-policy.mjs','scripts/asset-versioning.mjs','scripts/release-data.mjs'].map(async name=>[name,await readFile(resolve(root,name))]));
+const inputs=await Promise.all([...files,featureEvidence,...(nativeCapture?[config.presentationEvidence]:[]),'language-registry.json','seo-locales.json','release-config.json','scripts/seo.mjs','scripts/render-screen-gallery.mjs','scripts/build-site.mjs','scripts/publication-policy.mjs','scripts/asset-versioning.mjs','scripts/release-data.mjs'].map(async name=>[name,await readFile(resolve(root,name))]));
 const version=buildVersion([...inputs,['mode',isRelease?'release':'preview']]);
 async function list(dir,prefix='') {
   let entries; try { entries=await readdir(dir,{withFileTypes:true}); } catch(e) { if(e.code==='ENOENT')return []; throw e; }
@@ -73,20 +89,19 @@ async function list(dir,prefix='') {
   return result;
 }
 const existing=await list(out);
-// Retire only old generated screenshot files whose bytes match the prior
-// public manifest. Originals and source evidence are never removed.
-if(nativeCapture){
-  const obsolete=existing.filter(name=>(legacyScreens.includes(name)||nativeScreenPath.test(name))&&!permitted.has(name));
-  if(obsolete.length){
-    const previous=JSON.parse(await readFile(resolve(out,'build-manifest.json'),'utf8'));
-    const pins=new Map(previous.files.map(pin=>[pin.path,pin.sha256]));
-    for(const name of obsolete){
-      const path=resolve(out,name);
-      if(!(await lstat(path)).isFile()||sha256(await readFile(path))!==pins.get(name))
-        throw Error('Old output screenshot does not match previous manifest: '+name);
-    }
-    for(const name of obsolete)await unlink(resolve(out,name));
+// Retire only previously generated, now unused public files whose bytes
+// match the prior manifest. The source translations.js is still generated
+// for local/source preview; it is never needed by the production locale loader.
+const obsolete=existing.filter(name=>!permitted.has(name)&&(name==='translations.js'||nativeCapture&&(legacyScreens.includes(name)||nativeScreenPath.test(name))));
+if(obsolete.length){
+  const previous=JSON.parse(await readFile(resolve(out,'build-manifest.json'),'utf8'));
+  const pins=new Map(previous.files.map(pin=>[pin.path,pin.sha256]));
+  for(const name of obsolete){
+    const path=resolve(out,name);
+    if(!(await lstat(path)).isFile()||sha256(await readFile(path))!==pins.get(name))
+      throw Error('Old generated output does not match previous manifest: '+name);
   }
+  for(const name of obsolete)await unlink(resolve(out,name));
 }
 for(const name of await list(out)) if(!permitted.has(name))throw new Error('Unexpected output file; inspect before rebuilding: '+name);
 await mkdir(out,{recursive:true});
@@ -103,6 +118,7 @@ for(const name of files) {
       const rendered=(await renderSeo(html,page,language,config.canonicalOrigin,isRelease)).replace(/(<code data-development-version>)[^<]*(<\/code>)/g,(_,start,end)=>start+config.appVersionName+end);
       const scripts=[];
       let optimized=rendered.replace(/<script\b[^>]*src="([^"]+)"[^>]*\bdefer[^>]*><\/script>/g,(tag,src)=>{if(src!=='translations.js')scripts.push(src);return '';});
+      if(/(?:src|href)="translations\.js(?:[?"#])/.test(optimized))throw Error('Unexpected public reference to retired all-language bundle: '+target);
       optimized=optimized.replace('</body>',`<script type="application/json" id="kova-runtime-scripts">${JSON.stringify(scripts)}</script><script src="runtime-bootstrap.js" defer></script>\n</body>`);
       // Keep the intentionally public support address readable without JS and
       // prevent Cloudflare's email rewriting from changing the pinned artifact.
@@ -124,7 +140,7 @@ await writeFile(resolve(out,'robots.txt'),robots(config.canonicalOrigin,isReleas
 await writeFile(resolve(out,'sitemap.xml'),isRelease?sitemap(config.canonicalOrigin):'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"/>\n');
 await writeFile(resolve(out,'_headers'),`/*
   Cache-Control: no-cache
-  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'none'
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
@@ -141,5 +157,5 @@ for(const name of (await list(out)).filter(name=>name!=='build-manifest.json').s
 }
 await writeFile(resolve(out,'build-manifest.json'),JSON.stringify({version,mode:isRelease?'release':'preview',files:manifestFiles},null,2)+'\n');
 await mkdir(resolve(root,'qa/artifacts/release-2026-10-21'),{recursive:true});
-await writeFile(resolve(root,'qa/artifacts/release-2026-10-21/build.json'),JSON.stringify({mode:isRelease?'release':'preview',published:false,generatedAt:new Date().toISOString(),files:pins,excluded:['workspace.html','workspace.js','workspace-access.js','qa','scripts','.git','.well-known/security.txt','old intro and excluded-feature screenshots'],blockers:config},null,2));
+await writeFile(resolve(root,'qa/artifacts/release-2026-10-21/build.json'),JSON.stringify({mode:isRelease?'release':'preview',published:false,generatedAt:new Date().toISOString(),files:pins,excluded:['workspace.html','workspace.js','workspace-access.js','translations.js','qa','scripts','.git','.well-known/security.txt','old intro and excluded-feature screenshots'],blockers:config},null,2));
 console.log(JSON.stringify({result:'PASS',mode:isRelease?'release':'preview',version,publicFiles:manifestFiles.length+1,output:out,published:false}));

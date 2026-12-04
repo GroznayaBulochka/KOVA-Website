@@ -1,9 +1,12 @@
 // Read-only audit of deployed HTTP responses or the actual production artifact.
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import {dirname} from 'node:path';
 import {pages,languages,file,urlPath,hreflang,noindexPages} from '../scripts/seo.mjs';
 const origin=JSON.parse(await readFile('release-config.json','utf8')).canonicalOrigin;
 const local=process.argv.includes('--local');
-const output='qa/artifacts/theme-seo-2026-10-31';await mkdir(output,{recursive:true});
+const reportArg=process.argv.indexOf('--report');
+const output=reportArg<0?`qa/artifacts/theme-seo-2026-10-31/${local?'production':'live'}-indexing.json`:process.argv[reportArg+1];
+if(!output)throw Error('Missing audit --report path');
 const report={checkedAt:new Date().toISOString(),target:local?'dist production artifact':origin,failures:[],warnings:[],pages:[],languages:{},searchConsole:'Not accessed; this checks crawlability, not Google index coverage.'};
 const check=(ok,path,reason)=>{if(!ok)report.failures.push({path,reason});};
 async function get(path){
@@ -81,6 +84,9 @@ report.pages.sort((a,b)=>a.path.localeCompare(b.path));
 report.result=report.failures.length?'FAIL':'PASS';
 report.indexableUrls=urls.length;report.localizedPages=report.pages.length;
 report.emailRewrittenPages=report.pages.filter(p=>p.emailRewritten).length;
-await writeFile(`${output}/${local?'production':'live'}-indexing.json`,JSON.stringify(report,null,2)+'\n');
+if(!process.argv.includes('--no-report')){
+ await mkdir(dirname(output),{recursive:true});
+ await writeFile(output,JSON.stringify(report,null,2)+'\n');
+}
 console.log(JSON.stringify({result:report.result,target:report.target,pages:report.localizedPages,indexable:urls.length,languages:languages.length,emailRewrittenPages:report.emailRewrittenPages,failures:report.failures}));
 process.exitCode=report.failures.length?1:0;

@@ -17,7 +17,7 @@
     "projectStatus": "Verifique o status do projeto",
     "watchVideo": "Veja o aplicativo",
     "pauseVideo": "Pausa",
-    "playVideo": "Jogar",
+    "playVideo": "Reproduzir",
     "releaseNote": "O teste alfa fechado do KOVA para celulares está disponível no Google Play para contas autorizadas.",
     "trustPrivacy": "Privacidade em primeiro lugar",
     "trustPrivacyCopy": "Banco de dados local, sem uploads automáticos",
@@ -73,11 +73,11 @@
     "privacyCopy": "Finanças locais, compras e suporte Google Play.",
     "termsTitle": "Termos de Uso",
     "termsCopy": "Base gratuita, Premium opcional e condições de assinatura.",
-    "cookiesTitle": "Biscoitos",
+    "cookiesTitle": "Cookies",
     "cookiesCopy": "Configurações e armazenamento do navegador.",
     "privacyShort": "Privacidade",
     "termsShort": "Termos",
-    "cookiesShort": "Biscoitos",
+    "cookiesShort": "Cookies",
     "activeDevelopment": "Base gratuita + Premium opcional · antes do lançamento",
     "cookieSettings": "Configurações",
     "navFaq": "Perguntas frequentes",
@@ -85,8 +85,8 @@
     "galleryHint": "Toque em um botão ativo na tela ou escolha uma tela da lista.",
     "secureLocalCopy": "Banco de dados criptografado no seu dispositivo",
     "projectKicker": "O primeiro lançamento",
-    "projectHeading": "Uma base gratuita. Mais com Premium.",
-    "projectCopy": "KOVA: Money & Budget está chegando ao Android com uma base gratuita e Premium opcional. Downloads públicos e vendas ainda não estão disponíveis.",
+    "projectHeading": "Funções básicas gratuitas. Mais com Premium.",
+    "projectCopy": "KOVA: Money & Budget está sendo desenvolvido para Android, com funções básicas gratuitas e Premium opcional. O download e a venda ao público ainda não estão disponíveis.",
     "availability": "Disponibilidade do aplicativo",
     "roadmapLink": "No que estamos trabalhando",
     "updatesLink": "Atualizações recentes",
@@ -102,7 +102,7 @@
     "faqEstimateQ": "As previsões e os valores dos pagamentos líquidos são garantidos?",
     "faqEstimateA": "Não. São estimativas baseadas em dados registrados e configuração. Podem diferir dos pagamentos reais e não substituem os documentos do empregador ou aconselhamento individual.",
     "faqWebsiteQ": "Este site pode acessar minhas finanças?",
-    "faqWebsiteA": "A análise do site e os cookies analíticos estão desativados. O site não acede aos dados financeiros da aplicação.",
+    "faqWebsiteA": "A análise do site e os cookies analíticos estão desativados. O site não acede aos dados financeiros da aplicação. O player do YouTube só se conecta ao Google após o clique no botão. A partir daí, o YouTube pode usar cookies ou armazenar dados no seu navegador.",
     "altHome": "KOVA: Suas finanças hoje — Dados fictícios de demonstração",
     "deviceTablet": "Tablet",
     "altTablet": "Tablet — KOVA: Suas finanças hoje — Dados fictícios de demonstração",
@@ -114,12 +114,12 @@
     "navigation": "Navegação principal",
     "pageTitle": "KOVA — finanças em um só lugar",
     "faqFreeQ": "KOVA será gratuito?",
-    "faqFreeA": "KOVA Premium · Assinatura opcional para ferramentas locais avançadas. As finanças diárias, seus registros e backup permanecem gratuitos. Nenhuma conta KOVA é necessária. Seus registros, recursos básicos, backup e exportação normal permanecem disponíveis quando Pro termina.",
+    "faqFreeA": "Sim. As funções básicas de finanças do dia a dia, os backups e a exportação são gratuitos e não exigem uma conta KOVA. O KOVA Premium opcional (também chamado de Pro) oferece ferramentas locais avançadas. Após o fim da assinatura, seus registros salvos, as funções básicas, o backup e a exportação comum continuam disponíveis.",
     "tourNote": "Telas reais do aplicativo com dados fictícios. Na prévia, apenas algumas transições funcionam e nenhum dado pode ser salvo.",
     "tourChapters": "Escolha uma tela de tour",
     "factAndroid": "Android 7,0+",
-    "factOffline": "Base gratuita",
-    "factAccount": "Opcional Premium",
+    "factOffline": "Funções básicas gratuitas",
+    "factAccount": "Premium opcional",
     "faqBackupQ": "Como posso proteger meus dados ou trocar de telefone?",
     "faqBackupA": "A cópia manual com palavra-passe inclui os registos suportados e notas com imagens e ficheiros incorporados. Não inclui as chaves da instalação, definições de widgets nem a caixa de notificações. Uma referência a um anexo do cofre ou à foto de um recibo não contém o ficheiro: guarde o original à parte. Uma nota exportada separadamente (p. ex., TXT ou ZIP) ou um recibo em PDF não são protegidos pela palavra-passe da cópia. Verifique conteúdo, anexos e destinatário. Após a confirmação, a importação substitui os dados suportados do perfil selecionado; guarde uma cópia anterior e verifique o arquivo e o perfil de destino.",
     "faqOcrQ": "A digitalização de recibos funciona offline?",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "Defina limites por categoria. Confira quanto do limite foi usado e quanto resta no período atual.",
     "aboutIncomeTitle": "Registro de horas de trabalho",
     "aboutIncomeCopy": "Pro · Registre horas e valores por hora para estimar a renda do trabalho. A estimativa pode diferir do pagamento real.",
-    "aboutPrivacy": "Os dados financeiros ficam neste dispositivo. Não é necessária conta KOVA na nuvem, registo ou sincronização financeira na nuvem. Restaurar compras de cheques com Google Play. Ele não restaura nem sincroniza registros financeiros. Premium se aplica a perfis locais nesta instalação. A reinstalação e outro dispositivo exigem um cheque de compra separado. A alteração do seu plano está disponível através de Google Play.",
+    "aboutPrivacy": "Os registros financeiros permanecem no seu dispositivo. Não é necessário ter uma conta KOVA na nuvem nem se cadastrar. O Google Play verifica compras e restaura o acesso Premium, mas não restaura nem sincroniza os registros financeiros. O Premium vale para os perfis locais desta instalação. Uma nova instalação ou outro dispositivo exige uma verificação de compra separada. Gerencie sua assinatura no Google Play.",
     "aboutAction": "Abrir a prévia das telas",
     "gmailCompose": "Escrever no Gmail",
     "followLaunch": "Participar do teste alfa",
@@ -146,7 +146,7 @@
     "workScreenNote": "Dados fictícios de demonstração · Pro · EN · USD · 2026-12-04",
     "plansKicker": "Planejado para o primeiro lançamento",
     "plansTitle": "Funções Free e Premium",
-    "plansCopy": "Beta: podem ocorrer erros. Os direitos do consumidor mantêm-se. As análises precisam de dados suficientes. Impostos: apenas países e anos suportados. Sem sincronização na nuvem.",
+    "plansCopy": "A versão de teste pode conter erros. Os direitos do consumidor mantêm-se. As análises precisam de dados suficientes. Impostos: apenas países e anos suportados. Sem sincronização na nuvem.",
     "planFreeTitle": "KOVA Free",
     "planFreeCopy": "Gravação diária e controle de seus próprios dados. Com acesso opcional às notificações do Android, KOVA reconhece determinados pagamentos localmente. Você revisa e confirma cada sugestão.",
     "planFreeOne": "Contas, transações e categorias",
@@ -197,7 +197,22 @@
     "wearShotShopping": "Lista de compras",
     "wearShotTasks": "Tarefas",
     "wearShotWork": "Trabalho",
-    "wearHomeAlt": "Tela inicial do KOVA em um relógio com Wear OS"
+    "wearHomeAlt": "Tela inicial do KOVA em um relógio com Wear OS",
+    "videoPlay": "Reproduzir vídeo",
+    "videoPrivacy": "O player do YouTube só se conecta ao Google após o clique no botão. A partir daí, o YouTube pode usar cookies ou armazenar dados no seu navegador.",
+    "videoWatch": "Assistir no YouTube",
+    "videoFrameTitle": "KOVA — apresentação do aplicativo no YouTube",
+    "wearGalleryTitle": "Telas",
+    "galleryTitle": "Telas do aplicativo",
+    "videoStop": "Fechar player",
+    "videoKicker": "Vídeo",
+    "videoTitle": "Veja o KOVA em ação",
+    "videoCopy": "Assista a uma breve apresentação do aplicativo KOVA.",
+    "videoAction": "Ver o vídeo",
+    "featurePreviewHint": "Passe o cursor sobre uma função ou selecione-a para ver a tela e a descrição.",
+    "featurePreviewNote": "Dados fictícios de demonstração",
+    "featurePaymentPreviewNote": "Exemplo de tela de sugestões de pagamento · Dados fictícios · EN · PLN",
+    "videoUnavailable": "A reprodução diretamente neste site está indisponível no momento. Você pode assistir ao vídeo no YouTube."
   },
   "slides": [
     {
@@ -257,7 +272,7 @@
     "deletion": "Seus dados",
     "privacy": "Política de Privacidade",
     "terms": "Termos de Uso",
-    "cookies": "Biscoitos",
+    "cookies": "Cookies",
     "settings": "Configurações de cookies",
     "tagline": "Finanças cotidianas. Em um só lugar.",
     "note": "Base gratuita + Premium opcional · antes do lançamento",
@@ -352,7 +367,7 @@
         ],
         [
           "Compartilhe o lançamento",
-          "Publique visualizações de aplicativos e progresso nos canais KOVA existentes. Quando o lançamento for aprovado e estiver disponível, substitua o link de lançamento pelo link oficial Google Play."
+          "Compartilhamos prévias do aplicativo e informações sobre seu desenvolvimento nos canais da KOVA. Quando a versão pública for aprovada e estiver disponível, o link do teste alfa será substituído pelo link da página pública do aplicativo no Google Play."
         ],
         [
           "KOVA no relógio",
@@ -394,7 +409,7 @@
         ],
         [
           "Este site é separado",
-          "A análise do site e os cookies analíticos estão desativados. O site pode guardar o idioma, mas não acede aos dados financeiros da aplicação. Se escolher manualmente o modo claro ou escuro, a preferência é guardada localmente no navegador. O modo automático não guarda uma preferência de tema."
+          "A análise do site e os cookies analíticos estão desativados. O site pode guardar o idioma, mas não acede aos dados financeiros da aplicação. Se escolher manualmente o modo claro ou escuro, a preferência é guardada localmente no navegador. O modo automático não guarda uma preferência de tema. O player do YouTube só se conecta ao Google após o clique no botão. A partir daí, o YouTube pode usar cookies ou armazenar dados no seu navegador."
         ],
         [
           "Denuncie com segurança",
@@ -586,9 +601,9 @@
     "error": "O documento não pôde ser carregado.",
     "privacy": "Privacidade",
     "terms": "Termos de Uso",
-    "cookies": "Biscoitos",
+    "cookies": "Cookies",
     "analyticsTitle": "Privacidade neste site",
-    "analyticsCopy": "A análise do site e os cookies analíticos estão desativados. O site pode guardar o idioma, mas não acede aos dados financeiros da aplicação. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app."
+    "analyticsCopy": "A análise do site e os cookies analíticos estão desativados. O site pode guardar o idioma, mas não acede aos dados financeiros da aplicação. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. O player do YouTube só se conecta ao Google após o clique no botão. A partir daí, o YouTube pode usar cookies ou armazenar dados no seu navegador."
   },
   "review": "KOVA · DRAFT · Confirmação do proprietário pendente antes da publicação. Âmbito Free e Pro, subscrições e cancelamento Google Play, limites beta e os seus direitos.",
   "seo": {
@@ -627,5 +642,5 @@
     "language": "Idioma do site",
     "pendingDecision": "Confirmação do proprietário pendente antes da publicação"
   },
-  "cookies": "<section data-doc-lang=\"pt\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>A análise está desativada.</h1><p>O site não executa Google Analytics nem cookies analíticos, mesmo com consentimento anterior.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Guardamos o idioma escolhido. Os cookies técnicos também podem guardar a desativação da análise.</p><p data-theme-preference-disclosure>Se escolher manualmente o modo claro ou escuro, a preferência é guardada localmente no navegador. O modo automático não guarda uma preferência de tema.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Os cookies analíticos anteriores são eliminados na próxima visita. Isto não elimina os dados já enviados à Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=pt\" data-shell-label=\"privacy\">Política de Privacidade</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"pt\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>A análise está desativada.</h1><p>O site não executa Google Analytics nem cookies analíticos, mesmo com consentimento anterior.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Guardamos o idioma escolhido. Os cookies técnicos também podem guardar a desativação da análise.</p><p data-theme-preference-disclosure>Se escolher manualmente o modo claro ou escuro, a preferência é guardada localmente no navegador. O modo automático não guarda uma preferência de tema.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Os cookies analíticos anteriores são eliminados na próxima visita. Isto não elimina os dados já enviados à Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>O player do YouTube só se conecta ao Google após o clique no botão. A partir daí, o YouTube pode usar cookies ou armazenar dados no seu navegador.</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=pt\" data-shell-label=\"privacy\">Política de Privacidade</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
 }

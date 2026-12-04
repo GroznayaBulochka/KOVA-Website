@@ -8,7 +8,7 @@
   const icon = name => `<svg class="icon" aria-hidden="true"><use href="assets/icons.svg#${name}"></use></svg>`;
   Object.assign(labels.pl, {deletion:'Twoje dane',note:'KOVA · przed premierą'});
   Object.assign(labels.en, {deletion:'Your data',note:'KOVA · before launch'});
-  Object.assign(labels.ru, {deletion:'Ваши данные',note:'KOVA · до выпуска'});
+  Object.assign(labels.ru, {deletion:'Ваши данные',note:'KOVA · до выпуска',cookies:'Файлы cookie',settings:'Настройки файлов cookie'});
   Object.assign(labels.pl,{"note": "Darmowa baza + opcjonalne Premium · przed premierą", "official": "KOVA Development · oficjalna strona"});
   Object.assign(labels.en,{"note": "Free base + optional Premium · before launch", "official": "KOVA Development · official website"});
   Object.assign(labels.ru,{"note": "Бесплатная базовая версия + дополнительный Premium · перед запуском", "official": "KOVA Development · официальный сайт"});
@@ -121,7 +121,7 @@
     const languageLabel=header.querySelector('.sr-only');
     if(languageLabel)languageLabel.textContent=copy.language;
     nav.setAttribute('aria-label',copy.menu);toggle.setAttribute('aria-label',copy.menu);
-    const section={about:'product','story-spending':'product','story-budget':'product','story-goal':'product',features:'features',screens:'screens',plans:'features',security:'security',faq:'faq','analysis-data':'faq'}[location.hash.slice(1)] || 'product';
+    const section={about:'product','story-spending':'product','story-budget':'product','story-goal':'product',features:'features','video-demo':'screens',screens:'screens',wear:'screens','all-screens':'screens',plans:'features',security:'security',faq:'faq','analysis-data':'faq'}[location.hash.slice(1)] || 'product';
     const active=projectPages.includes(page)?'project':page==='security'?'security':page==='index'?section:null;
     for(const link of header.querySelectorAll('[data-header-key]')) {
       link.textContent=copy[link.dataset.headerKey];
@@ -143,7 +143,7 @@
   window.addEventListener('hashchange',sync);
   new MutationObserver(sync).observe(document.documentElement, { attributes:true, attributeFilter:['lang'] });
   if(page==='index'){
-    const sections=[['top','product'],['about','product'],['features','features'],['screens','screens'],['plans','features'],['security','security'],['faq','faq'],['legal',null],['closed-test','product']]
+    const sections=[['top','product'],['about','product'],['features','features'],['video-demo','screens'],['screens','screens'],['plans','features'],['security','security'],['faq','faq'],['legal',null],['closed-test','product']]
       .map(([id,key])=>({element:document.getElementById(id),key})).filter(s=>s.element);
     const sectionLinks=[...header.querySelectorAll('[data-header-key]')];
     let activeFrame=0;
