@@ -171,9 +171,12 @@
 .video-details{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 20px;margin-top:12px}
 .video-details p{flex:1 1 270px;margin:0;color:var(--theme-muted);font-size:13px;line-height:1.65}
 .video-details [hidden]{display:none!important}
-.video-preview[data-video-mode=fallback] .video-details{padding:14px 18px;border:1px solid var(--theme-line);border-radius:16px;background:var(--theme-surface)}
-.video-preview[data-video-mode=fallback] [data-video-watch]{justify-content:center;padding:11px 16px;border-radius:12px;background:var(--theme-accent);color:var(--theme-paper);text-decoration:none;font-weight:700}
-.video-preview[data-video-mode=fallback] [data-video-watch]:hover{filter:brightness(.93)}
+.video-unavailable{margin:0 0 14px;padding:12px 16px;border:1px solid var(--theme-line);border-radius:14px;background:var(--theme-surface);color:var(--theme-muted);font-size:clamp(13px,1.3vw,15px);line-height:1.55}
+.video-preview[data-video-mode=fallback] .video-details{display:none}
+.video-viewport [data-video-watch]{position:relative;display:inline-flex;justify-content:center;align-items:center;gap:12px;max-width:calc(100% - 24px);min-height:54px;padding:12px 20px;border:1px solid #f1d89c;border-radius:999px;background:#e8bc66;color:#151712;text-align:center;text-decoration:none;font-size:clamp(14px,1.5vw,17px);font-weight:750;line-height:1.35;box-shadow:0 6px 26px #0009;overflow-wrap:anywhere}
+.video-viewport [data-video-watch] .icon{width:20px;height:20px;flex:none}
+.video-viewport [data-video-watch]:hover{background:#f6cb75}
+.video-viewport [data-video-watch]:focus-visible{outline:3px solid #fff4dc;outline-offset:3px}
 .video-actions{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px}
 .video-actions a,.video-close-player{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:2px 0;color:var(--theme-accent);background:transparent;border:0;text-decoration:underline;text-underline-offset:4px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;overflow-wrap:anywhere}
 .video-actions .icon{width:16px;height:16px;flex:none}

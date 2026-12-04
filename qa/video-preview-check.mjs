@@ -31,6 +31,9 @@ for(const lang of languages){
   assert.ok(html.includes('href="#video-demo"'),lang+': introductory CTA jumps to the film section');
   const fallback=[...video.matchAll(/<a\b[^>]*>/g)].find(([tag])=>tag.includes('data-video-watch'))?.[0];
   assert.ok(fallback?.includes(`href="${watch}"`),lang+': direct watch fallback works before JS');
+  const posterViewport=video.match(/<div\b[^>]*\bdata-video-viewport(?=[\s>])[^>]*>[\s\S]*?<\/div>/)?.[0];
+  assert.ok(posterViewport?.includes(fallback),lang+': the manual watch link is centered on the poster before JS');
+  assert.ok(video.indexOf('data-video-unavailable')<video.indexOf('data-video-viewport'),lang+': the fallback explanation precedes the poster');
   assert.ok(video.includes(`${thumb}?v=${manifest.version}`),lang+': poster loads locally with the build version');
   for(const key of ['videoPlay','videoPrivacy','videoWatch','videoStop','videoFrameTitle','videoUnavailable']){
     assert.match(video,new RegExp(`data-i18n="${key}"[^>]*>[^<]+<`),lang+': visible localized '+key);

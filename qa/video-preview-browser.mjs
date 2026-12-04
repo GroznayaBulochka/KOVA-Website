@@ -71,9 +71,9 @@ try {
     await browser.send('Input.dispatchKeyEvent',{type:'keyDown',key:'Enter',code:'Enter',text:'\r',unmodifiedText:'\r',windowsVirtualKeyCode:13,nativeVirtualKeyCode:13});
     await browser.send('Input.dispatchKeyEvent',{type:'keyUp',key:'Enter',code:'Enter',windowsVirtualKeyCode:13,nativeVirtualKeyCode:13});
   };
-  const visit=async(lang,scripts=true,mode='embed')=>{
-    await browser.send('Page.navigate',{url:route(lang)});
-    await browser.until(`location.href===${JSON.stringify(route(lang))} && document.readyState==='complete' && document.documentElement.lang===${JSON.stringify(lang)} && Boolean(${section}) ${scripts?' && Boolean(window.KOVA_ANALYTICS)':''}`);
+  const visit=async(lang,scripts=true,mode='embed',anchor='video-demo')=>{
+    await browser.send('Page.navigate',{url:route(lang,anchor)});
+    await browser.until(`location.href===${JSON.stringify(route(lang,anchor))} && document.readyState==='complete' && document.documentElement.lang===${JSON.stringify(lang)} && Boolean(${section}) ${scripts?' && Boolean(window.KOVA_ANALYTICS)':''}`);
     if(scripts)await browser.until(`${section}.dataset.videoMode===${JSON.stringify(mode)}`);
     await delay(150);
   };
@@ -81,13 +81,15 @@ try {
     const copy=translations[lang];
     await browser.until(`(() => {const poster=${section}.querySelector('[data-video-poster]');return poster?.complete&&poster.naturalWidth>0;})()`);
     const status=await evaluate(`(() => {
-      const section=document.querySelector('#video-demo'), preview=${section}, play=preview.querySelector('[data-youtube-play]'), watch=preview.querySelector('[data-video-watch]'), stop=preview.querySelector('[data-youtube-stop]'),poster=preview.querySelector('[data-video-poster]'),privacy=preview.querySelector('[data-i18n=videoPrivacy]'),notice=preview.querySelector('[data-video-unavailable]');
+      const section=document.querySelector('#video-demo'), preview=${section}, viewport=preview.querySelector('[data-video-viewport]'), play=preview.querySelector('[data-youtube-play]'), watch=preview.querySelector('[data-video-watch]'), stop=preview.querySelector('[data-youtube-stop]'),poster=preview.querySelector('[data-video-poster]'),privacy=preview.querySelector('[data-i18n=videoPrivacy]'),notice=preview.querySelector('[data-video-unavailable]');
       const visible=e=>e&&e.getClientRects().length>0&&getComputedStyle(e).visibility!=='hidden';
+      const watchRect=watch.getBoundingClientRect(),posterRect=viewport.getBoundingClientRect(),noticeRect=notice.getBoundingClientRect();
       const r=preview.getBoundingClientRect(),width=document.documentElement.clientWidth;return {
         iframes:section.querySelectorAll('iframe').length,
         preconnect:[...document.querySelectorAll('link[rel=preconnect], link[rel=dns-prefetch], link[rel=prefetch], link[rel=preload]')].map(e=>e.href).filter(h=>/^https?:/.test(h)&&!h.startsWith(location.origin)),
         play:play&&[play.tagName,play.innerText.trim(),visible(play),play.offsetHeight,play.offsetWidth,document.getElementById(play.getAttribute('aria-describedby'))?.getAttribute('data-i18n')],
         watch:watch&&[watch.href,watch.innerText.trim(),visible(watch)],
+        watchPlacement:{inPoster:viewport.contains(watch),inActions:!!watch.closest('.video-actions'),fitsPoster:watchRect.left>=posterRect.left-1&&watchRect.right<=posterRect.right+1&&watchRect.top>=posterRect.top-1&&watchRect.bottom<=posterRect.bottom+1,fitsScreen:watchRect.left>=-1&&watchRect.right<=width+1&&watchRect.top>=-1&&watchRect.bottom<=innerHeight+1,noticeBefore:noticeRect.top<=watchRect.top,width:watchRect.width,height:watchRect.height,target:watch.target,rel:watch.rel,description:document.getElementById(watch.getAttribute('aria-describedby'))?.getAttribute('data-i18n')??null,rect:[watchRect.left,watchRect.top,watchRect.right,watchRect.bottom]},
         stop:stop&&[stop.innerText.trim(),visible(stop)],
         poster:poster&&[poster.complete,poster.naturalWidth,new URL(poster.src).origin],
         privacy:privacy&&[privacy.innerText.trim(),visible(privacy)],
@@ -117,6 +119,8 @@ try {
     assert.equal(status.privacy[0],copy.videoPrivacy);
     assert.equal(status.notice[0],copy.videoUnavailable);
     assert.deepEqual(status.watch,[watch,copy.videoWatch,true],lang+': external fallback remains visible');
+    assert.equal(status.watchPlacement.target,'_blank');
+    assert.ok(status.watchPlacement.rel.split(/\s+/).includes('noopener')&&status.watchPlacement.rel.split(/\s+/).includes('noreferrer'));
     assert.deepEqual(status.stop,[copy.videoStop,false],lang+': no inactive player stop shown');
     assert.ok(status.poster[0]&&status.poster[1]>0&&status.poster[2]===origin,lang+': locally hosted poster decodes');
     if(scripts)assert.equal(status.mode,mode);
@@ -127,9 +131,17 @@ try {
       assert.ok(status.play[3]>=44&&status.play[4]>=44,lang+': accessible play target');
       assert.equal(status.play[5],'videoPrivacy',lang+': accessible play action discloses external resource');
       assert.equal(status.privacy[1],true);assert.equal(status.notice[1],false);
+      assert.equal(status.watchPlacement.inPoster,false,lang+': embed action does not compete with play overlay');
+      assert.equal(status.watchPlacement.inActions,true,lang+': direct external alternative remains in player actions');
+      assert.equal(status.watchPlacement.description,null,lang+': no hidden fallback description in embed mode');
     }else{
       assert.equal(status.play[2],false,lang+': unavailable player control stays hidden');
       assert.equal(status.privacy[1],false);assert.equal(status.notice[1],true);
+      assert.ok(status.watchPlacement.inPoster&&!status.watchPlacement.inActions&&status.watchPlacement.fitsPoster,lang+': fallback CTA is centered within the local poster, not below it');
+      assert.ok(status.watchPlacement.fitsScreen,lang+': fallback CTA is immediately reachable after following #video-demo: '+JSON.stringify(status.watchPlacement.rect));
+      assert.equal(status.watchPlacement.noticeBefore,true,lang+': availability information comes before the fallback action');
+      assert.equal(status.watchPlacement.description,'videoUnavailable',lang+': fallback link is associated with its availability notice');
+      assert.ok(status.watchPlacement.width>=44&&status.watchPlacement.height>=44,lang+': clear touch target');
     }
     return status;
   };
@@ -158,7 +170,7 @@ try {
       count:preview.querySelectorAll('iframe').length,
       src:f.src, title:f.title, fullscreen:f.hasAttribute('allowfullscreen')||f.allow.split(';').some(value=>value.trim()==='fullscreen'),
       fits:r.width>0&&r.height>0&&r.left>=-1&&r.right<=width+1&&document.documentElement.scrollWidth<=width+1,
-      page:location.href, watch:watch.href, stop:[stop.innerText.trim(),stop.getClientRects().length>0]
+      page:location.href, watch:watch.href, watchInActions:!!watch.closest('.video-actions'), stop:[stop.innerText.trim(),stop.getClientRects().length>0]
     };})()`);
     assert.equal(result.count,1);
     assert.equal(result.page,route(lang),lang+': no top-level navigation');
@@ -166,6 +178,7 @@ try {
     assert.ok(result.fullscreen,lang+': fullscreen supported');
     assert.ok(result.fits,lang+': iframe fits viewport');
     assert.equal(result.watch,watch);
+    assert.equal(result.watchInActions,true,lang+': direct YouTube alternative remains accessible during inline video');
     assert.deepEqual(result.stop,[translations[lang].videoStop,true],lang+': localized player stop accessible');
     const url=new URL(result.src);
     assert.equal(url.origin,embedOrigin);
@@ -184,21 +197,22 @@ try {
   }
   // The actual current host originally sent a restrictive default-src with
   // no frame-src. Never expose a player that the browser will prevent loading.
-  await browser.send('Emulation.setDeviceMetricsOverride',{width:360,height:800,deviceScaleFactor:1,mobile:true});
   for(const entry of [
-    {name:'old-host',get:oldCsp,head:oldCsp,status:200},
-    {name:'intersecting-policies',get:csp+', '+oldCsp,head:csp+', '+oldCsp,status:200},
-    {name:'failed-head',get:csp,head:null,status:405},
-    {name:'missing-policy',get:csp,head:null,status:200}
+    {name:'old-host-desktop',width:1440,get:oldCsp,head:oldCsp,status:200},
+    {name:'old-host-mobile',width:360,get:oldCsp,head:oldCsp,status:200},
+    {name:'intersecting-policies',width:360,get:csp+', '+oldCsp,head:csp+', '+oldCsp,status:200},
+    {name:'failed-head',width:360,get:csp,head:null,status:405},
+    {name:'missing-policy',width:360,get:csp,head:null,status:200}
   ]){
+    await browser.send('Emulation.setDeviceMetricsOverride',{width:entry.width,height:entry.width>600?1000:800,deviceScaleFactor:1,mobile:entry.width<=600});
     servedCsp=entry.get;headCsp=entry.head;headStatus=entry.status;caseQuery='&qa='+entry.name;
     const baseline=intercepted.length;
-    await visit('pl',true,'fallback');await before('pl',360,true,'fallback');
+    await visit('pl',true,'fallback');await before('pl',entry.width,true,'fallback');
     // Even an attempted programmatic activation cannot create a hidden iframe.
     await evaluate(`${section}.querySelector('[data-youtube-play]').click()`);await delay(100);
     assert.equal(await evaluate(`${section}.querySelectorAll('iframe').length`),0,entry.name);
     assert.equal(intercepted.length,baseline,entry.name+': no Google request');
-    passed.push({lang:'pl',width:360,hostPolicy:entry.name,fallback:true,noGoogle:true});
+    passed.push({lang:'pl',width:entry.width,hostPolicy:entry.name,fallback:true,noGoogle:true,overlayVisible:true});
   }
   // Prove the browser's enforcement event handles stale/disagreeing HEAD
   // headers. This should recover the poster instead of leaving a blank frame.
@@ -219,13 +233,20 @@ try {
   const probeBaseline=probes.length;
   for(const lang of ['pl','en','ar']){
     caseQuery='&qa=no-js-'+lang;
-    await visit(lang,false);
+    // The disabled-script CDP mode sometimes omits initial fragment scroll;
+    // use the actual hero link as a visitor would, with native pointer input.
+    await visit(lang,false,'fallback','top');
+    const point=await evaluate(`(() => {const a=document.querySelector('#top a[href="#video-demo"]');a.scrollIntoView({block:'center',behavior:'instant'});const r=a.getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2};})()`);
+    await browser.send('Input.dispatchMouseEvent',{type:'mouseMoved',...point});
+    await browser.send('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...point});
+    await browser.send('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...point});
+    await browser.until(`location.href===${JSON.stringify(route(lang))} && (()=>{const r=${section}.querySelector('[data-video-watch]').getBoundingClientRect();return r.top>=-1&&r.bottom<=innerHeight+1;})()`);
     await before(lang,320,false);
     assert.equal(intercepted.length,baseline,lang+': no-JavaScript page never loads iframe');
     passed.push({lang,width:320,noJavaScript:true,watchFallback:true});
   }
   assert.equal(probes.length,probeBaseline,'No-JavaScript pages need no host probe');
-  assert.equal(probes.length,14,'Exactly one same-site HEAD per enabled page in 9 allowed + 5 restricted/mismatch visits');
+  assert.equal(probes.length,15,'Exactly one same-site HEAD per enabled page in 9 allowed + 6 restricted/mismatch visits');
   assert.deepEqual(unexpected,[],'No unexpected external traffic');
   assert.deepEqual(errors,[],'No runtime or fixture errors');
   console.log(JSON.stringify({result:'PASS',cases:passed.length,interceptedVideoDocuments:intercepted.length,sameOriginHeadProbes:probes.length,unexpectedExternal:unexpected.length,passed,scope:'Real headless browser and production/old/mismatched CSP; YouTube iframe transport mocked, no live playback or third-party requests.'}));

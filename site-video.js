@@ -11,7 +11,8 @@
   const notice = preview.querySelector('[data-video-unavailable]');
   const privacy = preview.querySelector('#video-privacy');
   const watch = preview.querySelector('[data-video-watch]');
-  if (!viewport || !poster || !play || !stop || !title || !notice || !privacy || !watch) return;
+  const actions = preview.querySelector('.video-actions');
+  if (!viewport || !poster || !play || !stop || !title || !notice || !privacy || !watch || !actions) return;
 
   const embedOrigin = 'https://www.youtube-nocookie.com';
   const embedUrl = embedOrigin + '/embed/kSQAEnmcP94?autoplay=1&playsinline=1';
@@ -51,12 +52,16 @@
     stop.hidden = true;
     privacy.hidden = true;
     notice.hidden = false;
+    viewport.append(watch);
+    watch.setAttribute('aria-describedby', 'video-unavailable');
     if (userAttempt) watch.focus({preventScroll:true});
   };
   const enable = () => {
     preview.dataset.videoMode = 'embed';
     privacy.hidden = false;
     notice.hidden = true;
+    actions.append(watch);
+    watch.removeAttribute('aria-describedby');
     play.hidden = false;
   };
   const updateTitle = () => {
