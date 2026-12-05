@@ -8,6 +8,7 @@
     <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#f7f5ef" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#101611" media="(prefers-color-scheme: dark)">
+<meta name="kova-loading-screen" content="hero">
 <script src="site-theme.js"></script>
     <meta name="robots" content="index,follow" />
     <meta name="description" content="Śledź wydatki, przychody i cele w KOVA na Androida i zobacz, jak wygląda KOVA Wear na zegarku. Zamknięte testy alfa KOVA na telefon w Google Play — dostęp dla zatwierdzonych kont.">
@@ -26,6 +27,12 @@
 
 </head>
   <body>
+    <div class="kova-loading" hidden aria-hidden="true">
+      <div class="kova-loading-mark">
+        <div class="kova-loading-medallion"><img src="assets/logo.svg" alt="" width="64" height="66"></div>
+        <span class="kova-loading-wordmark" dir="ltr">KOVA</span>
+      </div>
+    </div>
     <a class="skip-link" href="#main" data-i18n="skip">Przejdź do treści</a>
     <header class="topbar">
       <a class="brand" href="#top" aria-label="KOVA — strona główna"><img src="assets/logo.svg" alt="" /><span><b>KOVA</b><small data-i18n="tagline">Zarządzaj codziennymi finansami.</small></span></a>
@@ -53,7 +60,7 @@
             <div class="hero-orbit" aria-hidden="true"></div>
             <div class="device-collection">
               <a class="capture-default hero-tablet" href="assets/tablet/home-dark.webp" data-lightbox="assets/tablet/home-dark.webp"><picture class="app-capture"><source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/tablet/home-light.webp"><img src="assets/tablet/home-dark.webp" alt="Tablet — KOVA: Finanse na dziś — Fikcyjne dane demonstracyjne" data-i18n-alt="altTablet" width="1600" height="1000" decoding="async" /></picture></a><noscript><a class="capture-system-dark hero-tablet" href="assets/tablet/home-light.webp"><picture class="app-capture"><source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/tablet/home-light.webp"><img src="assets/tablet/home-dark.webp" alt="Tablet — KOVA: Finanse na dziś — Fikcyjne dane demonstracyjne" data-i18n-alt="altTablet" width="1600" height="1000" decoding="async" /></picture></a></noscript>
-              <div class="hero-device product-phone"><picture class="app-capture"><source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261204-light-home-360.webp 360w, assets/screenshots/thumbs/current-20261204-light-home-720.webp 720w" sizes="(max-width:800px) min(37vw, 182px), min(21vw, 253px)"><img src="assets/screenshots/thumbs/current-20261204-dark-home-720.webp" srcset="assets/screenshots/thumbs/current-20261204-dark-home-360.webp 360w, assets/screenshots/thumbs/current-20261204-dark-home-720.webp 720w" sizes="(max-width:800px) min(37vw, 182px), min(21vw, 253px)" alt="KOVA: Finanse na dziś — Fikcyjne dane demonstracyjne" data-i18n-alt="altHome" aria-describedby="hero-phone-demo" width="1080" height="2400" fetchpriority="high" /></picture></div>
+              <div class="hero-device product-phone"><picture class="app-capture"><source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261204-light-home-360.webp 360w, assets/screenshots/thumbs/current-20261204-light-home-720.webp 720w" sizes="(max-width:800px) min(37vw, 182px), min(21vw, 253px)"><img src="assets/screenshots/thumbs/current-20261204-dark-home-720.webp" srcset="assets/screenshots/thumbs/current-20261204-dark-home-360.webp 360w, assets/screenshots/thumbs/current-20261204-dark-home-720.webp 720w" sizes="(max-width:800px) min(37vw, 182px), min(21vw, 253px)" alt="KOVA: Finanse na dziś — Fikcyjne dane demonstracyjne" data-i18n-alt="altHome" aria-describedby="hero-phone-demo" width="1080" height="2400" fetchpriority="high" data-kova-loading-image /></picture></div>
               <a class="hero-watch-link" href="#wear"><span class="wear-watch" aria-hidden="true"><span class="wear-bezel"><span class="wear-face"></span></span></span><span class="sr-only" data-i18n="wearHomeAlt">Ekran główny KOVA na zegarku z Wear OS</span></a>
             </div>
             <div class="device-legend" aria-hidden="true"><span>Android</span><i></i><span data-i18n="deviceTablet">Tablet</span><i></i><span>Wear OS</span></div>

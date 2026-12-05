@@ -111,3 +111,47 @@ html[dir="rtl"] .intro-bottom .button .icon { transform:rotate(180deg); }
  .feature-strip b{grid-column:2;grid-row:1;margin:0}
  .feature-strip small{grid-column:2;grid-row:2;max-width:none;margin-top:6px}
 }
+
+/* Keep the HTML hidden fallback and allow only this decorative layer to fade. */
+.kova-loading[hidden]{
+ display:grid!important;place-items:center;position:fixed;inset:0;z-index:110;pointer-events:none;
+ background:radial-gradient(ellipse 20rem 17rem at 50% 48%,var(--theme-tint,#f6ebd8),transparent 74%),var(--theme-paper,#fafaf8);
+ color:var(--theme-ink,#111);opacity:0;visibility:hidden;
+ transition:opacity 180ms ease-out,visibility 0s linear 180ms;
+}
+html[data-kova-loading] .kova-loading{
+ opacity:1;visibility:visible;transition:none;pointer-events:auto;touch-action:pinch-zoom;
+}
+.kova-loading-mark{display:grid;justify-items:center;gap:14px}
+.kova-loading-medallion{
+ position:relative;display:grid;place-items:center;
+ inline-size:clamp(100px,20vmin,138px);aspect-ratio:1;
+}
+.kova-loading-medallion::before,.kova-loading-medallion::after{
+ content:"";position:absolute;inset:0;border-radius:50%;
+}
+.kova-loading-medallion::before{border:1px solid var(--theme-tint-line,#dfc89f)}
+.kova-loading-medallion::after{
+ background:conic-gradient(transparent 62%,#d19b3b40 75%,#c18c40 92%,#f8dc95 99%,transparent);
+ mask:radial-gradient(farthest-side,transparent calc(100% - 2px),#000 calc(100% - 1px));
+}
+.kova-loading-medallion img{
+ display:block;inline-size:47%;block-size:auto;
+ filter:drop-shadow(0 3px 12px #c18c403d);
+}
+.kova-loading-wordmark{
+ font-size:clamp(1rem,3vmin,1.25rem);font-weight:750;line-height:1;
+ letter-spacing:.34em;text-indent:.34em;
+}
+html[data-kova-loading] .kova-loading-medallion::after{animation:kova-loading-orbit 1.15s linear infinite}
+html[data-kova-loading] .kova-loading-medallion img{animation:kova-loading-reveal 450ms cubic-bezier(.2,.7,.25,1) both}
+@keyframes kova-loading-orbit{to{transform:rotate(1turn)}}
+@keyframes kova-loading-reveal{
+ from{opacity:.35;clip-path:inset(0 0 46%);transform:scale(.91)}
+ to{opacity:1;clip-path:inset(0);transform:scale(1)}
+}
+@media(prefers-reduced-motion:reduce){
+ .kova-loading[hidden]{transition:none}
+ html[data-kova-loading] .kova-loading-medallion::after,
+ html[data-kova-loading] .kova-loading-medallion img{animation:none}
+}

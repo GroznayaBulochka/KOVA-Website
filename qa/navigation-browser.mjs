@@ -72,6 +72,14 @@ try {
  socket.addEventListener('message',event=>{const m=JSON.parse(event.data);if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails.exception?.description || m.params.exceptionDetails.text);});
  const snapshot=()=>evaluate(`(() => {const h=document.querySelector('.public-header'),r=h.getBoundingClientRect();return {labels:[...h.querySelectorAll('[data-header-key]')].map(a=>a.textContent),keys:[...h.querySelectorAll('[data-header-key]')].map(a=>a.dataset.headerKey),height:r.height,background:getComputedStyle(h).backgroundColor,overflow:document.documentElement.scrollWidth>innerWidth,active:h.querySelector('[aria-current]')?.dataset.headerKey,trail:document.querySelector('.page-trail')?.textContent,section:document.querySelector('.section-nav [aria-current]')?.getAttribute('href')};})()`);
  const follow=async(selector,expected,page,hash='')=>{
+  // The home intro deliberately shields controls even if the DOM is ready.
+  let blocked;
+  for(let n=0;n<75;n++){
+   blocked=await evaluate(`document.documentElement.hasAttribute('data-kova-loading')`);
+   if(!blocked)break;
+   await delay(100);
+  }
+  assert.equal(blocked,false,'Home intro must release navigation');
   const point=await evaluate(`(()=>{document.querySelector('[data-cookie-essential]')?.click();const nav=document.querySelector('.public-nav');if(${JSON.stringify(selector)}.startsWith('.public-nav')&&getComputedStyle(nav).display==='none')document.querySelector('.public-menu').click();const link=document.querySelector(${JSON.stringify(selector)});link.scrollIntoView({block:'center',inline:'nearest',behavior:'instant'});const r=link.getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2};})()`);
   // Dispatch a real pointer interaction, not an offscreen HTMLElement.click().
   await send('Input.dispatchMouseEvent',{type:'mouseMoved',...point});

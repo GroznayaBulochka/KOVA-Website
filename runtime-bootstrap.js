@@ -62,11 +62,12 @@
   }
   const names=JSON.parse(document.getElementById('kova-runtime-scripts').textContent);
   // Download concurrently; classic scripts with async=false execute in this order.
-  await Promise.all(names.map(name=>new Promise((resolve,reject)=>{
+  const scripts=await Promise.allSettled(names.map(name=>new Promise((resolve,reject)=>{
    const script=document.createElement('script');script.async=false;script.src=name;script.onload=resolve;script.onerror=reject;document.body.append(script);
   })));
+  if(scripts.some(script=>script.status==='rejected'))throw Error('Runtime script unavailable');
   if(fallback)showError();
   window.dispatchEvent(new Event('kova:runtime-ready'));
  }
- start().catch(()=>showError());
+ start().catch(()=>showError()).finally(()=>window.dispatchEvent(new Event('kova:runtime-settled')));
 })();

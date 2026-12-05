@@ -125,3 +125,75 @@
   new MutationObserver(syncControls).observe(root,{attributes:true,attributeFilter:['lang']});
   document.addEventListener('DOMContentLoaded',()=>{syncCaptures();mount(document.querySelector('header'));},{once:true});
 })();
+
+// Set the landing screen before the page paints. Let the real layout and its
+// initial scripts settle underneath it, without ever leaving the page locked.
+(() => {
+  if(!document.querySelector?.('meta[name="kova-loading-screen"]'))return;
+  const navigation=window.performance?.getEntriesByType?.('navigation')?.[0];
+  if(navigation?.type==='back_forward')return;
+
+  const minimum=3000,maximum=5500;
+  const root=document.documentElement;
+  const listeners=new AbortController();
+  const locked=new Set();
+  let layer,frame,timer,deadline,runtimeSettled=false;
+  const protect=()=>{
+    for(const element of document.body.children){
+      if(element===layer||element.hasAttribute('inert')||element.matches('script,style,link,noscript,template'))continue;
+      element.setAttribute('inert','');
+      locked.add(element);
+    }
+  };
+  const observer=new MutationObserver(protect);
+  const finish=()=>{
+    cancelAnimationFrame(frame);
+    clearTimeout(timer);
+    clearTimeout(deadline);
+    listeners.abort();
+    observer.disconnect();
+    root.removeAttribute('data-kova-loading');
+    for(const element of locked)element.removeAttribute('inert');
+    locked.clear();
+  };
+  const imagesReady=()=>Array.from(document.images).every(image=>{
+    if(image.complete)return true;
+    const box=image.getBoundingClientRect();
+    return !box.width||!box.height||box.bottom<=0||box.right<=0||box.top>=innerHeight||box.left>=innerWidth;
+  });
+  function revealWhenReady(){
+    // The normal load state includes eager images and CSS backgrounds. Also
+    // cover the localized runtime and lazy images already in the viewport.
+    if(document.readyState==='complete'&&
+       (runtimeSettled||!document.getElementById('kova-runtime-scripts'))&&imagesReady())finish();
+    else timer=setTimeout(revealWhenReady,80);
+  }
+  function beginVisibleWindow(){
+    layer=document.querySelector('.kova-loading');
+    if(!layer||getComputedStyle(layer).visibility!=='visible'||!layer.getClientRects().length){
+      frame=requestAnimationFrame(beginVisibleWindow);
+      return;
+    }
+    protect();
+    observer.observe(document.body,{childList:true});
+    // Keep input from scrolling behind the cover, without changing layout,
+    // fragment scrolling or the browser's zoom shortcuts.
+    const input={capture:true,passive:false,signal:listeners.signal};
+    layer.addEventListener('wheel',event=>{
+      if(!event.ctrlKey&&!event.metaKey)event.preventDefault();
+    },input);
+    window.addEventListener('keydown',event=>{
+      if(!event.altKey&&!event.ctrlKey&&!event.metaKey&&['ArrowUp','ArrowDown','PageUp','PageDown','Home','End',' '].includes(event.key))event.preventDefault();
+    },input);
+    clearTimeout(deadline);
+    deadline=setTimeout(finish,maximum);
+    timer=setTimeout(revealWhenReady,minimum);
+  }
+  const options={once:true,signal:listeners.signal};
+  window.addEventListener('kova:runtime-settled',()=>{runtimeSettled=true;},options);
+  window.addEventListener('pagehide',finish,options);
+  root.setAttribute('data-kova-loading','');
+  // Fail open if CSS or the loader markup itself never becomes available.
+  deadline=setTimeout(finish,maximum);
+  frame=requestAnimationFrame(beginVisibleWindow);
+})();
