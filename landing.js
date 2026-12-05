@@ -214,7 +214,7 @@
     "videoAction": "Zobacz film",
     "featurePreviewHint": "Najedź kursorem lub wybierz funkcję, aby zobaczyć jej ekran i opis.",
     "featurePreviewNote": "Fikcyjne dane demonstracyjne",
-    "featurePaymentPreviewNote": "Przykładowy widok podpowiedzi płatności · Fikcyjne dane · EN · PLN",
+    "featurePaymentPreviewNote": "Przykładowy widok podpowiedzi płatności · Fikcyjne dane · EN · USD",
     "videoUnavailable": "Odtwarzanie bezpośrednio na stronie jest obecnie niedostępne. Film możesz obejrzeć na YouTube."
   },
   "en": {
@@ -429,7 +429,7 @@
     "videoAction": "See the video",
     "featurePreviewHint": "Hover over or select a feature to see its screen and description.",
     "featurePreviewNote": "Fictional demo data",
-    "featurePaymentPreviewNote": "Example payment-suggestion screen · Fictional data · EN · PLN",
+    "featurePaymentPreviewNote": "Example payment-suggestion screen · Fictional data · EN · USD",
     "videoUnavailable": "Playback on this website is currently unavailable. You can watch the video on YouTube."
   },
   "ru": {
@@ -644,7 +644,7 @@
     "videoAction": "Посмотреть видео",
     "featurePreviewHint": "Наведите курсор на функцию или выберите её, чтобы увидеть её экран и описание.",
     "featurePreviewNote": "Вымышленные демонстрационные данные",
-    "featurePaymentPreviewNote": "Пример экрана подсказок платежей · Вымышленные данные · EN · PLN",
+    "featurePaymentPreviewNote": "Пример экрана подсказок платежей · Вымышленные данные · EN · USD",
     "videoUnavailable": "Воспроизведение на этом сайте пока недоступно. Видео можно посмотреть на YouTube."
   }
 };

@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { resolve, dirname } from 'node:path';
 import { createHash } from 'node:crypto';
 import {pages,languages,file,prepareRenderer,sitemap,robots} from './seo.mjs';
-import {publicRelease,verifyPresentationPin,verifyPublicAssetPins} from './release-data.mjs';
+import {publicRelease,verifyPresentationPin,verifyPublicAssetPins,featureCaptureEvidence,featureCaptureAssets,retiredFeatureCaptureAssets,verifyFeatureCapturePins} from './release-data.mjs';
 import {buildVersion,versionReferences,sha256} from './asset-versioning.mjs';
 import {publicationBlockers} from './publication-policy.mjs';
 const root = fileURLToPath(new URL('..',import.meta.url));
@@ -27,12 +27,14 @@ const legacyScreens=[
 let publicScreens=legacyScreens;
 let publicTablets=[];
 let publicWatchScreens=[];
+const existingGalleryHashes=new Set();
 const nativeScreenPath=/^assets\/screenshots\/(?:current-\d{8}-[a-z0-9-]+\.png|thumbs\/current-\d{8}-[a-z0-9-]+-(?:360|720)\.webp)$/;
 const nativeCapture=/^qa\/artifacts\/presentation-\d{4}-\d{2}-\d{2}-native\/provenance\.json$/.test(config.presentationEvidence);
 if(nativeCapture){
   const capture=JSON.parse(await readFile(resolve(root,config.presentationEvidence),'utf8'));
   verifyPresentationPin(config,capture);
   const phonePins=[...capture.screenshots,...(capture.alternates??[]),...capture.derivatives];
+  for(const pin of [...capture.screenshots,...(capture.alternates??[])])existingGalleryHashes.add(pin.sha256);
   publicScreens=phonePins.map(pin=>pin.asset);
   if(capture.schema==='coherent-device-gallery-v1'){
     publicTablets=['assets/tablet/home-dark.webp','assets/tablet/home-light.webp'];
@@ -49,25 +51,21 @@ if(nativeCapture){
     throw Error('Unexpected public native screenshot path.');
   await verifyPublicAssetPins(phonePins,publicScreens,name=>readFile(resolve(root,name)),'Native phone');
 }
-// Supplemental, fictional-only component capture is not part of the coherent
-// phone/tablet ledger. Verify each exact source/derivative pin, then allowlist.
-const featureEvidence='qa/artifacts/feature-preview-2026-12-04/payment-suggestions-provenance.json';
-const featureProof=JSON.parse(await readFile(resolve(root,featureEvidence),'utf8'));
-const featureScreens=['dark','light'].flatMap(theme=>[
-  `assets/features/current-20261204-${theme}-payment-suggestions.png`,
-  ...[360,720].map(width=>`assets/features/thumbs/current-20261204-${theme}-payment-suggestions-${width}.webp`)
-]);
-const featurePins=[...featureProof.screenshots,...featureProof.derivatives];
-if(featureProof.schema!=='native-component-preview-v1'||featureProof.data!=='FICTIONAL_SYNTHETIC_ONLY'||featureProof.status!=='PASS'||featureProof.actualDeviceNotificationsRead!==false||featureProof.financialRecordsWritten!==false||featureProof.paymentsExecuted!==0)
-  throw Error('Payment feature capture lacks verified synthetic-only evidence');
-await verifyPublicAssetPins(featurePins,featureScreens,name=>readFile(resolve(root,name)),'Payment feature capture');
+// Supplemental feature cards have a separate, synthetic-only native capture
+// run, not the existing coherent phone/tablet/Wear gallery. Verify every
+// original and derivative pin before selecting that exact public asset set.
+const featureProof=JSON.parse(await readFile(resolve(root,featureCaptureEvidence),'utf8'));
+const formerFeatureEvidence='qa/artifacts/feature-preview-2026-12-04/payment-suggestions-provenance.json';
+const formerFeatureProof=JSON.parse(await readFile(resolve(root,formerFeatureEvidence),'utf8'));
+for(const pin of formerFeatureProof.screenshots)existingGalleryHashes.add(pin.sha256);
+await verifyFeatureCapturePins(featureProof,name=>readFile(resolve(root,name)),{disallowedSourceHashes:existingGalleryHashes});
 const files=[
   ...pages.map(p=>p+'.html'),
   'product-story.css','product-story.js','phone-preview.css','landing.css','site-ui.css','theme.css','styles.css','workspace.css',
   'phone-preview-data.js','phone-preview.js','site-video.js','feature-preview.js','site-theme.js','language-config.js','language-options.js','landing.js','site-shell.js','site-consent.js','site-seo.js','language-picker.js','project-content.js','project-pages.js','legal-document.js','document-language.js','runtime-bootstrap.js','release-public.js','site-release.js',
   'site.webmanifest','CNAME','assets/logo.svg','assets/icons.svg','assets/hero-visual.webp','assets/social/kova.png','assets/video/kova-demo.jpg',
   'assets/wear/home-dark.webp','assets/wear/home-light.webp',
-  ...publicWatchScreens,...publicTablets,...publicScreens,...featureScreens,
+  ...publicWatchScreens,...publicTablets,...publicScreens,...featureCaptureAssets,
   ...languages.filter(l=>!['pl','en','ru'].includes(l)).map(l=>`locales/${l}.json`),
   ...['privacy-policy','terms-of-service'].flatMap(k=>languages.map(l=>`legal/${k}-${l}.md`))
 ];
@@ -76,7 +74,7 @@ const out=resolve(root,'dist');
 const generated=['robots.txt','_headers','sitemap.xml','build-manifest.json',...pages.flatMap(p=>languages.filter(l=>l!=='pl').map(l=>file(p,l)))];
 const permitted=new Set([...files,...generated]);
 const assets=new Set(files.filter(name=>!name.endsWith('.html')&&name!=='CNAME'));
-const inputs=await Promise.all([...files,featureEvidence,...(nativeCapture?[config.presentationEvidence]:[]),'language-registry.json','seo-locales.json','release-config.json','scripts/seo.mjs','scripts/render-screen-gallery.mjs','scripts/build-site.mjs','scripts/publication-policy.mjs','scripts/asset-versioning.mjs','scripts/release-data.mjs'].map(async name=>[name,await readFile(resolve(root,name))]));
+const inputs=await Promise.all([...files,featureCaptureEvidence,formerFeatureEvidence,...(nativeCapture?[config.presentationEvidence]:[]),'language-registry.json','seo-locales.json','release-config.json','scripts/seo.mjs','scripts/render-screen-gallery.mjs','scripts/build-site.mjs','scripts/publication-policy.mjs','scripts/asset-versioning.mjs','scripts/release-data.mjs'].map(async name=>[name,await readFile(resolve(root,name))]));
 const version=buildVersion([...inputs,['mode',isRelease?'release':'preview']]);
 async function list(dir,prefix='') {
   let entries; try { entries=await readdir(dir,{withFileTypes:true}); } catch(e) { if(e.code==='ENOENT')return []; throw e; }
@@ -92,7 +90,8 @@ const existing=await list(out);
 // Retire only previously generated, now unused public files whose bytes
 // match the prior manifest. The source translations.js is still generated
 // for local/source preview; it is never needed by the production locale loader.
-const obsolete=existing.filter(name=>!permitted.has(name)&&(name==='translations.js'||nativeCapture&&(legacyScreens.includes(name)||nativeScreenPath.test(name))));
+// The six previous payment component assets likewise retire from dist only.
+const obsolete=existing.filter(name=>!permitted.has(name)&&(name==='translations.js'||retiredFeatureCaptureAssets.includes(name)||nativeCapture&&(legacyScreens.includes(name)||nativeScreenPath.test(name))));
 if(obsolete.length){
   const previous=JSON.parse(await readFile(resolve(out,'build-manifest.json'),'utf8'));
   const pins=new Map(previous.files.map(pin=>[pin.path,pin.sha256]));

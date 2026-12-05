@@ -2,8 +2,9 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {buildVersion,versionReferences,sha256} from '../scripts/asset-versioning.mjs';
 import {verifyDeployment,publicFramePolicy} from '../scripts/verify-deployment.mjs';
-import {verifyPublicAssetPins} from '../scripts/release-data.mjs';
+import {verifyPublicAssetPins,featureCaptureEvidence,featureCaptureAssets,retiredFeatureCaptureAssets,verifyFeatureCapturePins,featureFixtureAsOf,verifyFeatureCaptureChronology} from '../scripts/release-data.mjs';
 const root=new URL('../dist/',import.meta.url);
+const sourceRoot=new URL('../',import.meta.url);
 const manifest=JSON.parse(await readFile(new URL('build-manifest.json',root),'utf8'));
 let checks=0;const check=(label,fn)=>{try{fn();checks++;}catch(e){throw Error(label+': '+e.message);}};
 check('Version includes changed content and is independent of traversal order',()=>{
@@ -23,7 +24,69 @@ await assert.rejects(verifyPublicAssetPins([fakePin],[fakePin.asset],async()=>Bu
 await assert.rejects(verifyPublicAssetPins([fakePin,fakePin],[fakePin.asset],async()=>fakeAsset),/exact asset allowlist/);
 await assert.rejects(verifyPublicAssetPins([fakePin],['assets/unreviewed.png'],async()=>fakeAsset),/exact asset allowlist/);
 checks+=4;
+// Test chronology independently of any generated image: local midnight in
+// Warsaw is 23:00 UTC on 4 December. Asset namespace remains the fixture day.
+const midnightCapture={fixtureAsOf:featureFixtureAsOf,capturedAt:'2026-12-05',captureTimezone:'Europe/Warsaw',
+ themeCaptures:{dark:{capturedAt:'2026-12-04',startedAtUtc:'2026-12-04T22:40:00Z',finishedAtUtc:'2026-12-04T22:55:00Z'},
+ light:{capturedAt:'2026-12-05',startedAtUtc:'2026-12-04T22:58:00Z',finishedAtUtc:'2026-12-04T23:10:00Z'}},
+ screenshots:[{id:'expenses',theme:'dark',capturedAt:'2026-12-04',capturedAtUtc:'2026-12-04T22:41:00Z'},
+ {id:'expenses',theme:'light',capturedAt:'2026-12-04',capturedAtUtc:'2026-12-04T22:59:59Z'},
+ {id:'reports',theme:'light',capturedAt:'2026-12-05',capturedAtUtc:'2026-12-04T23:00:00Z'}]};
+check('Fixed synthetic ledger day, true local capture date and cross-midnight frame timings coexist',()=>{
+ verifyFeatureCaptureChronology(midnightCapture);
+ verifyFeatureCaptureChronology({fixtureAsOf:featureFixtureAsOf,capturedAt:'2026-12-04'});
+ verifyFeatureCaptureChronology({fixtureAsOf:featureFixtureAsOf,capturedAt:'2026-12-05'});
+});
+check('Capture evidence cannot move the fixture date or mislabel the actual local day',()=>{
+ assert.throws(()=>verifyFeatureCaptureChronology({...midnightCapture,fixtureAsOf:'2026-12-05'}),/fixture reference date/);
+ assert.throws(()=>verifyFeatureCaptureChronology({...midnightCapture,capturedAt:'2026-12-04'}),/date outside reviewed run/);
+ assert.throws(()=>verifyFeatureCaptureChronology({...midnightCapture,captureTimezone:'UTC'}),/date\/timezone/);
+});
+check('UTC, local dates and per-theme capture windows must agree',()=>{
+ assert.throws(()=>verifyFeatureCaptureChronology({...midnightCapture,screenshots:midnightCapture.screenshots.map((pin,index)=>index===2?{...pin,capturedAt:'2026-12-04'}:pin)}),/timestamp does not match local capture date/);
+ assert.throws(()=>verifyFeatureCaptureChronology({...midnightCapture,screenshots:midnightCapture.screenshots.map((pin,index)=>index===2?{...pin,capturedAtUtc:'2026-12-04T23:30:00Z'}:pin)}),/outside its theme capture window/);
+ assert.throws(()=>verifyFeatureCaptureChronology({fixtureAsOf:featureFixtureAsOf,capturedAt:'2026-12-05',screenshots:[midnightCapture.screenshots[0]]}),/newest evidenced theme\/frame/);
+});
 check('Only requested locale payload ships; generated source-wide bundle stays private to source preview',()=>assert.ok(!manifest.files.some(pin=>pin.path==='translations.js')));
+const featureProof=JSON.parse(await readFile(new URL(featureCaptureEvidence,sourceRoot),'utf8'));
+const readSourceAsset=path=>readFile(new URL(path,sourceRoot));
+const releaseConfig=JSON.parse(await readSourceAsset('release-config.json'));
+const primaryGallery=JSON.parse(await readSourceAsset(releaseConfig.presentationEvidence));
+const formerFeatures=JSON.parse(await readSourceAsset('qa/artifacts/feature-preview-2026-12-04/payment-suggestions-provenance.json'));
+const disallowedSourceHashes=[...primaryGallery.screenshots,...(primaryGallery.alternates??[]),...formerFeatures.screenshots].map(pin=>pin.sha256);
+await verifyFeatureCapturePins(featureProof,readSourceAsset,{disallowedSourceHashes});
+await verifyFeatureCapturePins(featureProof,path=>readFile(new URL(path,root)),{disallowedSourceHashes});
+checks+=2;
+check('Only the 48 reviewed feature previews are in public output',()=>{
+ const published=manifest.files.filter(pin=>pin.path.startsWith('assets/features/')).map(pin=>pin.path).sort();
+ assert.deepEqual(published,[...featureCaptureAssets].sort());
+ assert.ok(retiredFeatureCaptureAssets.every(path=>!published.includes(path)));
+ assert.ok(!manifest.files.some(pin=>pin.path===featureCaptureEvidence));
+});
+for(const flag of ['actualDeviceNotificationsRead','userFinancialRecordsRead','userFinancialRecordsWritten']){
+ const changed={...featureProof,[flag]:true};
+ await assert.rejects(verifyFeatureCapturePins(changed,readSourceAsset),/isolated synthetic-only/);checks++;
+}
+await assert.rejects(verifyFeatureCapturePins({...featureProof,paymentsExecuted:1},readSourceAsset),/isolated synthetic-only/);checks++;
+for(const patch of [{sourceCommit:'abbreviated'},{testApkSha256:'unverified'},{sourceSnapshot:null}]){
+ const changed={...featureProof,appEvidence:{...featureProof.appEvidence,...patch}};
+ await assert.rejects(verifyFeatureCapturePins(changed,readSourceAsset),/exact native source/);checks++;
+}
+const missingOriginal={...featureProof,screenshots:featureProof.screenshots.slice(1)};
+await assert.rejects(verifyFeatureCapturePins(missingOriginal,readSourceAsset),/exact asset allowlist/);checks++;
+await assert.rejects(verifyFeatureCapturePins(featureProof,readSourceAsset,{disallowedSourceHashes:[featureProof.screenshots[0].sha256]}),/not reused screenshots/);checks++;
+const duplicatedImage={...featureProof,screenshots:featureProof.screenshots.map((pin,index)=>index===1?{...pin,sha256:featureProof.screenshots[0].sha256}:pin)};
+await assert.rejects(verifyFeatureCapturePins(duplicatedImage,readSourceAsset),/not reused screenshots/);checks++;
+const wrongLink={...featureProof,derivatives:featureProof.derivatives.map((pin,index)=>index?pin:{...pin,sourceSha256:'0'.repeat(64)})};
+await assert.rejects(verifyFeatureCapturePins(wrongLink,readSourceAsset),/matching original geometry\/hash/);checks++;
+const wrongGeometry={...featureProof,derivatives:featureProof.derivatives.map((pin,index)=>index?pin:{...pin,height:pin.height+1})};
+await assert.rejects(verifyFeatureCapturePins(wrongGeometry,readSourceAsset),/matching original geometry\/hash/);checks++;
+const changedCapture=featureProof.screenshots[0].asset;
+await assert.rejects(verifyFeatureCapturePins(featureProof,async path=>{
+ const bytes=await readSourceAsset(path);
+ if(path===changedCapture)bytes[bytes.length-1]^=1;
+ return bytes;
+}),/SHA-256 pin mismatch/);checks++;
 for(const pin of manifest.files){
  const bytes=await readFile(new URL(pin.path,root));
  check(pin.path+': manifest matches final output',()=>assert.equal(sha256(bytes),pin.sha256));

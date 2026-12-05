@@ -162,12 +162,18 @@ export async function verifyNativePresentation(config){
     assert.ok(copy.storyDemo.includes(capture.capturedAt),'Current capture date disclosed in the story in '+lang);
     assert.ok(copy.featurePreviewNote?.trim(),'Fictional-data disclosure in feature previews: '+lang);
   }
-  assert.equal(captures.get('work').capturedAt,capture.capturedAt,'Work feature screenshot remains part of the current native capture set');
+  assert.equal(captures.get('work').capturedAt,capture.capturedAt,'Work simulator screenshot remains part of the pinned native capture set');
   for(const [index,id] of expected.slice(0,8).entries())assert.equal(ctx.slides[index].image,captures.get(id).asset);
   const html=(await read('index.html')).toString();
-  for(const id of ['home','add-expense','budgets','income-goal','work']){
-    assert.ok(html.includes(captures.get(id).asset.replace('/screenshots/','/screenshots/thumbs/').replace('.png','-720.webp')),'Current story/hero/feature appearance: '+id);
+  for(const id of ['home','add-expense','budgets','income-goal']){
+    assert.ok(html.includes(captures.get(id).asset.replace('/screenshots/','/screenshots/thumbs/').replace('.png','-720.webp')),'Current story/hero appearance: '+id);
   }
+  // The separate feature cards no longer borrow the work frame. Preserve the
+  // older verified phone simulator's Work route and matching thumbnail.
+  const simulatorWork=data.screens.find(s=>s.id==='work')||data.overrides.work;
+  assert.equal(simulatorWork.image,captures.get('work').asset);
+  const workThumb=simulatorWork.image.replace('/screenshots/','/screenshots/thumbs/').replace('.png','-720.webp');
+  assert.ok(capture.derivatives.some(p=>p.asset===workThumb&&shipped.get(workThumb)===p.sha256),'Pinned Work simulator thumbnail remains published');
   assert.equal((html.match(/<figure data-screen-index=/g)||[]).length,8);
   assert.ok(html.includes('aria-labelledby="lightbox-title"'));
   for(const link of html.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*data-lightbox="([^"]+)"[^>]*>/g))assert.equal(link[1],link[2]);
