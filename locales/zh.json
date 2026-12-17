@@ -13,14 +13,14 @@
     "heroKicker": "KOVA: Money & Budget · Android · Alpha 测试",
     "heroTitle": "预算与支出<br><em>在手机上管理。</em>",
     "heroCopy": "记录支出和收入，设置限额并跟踪收入目标。KOVA Premium 还可根据工时和排班估算收入。",
-    "heroPrivacy": "财务记录保存在手机上，不会自动上传到云端。",
+    "heroPrivacy": "记录默认保存在本机。你可以选择与其他设备或家庭成员共享哪些内容。",
     "projectStatus": "检查项目状态",
     "watchVideo": "查看应用程序",
     "pauseVideo": "暂停",
     "playVideo": "播放",
     "releaseNote": "KOVA 手机版正在 Google Play 进行封闭 Alpha 测试，仅限获准的账户参加。",
     "trustPrivacy": "隐私第一",
-    "trustPrivacyCopy": "本地数据库，不自动上传",
+    "trustPrivacyCopy": "您设备上的加密数据库",
     "trustReports": "实用总结",
     "trustReportsCopy": "基于记录数据的报告",
     "trustOffline": "离线工作",
@@ -57,7 +57,7 @@
     "screenWorkCopy": "虚构演示数据 · EN · USD · 2026-12-04",
     "securityKicker": "隐私",
     "securityTitle": "财务数据存放在您的设备上。",
-    "securityCopy": "财务记录保留在此设备上。无需 KOVA 云账户、注册或财务云同步。 在 Google Play 验证后，Premium 离线可用时间最长为 48 小时。重启或系统时间显著改变后需要重新验证。财务记录和基本 Free 功能仍可使用。",
+    "securityCopy": "记录默认保存在本机。你可以选择与其他设备或家庭成员共享哪些内容。 Google Play 确认购买状态后，你可以离线使用 Pro 最长 48 小时。重启手机或更改系统时间后，可能需要重新核查。你仍可访问自己的记录并使用基本工具。",
     "securityModel": "了解安全性",
     "secureLocal": "本地加密",
     "secureOwner": "数据隔离",
@@ -68,7 +68,7 @@
     "secureOnlineCopy": "手动备份和导出",
     "legalKicker": "文件",
     "legalTitle": "文档与规则",
-    "legalCopy": "应用程序隐私和订阅条款是等待最终批准的草案。该网站有单独的 cookie 和分析信息。",
+    "legalCopy": "请阅读 KOVA 测试版的隐私政策和使用条款。本网站的 Cookie 和分析功能另有说明。",
     "privacyTitle": "隐私政策",
     "privacyCopy": "地方财政，Google Play 采购支持。",
     "termsTitle": "使用条款",
@@ -96,7 +96,7 @@
     "faqDownloadQ": "我可以下载 KOVA 吗？",
     "faqDownloadA": "请使用有权限的账号打开 Google Play 测试链接。如果无法加入，请发送邮件至 contact@kovacompass.app，并注明你在 Google Play 使用的邮箱地址。请勿发送密码或财务数据。 应用尚未公开发布。",
     "faqOfflineQ": "该应用程序可以在没有互联网的情况下运行吗？",
-    "faqOfflineA": "财务记录和免费基地在本地工作。可选 Premium 购买、恢复和访问刷新使用 Google Play 并需要连接。当前的 Premium 访问可能需要在最多 48 小时后进行新的连接检查或重新启动手机。这不会删除您的记录或阻止基本使用和导出。不提供金融云同步或银行连接。",
+    "faqOfflineA": "财务记录和免费基地在本地工作。可选 Premium 购买、恢复和访问刷新使用 Google Play 并需要连接。当前的 Premium 访问可能需要在最多 48 小时后进行新的连接检查或重新启动手机。这不会删除您的记录或阻止基本使用和导出。不提供金融云同步或银行连接。 汇率。KOVA 可通过 HTTPS 自动从 Frankfurter 和 NBP 下载公开汇率表，用于换算、绘图和汇总。提供方能看到你的 IP 地址和请求的技术细节，但看不到你选择的货币对、金额或账户。汇率和历史数据会缓存在设备上。",
     "faqBankQ": "我需要连接我的银行账户吗？",
     "faqBankA": "不会。KOVA 不会要求您提供银行密码。应用程序中的帐户有助于组织您记录的财务信息。 在自愿授予 Android 通知权限后，KOVA 会在设备上识别部分付款。每条建议均由你自行检查并确认。",
     "faqEstimateQ": "预测和净工资金额有保证吗？",
@@ -114,7 +114,7 @@
     "navigation": "主导航",
     "pageTitle": "KOVA — 财务集中在一处",
     "faqFreeQ": "KOVA 是免费的吗？",
-    "faqFreeA": "是的。日常财务的核心功能、备份和导出均免费，并且无需 KOVA 账户。可选的 KOVA Premium（也称 Pro）提供高级本地工具。订阅结束后，仍可访问已保存的记录、核心功能、备份和普通导出。",
+    "faqFreeA": "是的。日常财务的核心功能、备份和导出均免费，并且无需 KOVA 账户。可选的 KOVA Premium（也称 Pro）提供高级本地工具。订阅结束后，仍可访问已保存的记录、核心功能、备份和普通导出。 免费版提供汇率功能，允许加入一个家庭群组。创建群组、加入更多群组或成为群主需要 KOVA Pro。订阅到期不会取消现有的成员资格、角色或共享。",
     "tourNote": "真实应用界面，使用虚构数据。预览仅支持部分界面跳转，无法保存数据。",
     "tourChapters": "选择游览屏幕",
     "factAndroid": "Android 7.0+",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "设置各类别的限额，查看本期已使用和剩余的额度。",
     "aboutIncomeTitle": "工时记录",
     "aboutIncomeCopy": "Pro · 记录工时和工资费率，估算劳动收入。估算金额可能与实际工资不同。",
-    "aboutPrivacy": "财务记录保留在你的设备上，无需注册或使用 KOVA 云账户。Google Play 验证购买并恢复 Premium 使用权限，但不会恢复或同步财务记录。Premium 适用于本次安装的本地个人档案。重新安装应用或使用其他设备时，需要单独验证购买。你可以通过 Google Play 管理订阅。",
+    "aboutPrivacy": "KOVA 将你的记录保存在本机，无需 KOVA 云端账号，不显示广告、不分析使用情况，也不连接银行。Google Play 会在线核查购买状态，包括在你重新打开应用时。 记录默认保存在本机。你可以选择与其他设备或家庭成员共享哪些内容。",
     "aboutAction": "打开屏幕预览",
     "gmailCompose": "使用 Gmail 写邮件",
     "followLaunch": "加入 Alpha 测试",
@@ -151,14 +151,14 @@
     "planFreeCopy": "日常记录和控制您自己的数据。 在自愿授予 Android 通知权限后，KOVA 会在设备上识别部分付款。每条建议均由你自行检查并确认。",
     "planFreeOne": "账户、交易和类别",
     "planFreeTwo": "预算 · 目标 · 定期付款 · 笔记 · 债务",
-    "planFreeThree": "加密、备份与数据导出",
+    "planFreeThree": "加密、备份与数据导出 · 查看汇率，加入一个家庭群组",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "可选订阅提供高级本地工具。日常财务管理、您的记录和备份仍然免费。无需 KOVA 账号。",
-    "planPremiumOne": "工作与收入 · 财务日历",
+    "planPremiumOne": "工作与收入 · 财务日历 · 创建家庭群组、加入更多群组或接任群主",
     "planPremiumTwo": "报告 · 预测 · KOVA 分数 · 净资产",
     "planPremiumThree": "本地收据 OCR · 税务中心 · 保险库 · 人生规划 · 价格历史",
     "plansNote": "KOVA Premium · 试用期仅在您确认购买 Google Play 中可用的合资格优惠后开始。 免费30天，之后 购买前 Google Play 显示的价格（每月扣费 / 每年扣费一次）。若未在试用结束前取消，将自动续订。是否可用由 Google Play 决定。",
-    "plansDetails": "阅读订阅草稿",
+    "plansDetails": "阅读订阅条款",
     "closingKicker": "KOVA · Android",
     "closingTitle": "KOVA 封闭 Alpha 测试",
     "closingCopy": "请使用有权限的账号打开 Google Play 测试链接。如果无法加入，请发送邮件至 contact@kovacompass.app，并注明你在 Google Play 使用的邮箱地址。请勿发送密码或财务数据。 应用尚未公开发布。",
@@ -180,7 +180,7 @@
     "wearKicker": "Wear OS",
     "wearTitle": "手腕上的 KOVA",
     "wearOverview": "在圆形界面中央查看余额，周围显示各类别占比。也能查看手机上设定的目标进度和支出限额使用情况。",
-    "wearActions": "在手表上输入支出或收入，手机会确认是否保存成功。还可以勾选购物清单和待办事项；Premium 用户还可记录上下班时间。",
+    "wearActions": "在手表上输入支出或收入，手机会确认是否保存成功。还可以勾选购物清单和待办事项；Premium 用户还可记录上下班时间。 在已配对的手表上，你也可以查看家庭共享的余额、目标和清单。家庭页面仅供查看，不能编辑。",
     "wearAppearance": "可以沿用手机的渐变色，也可以单独为手表选两种颜色。浅色和深色模式由 Wear OS 控制。",
     "wearAvailability": "这里展示的是开发中的版本。Google Play 封闭测试仅面向手机，手表版尚未开放下载。",
     "wearMoreScreens": "显示更多",
@@ -304,7 +304,7 @@
       "label": "项目状况",
       "title": "KOVA 封闭 Alpha 测试",
       "intro": "KOVA 手机版正在 Google Play 进行封闭 Alpha 测试，仅限获准的账户参加。 应用尚未公开发布。",
-      "badge": "2026-12-04 · 开发版本 1.0.9.0.2.0 (17)",
+      "badge": "2026-12-16 · 开发版本 1.0.9.0.3.0 (27)",
       "cards": [
         [
           "第一个版本带来了什么",
@@ -315,8 +315,8 @@
           "我们正在完善应用程序并检查兼容性、可访问性和订阅流程。选定的购买和恢复测试已经运行，但完整的公开发布仍在准备中。"
         ],
         [
-          "您的财务状况保持在本地",
-          "KOVA 在您的手机上存储财务记录。 Google Play 单独处理可选订阅购买、恢复和访问检查。不提供金融云同步或银行连接。 在自愿授予 Android 通知权限后，KOVA 会在设备上识别部分付款。每条建议均由你自行检查并确认。"
+          "家庭共享与汇率",
+          "免费版提供汇率功能，允许加入一个家庭群组。创建群组、加入更多群组或成为群主需要 KOVA Pro。订阅到期不会取消现有的成员资格、角色或共享。 记录默认保存在本机。你可以选择与其他设备或家庭成员共享哪些内容。"
         ],
         [
           "KOVA 封闭 Alpha 测试",
@@ -324,7 +324,7 @@
         ],
         [
           "手腕上的 KOVA",
-          "这里展示的是开发中的版本。Google Play 封闭测试仅面向手机，手表版尚未开放下载。"
+          "这里展示的是开发中的版本。Google Play 封闭测试仅面向手机，手表版尚未开放下载。 在已配对的手表上，你也可以查看家庭共享的余额、目标和清单。家庭页面仅供查看，不能编辑。"
         ]
       ],
       "note": "KOVA Development为项目品牌。该应用程序尚未公开发布；测试结果并不等于公开销售的批准。",
@@ -362,6 +362,10 @@
           "Life Planner · Pro. Price History · Pro. Vault · Pro. Premium 包含工作与收入、财务日历、全部报告、收据扫描和税务中心。基础记账、笔记、加密、备份、恢复和数据导出仍然免费。 部分工具需要足够的财务历史记录。税务计算仅适用于支持的国家和纳税年度。Premium 不提供云同步。"
         ],
         [
+          "家庭共享与汇率",
+          "免费版提供汇率功能，允许加入一个家庭群组。创建群组、加入更多群组或成为群主需要 KOVA Pro。订阅到期不会取消现有的成员资格、角色或共享。"
+        ],
+        [
           "准备Google Play",
           "完成剩余的发布检查、订阅信息和文档。在公开发售之前确认价格和商店列表。"
         ],
@@ -388,12 +392,24 @@
     "security": {
       "label": "隐私和安全",
       "title": "财务数据存放在您的设备上。",
-      "intro": "我们努力使 KOVA 尽可能安全。财务记录保留在您的手机上。可选 Play 购买和本网站具有单独的数据流，如下所述。",
+      "intro": "记录默认保存在本机。你可以选择与其他设备或家庭成员共享哪些内容。 KOVA 将你的记录保存在本机，无需 KOVA 云端账号，不显示广告、不分析使用情况，也不连接银行。Google Play 会在线核查购买状态，包括在你重新打开应用时。",
       "badge": "地方财政·单独可选采购",
       "cards": [
         [
           "您设备上的财务数据",
           "主数据库使用带有本地配置文件隔离的 SQLCipher。保护您的手机和备份密码。加密并不能保证针对所有设备、访问或数据丢失风险。"
+        ],
+        [
+          "家人能看到什么",
+          "家庭共享。创建或加入群组后，系统会自动通过专用 Wi-Fi 网络或已配对的 Bluetooth 连接进行同步。你可以为每个群组单独关闭自动同步。群主负责邀请成员和分配角色。现有成员和以后加入的成员都能看到姓名、共享的个人资料和图片，以及选定的余额、交易、目标、限额、定期记录、笔记、任务、清单和文档。系统不会预选任何记录或文档。如果你的 KOVA 个人资料可用，姓名和头像共享默认开启。你可以将其关闭，改用昵称。你还可以选择共享用户名、个人简介、等级和徽章，这项设置默认关闭。通过分类规则，你可以共享过去和未来的交易，而不共享账户余额。 群主和编辑者可将共享任务和采购项标记为已完成。经另行批准，关联的账户和目标可反映每日合计金额或投入金额。观察者也能保存共享文件。兼容且已配对的手表可显示只读的家庭概览。退出前，请先停止共享并进行同步。退出或删除群组无法清除已保存的副本，也无法立即将变更同步到离线设备。"
+        ],
+        [
+          "在线汇率与标志搜索",
+          "汇率。KOVA 可通过 HTTPS 自动从 Frankfurter 和 NBP 下载公开汇率表，用于换算、绘图和汇总。提供方能看到你的 IP 地址和请求的技术细节，但看不到你选择的货币对、金额或账户。汇率和历史数据会缓存在设备上。 当你发起在线标志搜索时，Wikidata 会收到搜索文本和语言。图片来自 Wikimedia Commons。"
+        ],
+        [
+          "同步自己的手机",
+          "个人手机同步。请仅在自己的手机之间配对，使用每分钟更换一次的六位数配对码。KOVA 使用 INTERNET 权限连接本地 Wi-Fi 网络，也可在获得许可后使用已配对的 Bluetooth 连接。手机之间直接加密传输数据，不经过 KOVA 服务器。两部手机只合并双方都选中的数据组：财务（包括检测到的付款）、笔记、清单、任务、工作、投资、保险库、收据、日历、税务、计划、进度或偏好设置。嵌入的图片和文件随记录一起传输，外部文件需另外选择。应用 PIN 码、安装时生成的专用密钥、权限和 Premium 使用资格不会转移。 持续同步默认关闭。两部手机都启用后，编辑和删除操作可在后台同步，无需再次输入配对码。两部手机都会在本地保存配对和比对数据。撤销操作使用本机的加密副本，只影响这部手机。断开连接不会删除另一部手机上的副本。"
         ],
         [
           "可选 Premium 至 Google Play",
@@ -422,7 +438,7 @@
       ],
       "actions": [
         [
-          "应用隐私草案",
+          "应用隐私政策",
           "privacy.html"
         ],
         [
@@ -438,12 +454,16 @@
     "updates": {
       "label": "更新",
       "title": "应用变化",
-      "intro": "收入目标和支出限额既可设定周期，也可不设期限。选择不设期限后，进度不会在月初清零。 总览可按账户筛选。为快捷记账小组件选择账户和类别，就能直接从手机主屏幕记账。",
-      "badge": "2026-12-04 · 开发版本 1.0.9.0.2.0 (17)",
+      "intro": "与家人共享购物清单或选定的支出。比较不同货币，查看 7 天、30 天或 90 天的汇率走势图，并按转出和转入金额记录转账。",
+      "badge": "2026-12-16 · 开发版本 1.0.9.0.3.0 (27)",
       "cards": [
         [
+          "2026-12-16 · 开发版本 1.0.9.0.3.0 (27)",
+          "选择一张人像照片或创建虚拟形象。你可以在“外观”中调整动画效果或关闭季节性装饰。 免费版提供汇率功能，允许加入一个家庭群组。创建群组、加入更多群组或成为群主需要 KOVA Pro。订阅到期不会取消现有的成员资格、角色或共享。"
+        ],
+        [
           "2026-12-04 · 开发版本 1.0.9.0.2.0 (17)",
-          "手腕上的 KOVA · 在手表上输入支出或收入，手机会确认是否保存成功。还可以勾选购物清单和待办事项；Premium 用户还可记录上下班时间。 可以沿用手机的渐变色，也可以单独为手表选两种颜色。浅色和深色模式由 Wear OS 控制。 这里展示的是开发中的版本。Google Play 封闭测试仅面向手机，手表版尚未开放下载。"
+          "手腕上的 KOVA · 在手表上输入支出或收入，手机会确认是否保存成功。还可以勾选购物清单和待办事项；Premium 用户还可记录上下班时间。 可以沿用手机的渐变色，也可以单独为手表选两种颜色。浅色和深色模式由 Wear OS 控制。 这里展示的是开发中的版本。Google Play 封闭测试仅面向手机，手表版尚未开放下载。 收入目标和支出限额既可设定周期，也可不设期限。选择不设期限后，进度不会在月初清零。 总览可按账户筛选。为快捷记账小组件选择账户和类别，就能直接从手机主屏幕记账。"
         ],
         [
           "2026-12-01 · 开发版本 1.0.9.0.2.0 (16)",
@@ -502,7 +522,7 @@
       "cards": [
         [
           "项目及出版商",
-          "KOVA: Money & Budget是以KOVA Development品牌开发的。已确认的出版商是波兰私人人士 Vadyslav Konohrai。该品牌并非独立注册公司的声明。"
+          "KOVA: Money & Budget是以KOVA Development品牌开发的。已确认的出版商是波兰私人人士 Vladyslav Konohrai。该品牌并非独立注册公司的声明。"
         ],
         [
           "支持和隐私",
@@ -517,7 +537,7 @@
           "带有免费基础和可选 Premium 的 Android 版本正在准备中。尚未提供公开下载和销售。关注Instagram了解上线消息；我们尚未宣布发布日期。"
         ]
       ],
-      "note": "切勿发送密码、加密密钥或真实的财务记录。该应用程序文件仍处于草稿状态，等待最终批准。",
+      "note": "切勿发送密码、加密密钥或真实的财务记录。 发布者：Vladyslav Konohrai（波兰） · contact@kovacompass.app",
       "actions": [
         [
           "加入 Alpha 测试",
@@ -540,12 +560,16 @@
     "delete-account": {
       "label": "您的数据",
       "title": "导出和删除本地数据。",
-      "intro": "您的财务资料保留在您的手机上；它与 Google Play 帐户或订阅分开。您控制本地记录、备份和导出。",
-      "badge": "没有在线帐户或同步",
+      "intro": "本地用户资料与你的 Google Play 账号相互独立。同步或删除数据前，请另存一份备份。",
+      "badge": "本地加密",
       "cards": [
         [
           "先保存你需要的东西",
           "在数据设置中，使用支持记录的手动加密导出并选择目的地。保留密码。这是部分导出，而不是每个设置、密钥和安装文件的副本。"
+        ],
+        [
+          "断开连接前",
+          "退出群组前，请取消共享各个项目，并与每位接收者同步。在两部手机上都关闭持续同步。已保存的文件、离线副本和已接收的数据可能仍会保留。清除此手机上的数据不会清除另一部手机上的数据。"
         ],
         [
           "删除本地数据",
@@ -596,7 +620,7 @@
   "legal": {
     "language": "语言",
     "back": "首页",
-    "source": "网站上较早的文件草案",
+    "source": "封闭式 Alpha 测试文件",
     "loading": "正在加载文档...",
     "error": "无法加载文档。",
     "privacy": "隐私",
@@ -605,7 +629,7 @@
     "analyticsTitle": "本网站的隐私",
     "analyticsCopy": "网站分析和分析类 Cookie 已停用。网站可以记住语言，但无法访问应用中的财务记录。 Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. 只有点击按钮后，YouTube 播放器才会连接到 Google。届时 YouTube 可能会使用 Cookie 或在浏览器中存储数据。"
   },
-  "review": "KOVA · DRAFT · 发布前等待所有者确认. Free 和 Pro 范围、Google Play 订阅与取消、测试版限制以及您的权利。",
+  "review": "2026年12月17日 · 自发布之日起生效，不具有追溯力。",
   "seo": {
     "titles": {
       "404": "找不到页面 — KOVA",
@@ -617,7 +641,7 @@
       "contact": "联系 KOVA — 应用程序支持和问题",
       "delete-account": "KOVA — 删除本地数据和配置文件",
       "privacy": "KOVA 隐私政策 - 应用程序和网站",
-      "terms": "KOVA Free 和 Premium 条款 — 草案",
+      "terms": "KOVA Free 和 Premium 使用条款",
       "cookies": "KOVA — 分析功能已停用。"
     },
     "descriptions": {
@@ -626,11 +650,11 @@
       "status": "KOVA 在 Google Play 进行封闭 Alpha 测试，仅限获准账号参与。 应用尚未公开发布。",
       "roadmap": "遵循 KOVA 的 Android 版本的准备工作：免费的本地基础、可选的 Premium、最终检查和 Google Play。没有未确认的发布日期。",
       "updates": "KOVA 项目更新：离线Android 财务、真实的应用屏幕、数据导出和首次公开发布的进展。",
-      "security": "财务数据保留在您的手机上。了解 KOVA 如何在本地保护数据。网站分析和分析 Cookie 已停用。",
+      "security": "KOVA: 记录默认保存在本机。你可以选择与其他设备或家庭成员共享哪些内容。",
       "contact": "有关应用程序问题、问题报告和隐私请求，请通过 contact@kovacompass.app 联系 KOVA。请不要发送财务数据。",
       "delete-account": "管理和删除本地 KOVA 数据、配置文件和导出。 Premium续费在Google Play中单独管理；卸载并不会取消它。",
-      "privacy": "KOVA 隐私政策草案：应用本地数据、导出和联系。网站分析已停用，文档正在审核中。",
-      "terms": "KOVA Free 和 Premium 条款草案：本地功能、可选订阅、Google Play 购买和恢复、备份和估计限制。",
+      "privacy": "KOVA 隐私政策：本地数据、共享、设备同步、导出和联系方式。网站分析功能已关闭。",
+      "terms": "KOVA Free 和 Premium 使用条款：本地功能、可选订阅、通过 Google Play 购买和恢复购买项目、备份及估算的局限性。",
       "cookies": "KOVA: 网站不会运行 Google Analytics 或分析 Cookie，即使您之前已同意。"
     }
   },
@@ -640,7 +664,40 @@
     "contents": "内容",
     "publicAddress": "Public EN address:",
     "language": "网站语言",
-    "pendingDecision": "发布前等待所有者确认"
+    "pendingDecision": "信息"
   },
-  "cookies": "<section data-doc-lang=\"zh\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>分析功能已停用。</h1><p>网站不会运行 Google Analytics 或分析 Cookie，即使您之前已同意。</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>我们会记住您选择的语言。技术 Cookie 也可能用于记住分析功能已停用。</p><p data-theme-preference-disclosure>如果您手动选择浅色或深色模式，该偏好将保存在浏览器本地。自动模式不保存主题偏好。</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>您下次访问时，之前的分析 Cookie 将被删除。这不会删除已发送给 Google 的数据。</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>只有点击按钮后，YouTube 播放器才会连接到 Google。届时 YouTube 可能会使用 Cookie 或在浏览器中存储数据。</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=zh\" data-shell-label=\"privacy\">隐私政策</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"zh\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>分析功能已停用。</h1><p>网站不会运行 Google Analytics 或分析 Cookie，即使您之前已同意。</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>我们会记住您选择的语言。技术 Cookie 也可能用于记住分析功能已停用。</p><p data-theme-preference-disclosure>如果您手动选择浅色或深色模式，该偏好将保存在浏览器本地。自动模式不保存主题偏好。</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>您下次访问时，之前的分析 Cookie 将被删除。这不会删除已发送给 Google 的数据。</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>只有点击按钮后，YouTube 播放器才会连接到 Google。届时 YouTube 可能会使用 Cookie 或在浏览器中存储数据。</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=zh\" data-shell-label=\"privacy\">隐私政策</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>",
+  "productNotes": {
+    "intro": "KOVA 支持与附近设备共享数据、跨设备同步和在线查询汇率。你还可以按需搜索标志。这些文件自发布之日起生效。",
+    "privacy": [
+      [
+        "家人能看到什么",
+        "记录默认保存在本机。你可以选择与其他设备或家庭成员共享哪些内容。",
+        "退出群组前，请取消共享各个项目，并与每位接收者同步。在两部手机上都关闭持续同步。已保存的文件、离线副本和已接收的数据可能仍会保留。清除此手机上的数据不会清除另一部手机上的数据。"
+      ],
+      [
+        "在线汇率与标志搜索",
+        "汇率。KOVA 可通过 HTTPS 自动从 Frankfurter 和 NBP 下载公开汇率表，用于换算、绘图和汇总。提供方能看到你的 IP 地址和请求的技术细节，但看不到你选择的货币对、金额或账户。汇率和历史数据会缓存在设备上。",
+        "当你发起在线标志搜索时，Wikidata 会收到搜索文本和语言。图片来自 Wikimedia Commons。"
+      ],
+      [
+        "同步自己的手机",
+        "本地用户资料与你的 Google Play 账号相互独立。同步或删除数据前，请另存一份备份。",
+        "持续同步默认关闭。两部手机都启用后，编辑和删除操作可在后台同步，无需再次输入配对码。两部手机都会在本地保存配对和比对数据。撤销操作使用本机的加密副本，只影响这部手机。断开连接不会删除另一部手机上的副本。"
+      ]
+    ],
+    "terms": [
+      [
+        "家庭共享与汇率",
+        "免费版提供汇率功能，允许加入一个家庭群组。创建群组、加入更多群组或成为群主需要 KOVA Pro。订阅到期不会取消现有的成员资格、角色或共享。",
+        "KOVA 不办理货币兑换。更改显示货币不会改变原始交易。汇总时可使用自动下载的汇率。请核对来源和日期：缓存的汇率可能已过时，缺少汇率并不意味着汇率为零。记录转账前，请核实实际汇率，或核对转出和转入的两笔金额。",
+        "更改账户货币时，可以保留原数值，也可以按确认的汇率换算余额。旧记录以原货币保存在余额为零且不计入汇总的归档账户中。之后的汇率变化不会改变已记录的转账。"
+      ],
+      [
+        "断开连接前",
+        "退出群组前，请取消共享各个项目，并与每位接收者同步。在两部手机上都关闭持续同步。已保存的文件、离线副本和已接收的数据可能仍会保留。清除此手机上的数据不会清除另一部手机上的数据。",
+        "Google Play 确认购买状态后，你可以离线使用 Pro 最长 48 小时。重启手机或更改系统时间后，可能需要重新核查。你仍可访问自己的记录并使用基本工具。"
+      ]
+    ]
+  }
 }

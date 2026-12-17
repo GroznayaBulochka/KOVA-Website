@@ -13,14 +13,14 @@
     "heroKicker": "KOVA: Money & Budget · Android · Alpha 測試",
     "heroTitle": "預算同開支<br><em>喺手機管理。</em>",
     "heroCopy": "記錄開支同收入、設定限額同追蹤收入目標。KOVA Premium 亦可以根據工時同更表估算收入。",
-    "heroPrivacy": "財務記錄保留喺手機，唔會自動上載到雲端。",
+    "heroPrivacy": "預設會將記錄儲存喺本機。你可以揀同其他裝置或者家庭成員共享啲咩。",
     "projectStatus": "檢查項目狀態",
     "watchVideo": "睇下個應用程式",
     "pauseVideo": "暫停",
     "playVideo": "播放",
     "releaseNote": "KOVA 手機版正喺 Google Play 做封閉 Alpha 測試，只限獲批嘅帳戶參加。",
     "trustPrivacy": "私隱第一",
-    "trustPrivacyCopy": "本地資料庫，冇自動上載",
+    "trustPrivacyCopy": "你部裝置上面嘅加密資料庫",
     "trustReports": "實用嘅摘要",
     "trustReportsCopy": "根據記錄咗嘅數據報告",
     "trustOffline": "離線工作",
@@ -57,7 +57,7 @@
     "screenWorkCopy": "虛構示範數據 · EN · USD · 2026-12-04",
     "securityKicker": "私隱",
     "securityTitle": "財務數據保留喺你嘅裝置。",
-    "securityCopy": "你嘅財務記錄會留喺呢部裝置。唔需要 KOVA 雲端帳戶、註冊或者財務雲端同步。 經 Google Play 驗證之後，Premium 離線可用時間最長為 48 小時。重新啟動或者系統時間有重大變動，就需要重新驗證。財務記錄同基本 Free 功能仍然可以使用。",
+    "securityCopy": "預設會將記錄儲存喺本機。你可以揀同其他裝置或者家庭成員共享啲咩。 Google Play 核實購買狀態之後，你可以離線用 Pro 最長 48 個鐘。重新啟動手機或者改動系統時間之後，可能要再核實。你仍然可以查閱記錄同使用基本工具。",
     "securityModel": "睇下安全性",
     "secureLocal": "本地加密",
     "secureOwner": "數據隔離",
@@ -68,7 +68,7 @@
     "secureOnlineCopy": "手動備份同匯出",
     "legalKicker": "文件",
     "legalTitle": "文件同規則",
-    "legalCopy": "應用程式私隱同訂閱條款係等待最終核准嘅草稿。呢個網站有獨立嘅 Cookie 同分析資料。",
+    "legalCopy": "請細閱 KOVA 測試版嘅私隱政策同使用條款。呢個網站嘅 Cookie 同分析資料會另外列出。",
     "privacyTitle": "私隱政策",
     "privacyCopy": "地方財政， Google Play 購買和支持。",
     "termsTitle": "使用條款",
@@ -96,7 +96,7 @@
     "faqDownloadQ": "我可唔可以下載 KOVA 未？",
     "faqDownloadA": "請用有權限嘅帳戶打開 Google Play 測試連結。如果加入唔到，請電郵 contact@kovacompass.app，同時寫低你喺 Google Play 用嘅電郵地址。唔好傳送密碼或財務資料。 應用程式仲未公開推出。",
     "faqOfflineQ": "呢個應用程式係咪可以喺冇互聯網嘅情況下運作？",
-    "faqOfflineA": "財務記錄同埋自由基地喺本地運作。可選 Premium 購買，還原和存取刷新使用 Google Play 並需要連接。目前嘅 Premium 存取可能需要喺長達48小時或者重新啟動手機之後重新進行連線檢查。噉樣唔會刪除你嘅記錄，亦唔會阻止基本使用同匯出。冇提供金融雲端同步或者銀行連線。",
+    "faqOfflineA": "財務記錄同埋自由基地喺本地運作。可選 Premium 購買，還原和存取刷新使用 Google Play 並需要連接。目前嘅 Premium 存取可能需要喺長達48小時或者重新啟動手機之後重新進行連線檢查。噉樣唔會刪除你嘅記錄，亦唔會阻止基本使用同匯出。冇提供金融雲端同步或者銀行連線。 匯率。KOVA 可以透過 HTTPS 自動由 Frankfurter 同 NBP 下載公開匯率表，用嚟換算、製作圖表同埋做摘要。供應商睇到你嘅 IP 位址同請求嘅技術資料，但睇唔到你揀嘅貨幣組合、金額或者帳戶。匯率同歷史資料會快取喺裝置入面。",
     "faqBankQ": "我需唔需要連接我嘅銀行戶口？",
     "faqBankA": "唔係。 KOVA 唔會要求你提供銀行密碼。應用程式入面嘅帳戶有助整理你記錄嘅財務資料。 自願授予 Android 通知權限後，KOVA 會喺裝置上辨識部分付款。每項建議由你自己檢查同確認。",
     "faqEstimateQ": "預測同淨薪酬金額係咪有保證？",
@@ -114,7 +114,7 @@
     "navigation": "主要導航",
     "pageTitle": "KOVA — 財務集中喺一個地方",
     "faqFreeQ": "KOVA 會唔會免費？",
-    "faqFreeA": "係。日常財務核心功能、備份同匯出都免費，唔使有 KOVA 帳戶。可選嘅 KOVA Premium（又叫 Pro）提供進階本機工具。訂閱結束後，你仍然可以使用已儲存嘅記錄、核心功能、備份同普通匯出。",
+    "faqFreeA": "係。日常財務核心功能、備份同匯出都免費，唔使有 KOVA 帳戶。可選嘅 KOVA Premium（又叫 Pro）提供進階本機工具。訂閱結束後，你仍然可以使用已儲存嘅記錄、核心功能、備份同普通匯出。 免費版可以查匯率同加入一個家庭群組。建立群組、加入更多群組或者成為擁有人就要有 KOVA Pro。訂閱到期唔會取消現有嘅成員資格、角色或者共享。",
     "tourNote": "真實應用程式畫面，使用虛構數據。預覽只可以跳去部分畫面，唔可以儲存數據。",
     "tourChapters": "揀個導覽畫面",
     "factAndroid": "Android 7.0 +",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "設定各個類別嘅限額，睇下今期用咗幾多同剩低幾多。",
     "aboutIncomeTitle": "工時記錄",
     "aboutIncomeCopy": "Pro · 記錄工時同工資率去估算收入。估算同實際出糧金額可能唔同。",
-    "aboutPrivacy": "財務記錄留喺你嘅裝置，唔使註冊或使用 KOVA 雲端帳戶。Google Play 會驗證購買同恢復 Premium 使用權，但唔會恢復或同步財務記錄。Premium 適用於今次安裝入面嘅本機個人檔案。重新安裝應用程式或使用其他裝置時，需要另外驗證購買。你可以喺 Google Play 管理訂閱。",
+    "aboutPrivacy": "KOVA 會將你嘅記錄儲存喺本機，唔使有 KOVA 雲端帳戶，冇廣告，唔會分析使用情況，亦唔會連接銀行。Google Play 會上網核實購買狀態，包括喺你重新開啟應用程式嗰陣。 預設會將記錄儲存喺本機。你可以揀同其他裝置或者家庭成員共享啲咩。",
     "aboutAction": "開啟畫面預覽",
     "gmailCompose": "用 Gmail 寫電郵",
     "followLaunch": "加入 Alpha 測試",
@@ -151,14 +151,14 @@
     "planFreeCopy": "每日記錄同控制你自己嘅數據。 自願授予 Android 通知權限後，KOVA 會喺裝置上辨識部分付款。每項建議由你自己檢查同確認。",
     "planFreeOne": "帳戶、交易同類別",
     "planFreeTwo": "預算 · 目標 · 定期付款 · 筆記 · 債務",
-    "planFreeThree": "加密、備份同數據匯出",
+    "planFreeThree": "加密、備份同數據匯出 · 查匯率同加入一個家庭群組",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "可選擇訂閱高級本地工具。日常財務、你嘅記錄同備份都係免費嘅。唔需要 KOVA 戶口。",
-    "planPremiumOne": "工作同收入 · 財務日曆",
+    "planPremiumOne": "工作同收入 · 財務日曆 · 建立家庭群組、加入更多群組或者接手做群組擁有人",
     "planPremiumTwo": "報告 · 預測 · KOVA 分數 · 淨值",
     "planPremiumThree": "本地收據 OCR · 稅務中心 · 金庫 · 人生規劃師 · 價格記錄",
     "plansNote": "KOVA Premium · 試用只會喺你確認購買 Google Play 提供畀你嘅合資格優惠後開始。 免費30日，之後 購買前 Google Play 顯示嘅價格（每月收費 / 每年收費一次）。如冇喺試用完結前取消，將自動續訂。可用資格由 Google Play 決定。",
-    "plansDetails": "睇吓訂閱草稿",
+    "plansDetails": "睇訂閱條款",
     "closingKicker": "KOVA · Android",
     "closingTitle": "KOVA 封閉 Alpha 測試",
     "closingCopy": "請用有權限嘅帳戶打開 Google Play 測試連結。如果加入唔到，請電郵 contact@kovacompass.app，同時寫低你喺 Google Play 用嘅電郵地址。唔好傳送密碼或財務資料。 應用程式仲未公開推出。",
@@ -180,7 +180,7 @@
     "wearKicker": "Wear OS",
     "wearTitle": "手腕上嘅 KOVA",
     "wearOverview": "錶面中間顯示結餘，周圍顯示每個類別佔幾多。你亦可以睇到手機上設定嘅目標進度同開支限額用咗幾多。",
-    "wearActions": "喺手錶輸入開支或者收入，由手機確認記錄係咪已經儲存。買咗嘅嘢同做完嘅工作都可以剔走；用 Premium 仲可以記低幾時開工同收工。",
+    "wearActions": "喺手錶輸入開支或者收入，由手機確認記錄係咪已經儲存。買咗嘅嘢同做完嘅工作都可以剔走；用 Premium 仲可以記低幾時開工同收工。 你亦可以喺已配對嘅手錶睇到家庭共享嘅結餘、目標同清單。家庭頁面只供查閱，唔可以編輯。",
     "wearAppearance": "可以跟手機嘅漸變色，或者另外揀兩隻色畀手錶。光暗模式就跟 Wear OS 設定。",
     "wearAvailability": "呢度展示嘅係開發中版本。Google Play 封閉測試只限手機，手錶版未開放下載。",
     "wearMoreScreens": "顯示更多",
@@ -304,7 +304,7 @@
       "label": "項目狀態",
       "title": "KOVA 封閉 Alpha 測試",
       "intro": "KOVA 手機版正喺 Google Play 做封閉 Alpha 測試，只限獲批嘅帳戶參加。 應用程式仲未公開推出。",
-      "badge": "2026-12-04 · 開發版本 1.0.9.0.2.0 (17)",
+      "badge": "2026-12-16 · 開發版本 1.0.9.0.3.0 (27)",
       "cards": [
         [
           "第一個發佈會帶嚟啲咩",
@@ -315,8 +315,8 @@
           "我哋正喺度改良個應用程式，同埋檢查兼容性、冇障礙功能同埋訂閱流程。已經進行咗精選購買同還原測試，但係完整嘅公開版本仍然喺度準備緊。"
         ],
         [
-          "你嘅財務保持喺本地",
-          "KOVA 將財務記錄儲存喺你嘅手機上面。 Google Play 分別處理可選嘅訂閱購買、還原同存取檢查。冇提供金融雲端同步或者銀行連線。 自願授予 Android 通知權限後，KOVA 會喺裝置上辨識部分付款。每項建議由你自己檢查同確認。"
+          "家庭共享同匯率",
+          "免費版可以查匯率同加入一個家庭群組。建立群組、加入更多群組或者成為擁有人就要有 KOVA Pro。訂閱到期唔會取消現有嘅成員資格、角色或者共享。 預設會將記錄儲存喺本機。你可以揀同其他裝置或者家庭成員共享啲咩。"
         ],
         [
           "KOVA 封閉 Alpha 測試",
@@ -324,7 +324,7 @@
         ],
         [
           "手腕上嘅 KOVA",
-          "呢度展示嘅係開發中版本。Google Play 封閉測試只限手機，手錶版未開放下載。"
+          "呢度展示嘅係開發中版本。Google Play 封閉測試只限手機，手錶版未開放下載。 你亦可以喺已配對嘅手錶睇到家庭共享嘅結餘、目標同清單。家庭頁面只供查閱，唔可以編輯。"
         ]
       ],
       "note": "KOVA Development 為項目品牌。呢個應用程式仲未公開；測試結果唔等於公開銷售批准。",
@@ -362,6 +362,10 @@
           "人生規劃師 · Pro. 價格記錄 · Pro. Vault · Pro. Premium 包括工作與收入、財務日曆、所有報告、收據掃描同稅務中心。基本記帳、筆記、加密、備份、還原同資料匯出仍然免費。 部分工具需要足夠嘅財務紀錄。稅務計算只適用於支援嘅國家同課稅年度。Premium 唔會加入雲端同步。"
         ],
         [
+          "家庭共享同匯率",
+          "免費版可以查匯率同加入一個家庭群組。建立群組、加入更多群組或者成為擁有人就要有 KOVA Pro。訂閱到期唔會取消現有嘅成員資格、角色或者共享。"
+        ],
+        [
           "為 Google Play 做準備",
           "完成剩餘嘅發佈檢查、訂閱資料同文件。喺公開發售之前確認價錢同店舖列表。"
         ],
@@ -388,12 +392,24 @@
     "security": {
       "label": "私隱同安全",
       "title": "財務數據保留喺你嘅裝置。",
-      "intro": "我哋努力令 KOVA 盡量安全。財務記錄會保留喺你部手機上面。可選嘅 Play 購買同呢個網站有獨立嘅數據流，下面會講解。",
+      "intro": "預設會將記錄儲存喺本機。你可以揀同其他裝置或者家庭成員共享啲咩。 KOVA 會將你嘅記錄儲存喺本機，唔使有 KOVA 雲端帳戶，冇廣告，唔會分析使用情況，亦唔會連接銀行。Google Play 會上網核實購買狀態，包括喺你重新開啟應用程式嗰陣。",
       "badge": "本地財政 · 單獨選擇性購買",
       "cards": [
         [
           "你部裝置上面嘅財務數據",
           "主要資料庫使用 SQLCipher ，並具有本地設定檔隔離功能。保護你嘅手機同備份密碼。加密唔係保證每部裝置、存取或者數據遺失風險。"
+        ],
+        [
+          "屋企人睇到啲咩",
+          "家庭共享。建立或者加入群組之後，系統會透過私人 Wi-Fi 網絡或者已配對嘅 Bluetooth 連線自動同步。你可以逐個群組關閉自動同步。群組擁有人負責邀請成員同分配角色。現有同日後加入嘅成員都睇到姓名、共享嘅個人檔案資料同圖片，以及你揀咗嘅結餘、交易、目標、限額、定期記錄、筆記、工作、清單同文件。系統唔會預先揀選任何記錄或者文件。如果有可用嘅 KOVA 個人檔案，預設會開啟姓名同頭像共享。你可以關閉呢個選項，改用暱稱。用戶名、個人簡介、等級同徽章由你決定係咪共享，預設係關閉嘅。用類別規則就可以共享以往同日後嘅交易，而唔使共享帳戶結餘。 擁有人同編輯者可以將共享嘅工作同購物項目剔做已完成。經額外批准後，已連結嘅帳戶同目標可以反映每日總額或者投入嘅金額。觀察者亦可以儲存共享檔案。已配對而又相容嘅手錶可以顯示家庭摘要，只供查閱。退出之前請先停止共享，再同步一次。退出或者刪除群組都唔會清除已儲存嘅副本，亦唔可以即刻將變更傳到離線嘅裝置。"
+        ],
+        [
+          "網上匯率同標誌搜尋",
+          "匯率。KOVA 可以透過 HTTPS 自動由 Frankfurter 同 NBP 下載公開匯率表，用嚟換算、製作圖表同埋做摘要。供應商睇到你嘅 IP 位址同請求嘅技術資料，但睇唔到你揀嘅貨幣組合、金額或者帳戶。匯率同歷史資料會快取喺裝置入面。 當你要求喺網上搜尋標誌時，Wikidata 會收到搜尋字詞同語言。圖片來自 Wikimedia Commons。"
+        ],
+        [
+          "同步你自己嘅手機",
+          "個人手機同步。請用每分鐘更新一次嘅六位數字配對碼，只配對你自己嘅手機。KOVA 會用 INTERNET 權限喺本地 Wi-Fi 網絡連線，得到許可後亦可以用已配對嘅 Bluetooth 連線。兩部手機會直接加密傳送資料，唔經 KOVA 伺服器。兩部手機只會合併雙方都揀咗嘅資料組別：財務（包括偵測到嘅付款）、筆記、清單、待辦事項、工作、投資、保險庫、收據、日曆、稅務、計劃、進度或者偏好設定。嵌入嘅圖片同檔案會跟記錄一齊傳送，外部檔案就要另外揀。應用程式 PIN 碼、安裝時產生嘅專屬密鑰、權限同 Premium 使用資格唔會轉移。 持續同步預設係關閉嘅。兩部手機都開啟之後，修改同刪除操作可以喺背景同步，唔使再輸入配對碼。兩部手機都會喺本機儲存配對同比對資料。復原操作會用本機嘅加密副本，只會影響呢部手機。中斷連線唔會刪除另一部手機嘅副本。"
         ],
         [
           "可選 Premium 至 Google Play",
@@ -422,7 +438,7 @@
       ],
       "actions": [
         [
-          "應用程式私隱草稿",
+          "應用程式私隱政策",
           "privacy.html"
         ],
         [
@@ -438,12 +454,16 @@
     "updates": {
       "label": "更新",
       "title": "應用程式改動",
-      "intro": "收入目標同開支限額可以設定週期，亦可以唔設期限。如果唔設期限，每個月月頭都唔會將進度歸零。 總覽可以按帳戶篩選。喺快速記帳小工具揀好帳戶同類別，就可以直接喺手機主畫面記帳。",
-      "badge": "2026-12-04 · 開發版本 1.0.9.0.2.0 (17)",
+      "intro": "同屋企人共享買餸清單或者你揀咗嘅開支。你可以比較唔同貨幣，睇 7 日、30 日或者 90 日嘅匯率走勢圖，仲可以按轉出同轉入嘅金額記錄轉帳。",
+      "badge": "2026-12-16 · 開發版本 1.0.9.0.3.0 (27)",
       "cards": [
         [
+          "2026-12-16 · 開發版本 1.0.9.0.3.0 (27)",
+          "揀一張人像相或者建立虛擬頭像。你可以喺「外觀」調整動畫效果或者關閉季節裝飾。 免費版可以查匯率同加入一個家庭群組。建立群組、加入更多群組或者成為擁有人就要有 KOVA Pro。訂閱到期唔會取消現有嘅成員資格、角色或者共享。"
+        ],
+        [
           "2026-12-04 · 開發版本 1.0.9.0.2.0 (17)",
-          "手腕上嘅 KOVA · 喺手錶輸入開支或者收入，由手機確認記錄係咪已經儲存。買咗嘅嘢同做完嘅工作都可以剔走；用 Premium 仲可以記低幾時開工同收工。 可以跟手機嘅漸變色，或者另外揀兩隻色畀手錶。光暗模式就跟 Wear OS 設定。 呢度展示嘅係開發中版本。Google Play 封閉測試只限手機，手錶版未開放下載。"
+          "手腕上嘅 KOVA · 喺手錶輸入開支或者收入，由手機確認記錄係咪已經儲存。買咗嘅嘢同做完嘅工作都可以剔走；用 Premium 仲可以記低幾時開工同收工。 可以跟手機嘅漸變色，或者另外揀兩隻色畀手錶。光暗模式就跟 Wear OS 設定。 呢度展示嘅係開發中版本。Google Play 封閉測試只限手機，手錶版未開放下載。 收入目標同開支限額可以設定週期，亦可以唔設期限。如果唔設期限，每個月月頭都唔會將進度歸零。 總覽可以按帳戶篩選。喺快速記帳小工具揀好帳戶同類別，就可以直接喺手機主畫面記帳。"
         ],
         [
           "2026-12-01 · 開發版本 1.0.9.0.2.0 (16)",
@@ -502,7 +522,7 @@
       "cards": [
         [
           "項目同發佈者",
-          "KOVA: Money & Budget 以 KOVA Development 品牌開發。確認嘅出版商係瓦迪斯拉夫 · 科諾拉伊，一個喺波蘭嘅私人人士。個品牌唔係一間獨立註冊公司嘅聲明。"
+          "KOVA: Money & Budget 以 KOVA Development 品牌開發。確認嘅出版商係Vladyslav Konohrai，一個喺波蘭嘅私人人士。個品牌唔係一間獨立註冊公司嘅聲明。"
         ],
         [
           "支援同私隱",
@@ -517,7 +537,7 @@
           "一個帶有自由基座同可選 Premium 嘅 Android 版本正喺準備中。仲未公開下載同銷售。關注 Instagram 發佈消息；我哋仲未公佈發佈日期。"
         ]
       ],
-      "note": "千祈唔好傳送密碼、加密密鑰或者真實嘅財務記錄。應用程式文件仍然係草稿，等待最終核准。",
+      "note": "千祈唔好傳送密碼、加密密鑰或者真實嘅財務記錄。 發行人：Vladyslav Konohrai（波蘭） · contact@kovacompass.app",
       "actions": [
         [
           "加入 Alpha 測試",
@@ -540,12 +560,16 @@
     "delete-account": {
       "label": "你嘅數據",
       "title": "匯出同刪除本地數據。",
-      "intro": "你嘅財務資料會保留喺你嘅手機上面；佢同 Google Play 帳戶或者訂閱係分開嘅。你可以控制本機記錄、備份同匯出。",
-      "badge": "冇網上帳戶或者同步",
+      "intro": "本機個人檔案同你嘅 Google Play 帳戶係分開嘅。同步或者刪除資料之前，請另外儲存一份備份。",
+      "badge": "本地加密",
       "cards": [
         [
           "儲存你需要嘅嘢先",
           "喺資料設定入面，用手動加密匯出支援嘅記錄，然後揀目的地。保留密碼。呢個係部分匯出，而唔係每個設定、密鑰同安裝檔案嘅副本。"
+        ],
+        [
+          "中斷連線之前",
+          "退出群組之前，請先停止共享各個項目，再同每位接收者同步。請喺兩部手機都關閉持續同步。已儲存嘅檔案、離線副本同已收到嘅資料可能仲會保留。清除呢部手機嘅資料唔會刪除另一部手機嘅資料。"
         ],
         [
           "刪除本地數據",
@@ -596,7 +620,7 @@
   "legal": {
     "language": "語言",
     "back": "主頁",
-    "source": "網站上較早嘅文件草案",
+    "source": "封閉式 Alpha 測試文件",
     "loading": "載入緊文件 …",
     "error": "個文件加載唔到。",
     "privacy": "私隱",
@@ -605,7 +629,7 @@
     "analyticsTitle": "呢個網站嘅私隱",
     "analyticsCopy": "網站分析同分析 Cookie 已停用。網站可以記住語言，但無法存取應用程式入面嘅財務記錄。 Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. 撳掣之後，YouTube 播放器先會連接 Google。之後 YouTube 可能會使用 Cookie 或喺瀏覽器儲存資料。"
   },
-  "review": "KOVA · DRAFT · 喺發佈之前等緊擁有者確認. Free 同 Pro 範圍、Google Play 訂閱及取消、測試版限制同你嘅權利。",
+  "review": "2026年12月17日 · 由發布起生效，唔會追溯至發布之前。",
   "seo": {
     "titles": {
       "404": "搵唔到頁面 — KOVA",
@@ -617,7 +641,7 @@
       "contact": "聯絡 KOVA — 應用程式支援同問題",
       "delete-account": "KOVA — 刪除本地資料同個人檔案",
       "privacy": "KOVA 私隱政策 — 應用程式同網站",
-      "terms": "KOVA Free 同 Premium 條款 — 草稿",
+      "terms": "KOVA Free 同 Premium 使用條款",
       "cookies": "KOVA — 分析功能已停用。"
     },
     "descriptions": {
@@ -626,11 +650,11 @@
       "status": "KOVA 喺 Google Play 進行封閉 Alpha 測試，只限獲准嘅帳戶參加。 應用程式仲未公開推出。",
       "roadmap": "跟住準備 KOVA 嘅 Android 發佈：一個免費嘅本地基地、可選嘅 Premium 、最後檢查同埋 Google Play 。冇未確認嘅推出日期。",
       "updates": "KOVA 項目更新：離線 Android 財務、真實嘅應用程式畫面、資料匯出同埋第一次公開發佈嘅進度。",
-      "security": "財務資料留喺你部手機。了解 KOVA 點樣喺本機保護資料。網站分析同分析 Cookie 已停用。",
+      "security": "KOVA: 預設會將記錄儲存喺本機。你可以揀同其他裝置或者家庭成員共享啲咩。",
       "contact": "如果有應用程式問題、問題報告同私隱要求，請喺 contact@kovacompass.app 聯絡 KOVA 。唔該唔好傳送財務資料。",
       "delete-account": "管理同刪除本地 KOVA 數據、個人檔案同匯出。 Premium 續約係喺 Google Play 單獨管理；卸載唔會取消佢。",
-      "privacy": "KOVA 私隱政策草案：應用程式本機資料、匯出同聯絡。網站分析已停用，文件正接受審核。",
-      "terms": "KOVA Free 同 Premium 條款草案：本地功能、可選訂閱、 Google Play 購買同還原、備份同估算嘅限制。",
+      "privacy": "KOVA 私隱政策：本機資料、共享、裝置同步、匯出同聯絡方法。網站分析功能已關閉。",
+      "terms": "KOVA Free 同 Premium 使用條款：本機功能、自選訂閱、透過 Google Play 購買同還原購買項目、備份以及估算嘅限制。",
       "cookies": "KOVA: 網站唔會啟動 Google Analytics 或分析 Cookie，就算你之前同意咗都一樣。"
     }
   },
@@ -640,7 +664,40 @@
     "contents": "內容",
     "publicAddress": "公開 EN 地址：",
     "language": "網站語言",
-    "pendingDecision": "喺發佈之前等緊擁有者確認"
+    "pendingDecision": "資訊"
   },
-  "cookies": "<section data-doc-lang=\"yue\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>分析功能已停用。</h1><p>網站唔會啟動 Google Analytics 或分析 Cookie，就算你之前同意咗都一樣。</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>我哋會記住你揀嘅語言。技術 Cookie 亦可能用嚟記住分析功能已停用。</p><p data-theme-preference-disclosure>如果你手動揀淺色或者深色模式，呢個偏好會儲存喺本機嘅瀏覽器入面。自動模式唔會儲存主題偏好。</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>你下次瀏覽時，之前嘅分析 Cookie 會被刪除。呢個操作唔會刪除已經傳送畀 Google 嘅資料。</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>撳掣之後，YouTube 播放器先會連接 Google。之後 YouTube 可能會使用 Cookie 或喺瀏覽器儲存資料。</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=yue\" data-shell-label=\"privacy\">私隱政策</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"yue\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>分析功能已停用。</h1><p>網站唔會啟動 Google Analytics 或分析 Cookie，就算你之前同意咗都一樣。</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>我哋會記住你揀嘅語言。技術 Cookie 亦可能用嚟記住分析功能已停用。</p><p data-theme-preference-disclosure>如果你手動揀淺色或者深色模式，呢個偏好會儲存喺本機嘅瀏覽器入面。自動模式唔會儲存主題偏好。</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>你下次瀏覽時，之前嘅分析 Cookie 會被刪除。呢個操作唔會刪除已經傳送畀 Google 嘅資料。</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>撳掣之後，YouTube 播放器先會連接 Google。之後 YouTube 可能會使用 Cookie 或喺瀏覽器儲存資料。</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=yue\" data-shell-label=\"privacy\">私隱政策</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>",
+  "productNotes": {
+    "intro": "KOVA 支援同附近嘅裝置共享資料、跨裝置同步同網上查閱匯率。你亦可以按需要搜尋標誌。呢啲文件由發布起生效。",
+    "privacy": [
+      [
+        "屋企人睇到啲咩",
+        "預設會將記錄儲存喺本機。你可以揀同其他裝置或者家庭成員共享啲咩。",
+        "退出群組之前，請先停止共享各個項目，再同每位接收者同步。請喺兩部手機都關閉持續同步。已儲存嘅檔案、離線副本同已收到嘅資料可能仲會保留。清除呢部手機嘅資料唔會刪除另一部手機嘅資料。"
+      ],
+      [
+        "網上匯率同標誌搜尋",
+        "匯率。KOVA 可以透過 HTTPS 自動由 Frankfurter 同 NBP 下載公開匯率表，用嚟換算、製作圖表同埋做摘要。供應商睇到你嘅 IP 位址同請求嘅技術資料，但睇唔到你揀嘅貨幣組合、金額或者帳戶。匯率同歷史資料會快取喺裝置入面。",
+        "當你要求喺網上搜尋標誌時，Wikidata 會收到搜尋字詞同語言。圖片來自 Wikimedia Commons。"
+      ],
+      [
+        "同步你自己嘅手機",
+        "本機個人檔案同你嘅 Google Play 帳戶係分開嘅。同步或者刪除資料之前，請另外儲存一份備份。",
+        "持續同步預設係關閉嘅。兩部手機都開啟之後，修改同刪除操作可以喺背景同步，唔使再輸入配對碼。兩部手機都會喺本機儲存配對同比對資料。復原操作會用本機嘅加密副本，只會影響呢部手機。中斷連線唔會刪除另一部手機嘅副本。"
+      ]
+    ],
+    "terms": [
+      [
+        "家庭共享同匯率",
+        "免費版可以查匯率同加入一個家庭群組。建立群組、加入更多群組或者成為擁有人就要有 KOVA Pro。訂閱到期唔會取消現有嘅成員資格、角色或者共享。",
+        "KOVA 唔會幫你兌換貨幣。更改顯示貨幣唔會改動原本嘅交易。摘要可以採用自動下載嘅匯率。請核對來源同日期：快取嘅匯率可能已經過時，冇匯率資料唔代表匯率係零。記錄轉帳之前，請核對實際匯率，或者核對轉出同轉入嘅兩個金額。",
+        "更改帳戶貨幣嗰陣，你可以保留原本嘅數值，或者按已確認嘅匯率換算結餘。舊記錄會以原本嘅貨幣保留喺結餘為零嘅封存帳戶，唔計入總額。之後嘅匯率變動唔會改變已記錄嘅轉帳。"
+      ],
+      [
+        "中斷連線之前",
+        "退出群組之前，請先停止共享各個項目，再同每位接收者同步。請喺兩部手機都關閉持續同步。已儲存嘅檔案、離線副本同已收到嘅資料可能仲會保留。清除呢部手機嘅資料唔會刪除另一部手機嘅資料。",
+        "Google Play 核實購買狀態之後，你可以離線用 Pro 最長 48 個鐘。重新啟動手機或者改動系統時間之後，可能要再核實。你仍然可以查閱記錄同使用基本工具。"
+      ]
+    ]
+  }
 }

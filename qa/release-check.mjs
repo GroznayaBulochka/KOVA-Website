@@ -3,16 +3,16 @@ import { readFile, readdir, writeFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
-import {publicationBlockers} from '../scripts/publication-policy.mjs';
-import {websiteLegalDraft,websiteDraftsMayBeMirrored} from '../scripts/current-website-legal.mjs';
+import {alphaDocumentState,publicationBlockers} from '../scripts/publication-policy.mjs';
+import {verifyAlphaDocuments} from './alpha-documents.mjs';
 const root=fileURLToPath(new URL('..',import.meta.url));
 const read=name=>readFile(resolve(root,name),'utf8');
 const config=JSON.parse(await read('release-config.json'));
 const origin=process.env.KOVA_PUBLIC_ORIGIN || 'http://127.0.0.1:4174';
 const passed=[];
 const check=(name,fn)=>{fn();passed.push(name);};
-check('Website publication approved; downloads and legal drafts remain prelaunch',()=>{
-  assert.equal(config.publicationApproved,true);assert.equal(config.publicationProfile,'PRELAUNCH_WEBSITE');assert.equal(config.publicDownloadAvailable,false);assert.equal(config.legalApproved,false);assert.equal(config.legalState,'DRAFT_OWNER_INPUT_REQUIRED');
+check('Closed-alpha document publication is separate from product approval',()=>{
+  assert.equal(config.publicationApproved,true);assert.equal(config.publicationProfile,'PRELAUNCH_WEBSITE');assert.equal(config.publicDownloadAvailable,false);assert.equal(config.legalApproved,false);assert.equal(config.legalState,alphaDocumentState);
 });
 const productBlockers=publicationBlockers({...config,publicationProfile:'PRODUCT_LAUNCH'});
 const negative={status:productBlockers.length?2:0};
@@ -29,7 +29,7 @@ check('Hosting configuration evidence is distinct from publication approval',()=
  assert.equal(hosting.publicArtifactVerified,false);assert.equal(hosting.postDeploymentManifestVerificationRequired,true);
  assert.equal(config.publicPolicyUrl,config.canonicalOrigin+'/privacy.html?lang=en');assert.equal(config.publicTermsUrl,config.canonicalOrigin+'/terms.html?lang=en');assert.equal(config.publicationApproved,true);
 });
-check('Approved identity is distinct from legal qualification',()=>{assert.equal(config.contract,'KOVA_PHONE_LOCAL_FREEMIUM_V1');assert.equal(config.publisher,'Vadyslav Konohrai');assert.equal(config.supportEmail,'contact@kovacompass.app');assert.equal(config.operatorApproved,true);assert.equal(config.operatorLegalQualified,false);assert.equal(config.cloudAccountAvailable,false);});
+check('Approved identity is distinct from legal qualification',()=>{assert.equal(config.contract,'KOVA_PHONE_LOCAL_FREEMIUM_V1');assert.equal(config.publisher,'Vladyslav Konohrai');assert.equal(config.supportEmail,'contact@kovacompass.app');assert.equal(config.operatorApproved,true);assert.equal(config.operatorLegalQualified,false);assert.equal(config.cloudAccountAvailable,false);});
 const files=[];
 async function walk(dir,prefix=''){for(const e of await readdir(dir,{withFileTypes:true})){const p=prefix+e.name;if(e.isDirectory())await walk(resolve(dir,e.name),p+'/');else files.push(p);}}
 await walk(resolve(root,'dist'));
@@ -52,29 +52,8 @@ for(const image of capture.screenshots){
  check(image.asset+': authentic dated screenshot bytes',()=>{assert.equal(hash(actual),hash(original));assert.equal(hash(actual),image.sha256);});
  provenance.push({...image,capture:'Android emulator',data:'synthetic'});
 }
-const owner=JSON.parse(await readFile(resolve(app,'docs/release/OWNER_CONFIRMED_LEGAL_FACTS.json'),'utf8'));
-const mayMirror=websiteDraftsMayBeMirrored(owner);
-const legalPins=JSON.parse(await read('qa/artifacts/content-refresh-2026-10-29/app-source-pins.json')).artifacts;
-for(const kind of ['privacy-policy','terms-of-service'])for(const lang of Object.keys(JSON.parse(await read('language-registry.json')))){
- const name=kind+'-'+lang+'.md';
- const actual=await readFile(resolve(root,'dist/legal',name));
- check(name+': approved public draft scope and privacy',()=>{
-   if(mayMirror){
-     // Newer local source may be mirrored only after owner approves it.
-     assert.ok(legalPins.some(pin=>pin.destination==='legal/'+name),'Known reviewed public document');
-   }else{
-     const pin=legalPins.find(pin=>pin.destination==='legal/'+name);
-     assert.ok(pin);assert.equal(hash(actual),pin.sha256);
-     assert.ok(actual.toString().includes('OWNER_INPUT_REQUIRED'));
-     if(owner.publisher?.postalAddress)assert.ok(!actual.toString().includes(owner.publisher.postalAddress));
-   }
- });
- if(mayMirror){
-   const source=await readFile(resolve(app,'docs/release/local-freemium-legal',name));
-   const expected=Buffer.from(await websiteLegalDraft(kind,lang,source.toString()));
-   check(name+': current authorized app-based draft',()=>assert.equal(hash(actual),hash(expected)));
- }
-}
+const documents=await verifyAlphaDocuments({appRoot:app,dist:true});
+for(const {path} of documents)passed.push(path+': sanitized app source, public pins and served artifact agree');
 // Verify the served artifact, including direct requests that bypass all browser UI.
 for(const path of ['/workspace.html','/workspace.js','/workspace-access.js','/.git/config','/qa/public-contract-check.mjs','/scripts/build-site.mjs','/.well-known/security.txt','/assets/screenshots/kova-profile.png','/assets/screenshots/free-v1-intro.png']){
  const response=await fetch(origin+path);

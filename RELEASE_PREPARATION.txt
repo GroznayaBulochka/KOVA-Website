@@ -1,19 +1,25 @@
 KOVA: Money & Budget — current website preparation
 
-CURRENT LOCAL CHECKPOINT — 4 DECEMBER 2026
-Phone development source: ../KOVA-App/release.properties at 35855f1d,
-1.0.9.0.2.0 (17). This is not a Play version or an approval for sales.
-The dated phone gallery is an independent capture: 2 December, build 16,
-14 Polish screens, fictional QA data, source f25b9dc4. Keep its original
+CLOSED ALPHA — 17 DECEMBER 2026
+Phone development source: ../KOVA-App/release.properties at 70497f70,
+1.0.9.0.3.0 (27). This is not a Play version or an approval for sales.
+The dated phone gallery is an independent capture: 4 December, build 17,
+14 English screens, fictional QA data, source ee1219db. Keep its original
 provenance and version; importing a new gallery requires its own capture.
-Wear is a separate internal paired-device prototype, not an available companion.
+The security, deletion, plans and update pages now cover nearby family sharing,
+personal phone sync and online FX. Current product notes are rendered separately
+from the full 17 December documents, even without JavaScript.
+Wear is a separate internal paired-device preview, not a public download.
 The Google Play closed-alpha link is for admitted testers, not a public listing.
-The 54 website legal drafts stay pinned; newer local-only drafts are not approved
-for this site. Do not copy private app-side legal details into the website.
+The owner approved an address-free revision for the closed alpha, effective
+upon publication and not retroactive. Verify the 54 public documents with
+node qa/alpha-documents.mjs against the sibling app and approved pins.
+Never publish private correspondence details, private evidence or older sources.
+This does not qualify public sales, enable downloads or certify legal review.
 
 Local checks: npm run build, then npm test. With npm run preview running on
 localhost:4174, npm run check:release validates the served noindex preview;
-npm run test:browser runs the browser matrix. Set KOVA_QA_OUTPUT to a fresh
+npm run test:browser runs the browser matrix. Set KOVA_UX_OUTPUT to a fresh
 directory for new browser evidence. npm run build:public locally builds the
 informational release artifact; it does not deploy. A push to main does deploy.
 
@@ -40,7 +46,7 @@ actual public domain after deployment. Existing release gates still apply.
 
 CURRENT PRODUCT
 KOVA Development is the project brand, not a claim of a registered company.
-Confirmed publisher: Vadyslav Konohrai, Poland. Public contact: contact@kovacompass.app.
+Confirmed publisher: Vladyslav Konohrai, Poland. Public contact: contact@kovacompass.app.
 Source: ../KOVA-App/docs/release/OWNER_CONFIRMED_LEGAL_FACTS.json.
 Free local base plus optional KOVA Premium in the planned first Android release.
 Owner-approved Pro: Work & Income, Financial Calendar, all Reports/eligible forecasts,

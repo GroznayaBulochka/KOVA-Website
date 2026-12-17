@@ -4,6 +4,7 @@ import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {createHash} from 'node:crypto';
 import {fileURLToPath} from 'node:url';
 import {resolve} from 'node:path';
+import {checkPublicText,revision} from './alpha-documents.mjs';
 const root=fileURLToPath(new URL('..',import.meta.url));
 const config=JSON.parse(await readFile(resolve(root,'release-config.json'),'utf8'));
 const checks=[];
@@ -13,11 +14,12 @@ for(const [kind,url] of [['privacy-policy',config.publicPolicyUrl],['terms-of-se
   try{
    const response=await fetch(address,{redirect:'error',signal:AbortSignal.timeout(15000)});
    const content=await response.text();
+   checkPublicText(content,kind);
    checks.push({scope,url:address,status:response.status,contentType:response.headers.get('content-type'),
     bytes:Buffer.byteLength(content),sha256:createHash('sha256').update(content).digest('hex'),
     title:scope==='public HTML'?content.match(/<title>([\s\S]*?)<\/title>/i)?.[1]:content.match(/^# (.+)$/m)?.[1],
-    draftMarker:/DRAFT|SZKIC|ЧЕРНОВИК|OWNER_INPUT_REQUIRED/.test(content),
-    passed:response.status===200&&(scope==='public HTML'?/<html/i.test(content):content.startsWith('# '))});
+    revisionPresent:content.includes(revision),
+    passed:response.status===200&&content.includes(revision)&&(scope==='public HTML'?/<html/i.test(content):content.startsWith('# '))});
   }catch(error){checks.push({scope,url:address,passed:false,error:String(error)});}
  }
 }

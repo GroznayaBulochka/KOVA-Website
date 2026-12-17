@@ -2,6 +2,8 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {publicationBlockers} from '../scripts/publication-policy.mjs';
 import {officialTestingUrl} from '../scripts/release-data.mjs';
+import {websiteDraftsMayBeMirrored} from '../scripts/current-website-legal.mjs';
+import {checkPublicText,revision} from './alpha-documents.mjs';
 const config=JSON.parse(await readFile(new URL('../release-config.json',import.meta.url),'utf8'));
 let checks=0;
 const check=(label,candidate,expected)=>{
@@ -25,7 +27,21 @@ check('Prelaunch rejects unofficial opt-in links',{...config,closedTest:{...conf
 check('An official opt-in link cannot be treated as a public download',{...config,publicDownloadAvailable:true,storeUrl:officialTestingUrl},['prelaunch.publicDownloadAvailable=false','prelaunch.storeUrl=null']);
 check('Prelaunch cannot enable sales',{...config,premium:{...config.premium,salesAvailable:true}},['prelaunch.premium.salesAvailable=false']);
 check('Prelaunch cannot enable analytics',{...config,websiteAnalytics:{...config.websiteAnalytics,enabled:true}},['prelaunch.websiteAnalytics.enabled=false','websiteAnalytics.accountConfigurationVerified']);
-check('Prelaunch documents must retain their draft state',{...config,legalState:'APPROVED'},['prelaunch.legalState=DRAFT_OWNER_INPUT_REQUIRED']);
+assert.equal(config.legalState,'CLOSED_ALPHA_PUBLISHED_TERMS');
+for(const legalState of ['DRAFT_OWNER_INPUT_REQUIRED','APPROVED',undefined]){
+ check('Only the closed-alpha documents may accompany the prelaunch site',{...config,legalState},['prelaunch.legalState=CLOSED_ALPHA_PUBLISHED_TERMS']);
+}
+check('Publishing alpha documents does not imply legal review',{...config,legalApproved:true},['prelaunch.legalApproved=false']);
+// Only sanitized, separately pinned files are eligible, even if a future
+// owner record grants broader approvals. Use synthetic data for leak tests.
+assert.equal(websiteDraftsMayBeMirrored({
+ publicationAuthorized:true,legalReviewComplete:true,effectiveDateApproved:true,
+ publisher:{privateAddressPublicationAuthorized:true}
+}),false);
+assert.doesNotThrow(()=>checkPublicText(revision+' · Vladyslav Konohrai · contact@kovacompass.app','safe'));
+for(const sample of ['OWNER_INPUT_REQUIRED','DRAFT','00-000','Synthetic   Street, 12']){
+ assert.throws(()=>checkPublicText(sample,'fixture','Synthetic Street 12'),/fixture:/);
+}
 const product={...config,publicationProfile:'PRODUCT_LAUNCH'};
 check('Product launch still needs the unresolved qualifications',product,['operatorLegalQualified','supportContactOperationallyVerified','legalApproved']);
 check('No profile defaults to the strict product policy',{...config,publicationProfile:undefined},['operatorLegalQualified','supportContactOperationallyVerified','legalApproved']);

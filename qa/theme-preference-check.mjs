@@ -55,7 +55,7 @@ for(const language of Object.keys(registry)){
   assert.ok(notice?.length>20,`${language}: localized theme explanation`);
   assert.equal((cookieCopy.match(/<code>kova_site_theme<\/code>/g)||[]).length,1,`${language}: local storage key disclosed`);
   const security=base?projects.window.KOVA_PROJECT_PAGES.security[language]:pack.projects.security;
-  assert.ok(security.cards[4][1].includes(notice),`${language}: consistent disclosure on security page`);
+  assert.ok(security.cards.some(([,body])=>body.includes(notice)),`${language}: consistent disclosure on security page`);
   disclosures++;
 }
 assert.equal(disclosures,27);

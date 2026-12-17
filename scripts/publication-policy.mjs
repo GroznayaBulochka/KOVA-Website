@@ -2,6 +2,8 @@
 // A prelaunch publication never claims the unfinished product/legal checks passed.
 import {validClosedTestingUrl} from './release-data.mjs';
 
+export const alphaDocumentState='CLOSED_ALPHA_PUBLISHED_TERMS';
+
 export function publicationBlockers(config) {
  const profile=config.publicationProfile || 'PRODUCT_LAUNCH';
  const required=['operatorApproved','supportContactApproved','domainApprovedByOwner','hostingVerified','publicationApproved'];
@@ -13,7 +15,8 @@ export function publicationBlockers(config) {
   if(config.storeUrl!==null)missing.push('prelaunch.storeUrl=null');
   if(config.premium?.salesAvailable!==false)missing.push('prelaunch.premium.salesAvailable=false');
   if(config.websiteAnalytics?.enabled!==false)missing.push('prelaunch.websiteAnalytics.enabled=false');
-  if(config.legalState!=='DRAFT_OWNER_INPUT_REQUIRED')missing.push('prelaunch.legalState=DRAFT_OWNER_INPUT_REQUIRED');
+  if(config.legalState!==alphaDocumentState)missing.push('prelaunch.legalState='+alphaDocumentState);
+  if(config.legalApproved!==false)missing.push('prelaunch.legalApproved=false');
  }
  if(config.websiteAnalytics?.enabled!==false && config.websiteAnalytics?.accountConfigurationVerified!==true)missing.push('websiteAnalytics.accountConfigurationVerified');
  if(!validClosedTestingUrl(config.closedTest?.testingUrl))missing.push('closedTest.testingUrl');

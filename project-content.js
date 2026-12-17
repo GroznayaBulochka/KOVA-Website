@@ -55,7 +55,7 @@ window.KOVA_PROJECT_PAGES = {
       "label": "Stan projektu",
       "title": "Zamknięte testy alfa KOVA",
       "intro": "Zamknięte testy alfa KOVA na telefon w Google Play — dostęp dla zatwierdzonych kont. Aplikacja nie jest jeszcze dostępna publicznie.",
-      "badge": "2026-12-04 · Wersja rozwojowa 1.0.9.0.2.0 (17)",
+      "badge": "2026-12-16 · Wersja rozwojowa 1.0.9.0.3.0 (27)",
       "cards": [
         [
           "Co przyniesie pierwsze wydanie",
@@ -66,8 +66,8 @@ window.KOVA_PROJECT_PAGES = {
           "Dopracowujemy aplikację i sprawdzamy zgodność, dostępność oraz obsługę subskrypcji. Wybrane testy zakupu i przywracania już wykonano, ale pełne publiczne wydanie nadal przygotowujemy."
         ],
         [
-          "Finanse zostają lokalnie",
-          "KOVA przechowuje dane finansowe na telefonie. Opcjonalny zakup subskrypcji, przywracanie i sprawdzanie dostępu obsługuje oddzielnie Google Play. Nie oferujemy synchronizacji finansów w chmurze ani połączenia z bankiem. Po dobrowolnym włączeniu dostępu do powiadomień Androida KOVA lokalnie rozpoznaje wybrane płatności. Każdą sugestię sprawdzasz i zatwierdzasz samodzielnie."
+          "Udostępnianie rodzinne i kursy walut",
+          "W wersji Free sprawdzisz kursy walut i dołączysz do jednej rodziny. Utworzenie grupy, dołączenie do kolejnych rodzin i przejęcie roli właściciela wymaga KOVA Pro. Wygaśnięcie subskrypcji nie odbiera dotychczasowego członkostwa, ról ani możliwości dalszego udostępniania. Domyślnie dane są lokalne. Ty wybierasz, co udostępnić rodzinie lub innym urządzeniom."
         ],
         [
           "Zamknięte testy alfa KOVA",
@@ -75,7 +75,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "KOVA na zegarku",
-          "To podgląd wersji rozwojowej. Zamknięte testy w Google Play dotyczą aplikacji na telefon. Wersja na zegarek nie jest dostępna do publicznego pobrania."
+          "To podgląd wersji rozwojowej. Zamknięte testy w Google Play dotyczą aplikacji na telefon. Wersja na zegarek nie jest dostępna do publicznego pobrania. Na sparowanym zegarku możesz też sprawdzać wspólne salda, cele i listy. Widok rodzinny jest tylko do odczytu."
         ]
       ],
       "note": "KOVA Development jest marką projektu. Aplikacja nie jest jeszcze publicznie dostępna; wyniki testów nie oznaczają zatwierdzenia publicznej sprzedaży.",
@@ -102,7 +102,7 @@ window.KOVA_PROJECT_PAGES = {
       "label": "Project status",
       "title": "KOVA closed alpha test",
       "intro": "KOVA’s closed phone alpha on Google Play is open to approved accounts. The app is not publicly available yet.",
-      "badge": "2026-12-04 · Development version 1.0.9.0.2.0 (17)",
+      "badge": "2026-12-16 · Development version 1.0.9.0.3.0 (27)",
       "cards": [
         [
           "What the first release brings",
@@ -113,8 +113,8 @@ window.KOVA_PROJECT_PAGES = {
           "We are refining the app and checking compatibility, accessibility and subscription flows. Selected purchase and restore tests have run, but the complete public release is still being prepared."
         ],
         [
-          "Your finances stay local",
-          "KOVA stores financial records on your phone. Google Play handles optional subscription purchase, restore and access checks separately. No financial cloud sync or bank connection is offered. With optional Android notification access, KOVA recognises selected payments locally. You review and confirm each suggestion yourself."
+          "Family sharing and exchange rates",
+          "Free includes exchange rates and joining one family. Creating a group, joining additional groups or becoming an owner requires KOVA Pro. Expiry does not remove existing memberships, roles or sharing. Your records stay local by default. You choose what to share with other devices or family members."
         ],
         [
           "KOVA closed alpha test",
@@ -122,7 +122,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "KOVA on your watch",
-          "This is a development preview. The closed Google Play test is for phones only. There’s no public watch download."
+          "This is a development preview. The closed Google Play test is for phones only. There’s no public watch download. With a paired watch, you can also view shared family balances, goals and lists. Family views are read-only."
         ]
       ],
       "note": "KOVA Development is the project brand. The app is not publicly available yet; test results do not amount to public-sales approval.",
@@ -149,7 +149,7 @@ window.KOVA_PROJECT_PAGES = {
       "label": "Статус проекта",
       "title": "Закрытое альфа-тестирование KOVA",
       "intro": "Закрытая альфа-версия KOVA для телефона доступна в Google Play участникам с одобренными аккаунтами. Приложение пока недоступно для публичного скачивания.",
-      "badge": "2026-12-04 · Версия в разработке 1.0.9.0.2.0 (17)",
+      "badge": "2026-12-16 · Версия в разработке 1.0.9.0.3.0 (27)",
       "cards": [
         [
           "Что будет в первом выпуске",
@@ -160,8 +160,8 @@ window.KOVA_PROJECT_PAGES = {
           "Дорабатываем приложение, проверяем совместимость с телефонами, доступность и работу подписок. Часть проверок покупки и восстановления уже пройдена, но публичный выпуск ещё готовится."
         ],
         [
-          "Финансы остаются на телефоне",
-          "KOVA хранит финансовые данные на устройстве. Покупку, восстановление и проверку доступа Premium отдельно обрабатывает Google Play. Синхронизации финансов с облаком и подключения к банкам нет. При добровольном доступе к уведомлениям Android KOVA распознаёт отдельные платежи на устройстве. Каждую подсказку проверяете и подтверждаете вы сами."
+          "Семейный доступ и курсы валют",
+          "В Free доступны курсы валют и вступление в одну семью. Для создания группы, вступления в дополнительные семьи или получения роли владельца нужна подписка KOVA Pro. После её окончания сохраняются членство, роли и возможность обмена данными. По умолчанию данные хранятся локально. Вы выбираете, чем поделиться с семьёй или другими устройствами."
         ],
         [
           "Закрытое альфа-тестирование KOVA",
@@ -169,7 +169,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "KOVA на часах",
-          "Это предварительный показ версии в разработке. Закрытое тестирование в Google Play касается только телефонов. Версии для часов в открытом доступе нет."
+          "Это предварительный показ версии в разработке. Закрытое тестирование в Google Play касается только телефонов. Версии для часов в открытом доступе нет. На сопряжённых часах также можно просматривать общие остатки, цели и списки. Семейные данные доступны только для чтения."
         ]
       ],
       "note": "KOVA Development — бренд проекта. Приложение пока не доступно публично; результаты отдельных тестов не означают готовности к публичным продажам.",
@@ -206,7 +206,11 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Opcjonalne lokalne Premium",
-          "Premium (Pro) obejmuje pracę i dochód, kalendarz finansowy, raporty i prognozy, skanowanie paragonów, centrum podatkowe, skarbiec, planer życia i historię cen. Podstawowa ewidencja finansów, notatki, szyfrowanie, kopie, przywracanie i eksport danych pozostają bez opłat. Narzędzia Pro są ukryte bez Premium. Po aktywacji dostępność analiz zależy od historii danych, a narzędzia wprowadzania danych są dostępne od początku. Obliczenia podatkowe obejmują tylko obsługiwane kraje i lata podatkowe. Premium nie dodaje synchronizacji z chmurą."
+          "Premium (Pro) obejmuje pracę i dochód, kalendarz finansowy, raporty i prognozy, skanowanie paragonów, centrum podatkowe, skarbiec, planer życia i historię cen. Podstawowa ewidencja finansów, notatki, szyfrowanie, kopie, przywracanie i eksport danych pozostają bez opłat. Po aktywacji dostępność analiz zależy od historii danych, a narzędzia wprowadzania danych są dostępne od początku. Obliczenia podatkowe obejmują tylko obsługiwane kraje i lata podatkowe. Premium nie dodaje synchronizacji z chmurą."
+        ],
+        [
+          "Udostępnianie rodzinne i kursy walut",
+          "W wersji Free sprawdzisz kursy walut i dołączysz do jednej rodziny. Utworzenie grupy, dołączenie do kolejnych rodzin i przejęcie roli właściciela wymaga KOVA Pro. Wygaśnięcie subskrypcji nie odbiera dotychczasowego członkostwa, ról ani możliwości dalszego udostępniania."
         ],
         [
           "Przygotowanie do Google Play",
@@ -244,7 +248,11 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Optional local Premium",
-          "Premium (Pro) includes Work & Income, Financial Calendar, reports and forecasts, receipt scanning, Tax Center, Vault, Life Planner and Price History. Basic finance tracking, notes, encryption, backup, restore and export remain free. Pro tools are hidden without Premium. Once activated, analyses still depend on data requirements; data-entry tools are available from the start. Tax calculations cover only supported countries and tax years. Premium does not add cloud sync."
+          "Premium (Pro) includes Work & Income, Financial Calendar, reports and forecasts, receipt scanning, Tax Center, Vault, Life Planner and Price History. Basic finance tracking, notes, encryption, backup, restore and export remain free. Once activated, analyses still depend on data requirements; data-entry tools are available from the start. Tax calculations cover only supported countries and tax years. Premium does not add cloud sync."
+        ],
+        [
+          "Family sharing and exchange rates",
+          "Free includes exchange rates and joining one family. Creating a group, joining additional groups or becoming an owner requires KOVA Pro. Expiry does not remove existing memberships, roles or sharing."
         ],
         [
           "Prepare for Google Play",
@@ -282,7 +290,11 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "Необязательный Premium на устройстве",
-          "Планер жизни · Pro. История цен · Pro. Premium включает работу и доходы, финансовый календарь, все отчёты, сканирование чеков, налоговый центр и Vault. Базовый учёт финансов, заметки, шифрование, резервное копирование, восстановление и экспорт данных остаются бесплатными. Без Premium инструменты Pro скрыты. После активации аналитика появляется только при наличии необходимых данных. Инструменты ввода данных доступны с самого начала. Налоговые расчёты доступны только для поддерживаемых стран и налоговых лет. Premium не добавляет облачную синхронизацию."
+          "Планер жизни · Pro. История цен · Pro. Premium включает работу и доходы, финансовый календарь, все отчёты, сканирование чеков, налоговый центр и Vault. Базовый учёт финансов, заметки, шифрование, резервное копирование, восстановление и экспорт данных остаются бесплатными. После активации аналитика появляется только при наличии необходимых данных. Инструменты ввода данных доступны с самого начала. Налоговые расчёты доступны только для поддерживаемых стран и налоговых лет. Premium не добавляет облачную синхронизацию."
+        ],
+        [
+          "Семейный доступ и курсы валют",
+          "В Free доступны курсы валют и вступление в одну семью. Для создания группы, вступления в дополнительные семьи или получения роли владельца нужна подписка KOVA Pro. После её окончания сохраняются членство, роли и возможность обмена данными."
         ],
         [
           "Подготовка к Google Play",
@@ -313,12 +325,24 @@ window.KOVA_PROJECT_PAGES = {
     "pl": {
       "label": "Prywatność i bezpieczeństwo",
       "title": "Dane finansowe na urządzeniu.",
-      "intro": "Staramy się tworzyć KOVA jak najbezpieczniej. Dane finansowe zostają na telefonie. Opcjonalne zakupy Play i ta strona mają oddzielne przepływy danych opisane poniżej.",
+      "intro": "Domyślnie dane są lokalne. Ty wybierasz, co udostępnić rodzinie lub innym urządzeniom. KOVA zapisuje dane lokalnie. Nie wymaga konta w chmurze KOVA, nie łączy się z bankiem i nie korzysta z reklam ani analityki użycia. Google Play sprawdza zakupy online, również przy ponownym otwarciu aplikacji.",
       "badge": "Lokalne finanse · oddzielne opcjonalne zakupy",
       "cards": [
         [
           "Lokalne szyfrowanie i profile",
           "Główna baza korzysta z SQLCipher i rozdzielenia lokalnych profili. Chroń telefon i hasło kopii. Szyfrowanie nie gwarantuje ochrony przed każdym ryzykiem utraty urządzenia, dostępu czy danych."
+        ],
+        [
+          "Co widzi rodzina",
+          "Udostępnianie rodzinne. Po utworzeniu grupy lub dołączeniu do niej KOVA automatycznie synchronizuje dane przez prywatną sieć Wi-Fi lub sparowane urządzenia Bluetooth. Możesz to wyłączyć dla każdej grupy osobno. Właściciel zaprasza uczestników i nadaje role. Obecni i przyszli członkowie widzą nazwę grupy, imiona, udostępnione dane profilu i obrazy oraz wybrane salda, transakcje, cele, limity, wpisy cykliczne, notatki, zadania, listy i dokumenty. Żadne wpisy ani dokumenty nie są wstępnie zaznaczone. Jeśli Twój profil KOVA jest dostępny, udostępnianie imienia i zdjęcia jest domyślnie włączone. Możesz je wyłączyć i użyć pseudonimu. Udostępnianie nazwy użytkownika, opisu, poziomu i odznak jest opcjonalne i domyślnie wyłączone. Udostępnienie kategorii może objąć dotychczasowe i przyszłe transakcje bez ujawniania salda konta. Właściciel i redaktorzy mogą odhaczać wspólne zadania i zakupy. Po osobnej akceptacji powiązane konta i cele uwzględniają dzienne sumy lub wpłaty. Także obserwator może zapisać kopię pliku. Zgodny, sparowany zegarek może pokazywać rodzinne podsumowania tylko do odczytu. Przed opuszczeniem grupy cofnij udostępnienie i zsynchronizuj zmiany. Wyjście z grupy lub jej usunięcie nie kasuje zapisanych kopii ani nie działa natychmiast na urządzeniach bez połączenia."
+        ],
+        [
+          "Kursy walut i logo z internetu",
+          "Kursy walut. Przy przeliczaniu sald, wyświetlaniu kursów i wykresów KOVA może automatycznie pobierać publiczne tabele przez HTTPS z serwisów Frankfurter i NBP. Dostawcy widzą adres IP i dane techniczne zapytania. Nie wysyłamy im wybranej pary walut, kwot, danych kont ani transakcji. Kursy i historię aplikacja zapisuje na urządzeniu. Gdy uruchomisz wyszukiwanie logo online, Wikidata otrzymuje wpisany tekst i język wyszukiwania. Obrazy pochodzą z Wikimedia Commons."
+        ],
+        [
+          "Synchronizacja własnych telefonów",
+          "Synchronizacja własnych telefonów. Połącz tylko własne urządzenia sześciocyfrowym kodem, który zmienia się co minutę. KOVA używa uprawnienia INTERNET w lokalnej sieci Wi-Fi lub, za Twoją zgodą, łączy się ze sparowanym telefonem przez Bluetooth. Telefony wymieniają zaszyfrowane dane bezpośrednio, bez serwera KOVA. Oba scalają tylko grupy wybrane po obu stronach: finanse (w tym wykryte płatności), notatki, listy, zadania, pracę, inwestycje, Sejf, paragony, kalendarz, podatki, plany, postępy lub ustawienia. Osadzone obrazy i pliki są przesyłane razem z wpisami. Pliki zewnętrzne wymagają osobnego wyboru. PIN aplikacji, klucze instalacji, uprawnienia i dostęp Premium nie są kopiowane. Ciągła synchronizacja jest domyślnie wyłączona. Gdy włączysz ją na obu telefonach, zmiany i usunięcia mogą być przenoszone także w tle, bez kolejnego kodu. Oba telefony przechowują lokalnie dane parowania i dane służące do porównania. Cofnięcie korzysta z zaszyfrowanej kopii i dotyczy tylko tego telefonu. Rozłączenie nie usuwa kopii na drugim telefonie."
         ],
         [
           "Opcjonalne Premium przez Google Play",
@@ -347,7 +371,7 @@ window.KOVA_PROJECT_PAGES = {
       ],
       "actions": [
         [
-          "Projekt polityki aplikacji",
+          "Polityka prywatności aplikacji",
           "privacy.html"
         ],
         [
@@ -363,12 +387,24 @@ window.KOVA_PROJECT_PAGES = {
     "en": {
       "label": "Privacy and security",
       "title": "Financial data on your device.",
-      "intro": "We work to make KOVA as secure as possible. Financial records stay on your phone. Optional Play purchases and this website have separate data flows, explained below.",
+      "intro": "Your records stay local by default. You choose what to share with other devices or family members. KOVA stores your records locally without a KOVA cloud account, ads, analytics or a bank connection. Google Play checks purchases online, including when you reopen the app.",
       "badge": "Local finances · separate optional purchases",
       "cards": [
         [
           "Local encryption and profiles",
           "The main database uses SQLCipher with local profile isolation. Protect your phone and backup password. Encryption is not a guarantee against every device, access or data-loss risk."
+        ],
+        [
+          "What your family sees",
+          "Family sharing. Creating or joining a group turns on automatic sync over private Wi-Fi or paired Bluetooth. You can turn it off for each group. The owner invites members and assigns roles. Current and future members can see names, shared profile details and pictures, and selected balances, transactions, goals, limits, recurring entries, notes, tasks, lists and documents. No records or documents are preselected. If your KOVA profile is available, the option to share your name and picture is on by default. You can turn it off and use a nickname. Sharing your username, bio, level and badges is optional and off by default. Category rules can share past and future transactions without the account balance. Owners and editors can check off shared tasks and purchases. With separate approval, linked accounts and goals can reflect daily totals or contributions. Observers can save shared files too. Compatible paired watches can show read-only family summaries. Stop sharing and sync before leaving. Leaving or deleting a group cannot erase saved copies or immediately reach offline devices."
+        ],
+        [
+          "Online rates and logos",
+          "Exchange rates. KOVA can automatically download public tables from Frankfurter and NBP over HTTPS for conversions, charts and summaries. Providers see your IP address and technical request details, not your chosen pair, amounts or accounts. Rates and history are cached on your device. When you request an online logo search, Wikidata receives the search text and language. Images come from Wikimedia Commons."
+        ],
+        [
+          "Sync your own phones",
+          "Personal phone sync. Pair only your own phones using the six-digit code, which changes every minute. KOVA uses INTERNET for local Wi-Fi or can use paired Bluetooth with permission. The encrypted exchange is direct, without a KOVA server. Both phones merge only groups selected on both sides: finances (including detected payments), notes, lists, tasks, work, investments, vault, receipts, calendar, tax, plans, progress or preferences. Embedded images and files go with records. External files require separate selection. App PINs, installation keys, permissions and Premium access do not transfer. Continuous sync is off by default. When enabled on both phones it can propagate edits and deletions in the background without another code. Both phones store pairing information and comparison data locally. Undo uses an encrypted local copy and only affects this phone. Disconnecting does not erase the other phone’s copy."
         ],
         [
           "Optional Premium through Google Play",
@@ -397,7 +433,7 @@ window.KOVA_PROJECT_PAGES = {
       ],
       "actions": [
         [
-          "App privacy draft",
+          "App privacy policy",
           "privacy.html"
         ],
         [
@@ -413,12 +449,24 @@ window.KOVA_PROJECT_PAGES = {
     "ru": {
       "label": "Конфиденциальность и безопасность",
       "title": "Финансовые данные на вашем устройстве.",
-      "intro": "Мы стараемся сделать KOVA максимально безопасной. Финансовые данные остаются на телефоне. Покупки через Google Play и использование этого сайта обрабатываются отдельно — подробнее ниже.",
+      "intro": "По умолчанию данные хранятся локально. Вы выбираете, чем поделиться с семьёй или другими устройствами. KOVA хранит записи локально, не требует облачной учётной записи KOVA, не подключается к банку и не использует рекламу или аналитику использования. Google Play проверяет покупки через интернет, в том числе при повторном открытии приложения.",
       "badge": "Финансы на телефоне · отдельные необязательные покупки",
       "cards": [
         [
           "Финансовые данные на устройстве",
           "Основная база использует SQLCipher и разделение локальных профилей. Защищайте телефон и пароль резервной копии. Шифрование не исключает все риски потери устройства, доступа или данных."
+        ],
+        [
+          "Что видит семья",
+          "Семейный доступ. При создании группы или вступлении в неё включается автоматическая синхронизация по частной сети Wi-Fi или через сопряжённые устройства Bluetooth. Её можно отключить для каждой группы отдельно. Владелец приглашает участников и назначает роли. Нынешние и будущие участники видят имена, открытые данные профиля и изображения, выбранные остатки, операции, цели, лимиты, регулярные платежи, заметки, задачи, списки и документы. Записи и документы изначально не выбраны. Если доступен профиль KOVA, передача имени и фото включена по умолчанию. Её можно отключить и использовать псевдоним. Имя пользователя, описание профиля, уровень и значки передаются только по желанию. По умолчанию эта настройка выключена. Правило категории может открыть доступ к прошлым и будущим операциям без остатка по счёту. Владелец и редакторы могут отмечать выполненные задачи и покупки. С отдельного согласия в связанных счетах и целях учитываются итоги за день или взносы. Сохранять общие файлы могут и наблюдатели. Совместимые сопряжённые часы показывают семейные сводки только для чтения. Перед выходом закройте доступ и выполните синхронизацию. Выход или удаление группы не стирает сохранённые копии и не действует мгновенно на отключённых устройствах."
+        ],
+        [
+          "Курсы и логотипы из интернета",
+          "Курсы валют. Для конвертации, графиков и сводок KOVA может автоматически загружать общедоступные таблицы Frankfurter и NBP по HTTPS. Поставщики видят IP-адрес и технические данные запроса, но не выбранную валютную пару, суммы, счета или операции. Курсы и история сохраняются на устройстве. Когда вы запускаете поиск логотипов в сети, Wikidata получает текст и язык запроса. Изображения загружаются с Wikimedia Commons."
+        ],
+        [
+          "Синхронизация своих телефонов",
+          "Синхронизация собственных телефонов. Соединяйте только свои телефоны с помощью шестизначного кода, который меняется каждую минуту. KOVA использует разрешение INTERNET для локальной сети Wi-Fi либо с вашего разрешения подключается по Bluetooth после сопряжения. Зашифрованные данные передаются напрямую, без сервера KOVA. Оба телефона объединяют записи только из групп, выбранных с обеих сторон: финансы (включая обнаруженные платежи), заметки, списки, задачи, работа, инвестиции, сейф, чеки, календарь, налоги, планы, достижения или настройки. Встроенные изображения и файлы передаются вместе с записями. Внешние файлы выбираются отдельно. PIN-код приложения, ключи установки, разрешения и доступ Premium не передаются. Постоянная синхронизация по умолчанию выключена. Если включить её на обоих телефонах, изменения и удаления могут передаваться в фоне без нового кода. Оба телефона хранят данные сопряжения и данные для сравнения локально. Отмена использует зашифрованную локальную копию и действует только на этом телефоне. Отключение не стирает копию на другом устройстве."
         ],
         [
           "Необязательный Premium через Google Play",
@@ -447,7 +495,7 @@ window.KOVA_PROJECT_PAGES = {
       ],
       "actions": [
         [
-          "Проект конфиденциальности приложения",
+          "Политика конфиденциальности приложения",
           "privacy.html"
         ],
         [
@@ -465,12 +513,16 @@ window.KOVA_PROJECT_PAGES = {
     "pl": {
       "label": "Aktualności",
       "title": "Zmiany w aplikacji",
-      "intro": "Cele przychodowe i limity wydatków mogą mieć określony okres albo działać bezterminowo. Jeśli wybierzesz „Bez okresu”, postęp nie zeruje się wraz z początkiem miesiąca. W podsumowaniu możesz wybrać konkretne konto. Widżet na ekranie głównym zapisuje transakcje na wybranym koncie i w wybranej kategorii.",
-      "badge": "2026-12-04 · Wersja rozwojowa 1.0.9.0.2.0 (17)",
+      "intro": "Udostępnij rodzinie listę zakupów lub wybrane wydatki. Porównaj waluty na wykresie z 7, 30 lub 90 dni. Przy transferze wpisz kwotę wysłaną i otrzymaną, a KOVA obliczy kurs.",
+      "badge": "2026-12-16 · Wersja rozwojowa 1.0.9.0.3.0 (27)",
       "cards": [
         [
+          "2026-12-16 · Wersja rozwojowa 1.0.9.0.3.0 (27)",
+          "Wybierz gotowy portret lub stwórz własny awatar. W ustawieniach wyglądu możesz ograniczyć animacje i wyłączyć dekoracje świąteczne. W wersji Free sprawdzisz kursy walut i dołączysz do jednej rodziny. Utworzenie grupy, dołączenie do kolejnych rodzin i przejęcie roli właściciela wymaga KOVA Pro. Wygaśnięcie subskrypcji nie odbiera dotychczasowego członkostwa, ról ani możliwości dalszego udostępniania."
+        ],
+        [
           "2026-12-04 · Wersja rozwojowa 1.0.9.0.2.0 (17)",
-          "KOVA na zegarku · Zapis wydatku lub przychodu potwierdza telefon. Na zegarku można odhaczać zakupy i zadania, a z Premium — rozpocząć lub zakończyć zmianę w pracy. Zegarek może używać gradientu telefonu lub własnej pary kolorów. Jasny i ciemny motyw zależą od ustawień Wear OS. To podgląd wersji rozwojowej. Zamknięte testy w Google Play dotyczą aplikacji na telefon. Wersja na zegarek nie jest dostępna do publicznego pobrania."
+          "KOVA na zegarku · Zapis wydatku lub przychodu potwierdza telefon. Na zegarku można odhaczać zakupy i zadania, a z Premium — rozpocząć lub zakończyć zmianę w pracy. Zegarek może używać gradientu telefonu lub własnej pary kolorów. Jasny i ciemny motyw zależą od ustawień Wear OS. To podgląd wersji rozwojowej. Zamknięte testy w Google Play dotyczą aplikacji na telefon. Wersja na zegarek nie jest dostępna do publicznego pobrania. Cele przychodowe i limity wydatków mogą mieć określony okres albo działać bezterminowo. Jeśli wybierzesz „Bez okresu”, postęp nie zeruje się wraz z początkiem miesiąca. W podsumowaniu możesz wybrać konkretne konto. Widżet na ekranie głównym zapisuje transakcje na wybranym koncie i w wybranej kategorii."
         ],
         [
           "2026-12-01 · Wersja rozwojowa 1.0.9.0.2.0 (16)",
@@ -524,12 +576,16 @@ window.KOVA_PROJECT_PAGES = {
     "en": {
       "label": "Updates",
       "title": "Changes in the app",
-      "intro": "Income goals and spending limits can run for a set period or stay open-ended. Choose “No period” to keep progress from resetting at the start of a new month. Filter the overview by account. To enter a transaction from your home screen, set up the quick-entry widget with an account and category.",
-      "badge": "2026-12-04 · Development version 1.0.9.0.2.0 (17)",
+      "intro": "Share a grocery list or selected spending with your family. Compare currencies, check a 7, 30 or 90-day chart and record a transfer with the amounts sent and received.",
+      "badge": "2026-12-16 · Development version 1.0.9.0.3.0 (27)",
       "cards": [
         [
+          "2026-12-16 · Development version 1.0.9.0.3.0 (27)",
+          "Choose a portrait or create an avatar. In Appearance, adjust motion or switch seasonal decorations off. Free includes exchange rates and joining one family. Creating a group, joining additional groups or becoming an owner requires KOVA Pro. Expiry does not remove existing memberships, roles or sharing."
+        ],
+        [
           "2026-12-04 · Development version 1.0.9.0.2.0 (17)",
-          "KOVA on your watch · Enter an expense or income on the watch; the phone confirms when it’s saved. Check off shopping items and tasks, or start and end a work shift with Premium. Use the phone’s gradient or choose two colors just for the watch. Wear OS controls light and dark mode. This is a development preview. The closed Google Play test is for phones only. There’s no public watch download."
+          "KOVA on your watch · Enter an expense or income on the watch; the phone confirms when it’s saved. Check off shopping items and tasks, or start and end a work shift with Premium. Use the phone’s gradient or choose two colors just for the watch. Wear OS controls light and dark mode. This is a development preview. The closed Google Play test is for phones only. There’s no public watch download. Income goals and spending limits can run for a set period or stay open-ended. Choose “No period” to keep progress from resetting at the start of a new month. Filter the overview by account. To enter a transaction from your home screen, set up the quick-entry widget with an account and category."
         ],
         [
           "2026-12-01 · Development version 1.0.9.0.2.0 (16)",
@@ -583,12 +639,16 @@ window.KOVA_PROJECT_PAGES = {
     "ru": {
       "label": "Обновления",
       "title": "Изменения в приложении",
-      "intro": "Для целей по доходам и лимитов расходов можно указать период или выбрать «Без периода». Во втором случае прогресс не сбрасывается в начале месяца. В обзоре можно выбрать конкретный счёт. Чтобы записывать операции с главного экрана, укажите счёт и категорию в настройках виджета быстрого ввода.",
-      "badge": "2026-12-04 · Версия в разработке 1.0.9.0.2.0 (17)",
+      "intro": "Поделитесь с семьёй списком покупок или отдельными расходами. Сравните валюты на графике за 7, 30 или 90 дней. При записи перевода укажите отправленную и полученную суммы, чтобы узнать курс.",
+      "badge": "2026-12-16 · Версия в разработке 1.0.9.0.3.0 (27)",
       "cards": [
         [
+          "2026-12-16 · Версия в разработке 1.0.9.0.3.0 (27)",
+          "Выберите готовый портрет или создайте аватар. В настройках оформления можно ограничить анимацию и отключить праздничные украшения. В Free доступны курсы валют и вступление в одну семью. Для создания группы, вступления в дополнительные семьи или получения роли владельца нужна подписка KOVA Pro. После её окончания сохраняются членство, роли и возможность обмена данными."
+        ],
+        [
           "2026-12-04 · Версия в разработке 1.0.9.0.2.0 (17)",
-          "KOVA на часах · Введите расход или доход на часах — сохранение подтвердит телефон. На часах можно отмечать покупки и задачи, а с Premium — начинать и завершать рабочую смену. Можно использовать градиент телефона или выбрать для часов два других цвета. Светлая и тёмная темы зависят от настроек Wear OS. Это предварительный показ версии в разработке. Закрытое тестирование в Google Play касается только телефонов. Версии для часов в открытом доступе нет."
+          "KOVA на часах · Введите расход или доход на часах — сохранение подтвердит телефон. На часах можно отмечать покупки и задачи, а с Premium — начинать и завершать рабочую смену. Можно использовать градиент телефона или выбрать для часов два других цвета. Светлая и тёмная темы зависят от настроек Wear OS. Это предварительный показ версии в разработке. Закрытое тестирование в Google Play касается только телефонов. Версии для часов в открытом доступе нет. Для целей по доходам и лимитов расходов можно указать период или выбрать «Без периода». Во втором случае прогресс не сбрасывается в начале месяца. В обзоре можно выбрать конкретный счёт. Чтобы записывать операции с главного экрана, укажите счёт и категорию в настройках виджета быстрого ввода."
         ],
         [
           "2026-12-01 · Версия в разработке 1.0.9.0.2.0 (16)",
@@ -649,7 +709,7 @@ window.KOVA_PROJECT_PAGES = {
       "cards": [
         [
           "Projekt i wydawca",
-          "KOVA: Money & Budget rozwijamy pod marką KOVA Development. Potwierdzony wydawca to Vadyslav Konohrai, osoba prywatna w Polsce. Marka nie oznacza deklaracji odrębnej zarejestrowanej firmy."
+          "KOVA: Money & Budget rozwijamy pod marką KOVA Development. Potwierdzony wydawca to Vladyslav Konohrai, osoba prywatna w Polsce. Marka nie oznacza deklaracji odrębnej zarejestrowanej firmy."
         ],
         [
           "Wsparcie i prywatność",
@@ -664,7 +724,7 @@ window.KOVA_PROJECT_PAGES = {
           "Przygotowujemy KOVA na Androida z darmową bazą i opcjonalnym Premium. Publiczne pobieranie i sprzedaż nie są jeszcze dostępne. Obserwuj Instagram, żeby śledzić premierę; jej daty nie ogłosiliśmy."
         ]
       ],
-      "note": "Nie wysyłaj haseł, kluczy szyfrowania ani rzeczywistych danych finansowych. Dokumenty aplikacji pozostają projektami oczekującymi na końcowe zatwierdzenie.",
+      "note": "Nie wysyłaj haseł, kluczy szyfrujących ani prawdziwych danych finansowych. Wydawca: Vladyslav Konohrai, Polska · contact@kovacompass.app",
       "actions": [
         [
           "Dołącz do testów alfa",
@@ -692,7 +752,7 @@ window.KOVA_PROJECT_PAGES = {
       "cards": [
         [
           "Project and publisher",
-          "KOVA: Money & Budget is developed under the KOVA Development brand. The confirmed publisher is Vadyslav Konohrai, a private individual in Poland. The brand is not a declaration of a separate registered company."
+          "KOVA: Money & Budget is developed under the KOVA Development brand. The confirmed publisher is Vladyslav Konohrai, a private individual in Poland. The brand is not a declaration of a separate registered company."
         ],
         [
           "Support and privacy",
@@ -707,7 +767,7 @@ window.KOVA_PROJECT_PAGES = {
           "An Android release with a free base and optional Premium is in preparation. Public download and sales are not available yet. Follow Instagram for launch news; we have not announced a release date."
         ]
       ],
-      "note": "Never send passwords, encryption keys or real financial records. The app documents remain drafts awaiting final approval.",
+      "note": "Never send passwords, encryption keys or real financial records. Publisher: Vladyslav Konohrai, Poland · contact@kovacompass.app",
       "actions": [
         [
           "Join the alpha test",
@@ -735,7 +795,7 @@ window.KOVA_PROJECT_PAGES = {
       "cards": [
         [
           "Проект и издатель",
-          "KOVA: Money & Budget разрабатывается под брендом KOVA Development. Подтверждённый издатель — Vadyslav Konohrai, частное лицо из Польши. Название бренда не означает наличия отдельной зарегистрированной компании."
+          "KOVA: Money & Budget разрабатывается под брендом KOVA Development. Подтверждённый издатель — Vladyslav Konohrai, частное лицо из Польши. Название бренда не означает наличия отдельной зарегистрированной компании."
         ],
         [
           "Поддержка и приватность",
@@ -750,7 +810,7 @@ window.KOVA_PROJECT_PAGES = {
           "Готовим приложение для Android с бесплатными основными функциями и необязательным Premium. Публичное скачивание и продажи пока недоступны. Следите за новостями в Instagram; дата выпуска ещё не объявлена."
         ]
       ],
-      "note": "Не отправляйте пароли, ключи шифрования или реальные финансовые данные. Документы приложения остаются проектами и ожидают окончательного утверждения.",
+      "note": "Не отправляйте пароли, ключи шифрования или реальные финансовые данные. Издатель: Vladyslav Konohrai, Польша · contact@kovacompass.app",
       "actions": [
         [
           "Присоединиться к альфа-тесту",
@@ -775,12 +835,16 @@ window.KOVA_PROJECT_PAGES = {
     "pl": {
       "label": "Twoje dane",
       "title": "Eksport i usuwanie danych lokalnych.",
-      "intro": "Twój profil finansowy pozostaje na telefonie; jest oddzielny od konta Google Play i subskrypcji. Kontrolujesz lokalne zapisy, kopie i eksport.",
-      "badge": "Bez konta online i synchronizacji",
+      "intro": "Profil lokalny jest niezależny od konta Google Play. Przed synchronizacją lub usunięciem danych wykonaj osobną kopię zapasową.",
+      "badge": "Szyfrowanie lokalne",
       "cards": [
         [
           "Najpierw zabezpiecz potrzebne dane",
           "W ustawieniach danych użyj ręcznego szyfrowanego eksportu wspieranych rekordów i wybierz miejsce zapisu. Zachowaj hasło. To częściowy eksport, nie kopia wszystkich ustawień, kluczy i plików instalacji."
+        ],
+        [
+          "Zanim rozłączysz urządzenia",
+          "Przed wyjściem z grupy cofnij udostępnianie i zsynchronizuj zmiany z każdym odbiorcą. Na własnych telefonach wyłącz ciągłą synchronizację po obu stronach. Zachowane pliki i kopie offline mogą pozostać. Wyczyszczenie tego telefonu nie usuwa danych z drugiego."
         ],
         [
           "Usuń lokalne dane",
@@ -813,12 +877,16 @@ window.KOVA_PROJECT_PAGES = {
     "en": {
       "label": "Your data",
       "title": "Export and delete local data.",
-      "intro": "Your financial profile stays on your phone; it is separate from a Google Play account or subscription. You control local records, backups and exports.",
-      "badge": "No online account or sync",
+      "intro": "Your local profile is separate from your Google Play account. Keep an independent backup before syncing or deleting data.",
+      "badge": "Local encryption",
       "cards": [
         [
           "Save what you need first",
           "In data settings, use manual encrypted export of supported records and select a destination. Keep the password. This is a partial export, not a copy of every setting, key, and installation file."
+        ],
+        [
+          "Before you disconnect",
+          "Unshare items and sync with each recipient before leaving. Disable continuous sync on both phones. Saved files, offline copies and data already received may remain. Clearing this phone does not erase the other phone."
         ],
         [
           "Delete local data",
@@ -851,12 +919,16 @@ window.KOVA_PROJECT_PAGES = {
     "ru": {
       "label": "Ваши данные",
       "title": "Экспорт и удаление локальных данных.",
-      "intro": "Ваш финансовый профиль остается на вашем телефоне; он отделен от учетной записи или подписки Google Play. Вы контролируете локальные записи, резервное копирование и экспорт.",
-      "badge": "Без онлайн-аккаунта и синхронизации",
+      "intro": "Локальный профиль не связан с аккаунтом Google Play. Перед синхронизацией или удалением данных сделайте отдельную резервную копию.",
+      "badge": "Локальное шифрование",
       "cards": [
         [
           "Сначала сохраните нужное",
           "В настройках данных используйте ручной зашифрованный экспорт поддерживаемых записей и выберите место сохранения. Сохраните пароль. Это частичный экспорт, не копия всех настроек, ключей и файлов установки."
+        ],
+        [
+          "Перед отключением",
+          "Перед выходом из группы закройте доступ и синхронизируйте изменения с каждым получателем. Выключите постоянную синхронизацию на обоих телефонах. Сохранённые файлы и автономные копии могут остаться. Очистка данных одного телефона не удаляет их с другого."
         ],
         [
           "Удалите локальные данные",

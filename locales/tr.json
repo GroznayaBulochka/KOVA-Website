@@ -13,14 +13,14 @@
     "heroKicker": "KOVA: Money & Budget · Android · Alfa testi",
     "heroTitle": "Bütçeler ve harcamalar<br><em>telefonunuzda.</em>",
     "heroCopy": "Harcamaları ve gelirleri kaydedin, limitler belirleyin ve gelir hedeflerini takip edin. KOVA Premium ayrıca çalışma saatleri ve vardiya planlarına göre gelirinizi tahmin etmenizi sağlar.",
-    "heroPrivacy": "Finans kayıtlarınız telefonunuzda kalır, buluta otomatik yükleme yapılmaz.",
+    "heroPrivacy": "Kayıtlarınız varsayılan olarak cihazınızda kalır. Diğer cihazlarla veya aile üyeleriyle neleri paylaşacağınızı siz seçersiniz.",
     "projectStatus": "Proje durumunu kontrol edin",
     "watchVideo": "Uygulamayı görün",
     "pauseVideo": "Duraklat",
     "playVideo": "Oynat",
     "releaseNote": "KOVA telefon uygulamasının Google Play’deki kapalı alfa testine yalnızca onaylı hesaplar katılabilir.",
     "trustPrivacy": "Önce gizlilik",
-    "trustPrivacyCopy": "Yerel veritabanı, otomatik yükleme yok",
+    "trustPrivacyCopy": "Cihazınızdaki şifreli veritabanı",
     "trustReports": "Pratik özetler",
     "trustReportsCopy": "Kaydedilen verilere dayalı raporlar",
     "trustOffline": "Çevrimdışı çalışır",
@@ -57,7 +57,7 @@
     "screenWorkCopy": "Hayalî demo verileri · EN · USD · 2026-12-04",
     "securityKicker": "Gizlilik",
     "securityTitle": "Finans verileriniz cihazınızda.",
-    "securityCopy": "Finans kayıtlarınız bu cihazda kalır. KOVA bulut hesabı, kayıt veya finansal bulut eşitlemesi gerekmez. Premium, Google Play kontrolünün ardından en fazla 48 saat çevrimdışı kullanılabilir. Yeniden başlatma veya saatin önemli ölçüde değişmesi yeni bir kontrol gerektirir. Finans kayıtları ve temel Free işlevleri kullanılabilir kalır.",
+    "securityCopy": "Kayıtlarınız varsayılan olarak cihazınızda kalır. Diğer cihazlarla veya aile üyeleriyle neleri paylaşacağınızı siz seçersiniz. Google Play satın alma işlemini doğruladıktan sonra Pro, 48 saate kadar çevrimdışı kullanılabilir. Telefonu yeniden başlatmak veya saatini değiştirmek yeni bir doğrulama gerektirebilir. Kayıtlarınız ve temel araçlar erişilebilir durumda kalır.",
     "securityModel": "Güvenlik hakkında bilgi edinin",
     "secureLocal": "Yerel şifreleme",
     "secureOwner": "Veri izolasyonu",
@@ -68,7 +68,7 @@
     "secureOnlineCopy": "Manuel yedekleme ve dışa aktarma",
     "legalKicker": "Belgeler",
     "legalTitle": "Belgeler ve politikalar",
-    "legalCopy": "Uygulama gizliliği ve abonelik koşulları, nihai onayı bekleyen taslaklardır. Web sitesinde ayrı çerez ve analiz bilgileri bulunmaktadır.",
+    "legalCopy": "KOVA test sürümünün Gizlilik Politikasını ve Kullanım Koşullarını okuyun. Bu sitenin çerez ve analiz bilgileri ayrı olarak sunulur.",
     "privacyTitle": "Gizlilik Politikası",
     "privacyCopy": "Yerel finans, Google Play satın almalar ve destek.",
     "termsTitle": "Kullanım Koşulları",
@@ -96,7 +96,7 @@
     "faqDownloadQ": "Henüz KOVA dosyasını indirebilir miyim?",
     "faqDownloadA": "Google Play test bağlantısını erişim izni olan hesabınla aç. Katılamıyorsan Google Play’de kullandığın e-posta adresini belirterek contact@kovacompass.app adresine yaz. Şifre veya finansal bilgi gönderme. Uygulama henüz herkese açık değil.",
     "faqOfflineQ": "Uygulama internet olmadan çalışıyor mu?",
-    "faqOfflineA": "Mali kayıtlar ve Serbest taban yerel olarak çalışır. İsteğe bağlı Premium satın alma, geri yükleme ve yenilemeye erişme, Google Play kullanın ve bağlantıya ihtiyaç duyar. Mevcut Premium erişimi, 48 saate kadar yeni bir bağlantı kontrolü veya telefonun yeniden başlatılmasını gerektirebilir. Bu, kayıtlarınızı silmez veya temel kullanımı ve dışa aktarmayı engellemez. Hiçbir finansal bulut senkronizasyonu veya banka bağlantısı sunulmaz.",
+    "faqOfflineA": "Mali kayıtlar ve Serbest taban yerel olarak çalışır. İsteğe bağlı Premium satın alma, geri yükleme ve yenilemeye erişme, Google Play kullanın ve bağlantıya ihtiyaç duyar. Mevcut Premium erişimi, 48 saate kadar yeni bir bağlantı kontrolü veya telefonun yeniden başlatılmasını gerektirebilir. Bu, kayıtlarınızı silmez veya temel kullanımı ve dışa aktarmayı engellemez. Hiçbir finansal bulut senkronizasyonu veya banka bağlantısı sunulmaz. Döviz kurları. KOVA, dönüşümler, grafikler ve özetler için Frankfurter ve NBP tarafından yayımlanan herkese açık kur tablolarını HTTPS üzerinden otomatik olarak indirebilir. Sağlayıcılar IP adresinizi ve isteğin teknik ayrıntılarını görür, ancak seçtiğiniz döviz çiftini, tutarları veya hesapları görmez. Kurlar ve kur geçmişi cihazınızın önbelleğinde saklanır.",
     "faqBankQ": "Banka hesabımı bağlamam gerekiyor mu?",
     "faqBankA": "Hayır. KOVA banka şifrelerinizi istemez. Uygulamadaki hesaplar, kaydettiğiniz finansal bilgilerin düzenlenmesine yardımcı olur. İsteğe bağlı Android bildirim erişimiyle KOVA belirli ödemeleri cihazda algılar. Her öneriyi siz kontrol eder ve onaylarsınız.",
     "faqEstimateQ": "Tahminler ve net ücret tutarları garanti ediliyor mu?",
@@ -114,7 +114,7 @@
     "navigation": "Ana gezinme",
     "pageTitle": "KOVA — tek bir yerden finans",
     "faqFreeQ": "KOVA ücretsiz olacak mı?",
-    "faqFreeA": "Evet. Günlük finans yönetiminin temel özellikleri, yedekleme ve dışa aktarma ücretsizdir ve KOVA hesabı gerektirmez. İsteğe bağlı KOVA Premium (Pro olarak da adlandırılır) gelişmiş yerel araçlar sunar. Aboneliğiniz sona erdiğinde kayıtlı verileriniz, temel özellikler, yedekleme ve normal dışa aktarma kullanılabilir durumda kalır.",
+    "faqFreeA": "Evet. Günlük finans yönetiminin temel özellikleri, yedekleme ve dışa aktarma ücretsizdir ve KOVA hesabı gerektirmez. İsteğe bağlı KOVA Premium (Pro olarak da adlandırılır) gelişmiş yerel araçlar sunar. Aboneliğiniz sona erdiğinde kayıtlı verileriniz, temel özellikler, yedekleme ve normal dışa aktarma kullanılabilir durumda kalır. Free planı döviz kurlarını ve bir aileye katılmayı kapsar. Grup oluşturmak, başka gruplara da katılmak veya grup sahipliğini devralmak için KOVA Pro gerekir. Abonelik sona erdiğinde mevcut grup üyelikleri, roller ve paylaşımlar korunur.",
     "tourNote": "Hayalî veriler içeren gerçek uygulama ekranları. Önizlemede yalnızca belirli geçişler mümkündür; veriler kaydedilemez.",
     "tourChapters": "Bir tur ekranı seçin",
     "factAndroid": "Android 7,0+",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "Kategori limitleri belirleyin. Mevcut dönemde limitin ne kadarını kullandığınızı ve ne kadar kaldığını görün.",
     "aboutIncomeTitle": "Çalışma saati kaydı",
     "aboutIncomeCopy": "Pro · İş gelirini tahmin etmek için saatleri ve ücretleri kaydedin. Tahmin, gerçek ödemenizden farklı olabilir.",
-    "aboutPrivacy": "Finansal kayıtlar cihazınızda kalır. KOVA bulut hesabı veya kayıt olmanız gerekmez. Google Play satın alımları doğrular ve Premium erişimini geri yükler ancak finansal kayıtları geri yüklemez veya eşitlemez. Premium bu kurulumdaki yerel profilleri kapsar. Uygulamayı yeniden yüklemek veya başka bir cihaz kullanmak ayrı satın alma doğrulaması gerektirir. Aboneliğinizi Google Play üzerinden yönetin.",
+    "aboutPrivacy": "KOVA, kayıtlarınızı KOVA bulut hesabı, reklam, kullanım analizi veya banka bağlantısı olmadan cihazınızda saklar. Google Play, uygulamayı yeniden açtığınızda da satın alma işlemlerini çevrimiçi olarak doğrular. Kayıtlarınız varsayılan olarak cihazınızda kalır. Diğer cihazlarla veya aile üyeleriyle neleri paylaşacağınızı siz seçersiniz.",
     "aboutAction": "Ekran önizlemesini aç",
     "gmailCompose": "Gmail’de yaz",
     "followLaunch": "Alfa testine katıl",
@@ -151,14 +151,14 @@
     "planFreeCopy": "Kendi verilerinizin günlük kaydı ve kontrolü. İsteğe bağlı Android bildirim erişimiyle KOVA belirli ödemeleri cihazda algılar. Her öneriyi siz kontrol eder ve onaylarsınız.",
     "planFreeOne": "Hesaplar, işlemler ve kategoriler",
     "planFreeTwo": "Bütçeler · Hedefler · Yinelenen ödemeler · Notlar · Borçlar",
-    "planFreeThree": "Şifreleme, yedekleme ve veri aktarımı",
+    "planFreeThree": "Şifreleme, yedekleme ve veri aktarımı · Döviz kurları ve bir aileye katılma",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "Gelişmiş yerel araçlar için isteğe bağlı abonelik. Günlük finans, kayıtlarınız ve yedeklemeniz ücretsiz kalır. KOVA hesabı gerekmez.",
-    "planPremiumOne": "Çalışma ve Gelir · Mali Takvim",
+    "planPremiumOne": "Çalışma ve Gelir · Mali Takvim · Aile oluşturun, başka ailelere katılın veya sahipliği devralın",
     "planPremiumTwo": "Raporlar · Tahmin · KOVA Puanı · Net Değer",
     "planPremiumThree": "Yerel makbuz OCR'si · Vergi Merkezi · Kasa · Yaşam Planlayıcı · Fiyat Geçmişi",
     "plansNote": "KOVA Premium · Deneme yalnızca Google Play’de uygun olduğunuz teklifin satın alımını onayladıktan sonra başlar. 30 gün ücretsiz, ardından satın almadan önce Google Play’de gösterilen fiyat (Her ay faturalandırılır / Yılda bir kez faturalandırılır). Deneme bitmeden iptal edilmezse otomatik yenilenir. Uygunluğu Google Play belirler.",
-    "plansDetails": "Abonelik taslağını okuyun",
+    "plansDetails": "Abonelik koşullarını okuyun",
     "closingKicker": "KOVA · Android",
     "closingTitle": "KOVA kapalı alfa testi",
     "closingCopy": "Google Play test bağlantısını erişim izni olan hesabınla aç. Katılamıyorsan Google Play’de kullandığın e-posta adresini belirterek contact@kovacompass.app adresine yaz. Şifre veya finansal bilgi gönderme. Uygulama henüz herkese açık değil.",
@@ -180,7 +180,7 @@
     "wearKicker": "Wear OS",
     "wearTitle": "KOVA bileğinizde",
     "wearOverview": "Yuvarlak ekranda bakiyenizi ve her kategorinin payını görün. Telefonda belirlediğiniz hedeflerdeki ilerlemeyi ve harcama limitlerinin ne kadarını kullandığınızı da takip edin.",
-    "wearActions": "Saatte gelir veya gider girdiğinizde kaydın tamamlandığını telefon onaylar. Alışveriş listenizdeki ürünleri ve görevleri işaretleyebilir, Premium ile vardiyanızı başlatıp bitirebilirsiniz.",
+    "wearActions": "Saatte gelir veya gider girdiğinizde kaydın tamamlandığını telefon onaylar. Alışveriş listenizdeki ürünleri ve görevleri işaretleyebilir, Premium ile vardiyanızı başlatıp bitirebilirsiniz. Eşleştirilmiş bir saatte ailenizle paylaşılan bakiyeleri, hedefleri ve listeleri de görebilirsiniz. Aile ekranları salt okunurdur.",
     "wearAppearance": "Telefonun renk geçişini kullanın veya saatiniz için iki ayrı renk seçin. Açık ve koyu mod Wear OS ayarına göre değişir.",
     "wearAvailability": "Bu, geliştirme sürümünün bir ön izlemesidir. Google Play’deki kapalı test yalnızca telefonlar içindir. Saat sürümü herkese açık olarak indirilemez.",
     "wearMoreScreens": "Daha fazla göster",
@@ -304,7 +304,7 @@
       "label": "Proje durumu",
       "title": "KOVA kapalı alfa testi",
       "intro": "KOVA telefon uygulamasının Google Play’deki kapalı alfa testine yalnızca onaylı hesaplar katılabilir. Uygulama henüz herkese açık değil.",
-      "badge": "2026-12-04 · Geliştirme sürümü 1.0.9.0.2.0 (17)",
+      "badge": "2026-12-16 · Geliştirme sürümü 1.0.9.0.3.0 (27)",
       "cards": [
         [
           "İlk sürümün getirdikleri",
@@ -315,8 +315,8 @@
           "Uygulamayı geliştiriyoruz ve uyumluluğu, erişilebilirliği ve abonelik akışlarını kontrol ediyoruz. Seçilen satın alma ve geri yükleme testleri gerçekleştirildi ancak genel sürümün tamamı hâlâ hazırlanıyor."
         ],
         [
-          "Mali durumunuz yerel kalır",
-          "KOVA, mali kayıtları telefonunuzda saklar. Google Play, isteğe bağlı abonelik satın alma, geri yükleme ve erişim kontrollerini ayrı ayrı yönetir. Hiçbir finansal bulut senkronizasyonu veya banka bağlantısı sunulmaz. İsteğe bağlı Android bildirim erişimiyle KOVA belirli ödemeleri cihazda algılar. Her öneriyi siz kontrol eder ve onaylarsınız."
+          "Aile paylaşımı ve döviz kurları",
+          "Free planı döviz kurlarını ve bir aileye katılmayı kapsar. Grup oluşturmak, başka gruplara da katılmak veya grup sahipliğini devralmak için KOVA Pro gerekir. Abonelik sona erdiğinde mevcut grup üyelikleri, roller ve paylaşımlar korunur. Kayıtlarınız varsayılan olarak cihazınızda kalır. Diğer cihazlarla veya aile üyeleriyle neleri paylaşacağınızı siz seçersiniz."
         ],
         [
           "KOVA kapalı alfa testi",
@@ -324,7 +324,7 @@
         ],
         [
           "KOVA bileğinizde",
-          "Bu, geliştirme sürümünün bir ön izlemesidir. Google Play’deki kapalı test yalnızca telefonlar içindir. Saat sürümü herkese açık olarak indirilemez."
+          "Bu, geliştirme sürümünün bir ön izlemesidir. Google Play’deki kapalı test yalnızca telefonlar içindir. Saat sürümü herkese açık olarak indirilemez. Eşleştirilmiş bir saatte ailenizle paylaşılan bakiyeleri, hedefleri ve listeleri de görebilirsiniz. Aile ekranları salt okunurdur."
         ]
       ],
       "note": "KOVA Development proje markasıdır. Uygulama henüz halka açık değil; Test sonuçları kamu satış onayı anlamına gelmez.",
@@ -362,6 +362,10 @@
           "Yaşam Planlayıcı · Pro. Fiyat Geçmişi · Pro. Vault · Pro. Premium; iş ve gelir, finans takvimi, tüm raporlar, fiş tarama ve vergi merkezini içerir. Temel kayıtlar, notlar, şifreleme, yedekleme, geri yükleme ve veri dışa aktarımı ücretsizdir. Bazı araçlar yeterli finansal geçmiş gerektirir. Vergi hesapları yalnızca desteklenen ülke ve vergi yıllarını kapsar. Premium bulut eşitlemesi sağlamaz."
         ],
         [
+          "Aile paylaşımı ve döviz kurları",
+          "Free planı döviz kurlarını ve bir aileye katılmayı kapsar. Grup oluşturmak, başka gruplara da katılmak veya grup sahipliğini devralmak için KOVA Pro gerekir. Abonelik sona erdiğinde mevcut grup üyelikleri, roller ve paylaşımlar korunur."
+        ],
+        [
           "Google Play'ye hazırlanın",
           "Kalan sürüm kontrollerini, abonelik bilgilerini ve belgelerini tamamlayın. Genel kullanıma sunulmadan önce fiyatı ve mağaza girişini onaylayın."
         ],
@@ -388,12 +392,24 @@
     "security": {
       "label": "Gizlilik ve güvenlik",
       "title": "Finans verileriniz cihazınızda.",
-      "intro": "KOVA'yi mümkün olduğunca güvenli hale getirmek için çalışıyoruz. Mali kayıtlar telefonunuzda kalır. İsteğe bağlı Play satın alma işlemleri ve bu web sitesi, aşağıda açıklanan ayrı veri akışlarına sahiptir.",
+      "intro": "Kayıtlarınız varsayılan olarak cihazınızda kalır. Diğer cihazlarla veya aile üyeleriyle neleri paylaşacağınızı siz seçersiniz. KOVA, kayıtlarınızı KOVA bulut hesabı, reklam, kullanım analizi veya banka bağlantısı olmadan cihazınızda saklar. Google Play, uygulamayı yeniden açtığınızda da satın alma işlemlerini çevrimiçi olarak doğrular.",
       "badge": "Yerel finans · ayrı isteğe bağlı satın almalar",
       "cards": [
         [
           "Cihazınızdaki finansal veriler",
           "Ana veritabanı, yerel profil yalıtımıyla SQLCipher'yi kullanır. Telefonunuzu ve yedek şifrenizi koruyun. Şifreleme her cihaza, erişime veya veri kaybı riskine karşı bir garanti değildir."
+        ],
+        [
+          "Ailenizin görebildiği bilgiler",
+          "Aile paylaşımı. Bir grup oluşturduğunuzda veya bir gruba katıldığınızda özel bir Wi-Fi ağı üzerinden ya da Bluetooth ile eşleştirilmiş cihazlar arasında otomatik eşitleme başlar. Bu özelliği her grup için ayrı ayrı kapatabilirsiniz. Grup sahibi üyeleri davet eder ve rolleri belirler. Mevcut üyeler ve sonradan katılanlar adları, paylaşılan profil bilgilerini ve resimleri, ayrıca seçilen bakiyeleri, işlemleri, hedefleri, limitleri, yinelenen kayıtları, notları, görevleri, listeleri ve belgeleri görebilir. Hiçbir kayıt veya belge önceden seçilmez. KOVA profiliniz kullanılabiliyorsa adınızı ve profil resminizi paylaşma seçeneği varsayılan olarak açıktır. Bu seçeneği kapatıp takma ad kullanabilirsiniz. Kullanıcı adınızı, biyografinizi, seviyenizi ve rozetlerinizi paylaşmak isteğe bağlıdır ve varsayılan olarak kapalıdır. Kategori kurallarıyla geçmiş ve gelecek işlemleri hesap bakiyesini göstermeden paylaşabilirsiniz. Grup sahipleri ve düzenleyiciler, paylaşılan görevleri ve alışveriş kalemlerini tamamlandı olarak işaretleyebilir. Ayrı bir onayla bağlı hesaplara ve hedeflere günlük toplamlar veya katkılar yansıtılabilir. Gözlemciler de paylaşılan dosyaları kaydedebilir. Eşleştirilmiş uyumlu saatlerde aile özetleri salt okunur olarak görüntülenebilir. Gruptan ayrılmadan önce paylaşımı durdurun ve verileri eşitleyin. Gruptan ayrılmak veya grubu silmek kaydedilmiş kopyaları silmez. Çevrimdışı cihazlar bu değişikliği hemen alamaz."
+        ],
+        [
+          "Çevrimiçi döviz kurları ve logolar",
+          "Döviz kurları. KOVA, dönüşümler, grafikler ve özetler için Frankfurter ve NBP tarafından yayımlanan herkese açık kur tablolarını HTTPS üzerinden otomatik olarak indirebilir. Sağlayıcılar IP adresinizi ve isteğin teknik ayrıntılarını görür, ancak seçtiğiniz döviz çiftini, tutarları veya hesapları görmez. Kurlar ve kur geçmişi cihazınızın önbelleğinde saklanır. Çevrimiçi logo araması başlattığınızda arama metni ve dili Wikidata’ya iletilir. Görseller Wikimedia Commons’tan alınır."
+        ],
+        [
+          "Kendi telefonlarınızı eşitleyin",
+          "Kişisel telefonlar arasında eşitleme. Her dakika değişen altı haneli kodla yalnızca kendi telefonlarınızı eşleştirin. KOVA, yerel Wi-Fi ağı için INTERNET iznini kullanır veya izninizle eşleştirilmiş cihazlar arasında Bluetooth bağlantısı kurabilir. Şifreli veri alışverişi doğrudan, KOVA sunucusu olmadan gerçekleşir. Telefonlar yalnızca her ikisinde de seçilen veri gruplarını birleştirir: finans (algılanan ödemeler dahil), notlar, listeler, görevler, iş, yatırımlar, kasa, fişler, takvim, vergi, planlar, ilerleme veya tercihler. Gömülü görseller ve dosyalar kayıtlarla birlikte aktarılır. Harici dosyaları ayrıca seçmeniz gerekir. Uygulama PIN kodları, kurulum anahtarları, izinler ve Premium erişimi aktarılmaz. Sürekli eşitleme varsayılan olarak kapalıdır. İki telefonda da etkinleştirildiğinde düzenleme ve silme işlemlerini yeni bir kod istemeden arka planda diğer telefona yansıtabilir. Her iki telefon da eşleştirme ve karşılaştırma verilerini yerel olarak saklar. Geri alma işlemi şifreli bir yerel kopya kullanır ve yalnızca bu telefonu etkiler. Bağlantıyı kesmek diğer telefondaki kopyayı silmez."
         ],
         [
           "İsteğe bağlı Premium ila Google Play",
@@ -422,7 +438,7 @@
       ],
       "actions": [
         [
-          "Uygulama gizliliği taslağı",
+          "Uygulamanın gizlilik politikası",
           "privacy.html"
         ],
         [
@@ -438,12 +454,16 @@
     "updates": {
       "label": "Güncellemeler",
       "title": "Uygulamadaki değişiklikler",
-      "intro": "Gelir hedefleri ve harcama limitleri belirli bir dönemle sınırlı veya süresiz olabilir. Süresiz seçeneğinde ilerleme ay başında sıfırlanmaz. Genel görünümü hesaba göre filtreleyin. Ana ekrandan işlem girmek için hızlı kayıt widget’ında bir hesap ve kategori seçin.",
-      "badge": "2026-12-04 · Geliştirme sürümü 1.0.9.0.2.0 (17)",
+      "intro": "Alışveriş listenizi veya seçtiğiniz harcamaları ailenizle paylaşın. Para birimlerini karşılaştırın, 7, 30 veya 90 günlük grafiği inceleyin, gönderilen ve alınan tutarları belirterek transferi kaydedin.",
+      "badge": "2026-12-16 · Geliştirme sürümü 1.0.9.0.3.0 (27)",
       "cards": [
         [
+          "2026-12-16 · Geliştirme sürümü 1.0.9.0.3.0 (27)",
+          "Bir portre seçin veya avatar oluşturun. Görünüm bölümünde animasyonları ayarlayın ya da mevsimlik süslemeleri kapatın. Free planı döviz kurlarını ve bir aileye katılmayı kapsar. Grup oluşturmak, başka gruplara da katılmak veya grup sahipliğini devralmak için KOVA Pro gerekir. Abonelik sona erdiğinde mevcut grup üyelikleri, roller ve paylaşımlar korunur."
+        ],
+        [
           "2026-12-04 · Geliştirme sürümü 1.0.9.0.2.0 (17)",
-          "KOVA bileğinizde · Saatte gelir veya gider girdiğinizde kaydın tamamlandığını telefon onaylar. Alışveriş listenizdeki ürünleri ve görevleri işaretleyebilir, Premium ile vardiyanızı başlatıp bitirebilirsiniz. Telefonun renk geçişini kullanın veya saatiniz için iki ayrı renk seçin. Açık ve koyu mod Wear OS ayarına göre değişir. Bu, geliştirme sürümünün bir ön izlemesidir. Google Play’deki kapalı test yalnızca telefonlar içindir. Saat sürümü herkese açık olarak indirilemez."
+          "KOVA bileğinizde · Saatte gelir veya gider girdiğinizde kaydın tamamlandığını telefon onaylar. Alışveriş listenizdeki ürünleri ve görevleri işaretleyebilir, Premium ile vardiyanızı başlatıp bitirebilirsiniz. Telefonun renk geçişini kullanın veya saatiniz için iki ayrı renk seçin. Açık ve koyu mod Wear OS ayarına göre değişir. Bu, geliştirme sürümünün bir ön izlemesidir. Google Play’deki kapalı test yalnızca telefonlar içindir. Saat sürümü herkese açık olarak indirilemez. Gelir hedefleri ve harcama limitleri belirli bir dönemle sınırlı veya süresiz olabilir. Süresiz seçeneğinde ilerleme ay başında sıfırlanmaz. Genel görünümü hesaba göre filtreleyin. Ana ekrandan işlem girmek için hızlı kayıt widget’ında bir hesap ve kategori seçin."
         ],
         [
           "2026-12-01 · Geliştirme sürümü 1.0.9.0.2.0 (16)",
@@ -502,7 +522,7 @@
       "cards": [
         [
           "Proje ve yayıncı",
-          "KOVA: Money & Budget, KOVA Development markası altında geliştirilmiştir. Onaylanan yayıncı, Polonya'da özel bir kişi olan Vadyslav Konohrai'dir. Marka, ayrı bir tescilli şirketin beyanı değildir."
+          "KOVA: Money & Budget, KOVA Development markası altında geliştirilmiştir. Onaylanan yayıncı, Polonya'da özel bir kişi olan Vladyslav Konohrai'dir. Marka, ayrı bir tescilli şirketin beyanı değildir."
         ],
         [
           "Destek ve gizlilik",
@@ -517,7 +537,7 @@
           "Serbest tabanlı ve isteğe bağlı Premium içeren bir Android sürümü hazırlık aşamasındadır. Herkese açık indirme ve satış henüz mevcut değil. Lansman haberleri için Instagram'yi takip edin; çıkış tarihini açıklamadık."
         ]
       ],
-      "note": "Asla şifreleri, şifreleme anahtarlarını veya gerçek mali kayıtları göndermeyin. Uygulama belgeleri nihai onayı bekleyen taslak olarak kalır.",
+      "note": "Asla şifreleri, şifreleme anahtarlarını veya gerçek mali kayıtları göndermeyin. Yayıncı: Vladyslav Konohrai, Polonya · contact@kovacompass.app",
       "actions": [
         [
           "Alfa testine katıl",
@@ -540,12 +560,16 @@
     "delete-account": {
       "label": "Verileriniz",
       "title": "Yerel verileri dışa aktarın ve silin.",
-      "intro": "Finansal profiliniz telefonunuzda kalır; Google Play hesabından veya aboneliğinden ayrıdır. Yerel kayıtları, yedeklemeleri ve dışa aktarmaları siz kontrol edersiniz.",
-      "badge": "Çevrimiçi hesap veya senkronizasyon yok",
+      "intro": "Yerel profiliniz Google Play hesabınızdan ayrıdır. Verileri eşitlemeden veya silmeden önce ayrı bir yedek alın.",
+      "badge": "Yerel şifreleme",
       "cards": [
         [
           "Önce ihtiyacınız olanı kaydedin",
           "Veri ayarlarında, desteklenen kayıtların manuel olarak şifrelenmiş şekilde dışa aktarılmasını kullanın ve bir hedef seçin. Şifreyi saklayın. Bu kısmi bir dışa aktarma işlemidir; her ayarın, anahtarın ve yükleme dosyasının bir kopyası değildir."
+        ],
+        [
+          "Bağlantıyı kesmeden önce",
+          "Gruptan ayrılmadan önce öğeleri paylaşmayı durdurun ve her alıcıyla eşitleme yapın. İki telefonda da sürekli eşitlemeyi kapatın. Kaydedilmiş dosyalar, çevrimdışı kopyalar ve daha önce alınan veriler cihazlarda kalabilir. Bu telefondaki verileri silmek diğer telefondaki verileri silmez."
         ],
         [
           "Yerel verileri sil",
@@ -596,7 +620,7 @@
   "legal": {
     "language": "Dil",
     "back": "Ana sayfa",
-    "source": "Sitedeki önceki belge taslağı",
+    "source": "Kapalı alfa testi belgesi",
     "loading": "Belge yükleniyor…",
     "error": "Belge yüklenemedi.",
     "privacy": "Gizlilik",
@@ -605,7 +629,7 @@
     "analyticsTitle": "Bu web sitesinde gizlilik",
     "analyticsCopy": "Web sitesi analizi ve analiz çerezleri devre dışıdır. Site dili hatırlayabilir ancak uygulamadaki finansal kayıtlara erişemez. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. YouTube oynatıcısı yalnızca düğmeye tıkladığınızda Google’a bağlanır. Bundan sonra YouTube çerez kullanabilir veya tarayıcınızda veri depolayabilir."
   },
-  "review": "KOVA · DRAFT · Yayınlanmadan önce sahip onayı bekleniyor. Free ve Pro kapsamı, Google Play abonelikleri ve iptal, beta sınırlamaları ve haklarınız.",
+  "review": "17 Aralık 2026 · Yayımlandığı tarihten itibaren geçerlidir, geriye dönük uygulanmaz.",
   "seo": {
     "titles": {
       "404": "Sayfa Bulunamadı — KOVA",
@@ -617,7 +641,7 @@
       "contact": "KOVA ile iletişime geçin — Uygulama Desteği ve Sorular",
       "delete-account": "KOVA — Yerel Verileri ve Profilleri Sil",
       "privacy": "KOVA Gizlilik Politikası - Uygulama ve Web Sitesi",
-      "terms": "KOVA Free ve Premium Şartları - Taslak",
+      "terms": "KOVA Free ve Premium Koşulları",
       "cookies": "KOVA — Analiz duraklatıldı."
     },
     "descriptions": {
@@ -626,11 +650,11 @@
       "status": "Google Play’de KOVA kapalı alfa testi — yalnızca onaylı hesaplar erişebilir. Uygulama henüz herkese açık değil.",
       "roadmap": "KOVA'nin Android sürümünün hazırlıklarını takip edin: ücretsiz bir yerel taban, isteğe bağlı Premium, son kontroller ve Google Play. Onaylanmamış lansman tarihi yok.",
       "updates": "KOVA proje güncellemeleri: çevrimdışı Android finans, orijinal uygulama ekranları, veri aktarımı ve ilk genel sürüme doğru ilerleme.",
-      "security": "Finansal veriler telefonunuzda kalır. KOVA’daki yerel veri korumasını keşfedin. Site analitiği ve analiz çerezleri devre dışıdır.",
+      "security": "KOVA: Kayıtlarınız varsayılan olarak cihazınızda kalır. Diğer cihazlarla veya aile üyeleriyle neleri paylaşacağınızı siz seçersiniz.",
       "contact": "Uygulama soruları, sorun raporları ve gizlilik talepleri için contact@kovacompass.app adresinden KOVA ile iletişime geçin. Lütfen finansal veri göndermeyin.",
       "delete-account": "Yerel KOVA verilerini, profillerini ve dışa aktarımlarını yönetin ve silin. Premium yenilemesi Google Play'de ayrı olarak yönetilir; kaldırma işlemi onu iptal etmez.",
-      "privacy": "KOVA gizlilik politikası taslağı: yerel uygulama verileri, dışa aktarma ve iletişim. Site analitiği devre dışıdır. Belge inceleme aşamasındadır.",
-      "terms": "Taslak KOVA Free ve Premium terimleri: yerel özellikler, isteğe bağlı abonelik, Google Play satın alma ve geri yükleme, yedeklemeler ve tahminlerin sınırları.",
+      "privacy": "KOVA Gizlilik Politikası: yerel veriler, paylaşım, cihazlar arası eşitleme, dışa aktarma ve iletişim. Site analizi devre dışıdır.",
+      "terms": "KOVA Free ve Premium koşulları: yerel özellikler, isteğe bağlı abonelik, Google Play üzerinden satın alma ve geri yükleme, yedekleme ve tahminlerin sınırları.",
       "cookies": "KOVA: Daha önce izin vermiş olsanız bile site Google Analytics veya analiz çerezlerini çalıştırmaz."
     }
   },
@@ -640,7 +664,40 @@
     "contents": "İçindekiler",
     "publicAddress": "Genel EN adresi:",
     "language": "Site dili",
-    "pendingDecision": "Yayınlanmadan önce sahip onayı bekleniyor"
+    "pendingDecision": "Bilgi"
   },
-  "cookies": "<section data-doc-lang=\"tr\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analiz duraklatıldı.</h1><p>Daha önce izin vermiş olsanız bile site Google Analytics veya analiz çerezlerini çalıştırmaz.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Seçtiğiniz dili hatırlarız. Teknik çerezler analizin devre dışı olduğunu da hatırlayabilir.</p><p data-theme-preference-disclosure>Açık veya koyu modu elle seçerseniz tercihiniz tarayıcıda yerel olarak saklanır. Otomatik mod tema tercihini saklamaz.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Önceki analiz çerezleri bir sonraki ziyaretinizde silinir. Bu işlem Google’a daha önce gönderilen verileri silmez.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>YouTube oynatıcısı yalnızca düğmeye tıkladığınızda Google’a bağlanır. Bundan sonra YouTube çerez kullanabilir veya tarayıcınızda veri depolayabilir.</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=tr\" data-shell-label=\"privacy\">Gizlilik Politikası</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"tr\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analiz duraklatıldı.</h1><p>Daha önce izin vermiş olsanız bile site Google Analytics veya analiz çerezlerini çalıştırmaz.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Seçtiğiniz dili hatırlarız. Teknik çerezler analizin devre dışı olduğunu da hatırlayabilir.</p><p data-theme-preference-disclosure>Açık veya koyu modu elle seçerseniz tercihiniz tarayıcıda yerel olarak saklanır. Otomatik mod tema tercihini saklamaz.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Önceki analiz çerezleri bir sonraki ziyaretinizde silinir. Bu işlem Google’a daha önce gönderilen verileri silmez.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>YouTube oynatıcısı yalnızca düğmeye tıkladığınızda Google’a bağlanır. Bundan sonra YouTube çerez kullanabilir veya tarayıcınızda veri depolayabilir.</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=tr\" data-shell-label=\"privacy\">Gizlilik Politikası</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>",
+  "productNotes": {
+    "intro": "KOVA yakındaki cihazlarla paylaşımı, cihazlar arası eşitlemeyi, çevrimiçi döviz kurlarını ve isteğe bağlı logo aramasını destekler. Bu belgeler yayımlandıkları tarihten itibaren geçerlidir.",
+    "privacy": [
+      [
+        "Ailenizin görebildiği bilgiler",
+        "Kayıtlarınız varsayılan olarak cihazınızda kalır. Diğer cihazlarla veya aile üyeleriyle neleri paylaşacağınızı siz seçersiniz.",
+        "Gruptan ayrılmadan önce öğeleri paylaşmayı durdurun ve her alıcıyla eşitleme yapın. İki telefonda da sürekli eşitlemeyi kapatın. Kaydedilmiş dosyalar, çevrimdışı kopyalar ve daha önce alınan veriler cihazlarda kalabilir. Bu telefondaki verileri silmek diğer telefondaki verileri silmez."
+      ],
+      [
+        "Çevrimiçi döviz kurları ve logolar",
+        "Döviz kurları. KOVA, dönüşümler, grafikler ve özetler için Frankfurter ve NBP tarafından yayımlanan herkese açık kur tablolarını HTTPS üzerinden otomatik olarak indirebilir. Sağlayıcılar IP adresinizi ve isteğin teknik ayrıntılarını görür, ancak seçtiğiniz döviz çiftini, tutarları veya hesapları görmez. Kurlar ve kur geçmişi cihazınızın önbelleğinde saklanır.",
+        "Çevrimiçi logo araması başlattığınızda arama metni ve dili Wikidata’ya iletilir. Görseller Wikimedia Commons’tan alınır."
+      ],
+      [
+        "Kendi telefonlarınızı eşitleyin",
+        "Yerel profiliniz Google Play hesabınızdan ayrıdır. Verileri eşitlemeden veya silmeden önce ayrı bir yedek alın.",
+        "Sürekli eşitleme varsayılan olarak kapalıdır. İki telefonda da etkinleştirildiğinde düzenleme ve silme işlemlerini yeni bir kod istemeden arka planda diğer telefona yansıtabilir. Her iki telefon da eşleştirme ve karşılaştırma verilerini yerel olarak saklar. Geri alma işlemi şifreli bir yerel kopya kullanır ve yalnızca bu telefonu etkiler. Bağlantıyı kesmek diğer telefondaki kopyayı silmez."
+      ]
+    ],
+    "terms": [
+      [
+        "Aile paylaşımı ve döviz kurları",
+        "Free planı döviz kurlarını ve bir aileye katılmayı kapsar. Grup oluşturmak, başka gruplara da katılmak veya grup sahipliğini devralmak için KOVA Pro gerekir. Abonelik sona erdiğinde mevcut grup üyelikleri, roller ve paylaşımlar korunur.",
+        "KOVA döviz alım satımı yapmaz. Görüntülenen para birimini değiştirmeniz özgün işlemleri etkilemez. Özetlerde otomatik olarak indirilen kurlar kullanılabilir. Kaynağı ve tarihi kontrol edin: Önbellekteki kurlar güncelliğini yitirmiş olabilir ve eksik bir kur sıfır anlamına gelmez. Bir transferi kaydetmeden önce uygulanan kuru veya her iki tutarı kontrol edin.",
+        "Hesabın para birimini değiştirirken sayısal değeri koruyabilir veya bakiyeyi onayladığınız kurdan dönüştürebilirsiniz. Eski kayıtlar, toplamlara dahil edilmeyen sıfır bakiyeli bir arşivde ilk para birimiyle saklanır. Sonraki kurlar kayıtlı transferleri değiştirmez."
+      ],
+      [
+        "Bağlantıyı kesmeden önce",
+        "Gruptan ayrılmadan önce öğeleri paylaşmayı durdurun ve her alıcıyla eşitleme yapın. İki telefonda da sürekli eşitlemeyi kapatın. Kaydedilmiş dosyalar, çevrimdışı kopyalar ve daha önce alınan veriler cihazlarda kalabilir. Bu telefondaki verileri silmek diğer telefondaki verileri silmez.",
+        "Google Play satın alma işlemini doğruladıktan sonra Pro, 48 saate kadar çevrimdışı kullanılabilir. Telefonu yeniden başlatmak veya saatini değiştirmek yeni bir doğrulama gerektirebilir. Kayıtlarınız ve temel araçlar erişilebilir durumda kalır."
+      ]
+    ]
+  }
 }

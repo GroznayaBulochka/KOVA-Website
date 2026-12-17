@@ -63,9 +63,9 @@ const titles={
     "Политика конфиденциальности KOVA — приложение и сайт"
   ],
   "terms": [
-    "Warunki KOVA Free i Premium — projekt",
-    "KOVA Free & Premium Terms — Draft",
-    "Условия KOVA Free и Premium — черновой вариант"
+    "Regulamin KOVA Free i Premium",
+    "KOVA Free & Premium Terms",
+    "Условия KOVA Free и Premium"
   ],
   "cookies": [
     "KOVA — analityka jest wyłączona",
@@ -100,9 +100,9 @@ const descriptions={
     "Новости проекта KOVA: финансы офлайн на Android, реальные экраны, экспорт данных и подготовка первого публичного выпуска."
   ],
   "security": [
-    "Dane finansowe zostają na telefonie. Poznaj lokalną ochronę danych w KOVA. Analityka strony i cookies analityczne są wyłączone.",
-    "Financial data stays on your phone. Learn about local data protection in KOVA. Website analytics and analytics cookies are disabled.",
-    "Финансовые данные остаются на телефоне. Узнайте о локальной защите данных в KOVA. Аналитика сайта и аналитические cookies отключены."
+    "KOVA: Domyślnie dane są lokalne. Ty wybierasz, co udostępnić rodzinie lub innym urządzeniom.",
+    "KOVA: Your records stay local by default. You choose what to share with other devices or family members.",
+    "KOVA: По умолчанию данные хранятся локально. Вы выбираете, чем поделиться с семьёй или другими устройствами."
   ],
   "contact": [
     "Kontakt z wydawcą KOVA: contact@kovacompass.app. Pytania o aplikację, zgłaszanie problemów i sprawy prywatności. Nie przesyłaj danych finansowych.",
@@ -115,14 +115,14 @@ const descriptions={
     "Управляйте и удаляйте локальные данные, профили и экспорт KOVA. Продление Premium управляется отдельно в Google Play; удаление не отменяет его."
   ],
   "privacy": [
-    "Projekt polityki prywatności KOVA: lokalne dane aplikacji, eksport i kontakt. Analityka strony jest wyłączona. Dokument jest w trakcie weryfikacji.",
-    "Draft KOVA privacy policy: local app data, exports and contact. Website analytics is disabled. The document is under review.",
-    "Проект политики конфиденциальности KOVA: локальные данные, экспорт и обращения. Аналитика сайта отключена. Документ проходит проверку."
+    "Polityka prywatności KOVA: dane lokalne, udostępnianie, synchronizacja, eksport i kontakt. Analityka strony jest wyłączona.",
+    "KOVA Privacy Policy: local data, sharing, device sync, exports and contact. Website analytics is disabled.",
+    "Политика конфиденциальности KOVA: локальные данные, обмен, синхронизация, экспорт и контакты. Аналитика сайта отключена."
   ],
   "terms": [
-    "Projekt zasad KOVA Free i Premium: funkcje lokalne, opcjonalna subskrypcja, zakup i przywracanie Google Play, kopie i ograniczenia szacunków.",
-    "Draft KOVA Free and Premium terms: local features, optional subscription, Google Play purchase and restore, backups and the limits of estimates.",
-    "Проект условий KOVA Free и Premium: локальные функции, дополнительная подписка, покупка и восстановление Google Play, резервное копирование и пределы оценок."
+    "Regulamin KOVA Free i Premium: funkcje lokalne, opcjonalna subskrypcja, zakupy i przywracanie przez Google Play, kopie zapasowe i ograniczenia szacunków.",
+    "KOVA Free and Premium terms: local features, optional subscription, purchases and restoration via Google Play, backups and the limits of estimates.",
+    "Условия KOVA Free и Premium: локальные функции, подписка по выбору, покупки и восстановление через Google Play, резервные копии и ограничения расчётов."
   ],
   "cookies": [
     "KOVA: analityka Google Analytics i cookies analityczne są wyłączone. Pozostają ustawienia języka i techniczne ustawienia prywatności.",
@@ -178,8 +178,8 @@ export async function prepareRenderer(root){
  vm.runInNewContext(shell.slice(shell.indexOf('  const labels'),shell.indexOf('  const page'))+';window.shellLabels=labels;window.renderHeader=renderHeader;window.renderContext=renderContext;window.renderFooter=renderFooter;',context);
  vm.runInNewContext(landing.slice(landing.indexOf('  const dictionaries'),landing.indexOf('  const supported'))+';window.home=dictionaries;window.slides=videoSlides;',context);
  vm.runInNewContext(projects,context);
- vm.runInNewContext(legal.slice(legal.indexOf('  const escapeHtml'),legal.indexOf('  let loadRevision'))+';window.renderMarkdown=renderMarkdown;',context);
- vm.runInNewContext(legal.slice(legal.indexOf('  const websiteCopy'),legal.indexOf('  for (const [lang'))+';window.websiteCopy=websiteCopy;window.reviewCopy=reviewCopy;',context);
+ vm.runInNewContext(legal.slice(legal.indexOf('  const escapeHtml'),legal.indexOf('  let loadRevision'))+';window.renderMarkdown=renderMarkdown;window.renderProductNotes=renderProductNotes;',context);
+ vm.runInNewContext(legal.slice(legal.indexOf('  const websiteCopy'),legal.indexOf('  for (const [lang'))+';window.websiteCopy=websiteCopy;window.reviewCopy=reviewCopy;window.productNotes=productNotes;',context);
  for(const [code,data] of Object.entries(translations)) {context.window.websiteCopy[code]=[data.legal.analyticsTitle,data.legal.analyticsCopy];context.window.reviewCopy[code]=data.review;}
  const projectJs=await read('project-pages.js');
  vm.runInNewContext(projectJs.slice(projectJs.indexOf('  const esc'),projectJs.indexOf('  const initial'))+';window.renderProject=render;',context);
@@ -220,14 +220,15 @@ export async function prepareRenderer(root){
    html=html.replace(/(<section data-doc-lang="([^"]+)"[^>]*?)(?: hidden)?(>)/g,(_,start,l,end)=>start+(l===lang?'':' hidden')+end);
   }else if(['privacy','terms'].includes(page)){
    const kind=page==='privacy'?'privacy-policy':'terms-of-service';
-   const pending=translations[lang]?.extra.pendingDecision || {pl:'Do potwierdzenia przez właściciela przed publikacją',en:'Pending owner confirmation before publication',ru:'Ожидает подтверждения владельца перед публикацией'}[lang];
-   const document=content.renderMarkdown(await read(`legal/${kind}-${lang}.md`),pending,lang);
+   const notes=translations[lang]?.productNotes || content.productNotes[lang];
+   html=html.replace('<div data-product-notes></div>',()=>'<div data-product-notes>'+content.renderProductNotes(notes,kind,lang,content.KOVA_PROJECT_PAGES.security[lang].label)+'</div>');
+   const document=content.renderMarkdown(await read(`legal/${kind}-${lang}.md`));
    const h1=/<h1[^>]*>([\s\S]*?)<\/h1>/.exec(document);
    html=html.replace(/(<h1[^>]*data-legal-page-heading>)[\s\S]*?<\/h1>/,`$1${h1?.[1]||metadata(page,lang,origin).title}</h1>`);
    html=html.replace(/(<article[^>]*data-legal-content[^>]*>)[\s\S]*?<\/article>/,`$1${document.replace(/<h1[^>]*>[\s\S]*?<\/h1>/,'')}</article>`).replace('aria-busy="true"','aria-busy="false"');
    html=html.replace(/(<summary data-legal-copy="analyticsTitle">)[\s\S]*?<\/summary>/,`$1${escape(content.websiteCopy[lang][0])}</summary>`).replace(/(<p data-legal-copy="analyticsCopy">)[\s\S]*?<\/p>/,`$1${escape(content.websiteCopy[lang][1])}</p>`);
-   const draftSource=translations[lang]?.legal.source || {pl:'Wcześniejszy projekt dokumentu na stronie',en:'Earlier website document draft',ru:'Предыдущий проект документа на сайте'}[lang];
-   html=html.replace(/(<span data-legal-copy="source">)[\s\S]*?<\/span>/,`$1${escape(draftSource)}</span>`);
+   const documentSource=translations[lang]?.legal.source || {pl:'Dokument dla zamkniętej alfy',en:'Document for the closed alpha',ru:'Документ для закрытого альфа-тестирования'}[lang];
+   html=html.replace(/(<span data-legal-copy="source">)[\s\S]*?<\/span>/,`$1${escape(documentSource)}</span>`);
    const publicUrl=/data-public-document-url="([^"]+)"/.exec(html)?.[1]||'';
    if(publicUrl!==`https://kovacompass.app/${page}.html?lang=en`)throw new Error(`Unapproved public document URL: ${page}`);
    html=html.replace(/(<p[^>]*data-legal-review[^>]*>)[\s\S]*?<\/p>/,`$1${escape(content.reviewCopy[lang])} ${translations[lang]?.extra.publicAddress || {pl:'Publiczny adres EN: ',en:'Public EN address: ',ru:'Публичный адрес EN: '}[lang]}<a data-public-document-link href="${escape(publicUrl)}" target="_blank" rel="noopener noreferrer">${escape(publicUrl)}</a></p>`);

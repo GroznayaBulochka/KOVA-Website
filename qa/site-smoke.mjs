@@ -268,9 +268,11 @@ try {
         await new Promise(resolve => setTimeout(resolve, 900));
         languageChanged = document.documentElement.lang === 'ru';
         if (document.querySelector('[data-doc-lang="ru"]')) languageChanged = languageChanged && !document.querySelector('[data-doc-lang="ru"]').hidden && document.querySelector('[data-doc-lang="pl"]').hidden;
-        // The canonical offline draft marks its H1, which the renderer moves to the page heading.
-        if (document.querySelector('[data-legal-content]')) legalContentLoaded = document.querySelector('[data-legal-content]').getAttribute('aria-busy') === 'false' && document.querySelectorAll('[data-legal-content] h2').length >= 10 && /DRAFT|SZKIC|ЧЕРНОВИК/i.test(document.querySelector('[data-legal-page-heading]').textContent);
         if (document.querySelector('[data-legal-content]')) {
+          const article = document.querySelector('[data-legal-content]');
+          legalContentLoaded = legalContentLoaded && article.getAttribute('aria-busy') === 'false'
+            && article.querySelectorAll('h2').length >= 10 && article.textContent.includes('2026-12-17')
+            && !/DRAFT|SZKIC|ЧЕРНОВИК|OWNER_INPUT_REQUIRED/i.test(document.querySelector('main').textContent);
           const nativeFetch = window.fetch;
           window.fetch = async (...args) => { if (String(args[0]).includes('-pl.md')) await new Promise(resolve => setTimeout(resolve, 700)); return nativeFetch(...args); };
           language.value = 'pl'; language.dispatchEvent(new Event('change', { bubbles: true }));

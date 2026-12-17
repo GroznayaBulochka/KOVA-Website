@@ -13,14 +13,14 @@
     "heroKicker": "KOVA: Money & Budget · Android · Test alpha",
     "heroTitle": "Budgets et dépenses<br><em>sur votre téléphone.</em>",
     "heroCopy": "Enregistrez vos dépenses et vos revenus, fixez des limites et suivez vos objectifs de revenus. KOVA Premium permet aussi d’estimer vos revenus selon vos heures et horaires de travail.",
-    "heroPrivacy": "Vos données financières restent sur votre téléphone, sans envoi automatique dans le cloud.",
+    "heroPrivacy": "Par défaut, vos données restent sur votre appareil. Vous choisissez ce que vous partagez avec d’autres appareils ou les membres de votre famille.",
     "projectStatus": "Vérifier l'état du projet",
     "watchVideo": "Voir l'application",
     "pauseVideo": "Pause",
     "playVideo": "Lire",
     "releaseNote": "L’alpha fermée de KOVA pour téléphone est accessible sur Google Play aux comptes autorisés.",
     "trustPrivacy": "La confidentialité avant tout",
-    "trustPrivacyCopy": "Base de données locale, pas de téléchargements automatiques",
+    "trustPrivacyCopy": "Base de données cryptée sur votre appareil",
     "trustReports": "Résumés pratiques",
     "trustReportsCopy": "Rapports basés sur les données enregistrées",
     "trustOffline": "Fonctionne hors ligne",
@@ -57,7 +57,7 @@
     "screenWorkCopy": "Données fictives de démonstration · EN · USD · 2026-12-04",
     "securityKicker": "Confidentialité",
     "securityTitle": "Les données financières sur votre appareil.",
-    "securityCopy": "Vos données financières restent sur cet appareil. Aucun compte cloud KOVA, aucune inscription ni synchronisation financière cloud ne sont nécessaires. Premium peut rester disponible hors ligne jusqu’à 48 h après une vérification par Google Play. Un redémarrage ou une modification importante de l’horloge nécessite une nouvelle vérification. Les données et fonctions de base Free restent accessibles.",
+    "securityCopy": "Par défaut, vos données restent sur votre appareil. Vous choisissez ce que vous partagez avec d’autres appareils ou les membres de votre famille. Après vérification d’un achat par Google Play, Pro peut rester disponible hors connexion pendant 48 heures au maximum. Un redémarrage du téléphone ou un changement d’heure peut nécessiter une nouvelle vérification. Vos données et les outils de base restent accessibles.",
     "securityModel": "En savoir plus sur la sécurité",
     "secureLocal": "Chiffrement local",
     "secureOwner": "Isolement des données",
@@ -68,7 +68,7 @@
     "secureOnlineCopy": "Sauvegarde et exportation manuelles",
     "legalKicker": "Documents",
     "legalTitle": "Documents et règles",
-    "legalCopy": "La confidentialité des applications et les conditions d'abonnement sont des projets en attente d'approbation finale. Le site Web contient des informations distinctes sur les cookies et les analyses.",
+    "legalCopy": "Consultez la politique de confidentialité et les conditions de la version de test de KOVA. Les informations sur les cookies et les statistiques de ce site sont présentées séparément.",
     "privacyTitle": "Politique de confidentialité",
     "privacyCopy": "Finances locales, achats et accompagnement Google Play.",
     "termsTitle": "Conditions d'utilisation",
@@ -96,7 +96,7 @@
     "faqDownloadQ": "Puis-je déjà télécharger KOVA ?",
     "faqDownloadA": "Ouvre le lien de test Google Play avec un compte qui y a accès. Si tu ne peux pas participer, écris à contact@kovacompass.app en indiquant l’adresse utilisée sur Google Play. N’envoie pas de mots de passe ni de données financières. L’application n’est pas encore accessible au public.",
     "faqOfflineQ": "L'application fonctionne-t-elle sans Internet ?",
-    "faqOfflineA": "Les registres financiers et la base libre fonctionnent localement. L'achat, la restauration et l'actualisation d'accès en option de Premium utilisent Google Play et nécessitent une connectivité. L'accès actuel au Premium peut nécessiter une nouvelle vérification de la connexion après 48 heures maximum ou un redémarrage du téléphone. Cela ne supprime pas vos enregistrements et ne bloque pas l'utilisation de base et l'exportation. Aucune synchronisation financière avec le cloud ou connexion bancaire n'est proposée.",
+    "faqOfflineA": "Les registres financiers et la base libre fonctionnent localement. L'achat, la restauration et l'actualisation d'accès en option de Premium utilisent Google Play et nécessitent une connectivité. L'accès actuel au Premium peut nécessiter une nouvelle vérification de la connexion après 48 heures maximum ou un redémarrage du téléphone. Cela ne supprime pas vos enregistrements et ne bloque pas l'utilisation de base et l'exportation. Aucune synchronisation financière avec le cloud ou connexion bancaire n'est proposée. Taux de change. KOVA peut télécharger automatiquement les tables publiques de Frankfurter et de NBP via HTTPS pour les conversions, les graphiques et les synthèses. Les fournisseurs voient votre adresse IP et les détails techniques de la requête, mais pas la paire de devises choisie, vos montants ni vos comptes. Les taux et leur historique sont mis en cache sur votre appareil.",
     "faqBankQ": "Dois-je connecter mon compte bancaire ?",
     "faqBankA": "Non. KOVA ne vous demande pas vos mots de passe bancaires. Les comptes de l'application aident à organiser les informations financières que vous enregistrez. Avec l’accès facultatif aux notifications Android, KOVA détecte certains paiements sur votre appareil. Vous vérifiez et confirmez chaque suggestion.",
     "faqEstimateQ": "Les prévisions et les montants des salaires nets sont-ils garantis ?",
@@ -114,7 +114,7 @@
     "navigation": "Navigation principale",
     "pageTitle": "KOVA — finances centralisées",
     "faqFreeQ": "Est-ce que KOVA sera gratuit ?",
-    "faqFreeA": "Oui. Les fonctions essentielles de gestion des finances quotidiennes, les sauvegardes et l’export sont gratuits et ne nécessitent pas de compte KOVA. KOVA Premium (également appelé Pro) est un abonnement facultatif qui donne accès à des outils locaux avancés. À la fin de l’abonnement, vos données enregistrées, les fonctions essentielles, les sauvegardes et l’export ordinaire restent disponibles.",
+    "faqFreeA": "Oui. Les fonctions essentielles de gestion des finances quotidiennes, les sauvegardes et l’export sont gratuits et ne nécessitent pas de compte KOVA. KOVA Premium (également appelé Pro) est un abonnement facultatif qui donne accès à des outils locaux avancés. À la fin de l’abonnement, vos données enregistrées, les fonctions essentielles, les sauvegardes et l’export ordinaire restent disponibles. Free comprend les taux de change et permet de rejoindre une famille. Pour créer un groupe, rejoindre d’autres groupes ou devenir propriétaire, il faut KOVA Pro. À l’expiration de l’abonnement, vous conservez vos adhésions, vos rôles et vos partages.",
     "tourNote": "Écrans réels de l’application avec des données fictives. Seules certaines transitions sont disponibles dans l’aperçu, sans enregistrement de données.",
     "tourChapters": "Choisissez un écran de visite",
     "factAndroid": "Android 7.0+",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "Fixez des limites par catégorie. Vérifiez la part utilisée et le montant restant sur la période en cours.",
     "aboutIncomeTitle": "Suivi des heures de travail",
     "aboutIncomeCopy": "Pro · Saisissez vos heures et vos taux de rémunération pour estimer vos revenus du travail. Le montant estimé peut différer du paiement réel.",
-    "aboutPrivacy": "Les données financières restent sur votre appareil. Vous n’avez besoin ni d’un compte cloud KOVA ni de vous inscrire. Google Play vérifie les achats et rétablit l’accès à Premium, mais ne restaure ni ne synchronise les données financières. Premium couvre les profils locaux de cette installation. Une réinstallation ou un autre appareil nécessite une vérification d’achat distincte. Gérez votre abonnement dans Google Play.",
+    "aboutPrivacy": "KOVA conserve vos données sur votre appareil, sans compte KOVA dans le cloud, publicité, analyse d’utilisation ni connexion bancaire. Google Play vérifie les achats en ligne, y compris lorsque vous rouvrez l’application. Par défaut, vos données restent sur votre appareil. Vous choisissez ce que vous partagez avec d’autres appareils ou les membres de votre famille.",
     "aboutAction": "Ouvrir l’aperçu des écrans",
     "gmailCompose": "Écrire dans Gmail",
     "followLaunch": "Participer au test alpha",
@@ -151,14 +151,14 @@
     "planFreeCopy": "Enregistrement et contrôle quotidiens de vos propres données. Avec l’accès facultatif aux notifications Android, KOVA détecte certains paiements sur votre appareil. Vous vérifiez et confirmez chaque suggestion.",
     "planFreeOne": "Comptes, transactions et catégories",
     "planFreeTwo": "Budgets · Objectifs · Paiements récurrents · Remarques · Dettes",
-    "planFreeThree": "Chiffrement, sauvegarde et export de données",
+    "planFreeThree": "Chiffrement, sauvegarde et export de données · Taux de change et possibilité de rejoindre une famille",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "Abonnement optionnel pour des outils locaux avancés. Finances quotidiennes, vos enregistrements et sauvegardes restent gratuits. Aucun compte KOVA requis.",
-    "planPremiumOne": "Travail et revenus · Calendrier financier",
+    "planPremiumOne": "Travail et revenus · Calendrier financier · Créer une famille, en rejoindre d’autres ou devenir propriétaire",
     "planPremiumTwo": "Rapports · Prévisions · Score KOVA · Valeur nette",
     "planPremiumThree": "OCR de reçu local · Centre fiscal · Coffre-fort · Planificateur de vie · Historique des prix",
     "plansNote": "KOVA Premium · L’essai commence uniquement après confirmation de l’achat d’une offre à laquelle vous êtes éligible dans Google Play. 30 jours gratuits, puis le prix affiché par Google Play avant l’achat (Facturé chaque mois / Facturé une fois par an). Renouvellement automatique sauf annulation avant la fin de l’essai. La disponibilité est déterminée par Google Play.",
-    "plansDetails": "Lire le projet de souscription",
+    "plansDetails": "Lire les conditions d’abonnement",
     "closingKicker": "KOVA · Android",
     "closingTitle": "Test alpha fermé de KOVA",
     "closingCopy": "Ouvre le lien de test Google Play avec un compte qui y a accès. Si tu ne peux pas participer, écris à contact@kovacompass.app en indiquant l’adresse utilisée sur Google Play. N’envoie pas de mots de passe ni de données financières. L’application n’est pas encore accessible au public.",
@@ -180,7 +180,7 @@
     "wearKicker": "Wear OS",
     "wearTitle": "KOVA au poignet",
     "wearOverview": "Le cadran affiche le solde et la part de chaque catégorie. Retrouvez aussi la progression des objectifs et des plafonds de dépenses définis sur le téléphone.",
-    "wearActions": "Saisissez une dépense ou un revenu sur la montre : le téléphone en confirme l’enregistrement. Cochez des achats ou des tâches et, avec Premium, indiquez le début et la fin d’un service.",
+    "wearActions": "Saisissez une dépense ou un revenu sur la montre : le téléphone en confirme l’enregistrement. Cochez des achats ou des tâches et, avec Premium, indiquez le début et la fin d’un service. Sur une montre associée, vous pouvez aussi consulter les soldes, objectifs et listes partagés en famille. Les vues familiales sont en lecture seule.",
     "wearAppearance": "Reprenez le dégradé du téléphone ou choisissez deux couleurs pour la montre. Le mode clair ou sombre dépend de Wear OS.",
     "wearAvailability": "Il s’agit d’un aperçu de la version en développement. Le test fermé sur Google Play concerne uniquement les téléphones. La version pour montre n’est pas proposée au téléchargement public.",
     "wearMoreScreens": "Afficher plus",
@@ -304,7 +304,7 @@
       "label": "Statut du projet",
       "title": "Test alpha fermé de KOVA",
       "intro": "L’alpha fermée de KOVA pour téléphone est accessible sur Google Play aux comptes autorisés. L’application n’est pas encore accessible au public.",
-      "badge": "2026-12-04 · Version en développement 1.0.9.0.2.0 (17)",
+      "badge": "2026-12-16 · Version en développement 1.0.9.0.3.0 (27)",
       "cards": [
         [
           "Ce qu'apporte la première version",
@@ -315,8 +315,8 @@
           "Nous affinons l'application et vérifions la compatibilité, l'accessibilité et les flux d'abonnement. Certains tests d'achat et de restauration ont été exécutés, mais la version publique complète est toujours en préparation."
         ],
         [
-          "Vos finances restent locales",
-          "KOVA stocke les enregistrements financiers sur votre téléphone. Google Play gère séparément l’achat d’abonnements facultatifs, la restauration et les contrôles d’accès. Aucune synchronisation financière avec le cloud ou connexion bancaire n'est proposée. Avec l’accès facultatif aux notifications Android, KOVA détecte certains paiements sur votre appareil. Vous vérifiez et confirmez chaque suggestion."
+          "Partage familial et taux de change",
+          "Free comprend les taux de change et permet de rejoindre une famille. Pour créer un groupe, rejoindre d’autres groupes ou devenir propriétaire, il faut KOVA Pro. À l’expiration de l’abonnement, vous conservez vos adhésions, vos rôles et vos partages. Par défaut, vos données restent sur votre appareil. Vous choisissez ce que vous partagez avec d’autres appareils ou les membres de votre famille."
         ],
         [
           "Test alpha fermé de KOVA",
@@ -324,7 +324,7 @@
         ],
         [
           "KOVA au poignet",
-          "Il s’agit d’un aperçu de la version en développement. Le test fermé sur Google Play concerne uniquement les téléphones. La version pour montre n’est pas proposée au téléchargement public."
+          "Il s’agit d’un aperçu de la version en développement. Le test fermé sur Google Play concerne uniquement les téléphones. La version pour montre n’est pas proposée au téléchargement public. Sur une montre associée, vous pouvez aussi consulter les soldes, objectifs et listes partagés en famille. Les vues familiales sont en lecture seule."
         ]
       ],
       "note": "KOVA Development est la marque du projet. L'application n'est pas encore accessible au public ; les résultats des tests ne constituent pas une approbation de vente publique.",
@@ -362,6 +362,10 @@
           "Planificateur de vie · Pro. Historique des prix · Pro. Vault · Pro. Premium inclut travail et revenus, calendrier financier, tous les rapports, scan des reçus et centre fiscal. Le suivi de base, les notes, le chiffrement, la sauvegarde, la restauration et l’export restent gratuits. Certains outils nécessitent un historique financier suffisant. Les calculs fiscaux couvrent uniquement les pays et exercices pris en charge. Premium n’ajoute pas de synchronisation cloud."
         ],
         [
+          "Partage familial et taux de change",
+          "Free comprend les taux de change et permet de rejoindre une famille. Pour créer un groupe, rejoindre d’autres groupes ou devenir propriétaire, il faut KOVA Pro. À l’expiration de l’abonnement, vous conservez vos adhésions, vos rôles et vos partages."
+        ],
+        [
           "Préparez-vous pour Google Play",
           "Complétez les vérifications de version restantes, les informations d'abonnement et les documents. Confirmez le prix et la liste des magasins avant la disponibilité publique."
         ],
@@ -388,12 +392,24 @@
     "security": {
       "label": "Confidentialité et sécurité",
       "title": "Les données financières sur votre appareil.",
-      "intro": "Nous travaillons pour rendre KOVA aussi sécurisé que possible. Les dossiers financiers restent sur votre téléphone. Les achats Play facultatifs et ce site Web ont des flux de données distincts, expliqués ci-dessous.",
+      "intro": "Par défaut, vos données restent sur votre appareil. Vous choisissez ce que vous partagez avec d’autres appareils ou les membres de votre famille. KOVA conserve vos données sur votre appareil, sans compte KOVA dans le cloud, publicité, analyse d’utilisation ni connexion bancaire. Google Play vérifie les achats en ligne, y compris lorsque vous rouvrez l’application.",
       "badge": "Finances locales · achats optionnels séparés",
       "cards": [
         [
           "Données financières sur votre appareil",
           "La base de données principale utilise SQLCipher avec isolation de profil local. Protégez votre téléphone et votre mot de passe de sauvegarde. Le cryptage ne constitue pas une garantie contre tous les risques liés aux appareils, aux accès ou aux pertes de données."
+        ],
+        [
+          "Ce que voit votre famille",
+          "Partage familial. Lorsque vous créez ou rejoignez un groupe, la synchronisation automatique s’active sur un réseau Wi-Fi privé ou entre appareils associés par Bluetooth. Vous pouvez la désactiver pour chaque groupe. Le propriétaire invite les membres et attribue les rôles. Les membres actuels et futurs peuvent voir les noms, les informations de profil et les images partagées, ainsi que les soldes, opérations, objectifs, plafonds, écritures récurrentes, notes, tâches, listes et documents sélectionnés. Aucun enregistrement ni document n’est présélectionné. Si votre profil KOVA est disponible, le partage de votre nom et de votre photo est activé par défaut. Vous pouvez le désactiver et utiliser un pseudonyme. Le partage de votre nom d’utilisateur, de votre biographie, de votre niveau et de vos badges est facultatif et désactivé par défaut. Les règles par catégorie permettent de partager les opérations passées et futures sans dévoiler le solde du compte. Les propriétaires et les éditeurs peuvent cocher les tâches et les achats partagés. Avec une autorisation distincte, les comptes et objectifs liés peuvent tenir compte des totaux journaliers ou des contributions. Les observateurs peuvent eux aussi enregistrer les fichiers partagés. Les montres compatibles associées peuvent afficher des synthèses familiales en lecture seule. Avant de quitter un groupe, arrêtez le partage et synchronisez les données. Quitter ou supprimer un groupe n’efface pas les copies enregistrées et ne met pas immédiatement à jour les appareils hors connexion."
+        ],
+        [
+          "Taux de change et logos en ligne",
+          "Taux de change. KOVA peut télécharger automatiquement les tables publiques de Frankfurter et de NBP via HTTPS pour les conversions, les graphiques et les synthèses. Les fournisseurs voient votre adresse IP et les détails techniques de la requête, mais pas la paire de devises choisie, vos montants ni vos comptes. Les taux et leur historique sont mis en cache sur votre appareil. Lorsque vous lancez une recherche de logo en ligne, Wikidata reçoit le texte et la langue de la recherche. Les images proviennent de Wikimedia Commons."
+        ],
+        [
+          "Synchroniser vos propres téléphones",
+          "Synchronisation entre téléphones personnels. Associez uniquement vos propres téléphones à l’aide du code à six chiffres qui change chaque minute. KOVA utilise l’autorisation INTERNET pour le réseau Wi-Fi local ou, avec votre accord, une connexion Bluetooth entre appareils associés. L’échange est direct et chiffré, sans serveur KOVA. Les téléphones fusionnent uniquement les groupes de données sélectionnés sur les deux appareils : finances (y compris les paiements détectés), notes, listes, tâches, travail, investissements, coffre-fort, reçus, calendrier, fiscalité, plans, progression ou préférences. Les images et fichiers intégrés accompagnent les enregistrements. Les fichiers externes doivent être sélectionnés séparément. Les codes PIN de l’application, les clés d’installation, les autorisations et l’accès à Premium ne sont pas transférés. La synchronisation continue est désactivée par défaut. Si elle est activée sur les deux téléphones, les modifications et les suppressions peuvent se répercuter en arrière-plan sans nouveau code. Les deux téléphones conservent localement les données d’association et de comparaison. L’annulation utilise une copie locale chiffrée et ne concerne que ce téléphone. La déconnexion n’efface pas la copie de l’autre téléphone."
         ],
         [
           "De Premium à Google Play en option",
@@ -422,7 +438,7 @@
       ],
       "actions": [
         [
-          "Projet de confidentialité de l'application",
+          "Politique de confidentialité de l’application",
           "privacy.html"
         ],
         [
@@ -438,12 +454,16 @@
     "updates": {
       "label": "Mises à jour",
       "title": "Évolutions de l’application",
-      "intro": "Les objectifs de revenus et les plafonds de dépenses peuvent porter sur une période précise ou rester sans échéance. Sans période, la progression n’est pas remise à zéro en début de mois. Filtrez la vue d’ensemble par compte. Pour saisir des opérations depuis l’écran d’accueil, choisissez un compte et une catégorie dans le widget de saisie rapide.",
-      "badge": "2026-12-04 · Version en développement 1.0.9.0.2.0 (17)",
+      "intro": "Partagez une liste de courses ou certaines dépenses avec votre famille. Comparez les devises, consultez un graphique sur 7, 30 ou 90 jours et enregistrez un virement en indiquant le montant envoyé et le montant reçu.",
+      "badge": "2026-12-16 · Version en développement 1.0.9.0.3.0 (27)",
       "cards": [
         [
+          "2026-12-16 · Version en développement 1.0.9.0.3.0 (27)",
+          "Choisissez un portrait ou créez un avatar. Dans Apparence, ajustez les animations ou désactivez les décorations de saison. Free comprend les taux de change et permet de rejoindre une famille. Pour créer un groupe, rejoindre d’autres groupes ou devenir propriétaire, il faut KOVA Pro. À l’expiration de l’abonnement, vous conservez vos adhésions, vos rôles et vos partages."
+        ],
+        [
           "2026-12-04 · Version en développement 1.0.9.0.2.0 (17)",
-          "KOVA au poignet · Saisissez une dépense ou un revenu sur la montre : le téléphone en confirme l’enregistrement. Cochez des achats ou des tâches et, avec Premium, indiquez le début et la fin d’un service. Reprenez le dégradé du téléphone ou choisissez deux couleurs pour la montre. Le mode clair ou sombre dépend de Wear OS. Il s’agit d’un aperçu de la version en développement. Le test fermé sur Google Play concerne uniquement les téléphones. La version pour montre n’est pas proposée au téléchargement public."
+          "KOVA au poignet · Saisissez une dépense ou un revenu sur la montre : le téléphone en confirme l’enregistrement. Cochez des achats ou des tâches et, avec Premium, indiquez le début et la fin d’un service. Reprenez le dégradé du téléphone ou choisissez deux couleurs pour la montre. Le mode clair ou sombre dépend de Wear OS. Il s’agit d’un aperçu de la version en développement. Le test fermé sur Google Play concerne uniquement les téléphones. La version pour montre n’est pas proposée au téléchargement public. Les objectifs de revenus et les plafonds de dépenses peuvent porter sur une période précise ou rester sans échéance. Sans période, la progression n’est pas remise à zéro en début de mois. Filtrez la vue d’ensemble par compte. Pour saisir des opérations depuis l’écran d’accueil, choisissez un compte et une catégorie dans le widget de saisie rapide."
         ],
         [
           "2026-12-01 · Version en développement 1.0.9.0.2.0 (16)",
@@ -502,7 +522,7 @@
       "cards": [
         [
           "Projet et éditeur",
-          "KOVA: Money & Budget est développé sous la marque KOVA Development. L'éditeur confirmé est Vadyslav Konohrai, un particulier polonais. La marque n'est pas une déclaration d'une société enregistrée distincte."
+          "KOVA: Money & Budget est développé sous la marque KOVA Development. L'éditeur confirmé est Vladyslav Konohrai, un particulier polonais. La marque n'est pas une déclaration d'une société enregistrée distincte."
         ],
         [
           "Assistance et confidentialité",
@@ -517,7 +537,7 @@
           "Une version Android avec une base gratuite et Premium en option est en préparation. Le téléchargement public et les ventes ne sont pas encore disponibles. Suivez Instagram pour les nouvelles du lancement ; nous n'avons pas annoncé de date de sortie."
         ]
       ],
-      "note": "N’envoyez jamais de mots de passe, de clés de cryptage ou de véritables dossiers financiers. Les documents d'application restent des ébauches en attente d'approbation finale.",
+      "note": "N’envoyez jamais de mots de passe, de clés de chiffrement ni de données financières réelles. Éditeur : Vladyslav Konohrai, Pologne · contact@kovacompass.app",
       "actions": [
         [
           "Participer au test alpha",
@@ -540,12 +560,16 @@
     "delete-account": {
       "label": "Vos données",
       "title": "Exportez et supprimez les données locales.",
-      "intro": "Votre profil financier reste sur votre téléphone ; il est distinct d'un compte ou d'un abonnement Google Play. Vous contrôlez les enregistrements locaux, les sauvegardes et les exportations.",
-      "badge": "Pas de compte en ligne ni de synchronisation",
+      "intro": "Votre profil local est distinct de votre compte Google Play. Conservez une sauvegarde séparée avant de synchroniser ou de supprimer des données.",
+      "badge": "Chiffrement local",
       "cards": [
         [
           "Enregistrez d'abord ce dont vous avez besoin",
           "Dans les paramètres de données, utilisez l'exportation cryptée manuelle des enregistrements pris en charge et sélectionnez une destination. Conservez le mot de passe. Il s'agit d'une exportation partielle et non d'une copie de chaque paramètre, clé et fichier d'installation."
+        ],
+        [
+          "Avant de vous déconnecter",
+          "Avant de quitter le groupe, arrêtez le partage et synchronisez les données avec chaque destinataire. Désactivez la synchronisation continue sur les deux téléphones. Les fichiers enregistrés, les copies hors connexion et les données déjà reçues peuvent subsister. Effacer les données de ce téléphone n’efface pas celles de l’autre."
         ],
         [
           "Supprimer les données locales",
@@ -596,7 +620,7 @@
   "legal": {
     "language": "Langue",
     "back": "Accueil",
-    "source": "Brouillon antérieur du document sur le site",
+    "source": "Document pour l’alpha fermée",
     "loading": "Chargement du document…",
     "error": "Le document n'a pas pu être chargé.",
     "privacy": "Confidentialité",
@@ -605,7 +629,7 @@
     "analyticsTitle": "Confidentialité sur ce site Web",
     "analyticsCopy": "Les statistiques du site et les cookies analytiques sont désactivés. Le site peut mémoriser la langue, mais ne peut pas accéder aux données financières de l’application. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. Le lecteur YouTube se connecte à Google uniquement après un clic sur le bouton. YouTube peut ensuite utiliser des cookies ou stocker des données dans votre navigateur."
   },
-  "review": "KOVA · DRAFT · En attente de confirmation du propriétaire avant publication. Périmètre Free et Pro, abonnements et résiliation Google Play, limites bêta et vos droits.",
+  "review": "17 décembre 2026 · S’applique dès la publication, sans effet rétroactif.",
   "seo": {
     "titles": {
       "404": "Page introuvable — KOVA",
@@ -617,7 +641,7 @@
       "contact": "Contacter KOVA — Assistance et questions sur l'application",
       "delete-account": "KOVA — Supprimer les données et profils locaux",
       "privacy": "KOVA Politique de confidentialité — Application et site Web",
-      "terms": "Conditions KOVA Free et Premium — Ébauche",
+      "terms": "Conditions de KOVA Free et Premium",
       "cookies": "KOVA — Les statistiques sont désactivées."
     },
     "descriptions": {
@@ -626,11 +650,11 @@
       "status": "Test alpha fermé de KOVA sur Google Play — accès réservé aux comptes approuvés. L’application n’est pas encore accessible au public.",
       "roadmap": "Suivez la préparation de la version Android de KOVA : une base locale gratuite, Premium en option, les vérifications finales et Google Play. Aucune date de lancement non confirmée.",
       "updates": "KOVA mises à jour du projet : finances Android hors ligne, écrans d'application authentiques, exportation de données et progression vers la première version publique.",
-      "security": "Vos données financières restent sur votre téléphone. Découvrez la protection locale dans KOVA. Les analyses du site et leurs cookies sont désactivés.",
+      "security": "KOVA: Par défaut, vos données restent sur votre appareil. Vous choisissez ce que vous partagez avec d’autres appareils ou les membres de votre famille.",
       "contact": "Contactez KOVA à contact@kovacompass.app pour toute question sur l'application, les rapports de problèmes et les demandes de confidentialité. Veuillez ne pas envoyer de données financières.",
       "delete-account": "Gérez et supprimez les données, profils et exportations locales KOVA. Le renouvellement Premium est géré séparément dans Google Play ; la désinstallation ne l'annule pas.",
-      "privacy": "Projet de politique de confidentialité KOVA : données locales, exportation et contact. Les analyses du site sont désactivées. Document en cours de révision.",
-      "terms": "Projets de conditions KOVA Free et Premium : fonctionnalités locales, abonnement optionnel, achat et restauration de Google Play, sauvegardes et limites des estimations.",
+      "privacy": "Confidentialité de KOVA : données locales, partage, synchronisation entre appareils, exportation et contact. La mesure d’audience du site est désactivée.",
+      "terms": "Conditions de KOVA Free et Premium : fonctions locales, abonnement facultatif, achat et restauration via Google Play, sauvegardes et limites des estimations.",
       "cookies": "KOVA: Le site ne lance ni Google Analytics ni cookies de mesure, même après un consentement antérieur."
     }
   },
@@ -640,7 +664,40 @@
     "contents": "Contenu",
     "publicAddress": "Adresse publique EN :",
     "language": "Langue du site",
-    "pendingDecision": "En attente de confirmation du propriétaire avant publication"
+    "pendingDecision": "Informations"
   },
-  "cookies": "<section data-doc-lang=\"fr\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Les statistiques sont désactivées.</h1><p>Le site ne lance ni Google Analytics ni cookies de mesure, même après un consentement antérieur.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Nous mémorisons votre langue. Des cookies techniques peuvent aussi mémoriser la désactivation des statistiques.</p><p data-theme-preference-disclosure>Si vous choisissez manuellement le mode clair ou sombre, cette préférence est enregistrée localement dans le navigateur. Le mode automatique n’enregistre aucune préférence de thème.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Les anciens cookies de mesure sont supprimés lors de votre prochaine visite. Cela ne supprime pas les données déjà envoyées à Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>Le lecteur YouTube se connecte à Google uniquement après un clic sur le bouton. YouTube peut ensuite utiliser des cookies ou stocker des données dans votre navigateur.</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=fr\" data-shell-label=\"privacy\">Politique de confidentialité</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"fr\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Les statistiques sont désactivées.</h1><p>Le site ne lance ni Google Analytics ni cookies de mesure, même après un consentement antérieur.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Nous mémorisons votre langue. Des cookies techniques peuvent aussi mémoriser la désactivation des statistiques.</p><p data-theme-preference-disclosure>Si vous choisissez manuellement le mode clair ou sombre, cette préférence est enregistrée localement dans le navigateur. Le mode automatique n’enregistre aucune préférence de thème.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Les anciens cookies de mesure sont supprimés lors de votre prochaine visite. Cela ne supprime pas les données déjà envoyées à Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>Le lecteur YouTube se connecte à Google uniquement après un clic sur le bouton. YouTube peut ensuite utiliser des cookies ou stocker des données dans votre navigateur.</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=fr\" data-shell-label=\"privacy\">Politique de confidentialité</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>",
+  "productNotes": {
+    "intro": "KOVA permet le partage à proximité, la synchronisation entre appareils, la consultation des taux de change en ligne et la recherche facultative de logos. Ces documents s’appliquent dès leur publication.",
+    "privacy": [
+      [
+        "Ce que voit votre famille",
+        "Par défaut, vos données restent sur votre appareil. Vous choisissez ce que vous partagez avec d’autres appareils ou les membres de votre famille.",
+        "Avant de quitter le groupe, arrêtez le partage et synchronisez les données avec chaque destinataire. Désactivez la synchronisation continue sur les deux téléphones. Les fichiers enregistrés, les copies hors connexion et les données déjà reçues peuvent subsister. Effacer les données de ce téléphone n’efface pas celles de l’autre."
+      ],
+      [
+        "Taux de change et logos en ligne",
+        "Taux de change. KOVA peut télécharger automatiquement les tables publiques de Frankfurter et de NBP via HTTPS pour les conversions, les graphiques et les synthèses. Les fournisseurs voient votre adresse IP et les détails techniques de la requête, mais pas la paire de devises choisie, vos montants ni vos comptes. Les taux et leur historique sont mis en cache sur votre appareil.",
+        "Lorsque vous lancez une recherche de logo en ligne, Wikidata reçoit le texte et la langue de la recherche. Les images proviennent de Wikimedia Commons."
+      ],
+      [
+        "Synchroniser vos propres téléphones",
+        "Votre profil local est distinct de votre compte Google Play. Conservez une sauvegarde séparée avant de synchroniser ou de supprimer des données.",
+        "La synchronisation continue est désactivée par défaut. Si elle est activée sur les deux téléphones, les modifications et les suppressions peuvent se répercuter en arrière-plan sans nouveau code. Les deux téléphones conservent localement les données d’association et de comparaison. L’annulation utilise une copie locale chiffrée et ne concerne que ce téléphone. La déconnexion n’efface pas la copie de l’autre téléphone."
+      ]
+    ],
+    "terms": [
+      [
+        "Partage familial et taux de change",
+        "Free comprend les taux de change et permet de rejoindre une famille. Pour créer un groupe, rejoindre d’autres groupes ou devenir propriétaire, il faut KOVA Pro. À l’expiration de l’abonnement, vous conservez vos adhésions, vos rôles et vos partages.",
+        "KOVA n’effectue aucune opération de change. Modifier la devise d’affichage ne change pas les opérations d’origine. Les synthèses peuvent utiliser des taux téléchargés automatiquement. Vérifiez la source et la date : les taux en cache peuvent être obsolètes et un taux manquant ne vaut pas zéro. Avant d’enregistrer un virement, vérifiez le taux appliqué ou les deux montants.",
+        "Lorsque vous changez la devise d’un compte, vous pouvez garder la valeur numérique ou convertir le solde à un taux confirmé. Les anciennes écritures restent dans leur devise d’origine dans une archive à solde nul, exclue des totaux. Les taux ultérieurs ne modifient pas les virements enregistrés."
+      ],
+      [
+        "Avant de vous déconnecter",
+        "Avant de quitter le groupe, arrêtez le partage et synchronisez les données avec chaque destinataire. Désactivez la synchronisation continue sur les deux téléphones. Les fichiers enregistrés, les copies hors connexion et les données déjà reçues peuvent subsister. Effacer les données de ce téléphone n’efface pas celles de l’autre.",
+        "Après vérification d’un achat par Google Play, Pro peut rester disponible hors connexion pendant 48 heures au maximum. Un redémarrage du téléphone ou un changement d’heure peut nécessiter une nouvelle vérification. Vos données et les outils de base restent accessibles."
+      ]
+    ]
+  }
 }

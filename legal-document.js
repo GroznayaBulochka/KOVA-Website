@@ -3,9 +3,9 @@
 
   const supported = new Set(window.KOVA_LANGUAGES.codes);
   const copy = {
-    pl: { language:'Język', back:'Strona główna', source:'Wcześniejszy projekt dokumentu na stronie', loading:'Ładowanie dokumentu…', error:'Nie udało się wczytać dokumentu.', privacy:'Prywatność', terms:'Warunki użycia', cookies:'Cookies' },
-    en: { language:'Language', back:'Home', source:'Earlier website document draft', loading:'Loading document…', error:'The document could not be loaded.', privacy:'Privacy', terms:'Terms of Use', cookies:'Cookies' },
-    ru: { language:'Язык', back:'Главная', source:'Предыдущий проект документа на сайте', loading:'Загрузка документа…', error:'Не удалось загрузить документ.', privacy:'Конфиденциальность', terms:'Условия использования', cookies:'Файлы cookie' }
+    pl: { language:'Język', back:'Strona główna', source:'Dokument dla zamkniętej alfy', loading:'Ładowanie dokumentu…', error:'Nie udało się wczytać dokumentu.', privacy:'Prywatność', terms:'Warunki użycia', cookies:'Cookies' },
+    en: { language:'Language', back:'Home', source:'Document for the closed alpha', loading:'Loading document…', error:'The document could not be loaded.', privacy:'Privacy', terms:'Terms of Use', cookies:'Cookies' },
+    ru: { language:'Язык', back:'Главная', source:'Документ для закрытого альфа-тестирования', loading:'Загрузка документа…', error:'Не удалось загрузить документ.', privacy:'Конфиденциальность', terms:'Условия использования', cookies:'Файлы cookie' }
   };
 
   const documentKind = document.body.dataset.legalDocument;
@@ -24,9 +24,110 @@
   ]
 };
   const reviewCopy = {
-  "pl": "KOVA · DRAFT · Oczekuje na potwierdzenie właściciela przed publikacją. Zakres Free i Pro, subskrypcje Google Play i anulowanie, ograniczenia wersji beta oraz Twoje prawa.",
-  "en": "KOVA · DRAFT · Pending owner confirmation before publication. Free and Pro scope, Google Play subscriptions and cancellation, beta limitations and your rights.",
-  "ru": "KOVA · DRAFT · Ожидается подтверждение владельца перед публикацией. Возможности Free и Pro, подписки Google Play и отмена, ограничения бета-версии и ваши права."
+  "pl": "17 grudnia 2026 r. · Obowiązuje od publikacji, bez działania wstecz.",
+  "en": "17 December 2026 · Applies from publication, without retroactive effect.",
+  "ru": "17 декабря 2026 г. · Действует с момента публикации, без обратной силы."
+};
+  const productNotes = {
+  "pl": {
+    "intro": "KOVA umożliwia udostępnianie w pobliżu, synchronizację urządzeń, pobieranie kursów walut i opcjonalne wyszukiwanie logo w internecie. Dokumenty obowiązują od publikacji.",
+    "privacy": [
+      [
+        "Co widzi rodzina",
+        "Domyślnie dane są lokalne. Ty wybierasz, co udostępnić rodzinie lub innym urządzeniom.",
+        "Przed wyjściem z grupy cofnij udostępnianie i zsynchronizuj zmiany z każdym odbiorcą. Na własnych telefonach wyłącz ciągłą synchronizację po obu stronach. Zachowane pliki i kopie offline mogą pozostać. Wyczyszczenie tego telefonu nie usuwa danych z drugiego."
+      ],
+      [
+        "Kursy walut i logo z internetu",
+        "Kursy walut. Przy przeliczaniu sald, wyświetlaniu kursów i wykresów KOVA może automatycznie pobierać publiczne tabele przez HTTPS z serwisów Frankfurter i NBP. Dostawcy widzą adres IP i dane techniczne zapytania. Nie wysyłamy im wybranej pary walut, kwot, danych kont ani transakcji. Kursy i historię aplikacja zapisuje na urządzeniu.",
+        "Gdy uruchomisz wyszukiwanie logo online, Wikidata otrzymuje wpisany tekst i język wyszukiwania. Obrazy pochodzą z Wikimedia Commons."
+      ],
+      [
+        "Synchronizacja własnych telefonów",
+        "Profil lokalny jest niezależny od konta Google Play. Przed synchronizacją lub usunięciem danych wykonaj osobną kopię zapasową.",
+        "Ciągła synchronizacja jest domyślnie wyłączona. Gdy włączysz ją na obu telefonach, zmiany i usunięcia mogą być przenoszone także w tle, bez kolejnego kodu. Oba telefony przechowują lokalnie dane parowania i dane służące do porównania. Cofnięcie korzysta z zaszyfrowanej kopii i dotyczy tylko tego telefonu. Rozłączenie nie usuwa kopii na drugim telefonie."
+      ]
+    ],
+    "terms": [
+      [
+        "Udostępnianie rodzinne i kursy walut",
+        "W wersji Free sprawdzisz kursy walut i dołączysz do jednej rodziny. Utworzenie grupy, dołączenie do kolejnych rodzin i przejęcie roli właściciela wymaga KOVA Pro. Wygaśnięcie subskrypcji nie odbiera dotychczasowego członkostwa, ról ani możliwości dalszego udostępniania.",
+        "KOVA nie wymienia pieniędzy. Zmiana waluty wyświetlania nie zmienia kwot ani walut pierwotnych wpisów. Podsumowania mogą korzystać z automatycznie pobieranych kursów. Sprawdź datę i źródło: zapisany kurs może być nieaktualny, a brak kursu nie oznacza zera. Przed zapisaniem transferu sprawdź rzeczywisty kurs lub obie kwoty.",
+        null
+      ],
+      [
+        "Zanim rozłączysz urządzenia",
+        "Przed wyjściem z grupy cofnij udostępnianie i zsynchronizuj zmiany z każdym odbiorcą. Na własnych telefonach wyłącz ciągłą synchronizację po obu stronach. Zachowane pliki i kopie offline mogą pozostać. Wyczyszczenie tego telefonu nie usuwa danych z drugiego.",
+        "Po weryfikacji zakupu w Google Play dostęp do Pro może działać offline do 48 godzin. Restart telefonu lub zmiana zegara może wymagać ponownej weryfikacji. Twoje dane i podstawowe narzędzia pozostają dostępne."
+      ]
+    ]
+  },
+  "en": {
+    "intro": "KOVA supports nearby sharing, device sync, online exchange rates and optional logo searches. These documents apply from publication.",
+    "privacy": [
+      [
+        "What your family sees",
+        "Your records stay local by default. You choose what to share with other devices or family members.",
+        "Unshare items and sync with each recipient before leaving. Disable continuous sync on both phones. Saved files, offline copies and data already received may remain. Clearing this phone does not erase the other phone."
+      ],
+      [
+        "Online rates and logos",
+        "Exchange rates. KOVA can automatically download public tables from Frankfurter and NBP over HTTPS for conversions, charts and summaries. Providers see your IP address and technical request details, not your chosen pair, amounts or accounts. Rates and history are cached on your device.",
+        "When you request an online logo search, Wikidata receives the search text and language. Images come from Wikimedia Commons."
+      ],
+      [
+        "Sync your own phones",
+        "Your local profile is separate from your Google Play account. Keep an independent backup before syncing or deleting data.",
+        "Continuous sync is off by default. When enabled on both phones it can propagate edits and deletions in the background without another code. Both phones store pairing information and comparison data locally. Undo uses an encrypted local copy and only affects this phone. Disconnecting does not erase the other phone’s copy."
+      ]
+    ],
+    "terms": [
+      [
+        "Family sharing and exchange rates",
+        "Free includes exchange rates and joining one family. Creating a group, joining additional groups or becoming an owner requires KOVA Pro. Expiry does not remove existing memberships, roles or sharing.",
+        "KOVA does not exchange money. Changing the display currency preserves original transactions. Summaries can use automatically downloaded rates. Check the source and date: cached rates can be stale and missing rates are not zero. Check the actual rate or both amounts before recording a transfer.",
+        "When changing an account’s currency, keep the number or convert the balance at a confirmed rate. Old entries remain in the original currency in a zero-balance archive outside totals. Later quotes do not change recorded transfers."
+      ],
+      [
+        "Before you disconnect",
+        "Unshare items and sync with each recipient before leaving. Disable continuous sync on both phones. Saved files, offline copies and data already received may remain. Clearing this phone does not erase the other phone.",
+        "A Google Play purchase check can keep Pro available offline for up to 48 hours. Restarting your phone or changing its clock may require another check. Your records and basic tools remain available."
+      ]
+    ]
+  },
+  "ru": {
+    "intro": "KOVA поддерживает обмен данными поблизости, синхронизацию устройств, загрузку курсов валют и поиск логотипов в интернете по запросу. Документы действуют с момента публикации.",
+    "privacy": [
+      [
+        "Что видит семья",
+        "По умолчанию данные хранятся локально. Вы выбираете, чем поделиться с семьёй или другими устройствами.",
+        "Перед выходом из группы закройте доступ и синхронизируйте изменения с каждым получателем. Выключите постоянную синхронизацию на обоих телефонах. Сохранённые файлы и автономные копии могут остаться. Очистка данных одного телефона не удаляет их с другого."
+      ],
+      [
+        "Курсы и логотипы из интернета",
+        "Курсы валют. Для конвертации, графиков и сводок KOVA может автоматически загружать общедоступные таблицы Frankfurter и NBP по HTTPS. Поставщики видят IP-адрес и технические данные запроса, но не выбранную валютную пару, суммы, счета или операции. Курсы и история сохраняются на устройстве.",
+        "Когда вы запускаете поиск логотипов в сети, Wikidata получает текст и язык запроса. Изображения загружаются с Wikimedia Commons."
+      ],
+      [
+        "Синхронизация своих телефонов",
+        "Локальный профиль не связан с аккаунтом Google Play. Перед синхронизацией или удалением данных сделайте отдельную резервную копию.",
+        "Постоянная синхронизация по умолчанию выключена. Если включить её на обоих телефонах, изменения и удаления могут передаваться в фоне без нового кода. Оба телефона хранят данные сопряжения и данные для сравнения локально. Отмена использует зашифрованную локальную копию и действует только на этом телефоне. Отключение не стирает копию на другом устройстве."
+      ]
+    ],
+    "terms": [
+      [
+        "Семейный доступ и курсы валют",
+        "В Free доступны курсы валют и вступление в одну семью. Для создания группы, вступления в дополнительные семьи или получения роли владельца нужна подписка KOVA Pro. После её окончания сохраняются членство, роли и возможность обмена данными.",
+        "KOVA не обменивает деньги. Смена валюты отображения сохраняет исходные операции. Сводки могут использовать автоматически загруженные курсы. Проверяйте источник и дату: сохранённые курсы могут устареть, а отсутствие курса не означает ноль. Перед записью перевода проверьте фактический курс или обе суммы.",
+        null
+      ],
+      [
+        "Перед отключением",
+        "Перед выходом из группы закройте доступ и синхронизируйте изменения с каждым получателем. Выключите постоянную синхронизацию на обоих телефонах. Сохранённые файлы и автономные копии могут остаться. Очистка данных одного телефона не удаляет их с другого.",
+        "После проверки покупки в Google Play доступ к Pro без интернета возможен до 48 часов. Перезагрузка телефона или изменение времени могут потребовать новой проверки. Записи и основные функции остаются доступны."
+      ]
+    ]
+  }
 };
   for (const [lang, [title, text]] of Object.entries(websiteCopy)) { copy[lang].analyticsTitle = title; copy[lang].analyticsCopy = text; }
   for (const [code,data] of Object.entries(window.KOVA_TRANSLATIONS || {})) {
@@ -56,13 +157,7 @@
     return escapeHtml(tokenized).replace(/\u0000(\d+)\u0000/g, (_, index) => tokens[Number(index)]);
   }
 
-  function renderMarkdown(markdown, pendingLabel = 'Pending owner confirmation before publication', documentLanguage = 'en') {
-    markdown = markdown.replaceAll('[OWNER_INPUT_REQUIRED]', pendingLabel);
-    // Preserve the canonical source bytes; repair known translation damage only
-    // in presentation, with links pointing to the same document language.
-    markdown = markdown.replace(/［\s*(https?:\/\/[^\s\]]+)\]/g,'[$1]').replace(/\[\s+(https?:\/\/[^\s\]]+)\]/g,'[$1]');
-    const damagedLinks={'شروط الخدمة-en.md':'terms-of-service','सेवा की शर्तें-en.md':'terms-of-service','terma-perkhidmatan-en.md':'terms-of-service','masharti-ya-huduma-en.md':'terms-of-service','điều khoản dịch vụ-en.md':'terms-of-service','faragha-sera-en.md':'privacy-policy'};
-    markdown = markdown.replace(/\]\(([^)]+)\)/g,(all,href)=>damagedLinks[href]?`](${damagedLinks[href]}-${documentLanguage}.md)`:all);
+  function renderMarkdown(markdown) {
     const lines = markdown.replace(/\r\n?/g, '\n').split('\n');
     const html = [];
     let paragraph = [];
@@ -96,6 +191,19 @@
     return html.join('');
   }
 
+  // Product highlights are separate from the full terms and privacy policy.
+  // The static HTML build calls this same renderer for visitors without JS.
+  function renderProductNotes(notes, kind, lang, securityLabel) {
+    const sections = kind === 'privacy-policy' ? notes.privacy : notes.terms;
+    const details = sections.map(([title, ...paragraphs]) =>
+      '<details class="legal-website-note"><summary>' + escapeHtml(title) + '</summary>' +
+      paragraphs.map(text => '<p>' + escapeHtml(text) + '</p>').join('') + '</details>'
+    ).join('');
+    return '<p class="document-notice"><time datetime="2026-12-16">2026-12-16</time> · ' +
+      escapeHtml(notes.intro) + '</p>' + details +
+      '<p><a href="security.html?lang=' + encodeURIComponent(lang) + '">' + escapeHtml(securityLabel) + '</a></p>';
+  }
+
   let loadRevision = 0;
   async function applyLanguage(nextLanguage) {
     const revision = ++loadRevision;
@@ -109,6 +217,11 @@
     sourceLink.href = source;
     const content = document.querySelector('[data-legal-content]');
     document.querySelector('.legal-toc')?.remove();
+    const facts = document.querySelector('[data-product-notes]');
+    const notes = window.KOVA_TRANSLATIONS?.[language]?.productNotes || productNotes[language];
+    const securityLabel = window.KOVA_TRANSLATIONS?.[language]?.projects.security.label ||
+      { pl:'Prywatność i bezpieczeństwo', en:'Privacy and security', ru:'Конфиденциальность и безопасность' }[language];
+    if (facts && notes) facts.innerHTML = renderProductNotes(notes, documentKind, language, securityLabel);
     let reviewNotice = document.querySelector('[data-legal-review]');
     if (!reviewNotice) { reviewNotice = document.createElement('p'); reviewNotice.className = 'document-notice'; reviewNotice.dataset.legalReview = ''; content.before(reviewNotice); }
     reviewNotice.textContent = reviewCopy[language];
@@ -130,7 +243,7 @@
       if (!response.ok) throw new Error(String(response.status));
       const markdown = await response.text();
       if (revision !== loadRevision) return;
-      content.innerHTML = renderMarkdown(markdown, window.KOVA_TRANSLATIONS?.[language]?.extra.pendingDecision || {pl:'Do potwierdzenia przez właściciela przed publikacją',en:'Pending owner confirmation before publication',ru:'Ожидает подтверждения владельца перед публикацией'}[language], language);
+      content.innerHTML = renderMarkdown(markdown);
       const firstHeading = content.querySelector('h1');
       const title = firstHeading?.textContent;
       if (title) { document.title = `${title} — KOVA`; document.querySelector('[data-legal-page-heading]').textContent = title; firstHeading.remove(); }

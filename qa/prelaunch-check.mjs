@@ -1,18 +1,16 @@
 import assert from 'node:assert/strict';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
-import {createHash} from 'node:crypto';
+import {verifyAlphaDocuments,revision} from './alpha-documents.mjs';
 import {publicationBlockers} from '../scripts/publication-policy.mjs';
-import {resolve} from 'node:path';
-import {fileURLToPath} from 'node:url';
 import {officialTestingUrl,publicRelease} from '../scripts/release-data.mjs';
-import {prepareRenderer,pages,languages,file,robots,sitemap} from '../scripts/seo.mjs';
+import {prepareRenderer,languages,file,robots,sitemap} from '../scripts/seo.mjs';
 const read=name=>readFile(new URL('../'+name,import.meta.url),'utf8');
 const checks=[];const check=(label,fn)=>{fn();checks.push(label);};
 const config=JSON.parse(await read('release-config.json'));
 check('Current contract and honest availability',()=>{
  assert.equal(config.contract,'KOVA_PHONE_LOCAL_FREEMIUM_V1');assert.equal(config.productModel,'FREE_BASE_OPTIONAL_PREMIUM');
  assert.equal(config.publicDownloadAvailable,false);assert.equal(config.premium.price,null);assert.equal(config.premium.salesAvailable,false);
- assert.equal(config.publisher,'Vadyslav Konohrai');assert.equal(config.brand,'KOVA Development');
+ assert.equal(config.publisher,'Vladyslav Konohrai');assert.equal(config.brand,'KOVA Development');
  const release=publicRelease(config);
  assert.equal(release.available,false);assert.equal(release.storeUrl,null);assert.equal(release.testingUrl,officialTestingUrl);
  assert.equal(release.applicationUrl,'mailto:contact@kovacompass.app?subject=KOVA%20Android%20beta');
@@ -30,10 +28,9 @@ check('Only the official test opt-in destination is accepted; email remains the 
  const fallback=publicRelease({...config,closedTest:{...config.closedTest,testingUrl:null}});
  assert.equal(fallback.testingUrl,null);assert.equal(fallback.applicationUrl,publicRelease(config).applicationUrl);
 });
-const pins=JSON.parse(await read('qa/artifacts/content-refresh-2026-10-29/app-source-pins.json'));
-const legalPins=pins.artifacts.filter(p=>p.destination?.startsWith('legal/'));
+const legalPins=await verifyAlphaDocuments({dist:true});
 assert.equal(legalPins.length,54);
-for(const pin of legalPins){const path=pin.destination.replaceAll('\\','/');const data=await readFile(new URL('../'+path,import.meta.url));check(path+': current app-based website draft',()=>assert.equal(createHash('sha256').update(data).digest('hex'),pin.sha256));}
+for(const {path} of legalPins)checks.push(path+': closed-alpha source and output match public pins');
 const render=await prepareRenderer(new URL('../',import.meta.url));
 const output=new URL('artifacts/content-refresh-2026-10-29/production-samples/',import.meta.url);await mkdir(output,{recursive:true});
 for(const language of languages){
@@ -59,9 +56,23 @@ for(const language of languages){
   assert.ok(html.includes('https://www.instagram.com/kova_money/'));
   assert.ok(!html.includes('data-i18n-alt="undefined"'));
  });
+ const status=await read('dist/'+file('status',language));
+ check(language+': development source version is separate from dated captures',()=>{
+  assert.ok(status.includes(config.appVersionName+' ('+config.appVersionCode+')'));
+  assert.ok(html.includes('data-development-version>'+config.appVersionName+'<'));
+ });
  for(const page of ['privacy','terms']){
   const legal=await read('dist/'+file(page,language));
-  check(`${page}/${language}: human-readable draft, no broken document link`,()=>{assert.ok(!legal.includes('OWNER_INPUT_REQUIRED'));assert.ok(!legal.includes('href="#"'));});
+  check(`${page}/${language}: current product facts precede the alpha document without JS`,()=>{
+   const facts=legal.match(/<div data-product-notes>([\s\S]*?)<\/div>/)?.[1];
+   assert.ok(facts?.includes('2026-12-16'));
+   assert.ok(facts.includes('href="/'+file('security',language)),'Link to localized sharing and sync details');
+   assert.ok(legal.indexOf('data-product-notes')<legal.indexOf('data-legal-source'));
+   assert.ok(page==='privacy' ? facts.includes('Frankfurter') && facts.includes('NBP') : facts.includes('KOVA Pro'));
+  });
+  check(`${page}/${language}: dated alpha content and working document links`,()=>{
+   assert.ok(legal.includes(revision));assert.ok(!legal.includes('href="#"'));
+  });
  }
 }
 for(const [page,language] of [['index','pl'],['index','en'],['status','en'],['privacy','en'],['404','pl']]){
@@ -74,6 +85,6 @@ await writeFile(new URL('README.txt',output),'Verification samples only, not a d
 const websiteBlockers=publicationBlockers(config);
 const productBlockers=publicationBlockers({...config,publicationProfile:'PRODUCT_LAUNCH'});
 check('Owner-approved prelaunch site can publish; product launch remains gated',()=>{assert.deepEqual(websiteBlockers,[]);assert.ok(productBlockers.includes('legalApproved'));assert.ok(productBlockers.includes('operatorLegalQualified'));assert.ok(productBlockers.includes('supportContactOperationallyVerified'));});
-const report={result:'PASS',checks:checks.length,passed:checks,languages:languages.length,canonicalLegalDrafts:54,releaseBuild:{websiteBlockers,productBlockers},productionSamples:'Verification only; not deployed',published:false};
+const report={result:'PASS',checks:checks.length,passed:checks,languages:languages.length,alphaDocuments:legalPins.length,releaseBuild:{websiteBlockers,productBlockers},productionSamples:'Verification only; not deployed',published:false};
 await writeFile(new URL('artifacts/content-refresh-2026-10-29/contracts.json',import.meta.url),JSON.stringify(report,null,2));
-console.log(JSON.stringify({result:'PASS',checks:checks.length,canonicalLegalDrafts:54,websiteReady:websiteBlockers.length===0,productLaunchBlocked:productBlockers.length>0}));
+console.log(JSON.stringify({result:'PASS',checks:checks.length,alphaDocuments:legalPins.length,websiteReady:websiteBlockers.length===0,productLaunchBlocked:productBlockers.length>0}));

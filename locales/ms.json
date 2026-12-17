@@ -13,14 +13,14 @@
     "heroKicker": "KOVA: Money & Budget · Android · Ujian alfa",
     "heroTitle": "Bajet dan perbelanjaan<br><em>di telefon anda.</em>",
     "heroCopy": "Rekod perbelanjaan dan pendapatan, tetapkan had dan pantau sasaran pendapatan. KOVA Premium juga membolehkan anda menganggarkan pendapatan daripada waktu dan jadual kerja.",
-    "heroPrivacy": "Rekod kewangan kekal pada telefon, tanpa muat naik automatik ke awan.",
+    "heroPrivacy": "Secara lalai, rekod anda disimpan pada peranti sahaja. Anda memilih perkara yang ingin dikongsi dengan peranti lain atau ahli keluarga.",
     "projectStatus": "Semak status projek",
     "watchVideo": "Lihat aplikasinya",
     "pauseVideo": "jeda",
     "playVideo": "Mainkan",
     "releaseNote": "Ujian alfa tertutup KOVA untuk telefon di Google Play hanya dibuka kepada akaun yang diluluskan.",
     "trustPrivacy": "Privasi dahulu",
-    "trustPrivacyCopy": "Pangkalan data tempatan, tiada muat naik automatik",
+    "trustPrivacyCopy": "Pangkalan data yang disulitkan pada peranti anda",
     "trustReports": "Ringkasan praktikal",
     "trustReportsCopy": "Laporan berdasarkan data yang direkodkan",
     "trustOffline": "Berfungsi di luar talian",
@@ -57,7 +57,7 @@
     "screenWorkCopy": "Data demo rekaan · EN · USD · 2026-12-04",
     "securityKicker": "Privasi",
     "securityTitle": "Data kewangan pada peranti anda.",
-    "securityCopy": "Rekod kewangan kekal pada peranti ini. Akaun awan KOVA, pendaftaran atau penyegerakan kewangan awan tidak diperlukan. Premium mungkin kekal tersedia di luar talian sehingga 48 jam selepas semakan Google Play. Mula semula atau perubahan jam yang besar memerlukan semakan semula. Rekod kewangan dan fungsi asas Free kekal tersedia.",
+    "securityCopy": "Secara lalai, rekod anda disimpan pada peranti sahaja. Anda memilih perkara yang ingin dikongsi dengan peranti lain atau ahli keluarga. Selepas Google Play mengesahkan pembelian, anda boleh menggunakan Pro di luar talian sehingga 48 jam. Jika anda memulakan semula telefon atau mengubah tetapan waktu, semakan semula mungkin diperlukan. Rekod dan alat asas anda masih boleh diakses.",
     "securityModel": "Baca tentang keselamatan",
     "secureLocal": "Penyulitan tempatan",
     "secureOwner": "Pengasingan data",
@@ -68,7 +68,7 @@
     "secureOnlineCopy": "Sandaran dan eksport manual",
     "legalKicker": "Dokumen",
     "legalTitle": "Dokumen dan dasar",
-    "legalCopy": "Privasi apl dan syarat langganan ialah draf yang menunggu kelulusan akhir. Tapak web mempunyai maklumat kuki dan analitik yang berasingan.",
+    "legalCopy": "Baca Dasar Privasi dan Terma Penggunaan untuk versi ujian KOVA. Maklumat kuki dan analitik laman web ini disediakan secara berasingan.",
     "privacyTitle": "Dasar Privasi",
     "privacyCopy": "Kewangan tempatan, pembelian dan sokongan Google Play.",
     "termsTitle": "Syarat Penggunaan",
@@ -96,7 +96,7 @@
     "faqDownloadQ": "Bolehkah saya memuat turun KOVA lagi?",
     "faqDownloadA": "Buka pautan ujian Google Play menggunakan akaun yang mempunyai akses. Jika anda tidak dapat menyertai, tulis ke contact@kovacompass.app dengan menyertakan alamat e-mel yang digunakan di Google Play. Jangan hantar kata laluan atau butiran kewangan. Aplikasi belum tersedia kepada umum.",
     "faqOfflineQ": "Adakah aplikasi berfungsi tanpa internet?",
-    "faqOfflineA": "Rekod kewangan dan asas Percuma berfungsi secara tempatan. Pembelian, pemulihan dan akses semula Premium pilihan menggunakan Google Play dan memerlukan sambungan. Akses Premium semasa mungkin memerlukan pemeriksaan bersambung baharu selepas sehingga 48 jam atau telefon dimulakan semula. Ini tidak memadamkan rekod anda atau menyekat penggunaan dan eksport asas. Tiada penyegerakan awan kewangan atau sambungan bank ditawarkan.",
+    "faqOfflineA": "Rekod kewangan dan asas Percuma berfungsi secara tempatan. Pembelian, pemulihan dan akses semula Premium pilihan menggunakan Google Play dan memerlukan sambungan. Akses Premium semasa mungkin memerlukan pemeriksaan bersambung baharu selepas sehingga 48 jam atau telefon dimulakan semula. Ini tidak memadamkan rekod anda atau menyekat penggunaan dan eksport asas. Tiada penyegerakan awan kewangan atau sambungan bank ditawarkan. Kadar pertukaran. KOVA boleh memuat turun jadual kadar awam daripada Frankfurter dan NBP secara automatik melalui HTTPS untuk penukaran mata wang, carta dan ringkasan. Penyedia dapat melihat alamat IP anda dan butiran teknikal permintaan, tetapi bukan pasangan mata wang pilihan anda, amaun atau akaun anda. Kadar dan sejarahnya disimpan dalam cache pada peranti anda.",
     "faqBankQ": "Adakah saya perlu menyambungkan akaun bank saya?",
     "faqBankA": "Tidak. KOVA tidak meminta kata laluan bank anda. Akaun dalam apl membantu menyusun maklumat kewangan yang anda rekod. Dengan akses pemberitahuan Android pilihan, KOVA mengesan pembayaran tertentu pada peranti. Anda sendiri menyemak dan mengesahkan setiap cadangan.",
     "faqEstimateQ": "Adakah ramalan dan jumlah gaji bersih dijamin?",
@@ -114,7 +114,7 @@
     "navigation": "Navigasi utama",
     "pageTitle": "KOVA — kewangan di satu tempat",
     "faqFreeQ": "Adakah KOVA akan percuma?",
-    "faqFreeA": "Ya. Ciri asas pengurusan kewangan harian, sandaran dan eksport adalah percuma serta tidak memerlukan akaun KOVA. KOVA Premium pilihan (juga dipanggil Pro) menyediakan alat setempat yang lebih canggih. Selepas langganan tamat, rekod yang disimpan, ciri asas, sandaran dan eksport biasa masih tersedia.",
+    "faqFreeA": "Ya. Ciri asas pengurusan kewangan harian, sandaran dan eksport adalah percuma serta tidak memerlukan akaun KOVA. KOVA Premium pilihan (juga dipanggil Pro) menyediakan alat setempat yang lebih canggih. Selepas langganan tamat, rekod yang disimpan, ciri asas, sandaran dan eksport biasa masih tersedia. Versi percuma menyediakan kadar pertukaran dan membolehkan anda menyertai satu kumpulan keluarga. Anda memerlukan KOVA Pro untuk membuat kumpulan, menyertai kumpulan tambahan atau menjadi pemilik. Apabila langganan tamat, keahlian, peranan dan perkongsian sedia ada dikekalkan.",
     "tourNote": "Skrin aplikasi sebenar dengan data rekaan. Hanya beberapa peralihan tersedia dalam pratonton, dan data tidak boleh disimpan.",
     "tourChapters": "Pilih skrin lawatan",
     "factAndroid": "Android 7.0+",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "Tetapkan had bagi kategori. Semak jumlah yang telah digunakan dan baki had dalam tempoh semasa.",
     "aboutIncomeTitle": "Rekod waktu kerja",
     "aboutIncomeCopy": "Pro · Rekod waktu dan kadar upah untuk menganggarkan pendapatan kerja. Anggaran mungkin berbeza daripada bayaran sebenar.",
-    "aboutPrivacy": "Rekod kewangan kekal pada peranti anda. Anda tidak memerlukan akaun awan KOVA atau pendaftaran. Google Play mengesahkan pembelian dan memulihkan akses Premium, tetapi tidak memulihkan atau menyegerakkan rekod kewangan. Premium meliputi profil setempat dalam pemasangan ini. Pemasangan semula atau penggunaan peranti lain memerlukan pengesahan pembelian yang berasingan. Urus langganan anda dalam Google Play.",
+    "aboutPrivacy": "KOVA menyimpan rekod anda pada peranti tanpa akaun awan KOVA, iklan, analisis penggunaan atau sambungan ke bank. Google Play menyemak pembelian dalam talian, termasuk apabila anda membuka semula aplikasi. Secara lalai, rekod anda disimpan pada peranti sahaja. Anda memilih perkara yang ingin dikongsi dengan peranti lain atau ahli keluarga.",
     "aboutAction": "Buka pratonton skrin",
     "gmailCompose": "Tulis dalam Gmail",
     "followLaunch": "Sertai ujian alfa",
@@ -151,14 +151,14 @@
     "planFreeCopy": "Merakam dan mengawal data anda sendiri setiap hari. Dengan akses pemberitahuan Android pilihan, KOVA mengesan pembayaran tertentu pada peranti. Anda sendiri menyemak dan mengesahkan setiap cadangan.",
     "planFreeOne": "Akaun, urus niaga dan kategori",
     "planFreeTwo": "Belanjawan · Matlamat · Bayaran berulang · Nota · Hutang",
-    "planFreeThree": "Penyulitan, sandaran & eksport data",
+    "planFreeThree": "Penyulitan, sandaran & eksport data · Semak kadar pertukaran dan sertai satu kumpulan keluarga",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "Langganan pilihan untuk alatan tempatan lanjutan. Kewangan setiap hari, rekod dan sandaran anda kekal percuma. Tiada akaun KOVA diperlukan.",
-    "planPremiumOne": "Kerja & Pendapatan · Kalendar Kewangan",
+    "planPremiumOne": "Kerja & Pendapatan · Kalendar Kewangan · Buat kumpulan keluarga, sertai lebih banyak kumpulan atau ambil alih pemilikan",
     "planPremiumTwo": "Laporan · Ramalan · Skor KOVA · Nilai Bersih",
     "planPremiumThree": "OCR resit tempatan · Pusat Cukai · Bilik Kebal · Perancang Kehidupan · Sejarah Harga",
     "plansNote": "KOVA Premium · Percubaan hanya bermula selepas anda mengesahkan pembelian tawaran yang layak dalam Google Play. 30 hari percuma, kemudian harga yang dipaparkan oleh Google Play sebelum pembelian (Dibilkan setiap bulan / Dibilkan sekali setahun). Diperbaharui secara automatik kecuali dibatalkan sebelum percubaan tamat. Kelayakan ditentukan oleh Google Play.",
-    "plansDetails": "Baca draf langganan",
+    "plansDetails": "Baca terma langganan",
     "closingKicker": "KOVA · Android",
     "closingTitle": "Ujian alfa tertutup KOVA",
     "closingCopy": "Buka pautan ujian Google Play menggunakan akaun yang mempunyai akses. Jika anda tidak dapat menyertai, tulis ke contact@kovacompass.app dengan menyertakan alamat e-mel yang digunakan di Google Play. Jangan hantar kata laluan atau butiran kewangan. Aplikasi belum tersedia kepada umum.",
@@ -180,7 +180,7 @@
     "wearKicker": "Wear OS",
     "wearTitle": "KOVA pada jam tangan",
     "wearOverview": "Lihat baki di tengah paparan dan bahagian setiap kategori di sekelilingnya. Semak juga kemajuan matlamat dan penggunaan had perbelanjaan yang ditetapkan pada telefon.",
-    "wearActions": "Masukkan perbelanjaan atau pendapatan pada jam; telefon akan mengesahkan apabila rekod disimpan. Tandakan barangan yang sudah dibeli dan tugasan yang selesai, atau rekodkan permulaan dan akhir syif dengan Premium.",
+    "wearActions": "Masukkan perbelanjaan atau pendapatan pada jam; telefon akan mengesahkan apabila rekod disimpan. Tandakan barangan yang sudah dibeli dan tugasan yang selesai, atau rekodkan permulaan dan akhir syif dengan Premium. Anda juga boleh melihat baki, matlamat dan senarai yang dikongsi oleh keluarga pada jam tangan yang digandingkan. Paparan keluarga adalah untuk bacaan sahaja.",
     "wearAppearance": "Gunakan kecerunan warna telefon atau pilih dua warna khas untuk jam. Mod cerah dan gelap mengikut tetapan Wear OS.",
     "wearAvailability": "Ini pratonton versi yang sedang dibangunkan. Ujian tertutup di Google Play hanya untuk telefon. Versi jam belum tersedia untuk dimuat turun oleh orang ramai.",
     "wearMoreScreens": "Tunjukkan lagi",
@@ -304,7 +304,7 @@
       "label": "Status projek",
       "title": "Ujian alfa tertutup KOVA",
       "intro": "Ujian alfa tertutup KOVA untuk telefon di Google Play hanya dibuka kepada akaun yang diluluskan. Aplikasi belum tersedia kepada umum.",
-      "badge": "2026-12-04 · Versi pembangunan 1.0.9.0.2.0 (17)",
+      "badge": "2026-12-16 · Versi pembangunan 1.0.9.0.3.0 (27)",
       "cards": [
         [
           "Apa yang dibawa keluaran pertama",
@@ -315,8 +315,8 @@
           "Kami sedang memperhalusi apl dan menyemak keserasian, kebolehaksesan dan aliran langganan. Ujian pembelian dan pemulihan terpilih telah dijalankan, tetapi keluaran awam yang lengkap masih disediakan."
         ],
         [
-          "Kewangan anda kekal tempatan",
-          "KOVA menyimpan rekod kewangan pada telefon anda. Google Play mengendalikan pembelian langganan pilihan, memulihkan dan mengakses semakan secara berasingan. Tiada penyegerakan awan kewangan atau sambungan bank ditawarkan. Dengan akses pemberitahuan Android pilihan, KOVA mengesan pembayaran tertentu pada peranti. Anda sendiri menyemak dan mengesahkan setiap cadangan."
+          "Perkongsian keluarga dan kadar pertukaran",
+          "Versi percuma menyediakan kadar pertukaran dan membolehkan anda menyertai satu kumpulan keluarga. Anda memerlukan KOVA Pro untuk membuat kumpulan, menyertai kumpulan tambahan atau menjadi pemilik. Apabila langganan tamat, keahlian, peranan dan perkongsian sedia ada dikekalkan. Secara lalai, rekod anda disimpan pada peranti sahaja. Anda memilih perkara yang ingin dikongsi dengan peranti lain atau ahli keluarga."
         ],
         [
           "Ujian alfa tertutup KOVA",
@@ -324,7 +324,7 @@
         ],
         [
           "KOVA pada jam tangan",
-          "Ini pratonton versi yang sedang dibangunkan. Ujian tertutup di Google Play hanya untuk telefon. Versi jam belum tersedia untuk dimuat turun oleh orang ramai."
+          "Ini pratonton versi yang sedang dibangunkan. Ujian tertutup di Google Play hanya untuk telefon. Versi jam belum tersedia untuk dimuat turun oleh orang ramai. Anda juga boleh melihat baki, matlamat dan senarai yang dikongsi oleh keluarga pada jam tangan yang digandingkan. Paparan keluarga adalah untuk bacaan sahaja."
         ]
       ],
       "note": "KOVA Development ialah jenama projek. Aplikasi ini belum tersedia secara umum lagi; keputusan ujian tidak sama dengan kelulusan jualan awam.",
@@ -362,6 +362,10 @@
           "Perancang Kehidupan · Pro. Sejarah Harga · Pro. Vault · Pro. Premium merangkumi kerja dan pendapatan, kalendar kewangan, semua laporan, imbasan resit dan pusat cukai. Rekod asas, nota, penyulitan, sandaran, pemulihan dan eksport data kekal percuma. Sesetengah alat memerlukan sejarah kewangan yang mencukupi. Pengiraan cukai hanya meliputi negara dan tahun cukai yang disokong. Premium tidak menambah penyegerakan awan."
         ],
         [
+          "Perkongsian keluarga dan kadar pertukaran",
+          "Versi percuma menyediakan kadar pertukaran dan membolehkan anda menyertai satu kumpulan keluarga. Anda memerlukan KOVA Pro untuk membuat kumpulan, menyertai kumpulan tambahan atau menjadi pemilik. Apabila langganan tamat, keahlian, peranan dan perkongsian sedia ada dikekalkan."
+        ],
+        [
           "Sediakan untuk Google Play",
           "Lengkapkan baki semakan keluaran, maklumat langganan dan dokumen. Sahkan harga dan penyenaraian gedung sebelum ketersediaan awam."
         ],
@@ -388,12 +392,24 @@
     "security": {
       "label": "Privasi dan keselamatan",
       "title": "Data kewangan pada peranti anda.",
-      "intro": "Kami berusaha untuk menjadikan KOVA seaman mungkin. Rekod kewangan kekal pada telefon anda. Pembelian Play Pilihan dan tapak web ini mempunyai aliran data yang berasingan, diterangkan di bawah.",
+      "intro": "Secara lalai, rekod anda disimpan pada peranti sahaja. Anda memilih perkara yang ingin dikongsi dengan peranti lain atau ahli keluarga. KOVA menyimpan rekod anda pada peranti tanpa akaun awan KOVA, iklan, analisis penggunaan atau sambungan ke bank. Google Play menyemak pembelian dalam talian, termasuk apabila anda membuka semula aplikasi.",
       "badge": "Kewangan tempatan · pembelian pilihan berasingan",
       "cards": [
         [
           "Data kewangan pada peranti anda",
           "Pangkalan data utama menggunakan SQLCipher dengan pengasingan profil setempat. Lindungi telefon anda dan kata laluan sandaran. Penyulitan bukanlah jaminan terhadap setiap peranti, akses atau risiko kehilangan data."
+        ],
+        [
+          "Perkara yang boleh dilihat oleh keluarga anda",
+          "Perkongsian keluarga. Apabila anda membuat atau menyertai kumpulan, penyegerakan automatik diaktifkan melalui rangkaian Wi-Fi persendirian atau sambungan Bluetooth antara peranti yang digandingkan. Anda boleh mematikannya bagi setiap kumpulan. Pemilik menjemput ahli dan menetapkan peranan. Ahli sedia ada dan ahli yang menyertai kemudian boleh melihat nama, butiran dan gambar profil yang dikongsi serta baki, transaksi, matlamat, had, catatan berulang, nota, tugasan, senarai dan dokumen yang dipilih. Tiada rekod atau dokumen dipilih terlebih dahulu. Jika profil KOVA anda tersedia, perkongsian nama dan gambar profil diaktifkan secara lalai. Anda boleh mematikannya dan menggunakan nama samaran. Perkongsian nama pengguna, biodata, tahap dan lencana adalah pilihan dan dimatikan secara lalai. Peraturan mengikut kategori membolehkan anda berkongsi transaksi lalu dan akan datang tanpa berkongsi baki akaun. Pemilik dan penyunting boleh menandakan tugasan dan pembelian yang dikongsi sebagai selesai. Dengan kelulusan berasingan, jumlah harian atau sumbangan boleh ditunjukkan dalam akaun dan matlamat yang dipautkan. Pemerhati juga boleh menyimpan fail yang dikongsi. Jam tangan serasi yang digandingkan boleh memaparkan ringkasan keluarga untuk bacaan sahaja. Hentikan perkongsian dan segerakkan data sebelum keluar daripada kumpulan. Keluar daripada kumpulan atau memadamkannya tidak akan memadamkan salinan yang telah disimpan atau menyampaikan perubahan serta-merta kepada peranti yang berada di luar talian."
+        ],
+        [
+          "Kadar pertukaran dan carian logo dalam talian",
+          "Kadar pertukaran. KOVA boleh memuat turun jadual kadar awam daripada Frankfurter dan NBP secara automatik melalui HTTPS untuk penukaran mata wang, carta dan ringkasan. Penyedia dapat melihat alamat IP anda dan butiran teknikal permintaan, tetapi bukan pasangan mata wang pilihan anda, amaun atau akaun anda. Kadar dan sejarahnya disimpan dalam cache pada peranti anda. Apabila anda meminta carian logo dalam talian, Wikidata menerima teks dan bahasa carian. Imej diperoleh daripada Wikimedia Commons."
+        ],
+        [
+          "Segerakkan telefon anda sendiri",
+          "Penyegerakan telefon peribadi. Gunakan kod enam digit yang berubah setiap minit untuk menggandingkan telefon milik anda sahaja. KOVA menggunakan kebenaran INTERNET untuk sambungan Wi-Fi setempat. Dengan izin anda, aplikasi ini juga boleh menggunakan sambungan Bluetooth antara peranti yang digandingkan. Data disulitkan dan dipindahkan secara langsung tanpa pelayan KOVA. Kedua-dua telefon hanya menggabungkan kumpulan data yang dipilih pada kedua-duanya: kewangan (termasuk bayaran yang dikesan), nota, senarai, tugasan, kerja, pelaburan, peti simpanan, resit, kalendar, cukai, rancangan, kemajuan atau keutamaan. Imej dan fail terbenam dipindahkan bersama rekod. Fail luaran perlu dipilih secara berasingan. PIN aplikasi, kunci pemasangan, kebenaran dan akses Premium tidak dipindahkan. Penyegerakan berterusan dimatikan secara lalai. Apabila diaktifkan pada kedua-dua telefon, suntingan dan pemadaman boleh disegerakkan di latar belakang tanpa kod baharu. Kedua-dua telefon menyimpan data penggandingan dan perbandingan secara setempat. Fungsi buat asal menggunakan salinan setempat yang disulitkan dan hanya mempengaruhi telefon ini. Memutuskan sambungan tidak memadamkan salinan pada telefon yang satu lagi."
         ],
         [
           "Premium pilihan melalui Google Play",
@@ -422,7 +438,7 @@
       ],
       "actions": [
         [
-          "Draf privasi apl",
+          "Dasar privasi aplikasi",
           "privacy.html"
         ],
         [
@@ -438,12 +454,16 @@
     "updates": {
       "label": "Kemas kini",
       "title": "Perubahan dalam aplikasi",
-      "intro": "Matlamat pendapatan dan had perbelanjaan boleh ditetapkan untuk tempoh tertentu atau tanpa had masa. Tanpa tempoh, kemajuan tidak kembali ke sifar pada awal bulan. Tapis paparan ringkasan mengikut akaun. Pilih akaun dan kategori dalam widget catatan pantas untuk merekodkan transaksi terus dari skrin utama.",
-      "badge": "2026-12-04 · Versi pembangunan 1.0.9.0.2.0 (17)",
+      "intro": "Kongsi senarai barangan dapur atau perbelanjaan terpilih dengan keluarga anda. Bandingkan mata wang, lihat carta 7, 30 atau 90 hari dan rekodkan pindahan dengan amaun yang dihantar dan diterima.",
+      "badge": "2026-12-16 · Versi pembangunan 1.0.9.0.3.0 (27)",
       "cards": [
         [
+          "2026-12-16 · Versi pembangunan 1.0.9.0.3.0 (27)",
+          "Pilih foto potret atau buat avatar. Dalam tetapan Penampilan, anda boleh melaraskan kesan gerakan atau mematikan hiasan bermusim. Versi percuma menyediakan kadar pertukaran dan membolehkan anda menyertai satu kumpulan keluarga. Anda memerlukan KOVA Pro untuk membuat kumpulan, menyertai kumpulan tambahan atau menjadi pemilik. Apabila langganan tamat, keahlian, peranan dan perkongsian sedia ada dikekalkan."
+        ],
+        [
           "2026-12-04 · Versi pembangunan 1.0.9.0.2.0 (17)",
-          "KOVA pada jam tangan · Masukkan perbelanjaan atau pendapatan pada jam; telefon akan mengesahkan apabila rekod disimpan. Tandakan barangan yang sudah dibeli dan tugasan yang selesai, atau rekodkan permulaan dan akhir syif dengan Premium. Gunakan kecerunan warna telefon atau pilih dua warna khas untuk jam. Mod cerah dan gelap mengikut tetapan Wear OS. Ini pratonton versi yang sedang dibangunkan. Ujian tertutup di Google Play hanya untuk telefon. Versi jam belum tersedia untuk dimuat turun oleh orang ramai."
+          "KOVA pada jam tangan · Masukkan perbelanjaan atau pendapatan pada jam; telefon akan mengesahkan apabila rekod disimpan. Tandakan barangan yang sudah dibeli dan tugasan yang selesai, atau rekodkan permulaan dan akhir syif dengan Premium. Gunakan kecerunan warna telefon atau pilih dua warna khas untuk jam. Mod cerah dan gelap mengikut tetapan Wear OS. Ini pratonton versi yang sedang dibangunkan. Ujian tertutup di Google Play hanya untuk telefon. Versi jam belum tersedia untuk dimuat turun oleh orang ramai. Matlamat pendapatan dan had perbelanjaan boleh ditetapkan untuk tempoh tertentu atau tanpa had masa. Tanpa tempoh, kemajuan tidak kembali ke sifar pada awal bulan. Tapis paparan ringkasan mengikut akaun. Pilih akaun dan kategori dalam widget catatan pantas untuk merekodkan transaksi terus dari skrin utama."
         ],
         [
           "2026-12-01 · Versi pembangunan 1.0.9.0.2.0 (16)",
@@ -502,7 +522,7 @@
       "cards": [
         [
           "Projek dan penerbit",
-          "KOVA: Money & Budget dibangunkan di bawah jenama KOVA Development. Penerbit yang disahkan ialah Vadyslav Konohrai, seorang individu swasta di Poland. Jenama itu bukan pengisytiharan syarikat berdaftar yang berasingan."
+          "KOVA: Money & Budget dibangunkan di bawah jenama KOVA Development. Penerbit yang disahkan ialah Vladyslav Konohrai, seorang individu swasta di Poland. Jenama itu bukan pengisytiharan syarikat berdaftar yang berasingan."
         ],
         [
           "Sokongan dan privasi",
@@ -517,7 +537,7 @@
           "Keluaran Android dengan asas percuma dan pilihan Premium sedang disediakan. Muat turun dan jualan awam belum tersedia lagi. Ikuti Instagram untuk berita pelancaran; kami belum mengumumkan tarikh keluaran."
         ]
       ],
-      "note": "Jangan sekali-kali menghantar kata laluan, kunci penyulitan atau rekod kewangan sebenar. Dokumen apl kekal draf menunggu kelulusan akhir.",
+      "note": "Jangan sekali-kali menghantar kata laluan, kunci penyulitan atau rekod kewangan sebenar. Penerbit: Vladyslav Konohrai, Poland · contact@kovacompass.app",
       "actions": [
         [
           "Sertai ujian alfa",
@@ -540,12 +560,16 @@
     "delete-account": {
       "label": "Data anda",
       "title": "Eksport dan padam data tempatan.",
-      "intro": "Profil kewangan anda kekal pada telefon anda; ia berasingan daripada akaun atau langganan Google Play. Anda mengawal rekod tempatan, sandaran dan eksport.",
-      "badge": "Tiada akaun dalam talian atau penyegerakan",
+      "intro": "Profil setempat anda berasingan daripada akaun Google Play anda. Simpan salinan sandaran yang berasingan sebelum menyegerakkan atau memadamkan data.",
+      "badge": "Penyulitan tempatan",
       "cards": [
         [
           "Simpan apa yang anda perlukan dahulu",
           "Dalam tetapan data, gunakan eksport disulitkan manual bagi rekod yang disokong dan pilih destinasi. Simpan kata laluan. Ini ialah eksport separa, bukan salinan setiap tetapan, kunci dan fail pemasangan."
+        ],
+        [
+          "Sebelum memutuskan sambungan",
+          "Sebelum keluar daripada kumpulan, hentikan perkongsian item dan segerakkan data dengan setiap penerima. Matikan penyegerakan berterusan pada kedua-dua telefon. Fail yang disimpan, salinan luar talian dan data yang telah diterima mungkin kekal. Memadamkan data pada telefon ini tidak memadamkan data pada telefon yang satu lagi."
         ],
         [
           "Padamkan data setempat",
@@ -596,7 +620,7 @@
   "legal": {
     "language": "Bahasa",
     "back": "Laman utama",
-    "source": "Draf dokumen terdahulu di laman web",
+    "source": "Dokumen untuk ujian alfa tertutup",
     "loading": "Memuatkan dokumen…",
     "error": "Dokumen tidak dapat dimuatkan.",
     "privacy": "Privasi",
@@ -605,7 +629,7 @@
     "analyticsTitle": "Privasi di laman web ini",
     "analyticsCopy": "Analitik laman dan kuki analitik dinyahdayakan. Laman boleh mengingati bahasa tetapi tidak boleh mengakses rekod kewangan aplikasi. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. Pemain YouTube hanya menyambung kepada Google selepas anda mengklik butang. Selepas itu, YouTube mungkin menggunakan kuki atau menyimpan data dalam pelayar anda."
   },
-  "review": "KOVA · DRAFT · Menunggu pengesahan pemilik sebelum diterbitkan. Skop Free dan Pro, langganan dan pembatalan Google Play, had beta serta hak anda.",
+  "review": "17 Disember 2026 · Berkuat kuasa mulai tarikh penerbitan dan tidak terpakai secara retrospektif.",
   "seo": {
     "titles": {
       "404": "Halaman Tidak Ditemui — KOVA",
@@ -617,7 +641,7 @@
       "contact": "Hubungi KOVA — Sokongan Apl & Soalan",
       "delete-account": "KOVA — Padamkan Data & Profil Setempat",
       "privacy": "KOVA Dasar Privasi — Apl & Tapak Web",
-      "terms": "KOVA Free & Premium Syarat — Draf",
+      "terms": "Terma KOVA Free dan Premium",
       "cookies": "KOVA — Analitik dihentikan."
     },
     "descriptions": {
@@ -626,11 +650,11 @@
       "status": "Ujian alfa tertutup KOVA di Google Play — akses untuk akaun yang diluluskan. Aplikasi belum tersedia kepada umum.",
       "roadmap": "Ikuti penyediaan keluaran Android KOVA: pangkalan tempatan percuma, Premium pilihan, semakan akhir dan Google Play. Tiada tarikh pelancaran yang belum disahkan.",
       "updates": "KOVA kemas kini projek: luar talian Android kewangan, skrin apl tulen, eksport data dan kemajuan ke arah keluaran awam yang pertama.",
-      "security": "Data kewangan kekal pada telefon anda. Ketahui perlindungan data setempat dalam KOVA. Analitik laman dan kuki analitik dinyahaktifkan.",
+      "security": "KOVA: Secara lalai, rekod anda disimpan pada peranti sahaja. Anda memilih perkara yang ingin dikongsi dengan peranti lain atau ahli keluarga.",
       "contact": "Hubungi KOVA di contact@kovacompass.app untuk pertanyaan apl, laporan isu dan permintaan privasi. Tolong jangan hantar data kewangan.",
       "delete-account": "Urus dan padamkan data, profil dan eksport KOVA setempat. Pembaharuan Premium diuruskan secara berasingan dalam Google Play; menyahpasang tidak membatalkannya.",
-      "privacy": "Draf dasar privasi KOVA: data aplikasi setempat, eksport dan hubungan. Analitik laman dinyahaktifkan. Dokumen sedang disemak.",
-      "terms": "Draf terma KOVA Free dan Premium: ciri tempatan, langganan pilihan, pembelian dan pemulihan Google Play, sandaran dan had anggaran.",
+      "privacy": "Dasar Privasi KOVA: data setempat, perkongsian, penyegerakan peranti, eksport dan cara menghubungi kami. Analitik laman web dimatikan.",
+      "terms": "Terma KOVA Free dan Premium: ciri setempat, langganan pilihan, pembelian dan pemulihan melalui Google Play, sandaran dan batasan anggaran.",
       "cookies": "KOVA: Laman web tidak menjalankan Google Analytics atau kuki analitik, walaupun anda pernah memberikan persetujuan."
     }
   },
@@ -640,7 +664,40 @@
     "contents": "kandungan",
     "publicAddress": "Alamat EN awam:",
     "language": "Bahasa tapak",
-    "pendingDecision": "Menunggu pengesahan pemilik sebelum diterbitkan"
+    "pendingDecision": "Maklumat"
   },
-  "cookies": "<section data-doc-lang=\"ms\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analitik dihentikan.</h1><p>Laman web tidak menjalankan Google Analytics atau kuki analitik, walaupun anda pernah memberikan persetujuan.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Kami mengingati bahasa pilihan anda. Kuki teknikal juga boleh mengingati bahawa analitik dilumpuhkan.</p><p data-theme-preference-disclosure>Jika anda memilih mod cerah atau gelap secara manual, pilihan itu disimpan secara setempat dalam pelayar. Mod automatik tidak menyimpan pilihan tema.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Kuki analitik terdahulu dipadamkan pada lawatan seterusnya. Ini tidak memadamkan data yang telah dihantar kepada Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>Pemain YouTube hanya menyambung kepada Google selepas anda mengklik butang. Selepas itu, YouTube mungkin menggunakan kuki atau menyimpan data dalam pelayar anda.</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=ms\" data-shell-label=\"privacy\">Dasar Privasi</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"ms\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Analitik dihentikan.</h1><p>Laman web tidak menjalankan Google Analytics atau kuki analitik, walaupun anda pernah memberikan persetujuan.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Kami mengingati bahasa pilihan anda. Kuki teknikal juga boleh mengingati bahawa analitik dilumpuhkan.</p><p data-theme-preference-disclosure>Jika anda memilih mod cerah atau gelap secara manual, pilihan itu disimpan secara setempat dalam pelayar. Mod automatik tidak menyimpan pilihan tema.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Kuki analitik terdahulu dipadamkan pada lawatan seterusnya. Ini tidak memadamkan data yang telah dihantar kepada Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>Pemain YouTube hanya menyambung kepada Google selepas anda mengklik butang. Selepas itu, YouTube mungkin menggunakan kuki atau menyimpan data dalam pelayar anda.</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=ms\" data-shell-label=\"privacy\">Dasar Privasi</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>",
+  "productNotes": {
+    "intro": "KOVA menyokong perkongsian dengan peranti berdekatan, penyegerakan antara peranti, kadar pertukaran dalam talian dan carian logo pilihan. Dokumen ini berkuat kuasa apabila diterbitkan.",
+    "privacy": [
+      [
+        "Perkara yang boleh dilihat oleh keluarga anda",
+        "Secara lalai, rekod anda disimpan pada peranti sahaja. Anda memilih perkara yang ingin dikongsi dengan peranti lain atau ahli keluarga.",
+        "Sebelum keluar daripada kumpulan, hentikan perkongsian item dan segerakkan data dengan setiap penerima. Matikan penyegerakan berterusan pada kedua-dua telefon. Fail yang disimpan, salinan luar talian dan data yang telah diterima mungkin kekal. Memadamkan data pada telefon ini tidak memadamkan data pada telefon yang satu lagi."
+      ],
+      [
+        "Kadar pertukaran dan carian logo dalam talian",
+        "Kadar pertukaran. KOVA boleh memuat turun jadual kadar awam daripada Frankfurter dan NBP secara automatik melalui HTTPS untuk penukaran mata wang, carta dan ringkasan. Penyedia dapat melihat alamat IP anda dan butiran teknikal permintaan, tetapi bukan pasangan mata wang pilihan anda, amaun atau akaun anda. Kadar dan sejarahnya disimpan dalam cache pada peranti anda.",
+        "Apabila anda meminta carian logo dalam talian, Wikidata menerima teks dan bahasa carian. Imej diperoleh daripada Wikimedia Commons."
+      ],
+      [
+        "Segerakkan telefon anda sendiri",
+        "Profil setempat anda berasingan daripada akaun Google Play anda. Simpan salinan sandaran yang berasingan sebelum menyegerakkan atau memadamkan data.",
+        "Penyegerakan berterusan dimatikan secara lalai. Apabila diaktifkan pada kedua-dua telefon, suntingan dan pemadaman boleh disegerakkan di latar belakang tanpa kod baharu. Kedua-dua telefon menyimpan data penggandingan dan perbandingan secara setempat. Fungsi buat asal menggunakan salinan setempat yang disulitkan dan hanya mempengaruhi telefon ini. Memutuskan sambungan tidak memadamkan salinan pada telefon yang satu lagi."
+      ]
+    ],
+    "terms": [
+      [
+        "Perkongsian keluarga dan kadar pertukaran",
+        "Versi percuma menyediakan kadar pertukaran dan membolehkan anda menyertai satu kumpulan keluarga. Anda memerlukan KOVA Pro untuk membuat kumpulan, menyertai kumpulan tambahan atau menjadi pemilik. Apabila langganan tamat, keahlian, peranan dan perkongsian sedia ada dikekalkan.",
+        "KOVA tidak menukar wang sebenar. Menukar mata wang paparan tidak mengubah transaksi asal. Ringkasan boleh menggunakan kadar yang dimuat turun secara automatik. Semak sumber dan tarikh kadar. Kadar dalam cache mungkin sudah lapuk dan ketiadaan kadar tidak bererti nilainya sifar. Sebelum merekodkan pindahan, semak kadar sebenar atau kedua-dua amaun, iaitu amaun yang dihantar dan yang diterima.",
+        "Apabila menukar mata wang akaun, anda boleh mengekalkan nilai angka atau menukar baki pada kadar yang telah disahkan. Catatan lama kekal dalam mata wang asal dalam akaun arkib berbaki sifar yang tidak dikira dalam jumlah keseluruhan. Perubahan kadar kemudian tidak mengubah pindahan yang telah direkodkan."
+      ],
+      [
+        "Sebelum memutuskan sambungan",
+        "Sebelum keluar daripada kumpulan, hentikan perkongsian item dan segerakkan data dengan setiap penerima. Matikan penyegerakan berterusan pada kedua-dua telefon. Fail yang disimpan, salinan luar talian dan data yang telah diterima mungkin kekal. Memadamkan data pada telefon ini tidak memadamkan data pada telefon yang satu lagi.",
+        "Selepas Google Play mengesahkan pembelian, anda boleh menggunakan Pro di luar talian sehingga 48 jam. Jika anda memulakan semula telefon atau mengubah tetapan waktu, semakan semula mungkin diperlukan. Rekod dan alat asas anda masih boleh diakses."
+      ]
+    ]
+  }
 }

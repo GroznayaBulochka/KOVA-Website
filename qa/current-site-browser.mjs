@@ -74,7 +74,10 @@ try{
   const url=p+(lang==='pl'?'':'-'+lang)+'.html?lang='+lang;
   const response=await page.goto(origin+'/'+url,{waitUntil:'networkidle'});assert.equal(response.status(),200);await layout();
   const text=await page.locator('body').innerText();assert.ok(text.includes('contact@kovacompass.app'));
-  if(p!=='contact'){assert.ok(/DRAFT|SZKIC|ЧЕРНОВИК/.test(text));assert.ok(!text.includes('OWNER_INPUT_REQUIRED'));}
+  if(p!=='contact'){
+   assert.ok(text.includes('2026-12-17') && text.includes('Vladyslav Konohrai'));
+   assert.ok(!/DRAFT|SZKIC|ЧЕРНОВИК|OWNER_INPUT_REQUIRED/i.test(text));
+  }
   await page.screenshot({path:resolve(out,p+'-'+lang+'.png')});cases.push({page:p,lang,width:360,status:'PASS'});
  }
  assert.equal(external.length,0,'No website-initiated third-party requests permitted while analytics is owner-paused');

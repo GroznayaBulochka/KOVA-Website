@@ -13,6 +13,7 @@ await writeFile(resolve(root,'release-public.js'),'// Generated from release-con
 if (process.argv.includes('--release')) {
   const missing = publicationBlockers(config);
   if (missing.length) { console.error('BLOCKED: '+missing.join(', ')); process.exit(2); }
+  await (await import('../qa/alpha-documents.mjs')).verifyAlphaDocuments();
 }
 const isRelease=process.argv.includes('--release');
 const renderSeo=await prepareRenderer(new URL('../',import.meta.url));

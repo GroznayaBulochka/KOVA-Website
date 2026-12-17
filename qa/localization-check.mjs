@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
 import {languages,languageNames} from '../scripts/seo.mjs';
+import {checkPublicText,revision} from './alpha-documents.mjs';
 const read=name=>readFile(new URL('../'+name,import.meta.url),'utf8');
 const source=JSON.parse(await read('qa/artifacts/localization/source.json'));
 const legalRenderer=await read('legal-document.js'),legalContext={};
@@ -32,13 +33,14 @@ for(const lang of languages.filter(l=>!['pl','en','ru'].includes(l))) {
   for(const kind of ['privacy-policy','terms-of-service']) {
     const text=await read(`legal/${kind}-${lang}.md`),english=await read(`legal/${kind}-en.md`);
     assert.equal((text.match(/^## /gm)||[]).length,(english.match(/^## /gm)||[]).length,lang+kind);
-    assert.ok(text.includes('[OWNER_INPUT_REQUIRED]'));
+    checkPublicText(text,kind+'-'+lang+'.md');
+    assert.ok(text.includes(revision) && text.includes('Vladyslav Konohrai'));
     assert.ok(text.includes('contact@kovacompass.app'));
     const url=`https://kovacompass.app/${kind==='privacy-policy'?'privacy':'terms'}.html?lang=en`;
-    const rendered=legalContext.render(text,'Pending owner confirmation',lang);
+    const rendered=legalContext.render(text,undefined,lang);
     assert.ok(rendered.includes(`href="${url}"`),lang+': legal URL is a working rendered link');
     assert.ok(!rendered.includes('href="#"'),lang+': translated document links work');
-    assert.ok(!rendered.includes('OWNER_INPUT_REQUIRED'),lang+': human-readable pending status');
+    checkPublicText(rendered,kind+'-'+lang+'.html');
   }
 }
 assert.equal(languages.length,27);

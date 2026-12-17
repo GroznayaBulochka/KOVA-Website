@@ -13,14 +13,14 @@
     "heroKicker": "KOVA: Money & Budget · Android · Thử nghiệm alpha",
     "heroTitle": "Ngân sách và chi tiêu<br><em>trên điện thoại.</em>",
     "heroCopy": "Ghi lại chi tiêu và thu nhập, đặt giới hạn và theo dõi mục tiêu thu nhập. KOVA Premium còn cho phép ước tính thu nhập dựa trên giờ làm và lịch làm việc.",
-    "heroPrivacy": "Hồ sơ tài chính lưu trên điện thoại, không tự động tải lên đám mây.",
+    "heroPrivacy": "Theo mặc định, dữ liệu của bạn được lưu trên thiết bị. Bạn chọn nội dung chia sẻ với các thiết bị khác hoặc thành viên gia đình.",
     "projectStatus": "Kiểm tra trạng thái dự án",
     "watchVideo": "Xem ứng dụng",
     "pauseVideo": "Tạm dừng",
     "playVideo": "Phát",
     "releaseNote": "Đợt thử nghiệm alpha kín của KOVA trên Google Play dành cho điện thoại và chỉ mở cho các tài khoản đã được duyệt.",
     "trustPrivacy": "Quyền riêng tư là trên hết",
-    "trustPrivacyCopy": "Cơ sở dữ liệu cục bộ, không tải lên tự động",
+    "trustPrivacyCopy": "Cơ sở dữ liệu được mã hóa trên thiết bị của bạn",
     "trustReports": "Tóm tắt thực tế",
     "trustReportsCopy": "Báo cáo dựa trên dữ liệu được ghi lại",
     "trustOffline": "Hoạt động ngoại tuyến",
@@ -57,7 +57,7 @@
     "screenWorkCopy": "Dữ liệu minh họa hư cấu · EN · USD · 2026-12-04",
     "securityKicker": "Quyền riêng tư",
     "securityTitle": "Dữ liệu tài chính trên thiết bị của bạn.",
-    "securityCopy": "Dữ liệu tài chính nằm trên thiết bị này. Không cần tài khoản đám mây KOVA, đăng ký hay đồng bộ tài chính lên đám mây. Premium có thể tiếp tục dùng ngoại tuyến tối đa 48 giờ sau khi xác minh qua Google Play. Cần xác minh lại sau khi khởi động lại hoặc thay đổi đáng kể đồng hồ. Hồ sơ tài chính và các chức năng Free cơ bản vẫn khả dụng.",
+    "securityCopy": "Theo mặc định, dữ liệu của bạn được lưu trên thiết bị. Bạn chọn nội dung chia sẻ với các thiết bị khác hoặc thành viên gia đình. Sau khi Google Play xác minh giao dịch mua, bạn có thể dùng Pro khi ngoại tuyến trong tối đa 48 giờ. Khi khởi động lại điện thoại hoặc chỉnh giờ, bạn có thể cần xác minh lại. Bạn vẫn truy cập được dữ liệu và các công cụ cơ bản.",
     "securityModel": "Đọc về bảo mật",
     "secureLocal": "Mã hóa cục bộ",
     "secureOwner": "Cách ly dữ liệu",
@@ -68,7 +68,7 @@
     "secureOnlineCopy": "Sao lưu và xuất thủ công",
     "legalKicker": "Tài liệu",
     "legalTitle": "Tài liệu và chính sách",
-    "legalCopy": "Các điều khoản đăng ký và quyền riêng tư của ứng dụng là bản dự thảo đang chờ phê duyệt cuối cùng. Trang web có thông tin cookie và phân tích riêng biệt.",
+    "legalCopy": "Đọc Chính sách quyền riêng tư và Điều khoản của phiên bản thử nghiệm KOVA. Thông tin về cookie và hoạt động phân tích của trang web được trình bày riêng.",
     "privacyTitle": "Chính sách bảo mật",
     "privacyCopy": "Tài chính địa phương, mua và hỗ trợ Google Play.",
     "termsTitle": "Điều khoản sử dụng",
@@ -96,7 +96,7 @@
     "faqDownloadQ": "Tôi có thể tải xuống KOVA chưa?",
     "faqDownloadA": "Mở liên kết thử nghiệm Google Play bằng tài khoản có quyền truy cập. Nếu không tham gia được, hãy gửi email đến contact@kovacompass.app, ghi rõ địa chỉ email dùng trên Google Play. Không gửi mật khẩu hoặc dữ liệu tài chính. Ứng dụng chưa được phát hành công khai.",
     "faqOfflineQ": "Ứng dụng có hoạt động mà không có internet không?",
-    "faqOfflineA": "Hồ sơ tài chính và cơ sở miễn phí hoạt động tại địa phương. Tùy chọn mua, khôi phục và truy cập làm mới Premium sử dụng Google Play và cần kết nối. Quyền truy cập Premium hiện tại có thể yêu cầu kiểm tra kết nối mới sau tối đa 48 giờ hoặc khởi động lại điện thoại. Điều này không xóa hồ sơ của bạn hoặc chặn việc sử dụng và xuất cơ bản. Không có đồng bộ hóa đám mây tài chính hoặc kết nối ngân hàng được cung cấp.",
+    "faqOfflineA": "Hồ sơ tài chính và cơ sở miễn phí hoạt động tại địa phương. Tùy chọn mua, khôi phục và truy cập làm mới Premium sử dụng Google Play và cần kết nối. Quyền truy cập Premium hiện tại có thể yêu cầu kiểm tra kết nối mới sau tối đa 48 giờ hoặc khởi động lại điện thoại. Điều này không xóa hồ sơ của bạn hoặc chặn việc sử dụng và xuất cơ bản. Không có đồng bộ hóa đám mây tài chính hoặc kết nối ngân hàng được cung cấp. Tỷ giá hối đoái. KOVA có thể tự động tải các bảng tỷ giá công khai của Frankfurter và NBP qua HTTPS để quy đổi tiền tệ, vẽ biểu đồ và lập bản tổng hợp. Các nhà cung cấp thấy địa chỉ IP và thông tin kỹ thuật của yêu cầu, nhưng không thấy cặp tiền tệ bạn chọn, số tiền hay tài khoản của bạn. Tỷ giá và lịch sử tỷ giá được lưu trong bộ nhớ đệm trên thiết bị.",
     "faqBankQ": "Tôi có cần kết nối tài khoản ngân hàng của mình không?",
     "faqBankA": "Không. KOVA không yêu cầu mật khẩu ngân hàng của bạn. Tài khoản trong ứng dụng giúp sắp xếp thông tin tài chính bạn ghi lại. Khi được cấp quyền tùy chọn truy cập thông báo Android, KOVA nhận diện một số khoản thanh toán ngay trên thiết bị. Bạn tự kiểm tra và xác nhận từng đề xuất.",
     "faqEstimateQ": "Các dự báo và số tiền lương ròng có được đảm bảo không?",
@@ -114,7 +114,7 @@
     "navigation": "Điều hướng chính",
     "pageTitle": "KOVA — tài chính ở một nơi",
     "faqFreeQ": "KOVA có miễn phí không?",
-    "faqFreeA": "Có. Các tính năng quản lý tài chính hằng ngày cơ bản, sao lưu và xuất dữ liệu đều miễn phí, không cần tài khoản KOVA. KOVA Premium tùy chọn (còn được gọi là Pro) cung cấp các công cụ cục bộ nâng cao. Khi gói đăng ký kết thúc, bạn vẫn có thể truy cập dữ liệu đã lưu, các tính năng cơ bản, sao lưu và xuất dữ liệu thông thường.",
+    "faqFreeA": "Có. Các tính năng quản lý tài chính hằng ngày cơ bản, sao lưu và xuất dữ liệu đều miễn phí, không cần tài khoản KOVA. KOVA Premium tùy chọn (còn được gọi là Pro) cung cấp các công cụ cục bộ nâng cao. Khi gói đăng ký kết thúc, bạn vẫn có thể truy cập dữ liệu đã lưu, các tính năng cơ bản, sao lưu và xuất dữ liệu thông thường. Gói Free bao gồm tỷ giá hối đoái và cho phép bạn tham gia một gia đình. Bạn cần KOVA Pro để tạo nhóm, tham gia thêm nhóm hoặc nhận quyền sở hữu nhóm. Khi gói hết hạn, tư cách thành viên, vai trò và nội dung đang chia sẻ vẫn được giữ nguyên.",
     "tourNote": "Các màn hình thật của ứng dụng với dữ liệu hư cấu. Bản xem trước chỉ hỗ trợ một số thao tác chuyển màn hình và không lưu dữ liệu.",
     "tourChapters": "Chọn màn hình tham quan",
     "factAndroid": "Android 7.0+",
@@ -137,7 +137,7 @@
     "aboutGoalsCopy": "Đặt giới hạn cho từng danh mục. Kiểm tra số tiền đã dùng và còn lại trong kỳ hiện tại.",
     "aboutIncomeTitle": "Ghi chép giờ làm",
     "aboutIncomeCopy": "Pro · Ghi giờ làm và mức lương để ước tính thu nhập. Số tiền ước tính có thể khác với lương thực tế.",
-    "aboutPrivacy": "Dữ liệu tài chính lưu trên thiết bị của bạn. Không cần tài khoản đám mây KOVA hoặc đăng ký tài khoản. Google Play xác minh giao dịch mua và khôi phục quyền truy cập Premium, nhưng không khôi phục hoặc đồng bộ dữ liệu tài chính. Premium áp dụng cho các hồ sơ cục bộ trong lần cài đặt này. Cài đặt lại hoặc dùng thiết bị khác cần xác minh giao dịch mua riêng. Quản lý gói đăng ký trong Google Play.",
+    "aboutPrivacy": "KOVA lưu dữ liệu ngay trên thiết bị của bạn, không cần tài khoản đám mây KOVA, không có quảng cáo, phân tích hành vi sử dụng hay kết nối ngân hàng. Google Play xác minh các giao dịch mua trực tuyến, kể cả khi bạn mở lại ứng dụng. Theo mặc định, dữ liệu của bạn được lưu trên thiết bị. Bạn chọn nội dung chia sẻ với các thiết bị khác hoặc thành viên gia đình.",
     "aboutAction": "Mở bản xem trước các màn hình",
     "gmailCompose": "Soạn thư trong Gmail",
     "followLaunch": "Tham gia thử nghiệm alpha",
@@ -151,14 +151,14 @@
     "planFreeCopy": "Ghi lại hàng ngày và kiểm soát dữ liệu của riêng bạn. Khi được cấp quyền tùy chọn truy cập thông báo Android, KOVA nhận diện một số khoản thanh toán ngay trên thiết bị. Bạn tự kiểm tra và xác nhận từng đề xuất.",
     "planFreeOne": "Tài khoản, giao dịch và danh mục",
     "planFreeTwo": "Ngân sách · Bàn thắng · Thanh toán định kỳ · Ghi chú · Các khoản nợ",
-    "planFreeThree": "Mã hóa, sao lưu và xuất dữ liệu",
+    "planFreeThree": "Mã hóa, sao lưu và xuất dữ liệu · Tỷ giá hối đoái và quyền tham gia một gia đình",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "Đăng ký tùy chọn cho các công cụ cục bộ nâng cao. Tài chính hàng ngày, hồ sơ và bản sao lưu của bạn vẫn miễn phí. Không cần tài khoản KOVA.",
-    "planPremiumOne": "Công việc & Thu nhập · Lịch tài chính",
+    "planPremiumOne": "Công việc & Thu nhập · Lịch tài chính · Tạo gia đình, tham gia thêm gia đình hoặc nhận quyền sở hữu",
     "planPremiumTwo": "Báo cáo · Dự báo · Điểm KOVA · Giá trị ròng",
     "planPremiumThree": "OCR biên nhận địa phương · Trung tâm thuế · Kho tiền · Lập kế hoạch cuộc sống · Lịch sử giá",
     "plansNote": "KOVA Premium · Thời gian dùng thử chỉ bắt đầu sau khi bạn xác nhận mua ưu đãi đủ điều kiện trong Google Play. Miễn phí 30 ngày, sau đó giá Google Play hiển thị trước khi mua (Thanh toán hàng tháng / Thanh toán mỗi năm một lần). Tự động gia hạn nếu không hủy trước khi hết dùng thử. Google Play xác định điều kiện áp dụng.",
-    "plansDetails": "Đọc bản dự thảo đăng ký",
+    "plansDetails": "Đọc điều khoản đăng ký",
     "closingKicker": "KOVA · Android",
     "closingTitle": "Thử nghiệm alpha kín của KOVA",
     "closingCopy": "Mở liên kết thử nghiệm Google Play bằng tài khoản có quyền truy cập. Nếu không tham gia được, hãy gửi email đến contact@kovacompass.app, ghi rõ địa chỉ email dùng trên Google Play. Không gửi mật khẩu hoặc dữ liệu tài chính. Ứng dụng chưa được phát hành công khai.",
@@ -180,7 +180,7 @@
     "wearKicker": "Wear OS",
     "wearTitle": "KOVA trên đồng hồ",
     "wearOverview": "Xem số dư ở giữa mặt đồng hồ và tỷ trọng từng danh mục xung quanh. Bạn cũng có thể theo dõi các mục tiêu và hạn mức chi tiêu đã đặt trên điện thoại.",
-    "wearActions": "Nhập khoản chi hoặc khoản thu trên đồng hồ; điện thoại sẽ xác nhận khi đã lưu. Bạn có thể đánh dấu món đã mua, việc đã làm hoặc ghi nhận lúc bắt đầu và kết thúc ca làm với Premium.",
+    "wearActions": "Nhập khoản chi hoặc khoản thu trên đồng hồ; điện thoại sẽ xác nhận khi đã lưu. Bạn có thể đánh dấu món đã mua, việc đã làm hoặc ghi nhận lúc bắt đầu và kết thúc ca làm với Premium. Trên đồng hồ đã ghép đôi, bạn cũng có thể xem số dư, mục tiêu và danh sách được chia sẻ trong gia đình. Các màn hình gia đình chỉ cho phép xem.",
     "wearAppearance": "Dùng dải màu của điện thoại hoặc chọn riêng hai màu cho đồng hồ. Chế độ sáng, tối tuân theo cài đặt Wear OS.",
     "wearAvailability": "Đây là bản xem trước đang được phát triển. Đợt thử nghiệm kín trên Google Play chỉ dành cho điện thoại. Bản đồng hồ chưa mở tải công khai.",
     "wearMoreScreens": "Xem thêm",
@@ -304,7 +304,7 @@
       "label": "Tình trạng dự án",
       "title": "Thử nghiệm alpha kín của KOVA",
       "intro": "Đợt thử nghiệm alpha kín của KOVA trên Google Play dành cho điện thoại và chỉ mở cho các tài khoản đã được duyệt. Ứng dụng chưa được phát hành công khai.",
-      "badge": "2026-12-04 · Phiên bản đang phát triển 1.0.9.0.2.0 (17)",
+      "badge": "2026-12-16 · Phiên bản đang phát triển 1.0.9.0.3.0 (27)",
       "cards": [
         [
           "Bản phát hành đầu tiên mang lại điều gì",
@@ -315,8 +315,8 @@
           "Chúng tôi đang tinh chỉnh ứng dụng và kiểm tra tính tương thích, khả năng truy cập và luồng đăng ký. Các thử nghiệm mua và khôi phục chọn lọc đã chạy nhưng bản phát hành công khai hoàn chỉnh vẫn đang được chuẩn bị."
         ],
         [
-          "Tài chính của bạn vẫn ở địa phương",
-          "KOVA lưu trữ hồ sơ tài chính trên điện thoại của bạn. Google Play xử lý riêng các kiểm tra mua, khôi phục và truy cập đăng ký tùy chọn. Không có đồng bộ hóa đám mây tài chính hoặc kết nối ngân hàng được cung cấp. Khi được cấp quyền tùy chọn truy cập thông báo Android, KOVA nhận diện một số khoản thanh toán ngay trên thiết bị. Bạn tự kiểm tra và xác nhận từng đề xuất."
+          "Chia sẻ trong gia đình và tỷ giá hối đoái",
+          "Gói Free bao gồm tỷ giá hối đoái và cho phép bạn tham gia một gia đình. Bạn cần KOVA Pro để tạo nhóm, tham gia thêm nhóm hoặc nhận quyền sở hữu nhóm. Khi gói hết hạn, tư cách thành viên, vai trò và nội dung đang chia sẻ vẫn được giữ nguyên. Theo mặc định, dữ liệu của bạn được lưu trên thiết bị. Bạn chọn nội dung chia sẻ với các thiết bị khác hoặc thành viên gia đình."
         ],
         [
           "Thử nghiệm alpha kín của KOVA",
@@ -324,7 +324,7 @@
         ],
         [
           "KOVA trên đồng hồ",
-          "Đây là bản xem trước đang được phát triển. Đợt thử nghiệm kín trên Google Play chỉ dành cho điện thoại. Bản đồng hồ chưa mở tải công khai."
+          "Đây là bản xem trước đang được phát triển. Đợt thử nghiệm kín trên Google Play chỉ dành cho điện thoại. Bản đồng hồ chưa mở tải công khai. Trên đồng hồ đã ghép đôi, bạn cũng có thể xem số dư, mục tiêu và danh sách được chia sẻ trong gia đình. Các màn hình gia đình chỉ cho phép xem."
         ]
       ],
       "note": "KOVA Development là thương hiệu của dự án. Ứng dụng này chưa được cung cấp rộng rãi; kết quả thử nghiệm không được coi là phê duyệt bán hàng công khai.",
@@ -362,6 +362,10 @@
           "Lập kế hoạch cuộc sống · Pro. Lịch sử giá · Pro. Vault · Pro. Premium gồm công việc và thu nhập, lịch tài chính, mọi báo cáo, quét hóa đơn và trung tâm thuế. Ghi chép cơ bản, ghi chú, mã hóa, sao lưu, khôi phục và xuất dữ liệu vẫn miễn phí. Một số công cụ cần đủ lịch sử tài chính. Tính thuế chỉ áp dụng cho quốc gia và năm thuế được hỗ trợ. Premium không thêm đồng bộ đám mây."
         ],
         [
+          "Chia sẻ trong gia đình và tỷ giá hối đoái",
+          "Gói Free bao gồm tỷ giá hối đoái và cho phép bạn tham gia một gia đình. Bạn cần KOVA Pro để tạo nhóm, tham gia thêm nhóm hoặc nhận quyền sở hữu nhóm. Khi gói hết hạn, tư cách thành viên, vai trò và nội dung đang chia sẻ vẫn được giữ nguyên."
+        ],
+        [
           "Chuẩn bị cho Google Play",
           "Hoàn thành các bước kiểm tra phát hành, thông tin đăng ký và tài liệu còn lại. Xác nhận giá và danh sách cửa hàng trước khi có sẵn rộng rãi."
         ],
@@ -388,12 +392,24 @@
     "security": {
       "label": "Quyền riêng tư và bảo mật",
       "title": "Dữ liệu tài chính trên thiết bị của bạn.",
-      "intro": "Chúng tôi nỗ lực làm cho KOVA an toàn nhất có thể. Hồ sơ tài chính vẫn còn trên điện thoại của bạn. Các giao dịch mua tùy chọn trên Play và trang web này có các luồng dữ liệu riêng biệt, được giải thích bên dưới.",
+      "intro": "Theo mặc định, dữ liệu của bạn được lưu trên thiết bị. Bạn chọn nội dung chia sẻ với các thiết bị khác hoặc thành viên gia đình. KOVA lưu dữ liệu ngay trên thiết bị của bạn, không cần tài khoản đám mây KOVA, không có quảng cáo, phân tích hành vi sử dụng hay kết nối ngân hàng. Google Play xác minh các giao dịch mua trực tuyến, kể cả khi bạn mở lại ứng dụng.",
       "badge": "Tài chính địa phương · mua sắm tùy chọn riêng biệt",
       "cards": [
         [
           "Dữ liệu tài chính trên thiết bị của bạn",
           "Cơ sở dữ liệu chính sử dụng SQLCipher với cách ly hồ sơ cục bộ. Bảo vệ điện thoại của bạn và mật khẩu sao lưu. Mã hóa không phải là sự đảm bảo chống lại mọi rủi ro về thiết bị, quyền truy cập hoặc mất dữ liệu."
+        ],
+        [
+          "Những gì gia đình bạn có thể xem",
+          "Chia sẻ trong gia đình. Khi bạn tạo hoặc tham gia một nhóm, tính năng tự động đồng bộ sẽ bật qua mạng Wi-Fi riêng hoặc giữa các thiết bị đã ghép đôi qua Bluetooth. Bạn có thể tắt tính năng này cho từng nhóm. Chủ sở hữu nhóm mời thành viên và phân vai trò. Thành viên hiện tại và những người tham gia sau này có thể xem tên, thông tin hồ sơ và hình ảnh được chia sẻ, cùng các mục đã chọn như số dư, giao dịch, mục tiêu, hạn mức, khoản định kỳ, ghi chú, nhiệm vụ, danh sách và tài liệu. Không có bản ghi hay tài liệu nào được chọn sẵn. Nếu có hồ sơ KOVA, tùy chọn chia sẻ tên và ảnh hồ sơ được bật theo mặc định. Bạn có thể tắt tùy chọn này và dùng biệt danh. Việc chia sẻ tên người dùng, phần giới thiệu, cấp độ và huy hiệu là tùy chọn và mặc định ở trạng thái tắt. Quy tắc theo danh mục cho phép chia sẻ giao dịch trước đây và sau này mà không hiển thị số dư tài khoản. Chủ sở hữu và người chỉnh sửa có thể đánh dấu các nhiệm vụ và mục mua sắm được chia sẻ là đã hoàn thành. Khi có sự chấp thuận riêng, tài khoản và mục tiêu được liên kết có thể phản ánh tổng số tiền theo ngày hoặc các khoản đóng góp. Người quan sát cũng có thể lưu tệp được chia sẻ. Đồng hồ tương thích đã ghép đôi có thể hiển thị bản tổng hợp của gia đình ở chế độ chỉ đọc. Hãy ngừng chia sẻ và đồng bộ dữ liệu trước khi rời nhóm. Việc rời hoặc xóa nhóm không xóa được các bản sao đã lưu và không thể cập nhật ngay các thiết bị đang ngoại tuyến."
+        ],
+        [
+          "Tỷ giá và biểu trưng trực tuyến",
+          "Tỷ giá hối đoái. KOVA có thể tự động tải các bảng tỷ giá công khai của Frankfurter và NBP qua HTTPS để quy đổi tiền tệ, vẽ biểu đồ và lập bản tổng hợp. Các nhà cung cấp thấy địa chỉ IP và thông tin kỹ thuật của yêu cầu, nhưng không thấy cặp tiền tệ bạn chọn, số tiền hay tài khoản của bạn. Tỷ giá và lịch sử tỷ giá được lưu trong bộ nhớ đệm trên thiết bị. Khi bạn yêu cầu tìm biểu trưng trực tuyến, Wikidata nhận nội dung và ngôn ngữ tìm kiếm. Hình ảnh do Wikimedia Commons cung cấp."
+        ],
+        [
+          "Đồng bộ các điện thoại của bạn",
+          "Đồng bộ giữa các điện thoại cá nhân. Chỉ ghép đôi các điện thoại của chính bạn bằng mã gồm sáu chữ số, thay đổi mỗi phút. KOVA dùng quyền INTERNET để kết nối qua mạng Wi-Fi cục bộ hoặc có thể dùng Bluetooth giữa các thiết bị đã ghép đôi nếu bạn cho phép. Dữ liệu được mã hóa và trao đổi trực tiếp, không qua máy chủ KOVA. Hai điện thoại chỉ hợp nhất những nhóm dữ liệu được chọn trên cả hai thiết bị: tài chính (bao gồm các khoản thanh toán được phát hiện), ghi chú, danh sách, nhiệm vụ, công việc, đầu tư, kho tiền, biên lai, lịch, thuế, kế hoạch, tiến độ hoặc tùy chọn. Hình ảnh và tệp nhúng được chuyển cùng bản ghi. Bạn cần chọn riêng các tệp bên ngoài. Mã PIN của ứng dụng, khóa cài đặt, quyền đã cấp và quyền sử dụng Premium không được chuyển. Tính năng đồng bộ liên tục mặc định được tắt. Khi bật trên cả hai điện thoại, tính năng này có thể đồng bộ cả thao tác chỉnh sửa và xóa ở chế độ nền mà không cần mã mới. Cả hai điện thoại đều lưu dữ liệu ghép đôi và đối chiếu ngay trên thiết bị. Thao tác hoàn tác dùng bản sao cục bộ đã mã hóa và chỉ ảnh hưởng đến điện thoại này. Ngắt kết nối không xóa bản sao trên điện thoại kia."
         ],
         [
           "Tùy chọn Premium đến Google Play",
@@ -422,7 +438,7 @@
       ],
       "actions": [
         [
-          "Dự thảo quyền riêng tư của ứng dụng",
+          "Chính sách quyền riêng tư của ứng dụng",
           "privacy.html"
         ],
         [
@@ -438,12 +454,16 @@
     "updates": {
       "label": "Cập nhật",
       "title": "Thay đổi trong ứng dụng",
-      "intro": "Bạn có thể đặt thời hạn cho mục tiêu thu nhập và hạn mức chi tiêu hoặc để không thời hạn. Nếu không đặt thời hạn, tiến độ sẽ không về 0 khi sang tháng mới. Lọc phần tổng quan theo tài khoản. Chọn tài khoản và danh mục trong tiện ích nhập nhanh để ghi giao dịch ngay từ màn hình chính.",
-      "badge": "2026-12-04 · Phiên bản đang phát triển 1.0.9.0.2.0 (17)",
+      "intro": "Chia sẻ danh sách mua sắm hoặc các khoản chi bạn chọn với gia đình. So sánh các loại tiền, xem biểu đồ 7, 30 hoặc 90 ngày và ghi nhận giao dịch chuyển tiền với cả số tiền gửi và số tiền nhận.",
+      "badge": "2026-12-16 · Phiên bản đang phát triển 1.0.9.0.3.0 (27)",
       "cards": [
         [
+          "2026-12-16 · Phiên bản đang phát triển 1.0.9.0.3.0 (27)",
+          "Chọn ảnh chân dung hoặc tạo ảnh đại diện. Trong mục Ngoại hình, bạn có thể điều chỉnh hiệu ứng chuyển động hoặc tắt trang trí theo mùa. Gói Free bao gồm tỷ giá hối đoái và cho phép bạn tham gia một gia đình. Bạn cần KOVA Pro để tạo nhóm, tham gia thêm nhóm hoặc nhận quyền sở hữu nhóm. Khi gói hết hạn, tư cách thành viên, vai trò và nội dung đang chia sẻ vẫn được giữ nguyên."
+        ],
+        [
           "2026-12-04 · Phiên bản đang phát triển 1.0.9.0.2.0 (17)",
-          "KOVA trên đồng hồ · Nhập khoản chi hoặc khoản thu trên đồng hồ; điện thoại sẽ xác nhận khi đã lưu. Bạn có thể đánh dấu món đã mua, việc đã làm hoặc ghi nhận lúc bắt đầu và kết thúc ca làm với Premium. Dùng dải màu của điện thoại hoặc chọn riêng hai màu cho đồng hồ. Chế độ sáng, tối tuân theo cài đặt Wear OS. Đây là bản xem trước đang được phát triển. Đợt thử nghiệm kín trên Google Play chỉ dành cho điện thoại. Bản đồng hồ chưa mở tải công khai."
+          "KOVA trên đồng hồ · Nhập khoản chi hoặc khoản thu trên đồng hồ; điện thoại sẽ xác nhận khi đã lưu. Bạn có thể đánh dấu món đã mua, việc đã làm hoặc ghi nhận lúc bắt đầu và kết thúc ca làm với Premium. Dùng dải màu của điện thoại hoặc chọn riêng hai màu cho đồng hồ. Chế độ sáng, tối tuân theo cài đặt Wear OS. Đây là bản xem trước đang được phát triển. Đợt thử nghiệm kín trên Google Play chỉ dành cho điện thoại. Bản đồng hồ chưa mở tải công khai. Bạn có thể đặt thời hạn cho mục tiêu thu nhập và hạn mức chi tiêu hoặc để không thời hạn. Nếu không đặt thời hạn, tiến độ sẽ không về 0 khi sang tháng mới. Lọc phần tổng quan theo tài khoản. Chọn tài khoản và danh mục trong tiện ích nhập nhanh để ghi giao dịch ngay từ màn hình chính."
         ],
         [
           "2026-12-01 · Phiên bản đang phát triển 1.0.9.0.2.0 (16)",
@@ -502,7 +522,7 @@
       "cards": [
         [
           "Dự án và nhà xuất bản",
-          "KOVA: Money & Budget được phát triển dưới thương hiệu KOVA Development. Nhà xuất bản được xác nhận là Vadyslav Konohrai, một cá nhân ở Ba Lan. Thương hiệu không phải là lời tuyên bố của một công ty đã đăng ký riêng biệt."
+          "KOVA: Money & Budget được phát triển dưới thương hiệu KOVA Development. Nhà xuất bản được xác nhận là Vladyslav Konohrai, một cá nhân ở Ba Lan. Thương hiệu không phải là lời tuyên bố của một công ty đã đăng ký riêng biệt."
         ],
         [
           "Hỗ trợ và quyền riêng tư",
@@ -517,7 +537,7 @@
           "Bản phát hành Android với đế miễn phí và Premium tùy chọn đang được chuẩn bị. Tải xuống và bán hàng công khai chưa có sẵn. Theo dõi Instagram để biết tin tức ra mắt; chúng tôi chưa công bố ngày phát hành."
         ]
       ],
-      "note": "Không bao giờ gửi mật khẩu, khóa mã hóa hoặc hồ sơ tài chính thực. Các tài liệu ứng dụng vẫn là bản nháp đang chờ phê duyệt cuối cùng.",
+      "note": "Không bao giờ gửi mật khẩu, khóa mã hóa hoặc hồ sơ tài chính thực. Nhà phát hành: Vladyslav Konohrai, Ba Lan · contact@kovacompass.app",
       "actions": [
         [
           "Tham gia thử nghiệm alpha",
@@ -540,12 +560,16 @@
     "delete-account": {
       "label": "Dữ liệu của bạn",
       "title": "Xuất và xóa dữ liệu cục bộ.",
-      "intro": "Hồ sơ tài chính của bạn vẫn còn trên điện thoại của bạn; nó tách biệt với tài khoản hoặc đăng ký Google Play. Bạn kiểm soát các bản ghi cục bộ, sao lưu và xuất.",
-      "badge": "Không có tài khoản trực tuyến hoặc đồng bộ hóa",
+      "intro": "Hồ sơ cục bộ của bạn tách biệt với tài khoản Google Play. Hãy lưu một bản sao lưu riêng trước khi đồng bộ hoặc xóa dữ liệu.",
+      "badge": "Mã hóa cục bộ",
       "cards": [
         [
           "Lưu những gì bạn cần trước tiên",
           "Trong cài đặt dữ liệu, hãy sử dụng tính năng xuất bản ghi được hỗ trợ được mã hóa thủ công và chọn đích đến. Giữ mật khẩu. Đây là bản xuất một phần, không phải bản sao của mọi cài đặt, khóa và tệp cài đặt."
+        ],
+        [
+          "Trước khi ngắt kết nối",
+          "Trước khi rời nhóm, hãy ngừng chia sẻ các mục và đồng bộ với từng người nhận. Tắt tính năng đồng bộ liên tục trên cả hai điện thoại. Tệp đã lưu, bản sao ngoại tuyến và dữ liệu đã nhận có thể vẫn còn. Xóa dữ liệu trên điện thoại này không xóa dữ liệu trên điện thoại kia."
         ],
         [
           "Xóa dữ liệu cục bộ",
@@ -596,7 +620,7 @@
   "legal": {
     "language": "Ngôn ngữ",
     "back": "Trang chủ",
-    "source": "Bản dự thảo tài liệu trước đây trên trang web",
+    "source": "Tài liệu cho đợt thử nghiệm alpha kín",
     "loading": "Đang tải tài liệu…",
     "error": "Không thể tải tài liệu.",
     "privacy": "Quyền riêng tư",
@@ -605,7 +629,7 @@
     "analyticsTitle": "Quyền riêng tư trên trang web này",
     "analyticsCopy": "Phân tích trang web và cookie phân tích đã tắt. Trang có thể ghi nhớ ngôn ngữ nhưng không truy cập được hồ sơ tài chính trong ứng dụng. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. Trình phát YouTube chỉ kết nối với Google sau khi bạn nhấn nút. Sau đó, YouTube có thể sử dụng cookie hoặc lưu dữ liệu trong trình duyệt của bạn."
   },
-  "review": "KOVA · DRAFT · Đang chờ xác nhận của chủ sở hữu trước khi xuất bản. Phạm vi Free và Pro, đăng ký và hủy Google Play, giới hạn beta và quyền của bạn.",
+  "review": "17 tháng 12 năm 2026 · Áp dụng từ khi công bố, không có hiệu lực hồi tố.",
   "seo": {
     "titles": {
       "404": "Không tìm thấy trang — KOVA",
@@ -617,7 +641,7 @@
       "contact": "Liên hệ KOVA — Hỗ trợ ứng dụng & Câu hỏi",
       "delete-account": "KOVA — Xóa dữ liệu và hồ sơ cục bộ",
       "privacy": "KOVA Chính sách quyền riêng tư — Ứng dụng và trang web",
-      "terms": "Điều khoản KOVA Free & Premium — Bản nháp",
+      "terms": "Điều khoản của KOVA Free và Premium",
       "cookies": "KOVA — Tính năng phân tích đã tắt."
     },
     "descriptions": {
@@ -626,11 +650,11 @@
       "status": "Thử nghiệm alpha kín của KOVA trên Google Play — chỉ tài khoản được phê duyệt mới có quyền truy cập. Ứng dụng chưa được phát hành công khai.",
       "roadmap": "Thực hiện theo quá trình chuẩn bị phát hành Android của KOVA: cơ sở cục bộ miễn phí, Premium tùy chọn, kiểm tra lần cuối và Google Play. Không có ngày ra mắt chưa được xác nhận.",
       "updates": "Cập nhật dự án KOVA: tài chính Android ngoại tuyến, màn hình ứng dụng xác thực, xuất dữ liệu và tiến tới bản phát hành công khai đầu tiên.",
-      "security": "Dữ liệu tài chính ở lại trên điện thoại của bạn. Tìm hiểu cách KOVA bảo vệ dữ liệu cục bộ. Phân tích website và cookie phân tích đã tắt.",
+      "security": "KOVA: Theo mặc định, dữ liệu của bạn được lưu trên thiết bị. Bạn chọn nội dung chia sẻ với các thiết bị khác hoặc thành viên gia đình.",
       "contact": "Liên hệ KOVA theo số contact@kovacompass.app nếu có câu hỏi về ứng dụng, báo cáo sự cố và yêu cầu về quyền riêng tư. Vui lòng không gửi dữ liệu tài chính.",
       "delete-account": "Quản lý và xóa dữ liệu, hồ sơ và xuất KOVA cục bộ. Việc gia hạn Premium được quản lý riêng trong Google Play; gỡ cài đặt không hủy nó.",
-      "privacy": "Dự thảo chính sách quyền riêng tư KOVA: dữ liệu cục bộ, xuất dữ liệu và liên hệ. Phân tích website đã tắt. Tài liệu đang được xem xét.",
-      "terms": "Các điều khoản dự thảo của KOVA Free và Premium: tính năng cục bộ, đăng ký tùy chọn, mua và khôi phục Google Play, sao lưu và giới hạn ước tính.",
+      "privacy": "Quyền riêng tư của KOVA: dữ liệu cục bộ, chia sẻ, đồng bộ thiết bị, xuất dữ liệu và liên hệ. Tính năng phân tích trang web đã tắt.",
+      "terms": "Điều khoản KOVA Free và Premium: tính năng cục bộ, gói đăng ký tùy chọn, mua và khôi phục qua Google Play, sao lưu và giới hạn của số liệu ước tính.",
       "cookies": "KOVA: Trang web không chạy Google Analytics hoặc cookie phân tích, ngay cả khi bạn đã đồng ý trước đó."
     }
   },
@@ -640,7 +664,40 @@
     "contents": "Nội dung",
     "publicAddress": "Địa chỉ EN công khai:",
     "language": "Ngôn ngữ trang web",
-    "pendingDecision": "Đang chờ xác nhận của chủ sở hữu trước khi xuất bản"
+    "pendingDecision": "Thông tin"
   },
-  "cookies": "<section data-doc-lang=\"vi\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Tính năng phân tích đã tắt.</h1><p>Trang web không chạy Google Analytics hoặc cookie phân tích, ngay cả khi bạn đã đồng ý trước đó.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Chúng tôi ghi nhớ ngôn ngữ bạn chọn. Cookie kỹ thuật cũng có thể ghi nhớ rằng tính năng phân tích đã tắt.</p><p data-theme-preference-disclosure>Nếu bạn tự chọn chế độ sáng hoặc tối, tùy chọn đó được lưu cục bộ trong trình duyệt. Chế độ tự động không lưu tùy chọn giao diện.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Cookie phân tích cũ được xóa vào lần truy cập tiếp theo. Việc này không xóa dữ liệu đã gửi cho Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>Trình phát YouTube chỉ kết nối với Google sau khi bạn nhấn nút. Sau đó, YouTube có thể sử dụng cookie hoặc lưu dữ liệu trong trình duyệt của bạn.</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=vi\" data-shell-label=\"privacy\">Chính sách bảo mật</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>"
+  "cookies": "<section data-doc-lang=\"vi\" data-document-title=\"Cookies — KOVA\" hidden><div class=\"document-hero\"><p class=\"workspace-kicker\">Cookies</p><h1>Tính năng phân tích đã tắt.</h1><p>Trang web không chạy Google Analytics hoặc cookie phân tích, ngay cả khi bạn đã đồng ý trước đó.</p><div class=\"document-meta\"><span class=\"document-chip\">2026-10-26</span></div></div><div class=\"document-grid-main\"><article class=\"document-card\"><h2>Cookies</h2><p>Chúng tôi ghi nhớ ngôn ngữ bạn chọn. Cookie kỹ thuật cũng có thể ghi nhớ rằng tính năng phân tích đã tắt.</p><p data-theme-preference-disclosure>Nếu bạn tự chọn chế độ sáng hoặc tối, tùy chọn đó được lưu cục bộ trong trình duyệt. Chế độ tự động không lưu tùy chọn giao diện.</p><p><code>kova_site_language</code>, <code>localStorage</code>, <code>kova_site_theme</code>, <code>kova_cookie_consent_v2</code></p></article><article class=\"document-card\"><h2>Google Analytics</h2><p>Cookie phân tích cũ được xóa vào lần truy cập tiếp theo. Việc này không xóa dữ liệu đã gửi cho Google.</p><p><code>_ga</code>, <code>_ga_2LE3GWYDZM</code>, <code>kova_analytics_*</code></p></article><article class=\"document-card\" data-youtube-privacy-disclosure><h2>YouTube</h2><p>Trình phát YouTube chỉ kết nối với Google sau khi bạn nhấn nút. Sau đó, YouTube có thể sử dụng cookie hoặc lưu dữ liệu trong trình duyệt của bạn.</p></article><article class=\"document-card wide\"><h2>KOVA</h2><p><a href=\"privacy.html?lang=vi\" data-shell-label=\"privacy\">Chính sách bảo mật</a></p><p><a href=\"mailto:contact@kovacompass.app\">contact@kovacompass.app</a></p></article></div></section>",
+  "productNotes": {
+    "intro": "KOVA hỗ trợ chia sẻ với thiết bị ở gần, đồng bộ giữa các thiết bị, xem tỷ giá trực tuyến và tìm biểu trưng nếu bạn muốn. Các tài liệu này áp dụng từ khi công bố.",
+    "privacy": [
+      [
+        "Những gì gia đình bạn có thể xem",
+        "Theo mặc định, dữ liệu của bạn được lưu trên thiết bị. Bạn chọn nội dung chia sẻ với các thiết bị khác hoặc thành viên gia đình.",
+        "Trước khi rời nhóm, hãy ngừng chia sẻ các mục và đồng bộ với từng người nhận. Tắt tính năng đồng bộ liên tục trên cả hai điện thoại. Tệp đã lưu, bản sao ngoại tuyến và dữ liệu đã nhận có thể vẫn còn. Xóa dữ liệu trên điện thoại này không xóa dữ liệu trên điện thoại kia."
+      ],
+      [
+        "Tỷ giá và biểu trưng trực tuyến",
+        "Tỷ giá hối đoái. KOVA có thể tự động tải các bảng tỷ giá công khai của Frankfurter và NBP qua HTTPS để quy đổi tiền tệ, vẽ biểu đồ và lập bản tổng hợp. Các nhà cung cấp thấy địa chỉ IP và thông tin kỹ thuật của yêu cầu, nhưng không thấy cặp tiền tệ bạn chọn, số tiền hay tài khoản của bạn. Tỷ giá và lịch sử tỷ giá được lưu trong bộ nhớ đệm trên thiết bị.",
+        "Khi bạn yêu cầu tìm biểu trưng trực tuyến, Wikidata nhận nội dung và ngôn ngữ tìm kiếm. Hình ảnh do Wikimedia Commons cung cấp."
+      ],
+      [
+        "Đồng bộ các điện thoại của bạn",
+        "Hồ sơ cục bộ của bạn tách biệt với tài khoản Google Play. Hãy lưu một bản sao lưu riêng trước khi đồng bộ hoặc xóa dữ liệu.",
+        "Tính năng đồng bộ liên tục mặc định được tắt. Khi bật trên cả hai điện thoại, tính năng này có thể đồng bộ cả thao tác chỉnh sửa và xóa ở chế độ nền mà không cần mã mới. Cả hai điện thoại đều lưu dữ liệu ghép đôi và đối chiếu ngay trên thiết bị. Thao tác hoàn tác dùng bản sao cục bộ đã mã hóa và chỉ ảnh hưởng đến điện thoại này. Ngắt kết nối không xóa bản sao trên điện thoại kia."
+      ]
+    ],
+    "terms": [
+      [
+        "Chia sẻ trong gia đình và tỷ giá hối đoái",
+        "Gói Free bao gồm tỷ giá hối đoái và cho phép bạn tham gia một gia đình. Bạn cần KOVA Pro để tạo nhóm, tham gia thêm nhóm hoặc nhận quyền sở hữu nhóm. Khi gói hết hạn, tư cách thành viên, vai trò và nội dung đang chia sẻ vẫn được giữ nguyên.",
+        "KOVA không thực hiện giao dịch đổi tiền. Việc thay đổi loại tiền hiển thị không làm thay đổi giao dịch gốc. Các bản tổng hợp có thể sử dụng tỷ giá được tải tự động. Hãy kiểm tra nguồn và ngày áp dụng: tỷ giá trong bộ nhớ đệm có thể đã cũ và việc thiếu tỷ giá không có nghĩa là tỷ giá bằng 0. Trước khi ghi nhận giao dịch chuyển tiền, hãy kiểm tra tỷ giá thực tế hoặc cả hai số tiền.",
+        "Khi đổi loại tiền của tài khoản, bạn có thể giữ nguyên giá trị số hoặc quy đổi số dư theo tỷ giá đã xác nhận. Các bản ghi cũ vẫn dùng loại tiền ban đầu và được lưu trong kho lưu trữ có số dư bằng 0, không tính vào tổng số dư. Tỷ giá về sau không làm thay đổi các giao dịch chuyển tiền đã ghi nhận."
+      ],
+      [
+        "Trước khi ngắt kết nối",
+        "Trước khi rời nhóm, hãy ngừng chia sẻ các mục và đồng bộ với từng người nhận. Tắt tính năng đồng bộ liên tục trên cả hai điện thoại. Tệp đã lưu, bản sao ngoại tuyến và dữ liệu đã nhận có thể vẫn còn. Xóa dữ liệu trên điện thoại này không xóa dữ liệu trên điện thoại kia.",
+        "Sau khi Google Play xác minh giao dịch mua, bạn có thể dùng Pro khi ngoại tuyến trong tối đa 48 giờ. Khi khởi động lại điện thoại hoặc chỉnh giờ, bạn có thể cần xác minh lại. Bạn vẫn truy cập được dữ liệu và các công cụ cơ bản."
+      ]
+    ]
+  }
 }

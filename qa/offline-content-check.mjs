@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import vm from 'node:vm';
+import {checkPublicText,revision} from './alpha-documents.mjs';
 const read=async path=>readFile(new URL('../'+path,import.meta.url),'utf8');
 const renderer=await read('legal-document.js');
 const context={};
@@ -13,11 +14,11 @@ for(const lang of ['pl','en','ru'])for(const kind of ['privacy-policy','terms-of
   const opposite=kind==='privacy-policy'?'terms':'privacy';
   assert.ok(rendered.includes(`href="${opposite}.html?lang=${lang}"`));
   assert.equal((rendered.match(/<h2 /g)||[]).length,(source.match(/^## /gm)||[]).length);
-  assert.ok(rendered.includes('Vadyslav Konohrai'));
+  assert.ok(rendered.includes('Vladyslav Konohrai'));
   assert.ok(rendered.includes('contact@kovacompass.app'));
-  assert.ok(source.includes('OWNER_INPUT_REQUIRED'),'Do not silently approve missing legal facts');
-  assert.ok(rendered.includes('Pending owner confirmation before publication'));
-  assert.ok(!rendered.includes('OWNER_INPUT_REQUIRED'),'Show readable pending status');
+  checkPublicText(source,kind+'-'+lang+'.md');
+  checkPublicText(rendered,kind+'-'+lang+'.html');
+  assert.ok(rendered.includes(revision),'Alpha revision must survive rendering');
   checked++;
 }
 assert.ok(!context.inline('[bad](javascript:evil)').includes('href="javascript:'));

@@ -54,11 +54,28 @@ async function open(p,page,lang,scripts=true,hash=''){
 }
 async function screenshot(p,name,selector){
   const path=resolve(root,out,name+'.png');
+  // Content can be interactive while the decorative home overlay is still visible.
+  await p.locator('.kova-loading').waitFor({state:'hidden',timeout:6500});
   if(selector)await p.evaluate(selector=>{document.activeElement?.blur();const target=document.querySelector(selector);const header=document.querySelector('.public-header')?.getBoundingClientRect().height||0;window.scrollTo({top:window.scrollY+target.getBoundingClientRect().top-header-14,behavior:'instant'});},selector);
   await delay(80);await p.screenshot({path,animations:'disabled'});
   screenshots.push(out+'/'+name+'.png');
 }
 async function pageState(p,page,lang,width,scripts=true){
+  if(page==='privacy'||page==='terms'){
+    const notes=p.locator('[data-product-notes]');
+    assert.ok(await notes.isVisible(),page+'/'+lang+': product update visible above archived text');
+    const text=await notes.textContent();
+    assert.ok(text.includes('2026-12-16') && (page==='privacy'
+      ? text.includes('Frankfurter') && text.includes('NBP')
+      : text.includes('KOVA Pro')),page+'/'+lang+': current product disclosures');
+    if(scripts){
+      const summary=notes.locator('summary').first();
+      await summary.click();
+      assert.ok(await notes.locator('p').nth(1).isVisible(),page+'/'+lang+': disclosure opens');
+      await summary.click();
+      await p.evaluate(()=>scrollTo(0,0));
+    }
+  }
   const state=await p.evaluate(()=>{
     const visible=n=>n.getClientRects().length&&getComputedStyle(n).visibility!=='hidden'&&!n.closest('[hidden]');
     const root=document.documentElement,w=root.clientWidth;

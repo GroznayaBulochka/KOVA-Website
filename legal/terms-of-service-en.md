@@ -1,10 +1,10 @@
-# KOVA Terms — LOCAL FREEMIUM V1 — DRAFT
+# KOVA Terms
 
-Document revision: 2026-10-27. Updated: 27 October 2026. Publisher: Vadyslav Konohrai, private individual, Poland. Support/complaints contact: contact@kovacompass.app.
+**Document revision:** 2026-12-17
 
-Status: DRAFT — awaiting final approval once the identified facts are completed. The preparation date is not an electronic signature, evidence of publication or retroactive application of new terms. Effective date following approval and disclosure to users: [OWNER_INPUT_REQUIRED].
+Vladyslav Konohrai · Poland · contact@kovacompass.app
 
-The publisher approved withholding the home address from these documents. This does not waive mandatory seller information. Before sales, a lawful solution to applicable address requirements and Google Play rules, and the seller's status, must be resolved [OWNER_INPUT_REQUIRED]. Email is not automatically a substitute for a required address. Describing the publisher as a private individual does not exempt sales from consumer law, taxes or Google Play requirements.
+Closed phone alpha · internal KOVA Wear test. This version applies from publication, without retroactive effect. The publisher is listed as a trader on Google Play.
 
 Public terms of use URL (English version): [https://kovacompass.app/terms.html?lang=en](https://kovacompass.app/terms.html?lang=en).
 
@@ -16,7 +16,9 @@ Optional one-time support (Coffee or Boost; kova_donation_coffee / kova_donation
 
 KOVA_PHONE_LOCAL_FREEMIUM_V1 · com.kova.budget
 
-Life Planner · Pro. Price History · Pro. Premium includes Work & Income, Financial Calendar, all reports, receipt scanning, Tax Center and Vault. Basic money tracking, Notes, encryption, backup, restore and data export remain free. Pro tools are hidden without Premium. After activation, analyses appear only when their data requirements are met. Tools for entering data remain available to get started. Tax calculations cover only supported countries and tax years. Premium does not add cloud sync.
+Life Planner · Pro. Price History · Pro. Premium includes Work & Income, Financial Calendar, all reports, receipt scanning, Tax Center and Vault. Basic money tracking, Notes, encryption, backup, restore and data export remain free. Some Pro actions, such as creating a family, are visible on Free but require Premium. After activation, analyses appear only when their data requirements are met. Tools for entering data remain available to get started. Tax calculations cover only supported countries and tax years. Premium does not add cloud sync.
+
+Free includes exchange rates and joining one family. Creating a group, joining additional groups or becoming an owner requires KOVA Pro. Expiry does not remove existing memberships, roles or sharing.
 
 kova_pro_subscription · monthly / yearly
 
@@ -24,11 +26,11 @@ Only an eligible offer shown by Google Play can start a trial, after you confirm
 
 Saved records remain accessible. Premium is required for new operations in this module. Backup and export remain free.
 
-Cancel renewal or manage a plan through Settings → Premium → Manage subscription, or Google Play. Uninstalling KOVA or deleting financial data does not cancel a subscription. Cancellation does not itself remove the remaining paid period; suspensions and loss of entitlement can restrict new advanced operations. Refunds are handled under applicable law and applicable Play policies; statutory remedies do not depend on the store's discretionary approval. This draft does not waive them or infer revocation from every refund.
+Cancel renewal or manage a plan through Settings → Premium → Manage subscription, or Google Play. Uninstalling KOVA or deleting financial data does not cancel a subscription. Cancellation does not itself remove the remaining paid period; suspensions and loss of entitlement can restrict new advanced operations. Refunds are handled under applicable law and applicable Play policies; statutory remedies do not depend on the store's discretionary approval. This document does not waive them or infer revocation from every refund.
 
 The owner selected client-only purchase verification with Google's public-key signature check, without a KOVA server. The app cannot reliably distinguish all expiry/refund/grace/hold/pause outcomes or show a confirmed expiry date. See Google Play for subscription dates and payment status. This version's offline access policy is at most 48 hours after a connected Play query cycle. Restarting the phone, unavailable reliable boot information or a clock discrepancy exceeding 2 minutes requires another check. Merely closing and reopening KOVA neither resets nor extends this window. This may temporarily restrict new Premium operations even during a paid period if the app cannot refresh access. Basic use, stored data and backup/export remain available. Play cache delays and modified devices are acknowledged limitations, not a claim of backend-equivalent security.
 
-Restore purchases checks Play separately from financial backup. Premium covers local profiles in the installation; lawful restore on another device is allowed without buying one subscription per local profile. No financial synchronization is provided. Financial import does not grant Premium. Existing records are not deleted or hidden by expiry. Device/connectivity/store costs are separate. Preserved future code does not promise future cloud features. Previously acquired rights require individual review and are not erased by these terms.
+Restoring purchases through Google Play does not sync financial records. Premium covers local profiles on the installation and can be restored on another eligible device. Importing data does not grant Premium. Expiry does not erase existing records. Device, network and store costs are separate. Future cloud features are not promised. Previously acquired rights remain subject to individual review.
 
 Price changes do not retroactively change the charge for an already purchased period. Check the next charge and its date in Google Play. A future price change must be communicated in accordance with applicable law and store rules, with consent where required. You can cancel renewal before the next charge. These terms are not consent to arbitrary price increases. If a purchase was charged but access was not granted, use Restore purchases with the same Play account or report the issue; buying a second subscription is not a remedy for the first.
 
@@ -42,9 +44,11 @@ KOVA is intended for people aged 13 and over, not children under 13. Worldwide d
 
 The scope includes supported financial accounts, transactions, categories, budgets, debts, goals, net worth, recurring payments, work profiles and hours, reports, calendar, notes, local statistics, OCR and manual encrypted export/import. Calculations need correct data and configuration. Missing data or an exchange rate can prevent a result; an unavailable result is not a zero balance.
 
+Payment suggestions are not bank statements: they can be missed, delayed or duplicated. Check the amount, direction and date against your bank records before saving. Reminders, including limit alerts, depend on device settings; check payment deadlines independently. Price history and simulations use recorded data, not live offers or guaranteed outcomes.
+
 The bundled catalogue offers 165 ISO 4217 currency and fund codes with defined monetary precision (0–4 decimal places), based on the list dated 17 September 2026. It is not a list of every cryptocurrency, precious metal or historical currency. Existing saved historical codes are not automatically replaced. You can search by code, name or symbol. A currency's presence does not provide an exchange rate, banking service or tax/payroll rules for its country. The catalogue is local, not continuously updated from the internet.
 
-Available interface languages are listed in Settings, with local language search. Selecting a language prepares a change; Apply saves it. Closing without applying leaves the previous language. The bundled legal documents are available offline. Additional language versions are machine-translated drafts awaiting language and legal review, not approval for publication or distribution in a country.
+Available interface languages are listed in Settings, with local language search. Selecting a language prepares a change; Apply saves it. Closing without applying leaves the previous language. The bundled legal documents are available offline. Some translations were prepared automatically. If something is unclear, email contact@kovacompass.app. The language you choose does not change your rights or the availability of the service in your country.
 
 ## 4. Financial information and OCR
 
@@ -52,7 +56,9 @@ KOVA does not operate bank accounts, hold money, execute transfers, lend, broker
 
 Reports, forecasts, tax and salary estimates are supporting calculations dependent on entries, period, configuration and assumptions. They are not personalized legal, tax or investment advice, official settlements or a guarantee of profit or payment. Check important decisions against source documents and appropriate professional advice. OCR can misread amounts, currency or dates; review them before confirmation. Saved exchange rates may be historical or absent, not live quotes. These limitations do not exclude statutory responsibility for defects.
 
-Changing the main/display currency is not a real exchange of money and does not by itself rewrite the amounts and currency codes of existing transactions. Cross-currency summaries depend on available stored rates; this edition does not automatically download exchange rates. Check the rate date and source when available. Missing or stale rates must not be treated as current quotations.
+KOVA does not exchange money. Changing the display currency preserves original transactions. Summaries can use automatically downloaded rates. Check the source and date: cached rates can be stale and missing rates are not zero. Check the actual rate or both amounts before recording a transfer.
+
+When you change an account’s currency, you can keep the number or convert a nonzero balance at a rate you confirm. Prior entries remain in their original currency in a zero-balance archive excluded from the total. For a transfer you can enter the destination amount to calculate the rate. A later quote does not rewrite a recorded transfer.
 
 ## 5. Your content and lawful use
 
@@ -60,7 +66,7 @@ You retain rights to your content. Merely storing it locally does not license th
 
 ## 6. Backup, data loss and restore
 
-No cloud service means no automatic copy held by the publisher. Make regular manual encrypted exports, especially before reinstallation, changing phones or importing. This is a partial copy of the supported scope, not the entire app. It includes supported records and embedded note images, but not preferences, installation keys, notification history, every cache and auxiliary queue, external receipt photos or file attachments. A URI or link is not file contents. Preserve external files separately.
+A manual password-protected backup includes supported records and note content, including embedded images and files. It is not a device image: it excludes installation keys, widget settings and the notification inbox. A link to a Vault attachment or receipt photo does not contain its file; keep the original separately. A separate note export (such as TXT or ZIP) or receipt PDF is not protected by the backup password. Check the contents, attachments and recipient before sharing.
 
 After confirmation, import replaces the selected profile's supported data; keep an earlier copy and check the file and destination profile. A compatible current local backup can be assigned to another installation after confirmation, not automatically adopt a cloud account or someone else's data. Loss of file, password, installation key or data can prevent recovery. The publisher has no remote copy or recovery key for your backup password. This describes technical limits; it does not make you responsible for every application defect.
 
@@ -76,17 +82,21 @@ The bundled currency and language flags use flag-icons 7.3.2 under the MIT licen
 
 ## 9. Updates and availability
 
-Statutory conformity and update duties remain intact. Beyond those duties this draft creates no contractual guarantee of future releases, complete tax-rule currency, compatibility with every system or future data hosting. This does not authorize arbitrary removal of acquired rights. Future charges or online services need separate clear terms; they are not enabled by restoring settings or changing this text.
+Statutory conformity and update duties remain intact. Beyond those duties this document creates no contractual guarantee of future releases, complete tax-rule currency, compatibility with every system or future data hosting. This does not authorize arbitrary removal of acquired rights. Future charges or online services need separate clear terms; they are not enabled by restoring settings or changing this text.
 
 ## 10. Support, complaints and remedies
 
-Send issues and complaints to contact@kovacompass.app. Provide a reply contact, the problem and requested remedy; the KOVA/Android version and reproduction steps help but are not conditions for exercising statutory rights. Do not send passwords, keys, purchase tokens, a full backup or unnecessary financial data. Handling a complaint must not depend on providing the whole database. Responses should state the decision, reasons and next steps on a durable medium, such as email. Where Polish Consumer Rights Act Article 7a applies, the deadline is 14 days from receipt; any more favorable applicable rights remain intact. Mailbox operation and deadline handling must be tested before public sales.
+Send issues and complaints to contact@kovacompass.app. Provide a reply contact, the problem and requested remedy; the KOVA/Android version and reproduction steps help but are not conditions for exercising statutory rights. Do not send passwords, keys, purchase tokens, a full backup or unnecessary financial data. Handling a complaint must not depend on providing the whole database. Responses should state the decision, reasons and next steps on a durable medium, such as email. Where Polish Consumer Rights Act Article 7a applies, the deadline is 14 days from receipt; any more favorable applicable rights remain intact.
 
 Canceling renewal, withdrawal and a complaint about defects are different rights. Where the law provides, a consumer may require digital content or services to be brought into conformity, a price reduction or termination. Google's discretionary refund policy is not the sole remedy. Use [Google Play refund help](https://support.google.com/googleplay/answer/2479637?hl=en) or contact KOVA; the store's decision does not remove statutory claims against the responsible party. Where a withdrawal right applies, an unequivocal statement identifying the contract can be sent; using a prescribed form is not mandatory. Starting delivery or accepting these terms does not replace separately required declarations, disclosures and confirmation concerning loss of a withdrawal right.
 
 Rights relating to digital-content/service conformity, updates, withdrawal and other remedies remain where applicable law provides them. Free availability is not an automatic waiver. Opening the app does not itself consent to losing a withdrawal right. You can use competent consumer assistance, out-of-court dispute resolution and courts; there is no mandatory arbitration or requirement to waive claims first. No participation in a specific ADR scheme is asserted without confirmation.
 
-Optional withdrawal statement, where the right applies: “To: Vadyslav Konohrai, contact@kovacompass.app. I withdraw from the contract concerning KOVA Premium. Contract date: …; name: …; information identifying the purchase, such as the Play order number: …; reply contact: …; statement date: …”. Provide only necessary information. A purchase token, Google password or card details are not required. A handwritten signature is appropriate only for a paper statement; a qualified electronic signature is not required for an email. This example does not restrict other valid ways to give notice.
+For a distance contract for digital content or a digital service governed by Polish consumer law, the withdrawal period is generally 14 days from conclusion. Exceptions depend on the type of supply and the statutory conditions being met. Cancelling renewal in Google Play is not a notice of withdrawal; you can send that notice to contact@kovacompass.app.
+
+Send the notice before the deadline. Following a valid withdrawal, any refund due is made without undue delay and within 14 days of receiving the notice, by the original payment method unless you expressly agree to another at no cost. A proportionate amount for a paid service already provided at your express request is payable only if the statutory conditions are met.
+
+Optional withdrawal statement, where the right applies: “To: Vladyslav Konohrai, contact@kovacompass.app. I withdraw from the contract concerning KOVA Premium. Contract date: …; name: …; information identifying the purchase, such as the Play order number: …; reply contact: …; statement date: …”. Provide only necessary information. A purchase token, Google password or card details are not required. A handwritten signature is appropriate only for a paper statement; a qualified electronic signature is not required for an email. This example does not restrict other valid ways to give notice.
 
 ## 11. Liability
 
@@ -100,4 +110,4 @@ Nothing excludes or limits liability that the law does not permit to be excluded
 
 Changes should state their actual effective date, reasons and appropriate notice. They do not operate retroactively or authorize new processing purposes. Material changes need proper agreement or a possibility to stop use where required by law. Silence is not unconditional consent to everything.
 
-Applicable law and competent courts are determined by the relevant laws, including protections for consumers in their habitual residence. We do not impose exclusive Polish courts or a choice of law removing mandatory protection. PL/EN/RU versions have the same intended meaning; none takes precedence to restrict statutory rights. Ambiguities are interpreted under applicable law, not automatically in the publisher's favor. New charges, material restrictions on a purchased service and new processing purposes cannot take effect retroactively merely by changing this text. Publication requires completion of the identified facts and assessment of distribution markets, including sales to minors.
+Applicable law and competent courts are determined by the relevant laws, including protections for consumers in their habitual residence. We do not impose exclusive Polish courts or a choice of law removing mandatory protection. PL/EN/RU versions have the same intended meaning; none takes precedence to restrict statutory rights. Ambiguities are interpreted under applicable law, not automatically in the publisher's favor. New charges, material restrictions on a purchased service and new processing purposes cannot take effect retroactively merely by changing this text.

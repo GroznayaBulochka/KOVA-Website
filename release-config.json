@@ -1,13 +1,13 @@
 {
   "contract": "KOVA_PHONE_LOCAL_FREEMIUM_V1",
-  "verifiedOn": "2026-12-04",
+  "verifiedOn": "2026-12-17",
   "verificationScope": "CURRENT_LOCAL_SOURCE_FACTS_NOT_RELEASE_QUALIFICATION",
   "appStage": "BETA_PRE_RELEASE",
-  "appVersionName": "1.0.9.0.2.0",
-  "appVersionCode": 17,
+  "appVersionName": "1.0.9.0.3.0",
+  "appVersionCode": 27,
   "appVersionScope": "DEVELOPMENT_SOURCE_NOT_PUBLIC_PLAY",
   "appVersionSource": "../KOVA-App/release.properties",
-  "appVersionSourceRevision": "ee1219db",
+  "appVersionSourceRevision": "70497f70",
   "lastDocumentedReleaseCandidate": {
     "date": "2026-11-29",
     "versionCode": 14,
@@ -35,7 +35,7 @@
   "publicDocumentUrlsEvidence": "OWNER_DECLARATION_2026-10-22_HTTP_200_OBSERVED",
   "operatorApproved": true,
   "operatorLegalQualified": false,
-  "publisher": "Vadyslav Konohrai",
+  "publisher": "Vladyslav Konohrai",
   "publisherCountry": "PL",
   "publisherDeclaredStatus": "PRIVATE_INDIVIDUAL",
   "supportContactApproved": true,
@@ -48,7 +48,7 @@
   "publicationProfile": "PRELAUNCH_WEBSITE",
   "publicationApproved": true,
   "publicationApprovalScope": "INFORMATIONAL_PRELAUNCH_WEBSITE_ONLY",
-  "publicationApprovalEvidence": "DIRECT_OWNER_REQUEST_2026-10-30_PUBLISH_ON_NEXT_PUSH",
+  "publicationApprovalEvidence": "DIRECT_OWNER_REQUEST_2026-12-17_PUBLISH_INFORMATIONAL_SITE_AND_CLOSED_ALPHA_DOCUMENTS",
   "analyticsReceiver": null,
   "websiteAnalytics": {
     "enabled": false,
@@ -64,7 +64,7 @@
     "accountConfigurationVerified": false,
     "liveReceptionVerified": false
   },
-  "legalState": "DRAFT_OWNER_INPUT_REQUIRED",
+  "legalState": "CLOSED_ALPHA_PUBLISHED_TERMS",
   "appReadiness": "IMPLEMENTED_PUBLIC_RELEASE_QUALIFICATION_PENDING",
   "productName": "KOVA: Money & Budget",
   "brand": "KOVA Development",
@@ -80,7 +80,8 @@
       "Tax Center for supported countries and tax years",
       "Vault",
       "Life Planner",
-      "Price History"
+      "Price History",
+      "Create a family, join additional families or accept ownership"
     ],
     "price": null,
     "salesAvailable": false,
@@ -120,7 +121,10 @@
     "Notes",
     "Local profiles and encryption",
     "Manual encrypted backup and restore",
-    "Portable export and access to saved records"
+    "Portable export and access to saved records",
+    "Reference exchange rates, conversion and rate history",
+    "Join one family and share selected data",
+    "Optional personal phone sync"
   ],
   "support": {
     "type": "OPTIONAL_ONE_TIME_GOOGLE_PLAY_SUPPORT",
@@ -135,5 +139,13 @@
   "presentationScreens": 14,
   "presentationVersionName": "1.0.9.0.2.0",
   "presentationVersionCode": 17,
-  "presentationSource": "ee1219dbe84a48e81dee81bea8893b359bc1f623"
+  "presentationSource": "ee1219dbe84a48e81dee81bea8893b359bc1f623",
+  "closedAlphaDocuments": {
+    "revision": "2026-12-17",
+    "effective": "ON_PUBLICATION_NOT_RETROACTIVE",
+    "contactScope": "NAME_COUNTRY_EMAIL_ONLY",
+    "phone": "CLOSED_ALPHA",
+    "wear": "INTERNAL_TEST",
+    "publisherPlayStatus": "TRADER_DECLARED_BY_PUBLISHER"
+  }
 }

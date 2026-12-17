@@ -1,5 +1,14 @@
 KOVA — zgodność publikacji i pamięć podręczna
-AKTUALIZACJA 30.10.2026 — AUTOMATYCZNA PUBLIKACJA PO PUSH DO MAIN
+17.12.2026 — zgoda na publikację informacyjnej strony i dokumentów zamkniętej alfy.
+Źródła telefonu: 1.0.9.0.3.0 (27). Galeria z 04.12 pozostaje przy kompilacji 17.
+Regulamin i polityka alfy obowiązują od publikacji, bez działania wstecz.
+Testy telefonu są zamknięte, a Wear — wewnętrzne. Nie włączaj sprzedaży,
+publicznego pobierania ani analityki. Kontakt publiczny: Vladyslav Konohrai,
+Polska, contact@kovacompass.app. Nie publikuj adresu prywatnego.
+Sprawdzenie treści i zgodności: node qa/alpha-documents.mjs
+Sprawdzenie obu repozytoriów: node qa/public-contract-check.mjs ../KOVA-App
+
+HISTORYCZNA AKTUALIZACJA 30.10.2026 — AUTOMATYCZNA PUBLIKACJA PO PUSH DO MAIN
 Właściciel zlecił publikację przy następnym pushu. pages.yml uruchamia pełne
 sprawdzenie, generuje produkcyjne dist/ i publikuje je przez GitHub Pages.
 publicationApproved=true dotyczy wyłącznie informacyjnej strony przedpremierowej.
