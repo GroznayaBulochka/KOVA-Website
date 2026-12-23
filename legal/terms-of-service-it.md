@@ -1,6 +1,6 @@
 # KOVA Termini — FREEMIUM LOCALE V1
 
-**Revisione del documento:** 2026-12-17
+**Revisione del documento:** 2026-12-23
 
 Vladyslav Konohrai · Polonia · contact@kovacompass.app
 
@@ -8,7 +8,7 @@ Questa versione ha effetto dalla pubblicazione, senza effetto retroattivo. Si ap
 
 URL delle condizioni d'uso pubbliche (versione inglese): [https://kovacompass.app/terms.html?lang=en](https://kovacompass.app/terms.html?lang=en).
 
-## 1. Product and subscription
+## 1. Prodotto e abbonamento
 
 KOVA è una versione alfa: alcune parti sono ancora in fase di perfezionamento e potrebbero verificarsi errori. KOVA Pro è lo stesso abbonamento di KOVA Premium. Sono inclusi solo gli strumenti locali attualmente elencati; le funzionalità non completate o future non vengono vendute come vantaggi dell'abbonamento. Controlla i requisiti relativi ai dati e i limiti di verifica offline prima di acquistare. Se tali limiti non soddisfano le tue esigenze, continua con Free. Lo stato alfa non esclude diritti obbligatori del consumatore, rimedi in caso di non conformità o responsabilità che non possono essere lecitamente escluse. Segnalare problemi a contact@kovacompass.app; non inviare il tuo database finanziario né acquistare token.
 
@@ -26,13 +26,15 @@ La prova inizia solo dopo la conferma dell’acquisto di un’offerta per cui se
 
 I dati salvati restano accessibili. Le nuove operazioni in questo modulo richiedono Premium. Backup ed esportazione restano gratuiti.
 
-Annulla il rinnovo o gestisci un piano tramite Impostazioni → Premium → Gestisci abbonamento o Google Play. La disinstallazione di KOVA o l'eliminazione dei dati finanziari non annulla l'abbonamento. La cancellazione di per sé non rimuove il periodo pagato rimanente; sospensioni e perdita del diritto possono limitare nuove operazioni avanzate. I rimborsi sono gestiti in base alla legge applicabile e alle politiche di Play applicabili; i rimedi legali non dipendono dall'approvazione discrezionale del negozio. Queste condizioni non limitano i tuoi diritti. Un rimborso non comporta automaticamente la revoca dell’accesso.
+Annulla il rinnovo o gestisci un piano tramite Impostazioni → KOVA Pro e supporto → KOVA Pro → Gestisci abbonamento o tramite Google Play. La disinstallazione di KOVA o l'eliminazione dei dati finanziari non annulla l'abbonamento. La cancellazione di per sé non rimuove il periodo pagato rimanente; sospensioni e perdita del diritto possono limitare nuove operazioni avanzate. I rimborsi sono gestiti in base alla legge applicabile e alle politiche di Play applicabili; i rimedi legali non dipendono dall'approvazione discrezionale del negozio. Queste condizioni non limitano i tuoi diritti. Un rimborso non comporta automaticamente la revoca dell’accesso.
 
 Il proprietario ha selezionato la verifica dell'acquisto client-only con il controllo della firma a chiave pubblica di Google, senza un server KOVA. L'app non è in grado di distinguere in modo affidabile tutti i risultati di scadenza/rimborso/grazia/sospensione/pausa né di mostrare una data di scadenza confermata. Vedi Google Play per le date di abbonamento e lo stato del pagamento. Il criterio di accesso offline di questa versione è al massimo 48 ore dopo un ciclo di query di riproduzione connessa. Il riavvio del telefono, informazioni di avvio affidabili non disponibili o una discrepanza dell'orologio superiore ai minuti 2 richiedono un altro controllo. La semplice chiusura e riapertura di KOVA non reimposta né estende questa finestra. Ciò potrebbe limitare temporaneamente le nuove operazioni Premium anche durante un periodo a pagamento se l'app non può aggiornare l'accesso. L'utilizzo di base, i dati archiviati e il backup/esportazione rimangono disponibili. I ritardi della cache di gioco e i dispositivi modificati sono limitazioni riconosciute, non una pretesa di sicurezza equivalente al backend.
 
 Il ripristino degli acquisti tramite Google Play non sincronizza i dati finanziari. Premium vale per i profili locali di questa installazione e può essere ripristinato su un altro dispositivo idoneo. L’importazione dei dati non attiva Premium. La scadenza non cancella i dati esistenti. I costi del dispositivo, della rete e dello store sono separati. Non sono garantite future funzionalità cloud. I diritti acquisiti in precedenza restano soggetti a valutazione individuale.
 
 Le variazioni di prezzo non modificano retroattivamente l'addebito per un periodo già acquistato. Controllare la carica successiva e la relativa data in Google Play. Una futura variazione di prezzo dovrà essere comunicata in conformità alla legge applicabile e alle regole del negozio, previo consenso ove richiesto. Puoi annullare il rinnovo prima del prossimo addebito. Le presenti condizioni non costituiscono consenso ad aumenti arbitrari dei prezzi. Se è stato addebitato un acquisto ma non è stato concesso l'accesso, utilizza Ripristina acquisti con lo stesso account Play o segnala il problema; acquistare un secondo abbonamento non è un rimedio al primo.
+
+**Codice gratuito per i tester.** Nella versione 1.0.10.0.0.0 (30) i tester possono riscattare un codice entro 7 giorni dall’emissione. La prima attivazione dà accesso a KOVA Pro per un massimo di 30 giorni solo su questa installazione. Un altro codice non prolunga l’accesso. L’aggiornamento a una versione diversa o la reinstallazione pone fine all’accesso tramite codice. Non ci sono addebiti né rinnovi automatici. Il codice non avvia un periodo di prova su Google Play e non modifica un abbonamento esistente.
 
 ## 2. Accesso, requisiti e cessazione dell'uso
 
@@ -41,6 +43,8 @@ Hai bisogno di un telefono Android 7.0/API24 compatibile o più recente, spazio 
 KOVA è destinato alle persone di età pari o superiore a 13, non ai bambini di età inferiore a 13. La distribuzione mondiale è pianificata in base alla disponibilità dei negozi e ai requisiti locali. Ciò non significa che ogni 13 di ogni paese possa stipulare un contratto in modo indipendente. Laddove la legge applicabile richieda il consenso o l'azione di un genitore o tutore, tale requisito deve essere soddisfatto; i presenti termini non sostituiscono il consenso richiesto né la sua verifica. I termini e la politica devono essere disponibili prima dell'uso. Il riconoscimento della politica non costituisce un consenso al marketing o una rinuncia ai diritti. Puoi smettere di usare l'app senza alcuna penalità; conservare i dati necessari prima della disinstallazione. Se hai acquistato Premium, annulla il rinnovo separatamente in Google Play; la disinstallazione non lo annulla.
 
 ## 3. Ambito delle funzionalità locali
+
+**KOVA Split.** Questa funzione gratuita calcola le quote e suggerisce i rimborsi in base ai dati che inserisci. Non avvia pagamenti né conferma la ricezione di denaro. Verifica i partecipanti e gli importi prima di condividere il risultato.
 
 L'ambito include conti finanziari supportati, transazioni, categorie, budget, debiti, obiettivi, patrimonio netto, pagamenti ricorrenti, profili e orari di lavoro, report, calendario, note, statistiche locali, OCR ed esportazione/importazione crittografata manuale. I calcoli richiedono dati e configurazione corretti. Dati mancanti o un tasso di cambio possono impedire un risultato; un risultato non disponibile non è un saldo pari a zero.
 

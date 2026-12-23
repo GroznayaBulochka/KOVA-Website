@@ -1,6 +1,6 @@
 # KOVA Politique de confidentialité — LOCAL FREEMIUM V1
 
-**Version du document:** 2026-12-17
+**Version du document:** 2026-12-23
 
 Vladyslav Konohrai · Pologne · contact@kovacompass.app
 
@@ -30,6 +30,10 @@ Ne saisissez pas de mots de passe bancaires, de codes d'authentification, de dé
 Listes de filtres de recherche de devises et de langues sur votre appareil ; ces requêtes ne sont pas envoyées à l'éditeur ou à un service de recherche en ligne. Le catalogue de devises, les noms de langues et les images de drapeaux sont fournis avec l'application. Un drapeau est une aide visuelle et non une détermination de votre emplacement, de votre citoyenneté ou de votre résidence fiscale. Les préférences de langue et de devise sont stockées localement. Dans le sélecteur de langue, la sélection d'une ligne prépare une modification ; Apply l'enregistre, tandis que la fermeture sans appliquer conserve la langue précédente.
 
 **Recherche facultative de logos d’entreprises.** Par défaut, KOVA utilise les icônes de votre téléphone. Ce n’est que lorsque vous lancez une recherche en ligne que KOVA envoie à Wikidata le nom de l’entreprise que vous avez saisi et la langue de recherche. Pour les aperçus, KOVA télécharge les images depuis Wikimedia Commons. Wikimedia peut voir votre adresse IP et les identifiants des logos demandés. KOVA n’envoie pas automatiquement la liste des applications installées ni vos données financières pour cette recherche. Le logo choisi est enregistré sur votre appareil.
+
+**KOVA Split.** Le nom du groupe, les noms ou surnoms des participants, les contributions, les parts et les remboursements sont conservés sur votre téléphone. Vous pouvez reprendre les noms des membres d’un groupe familial. Les sauvegardes manuelles incluent les groupes Split, mais les groupes eux-mêmes ne sont pas synchronisés entre téléphones. Les transactions liées conservent leurs propres paramètres de synchronisation.
+
+KOVA ne transmet le texte de l’aperçu au presse-papiers ou à l’application de votre choix que si vous décidez de copier ou de partager le résultat. Ce texte indique le nom du groupe, les montants et qui doit de l’argent à qui. Vous pouvez y ajouter le détail des parts. Les notes et les reçus ne sont pas inclus. Vérifiez l’aperçu avant de le partager. KOVA ne transfère pas d’argent.
 
 ## 3. Finances locales et achats optionnels
 
@@ -61,11 +65,13 @@ L'ouverture d'un document public dans un navigateur externe est distincte de la 
 
 ## 4. Autorisations, OCR et appareil
 
-L'appareil photo est facultatif pour les photos de reçus. Vous pouvez à la place sélectionner une image via le sélecteur de système sans l'autorisation de la caméra. OCR utilise des modèles fournis avec l'application, sans envoyer l'image pour une reconnaissance à distance. Vérifiez les montants, la devise, les dates et le contenu avant de sauvegarder : la reconnaissance peut être erronée.
+Vous pouvez, si vous le souhaitez, utiliser l’appareil photo pour photographier des reçus ou ajouter des photos à vos notes. Vous pouvez à la place sélectionner une image via le sélecteur de système sans l'autorisation de la caméra. OCR utilise des modèles fournis avec l'application, sans envoyer l'image pour une reconnaissance à distance. Vérifiez les montants, la devise, les dates et le contenu avant de sauvegarder : la reconnaissance peut être erronée.
 
 Les notifications fournissent des rappels locaux et dépendent des paramètres Android. La biométrie facultative utilise l'authentification du système ; KOVA ne reçoit pas de modèles d'empreintes digitales ou de visage. Vous pouvez modifier les autorisations dans les paramètres Android. Le refus limite la fonctionnalité concernée et ne constitue pas une autorisation de transmettre des données. Cette version n'utilise pas d’identifiant publicitaire ni de service de localisation. L'accès à un fichier sélectionné dépend également de son fournisseur.
 
-Si vous choisissez de dicter une dépense, Android ouvre le service de reconnaissance vocale que vous avez sélectionné. Selon ses réglages, ce service peut transmettre l’audio par Internet. KOVA reçoit le texte reconnu et vous propose un montant et une catégorie à vérifier. KOVA n’enregistre ni ne conserve l’audio, ne garde pas la transcription et n’ajoute pas automatiquement la dépense.
+Si vous choisissez de dicter une dépense, Android ouvre le service de reconnaissance vocale que vous avez sélectionné. Selon ses réglages, ce service peut transmettre l’audio par Internet. KOVA reçoit le texte reconnu et vous propose un montant et une catégorie à vérifier. Lors de l’identification du montant et de la catégorie, KOVA n’enregistre ni ne conserve l’audio, ne garde pas la transcription et n’ajoute pas automatiquement la dépense.
+
+Sur KOVA Wear, vous pouvez également dicter une note pour une transaction. Une fois la saisie confirmée, le texte reconnu de la note peut être envoyé au téléphone associé et enregistré avec la transaction.
 
 **Détection des notifications de paiement.** Cette fonction est facultative et désactivée par défaut. Vous devez l’activer dans KOVA et accorder l’accès aux notifications dans Android. Les notifications de Google Wallet sont prises en charge ; celles des applications bancaires compatibles nécessitent une activation distincte dans KOVA. Android peut transmettre au service des notifications provenant d’autres applications. KOVA les filtre par source avant d’en traiter le contenu. Pour proposer une écriture, KOVA analyse sur l’appareil le titre et le texte des notifications prises en charge, même lorsque l’application n’est pas ouverte. KOVA ne se connecte pas à votre banque et ne lit pas directement vos SMS ou vos e-mails. Les notifications de Samsung Wallet et de Curve Pay ne sont traitées que si vous activez séparément les autres portefeuilles.
 
@@ -94,6 +100,8 @@ Les enregistrements locaux restent sur l'appareil jusqu'à ce que vous les suppr
 Les fichiers exportés, les copies détenues par des fournisseurs externes, les images originales et les copies partagées avec d'autres doivent être supprimés séparément. La suppression d'un enregistrement ne garantit pas un écrasement physique sécurisé de chaque support de stockage. La configuration de cette version désactive la sauvegarde automatique dans le cloud de Android et le transfert de périphérique des données KOVA ; cela ne remplace pas une sauvegarde manuelle.
 
 ## 8. Contact, données et droits détenus par l'opérateur
+
+**Code de test.** Dans la version 1.0.10.0.0.0 (30), vous pouvez, si vous le souhaitez, envoyer à l’éditeur, à l’adresse contact@kovacompass.app, un identifiant pseudonyme généré pour cette offre. Il permet à l’éditeur de créer un code pour cette installation. KOVA ne transmet pas automatiquement cet identifiant. Aucune donnée financière n’est nécessaire. Les règles de traitement et de conservation de la correspondance énoncées dans cette section s’appliquent aux messages contenant l’identifiant. L’application vérifie le code et enregistre son état d’activation sur votre appareil.
 
 L'utilisation locale ne nécessite pas l'envoi d'informations à l'éditeur. Si vous le contactez en dehors de l'application, il pourra recevoir votre adresse de contact, votre message et vos pièces jointes volontaires. N'envoyez pas de base de données complète, de mot de passe de sauvegarde, de clés ou d'informations financières réelles, sauf si cela est nécessaire. Ce document n'autorise pas leur demande.
 

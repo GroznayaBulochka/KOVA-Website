@@ -1,6 +1,6 @@
 # Điều khoản KOVA — LOCAL FREEMIUM V1
 
-**Ngày sửa đổi:** 2026-12-17
+**Ngày sửa đổi:** 2026-12-23
 
 Vladyslav Konohrai · Ba Lan · contact@kovacompass.app
 
@@ -26,13 +26,15 @@ Thời gian dùng thử chỉ bắt đầu sau khi bạn xác nhận mua ưu đ�
 
 Dữ liệu đã lưu vẫn truy cập được. Thao tác mới trong mô-đun này cần Premium. Sao lưu và xuất dữ liệu vẫn miễn phí.
 
-Hủy gia hạn hoặc quản lý gói thông qua Cài đặt → Premium → Quản lý đăng ký hoặc Google Play. Việc gỡ cài đặt KOVA hoặc xóa dữ liệu tài chính sẽ không hủy đăng ký. Việc hủy bỏ không loại bỏ thời hạn thanh toán còn lại; đình chỉ và mất quyền có thể hạn chế các hoạt động nâng cao mới. Việc hoàn tiền được xử lý theo luật hiện hành và các chính sách hiện hành của Play; biện pháp khắc phục theo luật định không phụ thuộc vào sự chấp thuận tùy ý của cửa hàng. Các điều khoản này không hạn chế quyền của bạn. Việc hoàn tiền không tự động dẫn đến thu hồi quyền truy cập.
+Bạn có thể hủy gia hạn tự động hoặc quản lý gói qua Cài đặt → KOVA Pro và hỗ trợ → KOVA Pro → Quản lý đăng ký hoặc qua Google Play. Việc gỡ cài đặt KOVA hoặc xóa dữ liệu tài chính sẽ không hủy đăng ký. Việc hủy bỏ không loại bỏ thời hạn thanh toán còn lại; đình chỉ và mất quyền có thể hạn chế các hoạt động nâng cao mới. Việc hoàn tiền được xử lý theo luật hiện hành và các chính sách hiện hành của Play; biện pháp khắc phục theo luật định không phụ thuộc vào sự chấp thuận tùy ý của cửa hàng. Các điều khoản này không hạn chế quyền của bạn. Việc hoàn tiền không tự động dẫn đến thu hồi quyền truy cập.
 
 Chủ sở hữu đã chọn xác minh giao dịch mua client-only bằng kiểm tra chữ ký khóa công khai của Google mà không cần máy chủ KOVA. Ứng dụng không thể phân biệt một cách đáng tin cậy tất cả các kết quả hết hạn/hoàn tiền/gia hạn/giữ/tạm dừng hoặc hiển thị ngày hết hạn đã được xác nhận. Xem Google Play để biết ngày đăng ký và trạng thái thanh toán. Chính sách truy cập ngoại tuyến của phiên bản này tối đa là 48 vài giờ sau chu kỳ truy vấn Play được kết nối. Việc khởi động lại điện thoại, thông tin khởi động đáng tin cậy không có sẵn hoặc đồng hồ chênh lệch vượt quá số phút 2 cần phải kiểm tra lại. Chỉ đóng và mở lại KOVA không đặt lại hay mở rộng cửa sổ này. Điều này có thể tạm thời hạn chế các hoạt động Premium mới ngay cả trong thời gian trả phí nếu ứng dụng không thể làm mới quyền truy cập. Sử dụng cơ bản, dữ liệu được lưu trữ và sao lưu/xuất vẫn có sẵn. Độ trễ của bộ nhớ đệm phát và các thiết bị đã sửa đổi được thừa nhận là những hạn chế chứ không phải là tuyên bố về tính bảo mật tương đương ở phần phụ trợ.
 
 Khôi phục giao dịch mua qua Google Play không đồng bộ dữ liệu tài chính. Premium áp dụng cho các hồ sơ cục bộ trong bản cài đặt này và có thể được khôi phục trên thiết bị khác đủ điều kiện. Nhập dữ liệu không cấp quyền sử dụng Premium. Khi gói hết hạn, dữ liệu hiện có không bị xóa. Chi phí thiết bị, mạng và cửa hàng được tính riêng. Không có cam kết cung cấp tính năng đám mây trong tương lai. Các quyền đã có từ trước vẫn được xem xét theo từng trường hợp.
 
 Việc thay đổi giá không làm thay đổi khoản phí trong khoảng thời gian đã mua. Kiểm tra lần sạc tiếp theo và ngày của lần sạc tiếp theo trong Google Play. Việc thay đổi giá trong tương lai phải được thông báo theo luật hiện hành và quy định của cửa hàng, với sự đồng ý nếu cần. Bạn có thể hủy gia hạn trước lần tính phí tiếp theo. Những điều khoản này không đồng ý với việc tăng giá tùy tiện. Nếu giao dịch mua đã bị tính phí nhưng quyền truy cập không được cấp, hãy sử dụng Khôi phục giao dịch mua bằng cùng một tài khoản Play hoặc báo cáo sự cố; mua đăng ký thứ hai không phải là biện pháp khắc phục cho lần đăng ký đầu tiên.
+
+**Mã miễn phí dành cho người thử nghiệm.** Ở phiên bản 1.0.10.0.0.0 (30), người thử nghiệm có thể kích hoạt mã trong vòng 7 ngày kể từ ngày cấp. Lần kích hoạt đầu tiên cho phép sử dụng KOVA Pro tối đa 30 ngày, chỉ cho lần cài đặt này. Mã khác không kéo dài thời hạn. Việc cập nhật sang phiên bản khác hoặc cài đặt lại sẽ chấm dứt quyền sử dụng theo mã. Không tính phí và không tự động gia hạn. Mã này không bắt đầu đợt dùng thử của Google Play và không thay đổi gói đăng ký hiện có.
 
 ## 2. Quyền truy cập, yêu cầu và ngừng sử dụng
 
@@ -41,6 +43,8 @@ Bạn cần có điện thoại Android 7.0/API24 tương thích hoặc điện 
 KOVA dành cho người từ 13 trở lên, không dành cho trẻ em dưới 13. Việc phân phối trên toàn thế giới được lên kế hoạch tùy thuộc vào tình trạng sẵn có của cửa hàng và yêu cầu của địa phương. Điều này không có nghĩa là mọi 13 ở mọi quốc gia đều có thể ký kết hợp đồng một cách độc lập. Trong trường hợp luật hiện hành yêu cầu sự đồng ý hoặc hành động của cha mẹ hoặc người giám hộ thì yêu cầu đó phải được đáp ứng; những điều khoản này không thay thế sự đồng ý cần thiết hoặc sự xác minh của nó. Các điều khoản và chính sách phải có sẵn trước khi sử dụng. Thừa nhận chính sách này không phải là sự đồng ý tiếp thị hoặc từ bỏ quyền. Bạn có thể ngừng sử dụng ứng dụng mà không bị phạt; bảo quản dữ liệu cần thiết trước khi gỡ cài đặt. Nếu bạn đã mua Premium, hãy hủy gia hạn riêng trong Google Play; gỡ cài đặt không hủy nó.
 
 ## 3. Phạm vi tính năng cục bộ
+
+**KOVA Split.** Tính năng miễn phí này tính phần chi phí của từng người và đề xuất cách thanh toán cho nhau dựa trên thông tin bạn nhập. Tính năng này không thực hiện thanh toán hoặc xác nhận đã nhận tiền. Hãy kiểm tra người tham gia và số tiền trước khi chia sẻ kết quả.
 
 Phạm vi bao gồm các tài khoản tài chính được hỗ trợ, giao dịch, danh mục, ngân sách, khoản nợ, mục tiêu, giá trị ròng, thanh toán định kỳ, hồ sơ và giờ làm việc, báo cáo, lịch, ghi chú, thống kê địa phương, OCR và xuất/nhập được mã hóa thủ công. Tính toán cần dữ liệu và cấu hình chính xác. Thiếu dữ liệu hoặc tỷ giá hối đoái có thể ngăn cản kết quả; kết quả không có sẵn không phải là số dư bằng 0.
 

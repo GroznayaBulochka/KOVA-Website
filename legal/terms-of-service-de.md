@@ -1,6 +1,6 @@
 # KOVA Bedingungen – LOCAL FREEMIUM V1
 
-**Dokumentstand:** 2026-12-17
+**Dokumentstand:** 2026-12-23
 
 Vladyslav Konohrai · Polen · contact@kovacompass.app
 
@@ -26,13 +26,15 @@ Die Testphase beginnt nur nach Ihrer Kaufbestätigung eines für Sie verfügbare
 
 Gespeicherte Daten bleiben zugänglich. Neue Aktionen in diesem Modul erfordern Premium. Sicherung und Export bleiben kostenlos.
 
-Brechen Sie die Verlängerung ab oder verwalten Sie einen Plan über Einstellungen → Premium → Abonnement verwalten oder Google Play. Durch die Deinstallation von KOVA oder das Löschen von Finanzdaten wird ein Abonnement nicht gekündigt. Durch die Stornierung wird der verbleibende bezahlte Zeitraum nicht gelöscht; Aussetzungen und Anspruchsverlust können neue erweiterte Operationen einschränken. Rückerstattungen werden gemäß geltendem Recht und den geltenden Play-Richtlinien abgewickelt; gesetzliche Rechtsbehelfe hängen nicht von der Ermessensgenehmigung des Ladens ab. Diese Bedingungen schränken Ihre Rechte nicht ein. Eine Erstattung bedeutet nicht automatisch den Widerruf des Zugangs.
+Brechen Sie die Verlängerung ab oder verwalten Sie einen Plan über Einstellungen → KOVA Pro & Support → KOVA Pro → Abonnement verwalten oder über Google Play. Durch die Deinstallation von KOVA oder das Löschen von Finanzdaten wird ein Abonnement nicht gekündigt. Durch die Stornierung wird der verbleibende bezahlte Zeitraum nicht gelöscht; Aussetzungen und Anspruchsverlust können neue erweiterte Operationen einschränken. Rückerstattungen werden gemäß geltendem Recht und den geltenden Play-Richtlinien abgewickelt; gesetzliche Rechtsbehelfe hängen nicht von der Ermessensgenehmigung des Ladens ab. Diese Bedingungen schränken Ihre Rechte nicht ein. Eine Erstattung bedeutet nicht automatisch den Widerruf des Zugangs.
 
 Der Eigentümer hat die client-only-Kaufbestätigung mit der Public-Key-Signaturprüfung von Google ohne einen KOVA-Server ausgewählt. Die App kann nicht zuverlässig alle Ablauf-/Rückerstattungs-/Kulanz-/Halte-/Pause-Ergebnisse unterscheiden oder ein bestätigtes Ablaufdatum anzeigen. Die Abonnementdaten und den Zahlungsstatus finden Sie unter Google Play. Die Offline-Zugriffsrichtlinie dieser Version beträgt höchstens 48 Stunden nach einem verbundenen Play-Abfragezyklus. Ein Neustart des Telefons, nicht verfügbare zuverlässige Startinformationen oder eine Taktabweichung von mehr als 2 Minuten erfordern eine erneute Überprüfung. Durch bloßes Schließen und erneutes Öffnen von KOVA wird dieses Fenster weder zurückgesetzt noch erweitert. Dadurch können neue Premium-Vorgänge auch während eines kostenpflichtigen Zeitraums vorübergehend eingeschränkt werden, wenn die App den Zugriff nicht aktualisieren kann. Grundlegende Nutzung, gespeicherte Daten und Sicherung/Export bleiben weiterhin verfügbar. Verzögerungen im Play-Cache und veränderte Geräte stellen anerkannte Einschränkungen dar und stellen keinen Anspruch auf Backend-äquivalente Sicherheit dar.
 
 Wenn du Käufe über Google Play wiederherstellst, werden keine Finanzdaten synchronisiert. Premium gilt für die lokalen Profile dieser Installation und lässt sich auf einem anderen berechtigten Gerät wiederherstellen. Der Datenimport schaltet Premium nicht frei. Bei Ablauf bleiben vorhandene Einträge erhalten. Kosten für Gerät, Netzwerk und Store fallen gesondert an. Künftige Cloud-Funktionen werden nicht zugesichert. Bereits erworbene Rechte werden im Einzelfall geprüft.
 
 Preisänderungen führen nicht rückwirkend zu einer Änderung der Gebühr für einen bereits gekauften Zeitraum. Überprüfen Sie die nächste Belastung und deren Datum in Google Play. Eine zukünftige Preisänderung muss in Übereinstimmung mit geltendem Recht und den Geschäftsregeln kommuniziert werden, gegebenenfalls mit Zustimmung. Sie können die Verlängerung vor der nächsten Gebühr stornieren. Diese Bedingungen stellen keine Zustimmung zu willkürlichen Preiserhöhungen dar. Wenn ein Kauf in Rechnung gestellt wurde, der Zugriff jedoch nicht gewährt wurde, verwenden Sie „Käufe mit demselben Play-Konto wiederherstellen“ oder melden Sie das Problem. Der Kauf eines zweiten Abonnements ist keine Abhilfe für das erste.
+
+**Kostenloser Testcode.** In Version 1.0.10.0.0.0 (30) können Testpersonen einen Code innerhalb von 7 Tagen nach Ausstellung einlösen. Die erste Aktivierung gewährt nur für diese Installation bis zu 30 Tage Zugang zu KOVA Pro. Ein weiterer Code verlängert den Zugang nicht. Ein Update auf eine andere Version oder eine Neuinstallation beendet den Zugang per Code. Es fallen keine Gebühren an und es gibt keine automatische Verlängerung. Der Code startet keinen Google Play-Testzeitraum und ändert kein bestehendes Abonnement.
 
 ## 2. Zugang, Voraussetzungen und Nutzungsunterbrechung
 
@@ -41,6 +43,8 @@ Sie benötigen ein kompatibles Android 7.0/API24 oder neueres Telefon, Speicherp
 KOVA ist für Personen ab 13 gedacht, nicht für Kinder unter 13. Der weltweite Vertrieb ist je nach Verfügbarkeit in den Filialen und lokalen Anforderungen geplant. Dies bedeutet nicht, dass jeder 13-Jährige in jedem Land selbstständig einen Vertrag abschließen kann. Wenn geltendes Recht die Zustimmung oder Handlung eines Elternteils oder Erziehungsberechtigten erfordert, muss diese Anforderung erfüllt sein; Diese Bedingungen ersetzen nicht die erforderliche Einwilligung oder deren Überprüfung. Die Bedingungen und Richtlinien müssen vor der Nutzung verfügbar sein. Die Anerkennung der Richtlinie stellt weder eine Marketingeinwilligung noch einen Verzicht auf Rechte dar. Sie können die Nutzung der App ohne Strafe beenden; Bewahren Sie die benötigten Daten vor der Deinstallation auf. Wenn Sie Premium erworben haben, stornieren Sie die Verlängerung separat in Google Play; Durch die Deinstallation wird es nicht abgebrochen.
 
 ## 3. Lokaler Funktionsumfang
+
+**KOVA Split.** Diese kostenlose Funktion berechnet anhand Ihrer Eingaben die Anteile und schlägt Ausgleichszahlungen vor. Sie löst keine Zahlungen aus und bestätigt keinen Geldeingang. Prüfen Sie vor dem Teilen die Beteiligten und Beträge.
 
 Der Umfang umfasst unterstützte Finanzkonten, Transaktionen, Kategorien, Budgets, Schulden, Ziele, Nettovermögen, wiederkehrende Zahlungen, Arbeitsprofile und Stunden, Berichte, Kalender, Notizen, lokale Statistiken, OCR und manuellen verschlüsselten Export/Import. Berechnungen erfordern korrekte Daten und Konfiguration. Fehlende Daten oder ein Wechselkurs können ein Ergebnis verhindern; Ein nicht verfügbares Ergebnis ist kein Nullsaldo.
 

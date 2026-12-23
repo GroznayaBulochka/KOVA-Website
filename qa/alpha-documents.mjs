@@ -8,7 +8,7 @@ import {fileURLToPath} from 'node:url';
 import {alphaDocumentState} from '../scripts/publication-policy.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
-export const revision='2026-12-17';
+export const revision='2026-12-23';
 const pinFile=resolve(root,'qa/closed-alpha-'+revision+'-pins.json');
 const contract='KOVA_PHONE_LOCAL_FREEMIUM_V1';
 const readJson=async path=>JSON.parse(await readFile(path,'utf8'));

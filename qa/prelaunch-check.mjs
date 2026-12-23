@@ -65,13 +65,15 @@ for(const language of languages){
   const legal=await read('dist/'+file(page,language));
   check(`${page}/${language}: current product facts precede the alpha document without JS`,()=>{
    const facts=legal.match(/<div data-product-notes>([\s\S]*?)<\/div>/)?.[1];
-   assert.ok(facts?.includes('2026-12-16'));
+   assert.ok(facts?.includes(revision));
+   assert.doesNotMatch(facts, /<p>\s*(?:null|undefined)?\s*<\/p>/i);
    assert.ok(facts.includes('href="/'+file('security',language)),'Link to localized sharing and sync details');
    assert.ok(legal.indexOf('data-product-notes')<legal.indexOf('data-legal-source'));
    assert.ok(page==='privacy' ? facts.includes('Frankfurter') && facts.includes('NBP') : facts.includes('KOVA Pro'));
   });
   check(`${page}/${language}: dated alpha content and working document links`,()=>{
    assert.ok(legal.includes(revision));assert.ok(!legal.includes('href="#"'));
+   assert.ok(legal.includes('KOVA Split') && legal.includes('1.0.10.0.0.0'), 'Split and tester pass must be present in the full text');
   });
  }
 }

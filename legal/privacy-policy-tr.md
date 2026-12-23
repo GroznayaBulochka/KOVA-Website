@@ -1,6 +1,6 @@
 # KOVA Gizlilik Politikası — YEREL FREEMIUM V1
 
-**Belge sürümü:** 2026-12-17
+**Belge sürümü:** 2026-12-23
 
 Vladyslav Konohrai · Polonya · contact@kovacompass.app
 
@@ -30,6 +30,10 @@ Gereksiz banka şifrelerini, kimlik doğrulama kodlarını, kart ayrıntıların
 Cihazınızdaki para birimi ve dil arama filtre listeleri; bu sorgular yayıncıya veya çevrimiçi arama hizmetine gönderilmez. Para birimi kataloğu, dil adları ve bayrak resimleri uygulamayla birlikte gelir. Bayrak görsel bir yardımcıdır; konumunuzu, vatandaşlığınızı veya vergi ikametgahınızı belirlemez. Dil ve para birimi tercihleri ​​yerel olarak saklanır. Dil seçicide bir satır seçildiğinde değişiklik hazırlanır; Uygula kaydeder, uygulamadan kapatırken önceki dili korur.
 
 **İsteğe bağlı şirket logosu araması.** KOVA varsayılan olarak telefonunuzdaki simgeleri kullanır. KOVA yalnızca siz çevrimiçi aramayı başlattığınızda yazdığınız şirket adını ve arama dilini Wikidata’ya gönderir. Önizlemeler için görselleri Wikimedia Commons’tan indirir. Wikimedia, IP adresinizi ve istenen logoların kimliklerini görebilir. KOVA bu arama için yüklü uygulamaların listesini veya finansal verilerinizi otomatik olarak göndermez. Seçtiğiniz logo cihazınıza kaydedilir.
+
+**KOVA Split.** Grup adı, katılımcıların adları veya takma adları, katkı tutarları, paylar ve geri ödemeler telefonunuzda saklanır. Aile grubundaki adları kullanabilirsiniz. Elle oluşturulan yedeklere Split grupları da dahildir, ancak grupların kendisi telefonlar arasında eşitlenmez. Bağlantılı işlemler için kendi eşitleme ayarları geçerlidir.
+
+KOVA, önizlemedeki metni yalnızca sonucu kopyalamayı veya paylaşmayı seçtiğinizde panoya ya da seçtiğiniz uygulamaya gönderir. Metinde grup adı, tutarlar ve kimin kime ne kadar borçlu olduğu belirtilir. İsterseniz payların dökümünü de ekleyebilirsiniz. Notlar ve makbuzlar dahil edilmez. Paylaşmadan önce önizlemeyi kontrol edin. KOVA para transferi yapmaz.
 
 ## 3. Yerel finansman ve isteğe bağlı satın alımlar
 
@@ -61,11 +65,13 @@ Genel bir belgeyi harici bir tarayıcıda açmak, paket halindeki belgeleri okum
 
 ## 4. İzinler, OCR ve cihaz
 
-Makbuz fotoğrafları için kamera isteğe bağlıdır. Bunun yerine, kamera izni olmadan sistem seçici aracılığıyla bir görüntü seçebilirsiniz. OCR, görüntüyü uzaktan tanımaya göndermeden, uygulamayla birlikte verilen modelleri kullanır. Kaydetmeden önce tutarları, para birimini, tarihleri ​​ve içeriği kontrol edin: tanıma yanlış olabilir.
+İsterseniz makbuzların fotoğrafını çekmek veya notlara fotoğraf eklemek için kamerayı kullanabilirsiniz. Bunun yerine, kamera izni olmadan sistem seçici aracılığıyla bir görüntü seçebilirsiniz. OCR, görüntüyü uzaktan tanımaya göndermeden, uygulamayla birlikte verilen modelleri kullanır. Kaydetmeden önce tutarları, para birimini, tarihleri ​​ve içeriği kontrol edin: tanıma yanlış olabilir.
 
 Bildirimler yerel hatırlatıcılar sağlar ve Android ayarlarına bağlıdır. İsteğe bağlı biyometri sistem kimlik doğrulamasını kullanır; KOVA, parmak izi veya yüz şablonlarını almaz. İzinleri Android ayarlarında değiştirebilirsiniz. Reddetme, ilgili özelliği sınırlandırır ve veri aktarımına izin vermez. Bu sürüm reklam tanımlayıcısını veya konum hizmetlerini kullanmaz. Seçilen bir dosyaya erişim aynı zamanda sağlayıcısına da bağlıdır.
 
-Bir gideri sesle girmeyi seçerseniz Android, seçtiğiniz konuşma tanıma hizmetini açar. Hizmet, ayarlarına bağlı olarak sesi internet üzerinden gönderebilir. KOVA, tanınan metni alır ve kontrol etmeniz için bir tutar ve kategori önerir. KOVA sesi kaydetmez veya saklamaz, konuşmanın yazılı dökümünü saklamaz ve gideri otomatik olarak kaydetmez.
+Bir gideri sesle girmeyi seçerseniz Android, seçtiğiniz konuşma tanıma hizmetini açar. Hizmet, ayarlarına bağlı olarak sesi internet üzerinden gönderebilir. KOVA, tanınan metni alır ve kontrol etmeniz için bir tutar ve kategori önerir. Tutarı ve kategoriyi belirlerken KOVA sesi kaydetmez veya saklamaz, konuşmanın yazılı dökümünü saklamaz ve gideri otomatik olarak kaydetmez.
+
+KOVA Wear’da işlem notunu da sesle girebilirsiniz. İşlemi onayladığınızda notun tanınan metni eşleştirilmiş telefona gönderilebilir ve işlemle birlikte kaydedilebilir.
 
 **Ödeme bildirimlerini algılama.** Bu özellik isteğe bağlıdır ve varsayılan olarak kapalıdır. KOVA’da etkinleştirmeniz ve Android’de bildirim erişimi vermeniz gerekir. Google Wallet bildirimleri desteklenir. Desteklenen banka uygulamalarının bildirimlerini okumak için KOVA’da ayrı bir ayar açılır. Android, başka uygulamaların bildirimlerini de iletebilir; KOVA, içeriği işlemeden önce kaynağa göre filtreler. İşlem kaydı önermek için desteklenen bildirimlerin başlığı ve metni, KOVA açık değilken de cihazda incelenir. KOVA bankanıza bağlanmaz; SMS veya e-postayı doğrudan okumaz. Samsung Wallet ve Curve Pay bildirimleri yalnızca diğer cüzdanları ayrıca etkinleştirirseniz işlenir.
 
@@ -94,6 +100,8 @@ Yerel kayıtlar siz kaldırana veya değiştirene kadar cihazda kalır. Yardımc
 Dışa aktarılan dosyalar, harici sağlayıcılar tarafından tutulan kopyalar, orijinal görüntüler ve başkalarıyla paylaşılan kopyalar ayrı ayrı kaldırılmalıdır. Bir kaydın silinmesi, her depolama ortamının üzerine fiziksel olarak güvenli bir şekilde yazılacağını garanti etmez. Bu sürüm yapılandırması, Android otomatik bulut yedeklemesini ve KOVA verilerinin cihaz aktarımını devre dışı bırakır; bu, manuel yedeklemenin yerini almaz.
 
 ## 8. İletişim, operatör tarafından tutulan veriler ve haklar
+
+**Test kodu.** 1.0.10.0.0.0 (30) sürümünde, isterseniz bu kampanya için oluşturulan takma adlı tanımlayıcıyı contact@kovacompass.app adresine e-posta ile gönderebilirsiniz. Yayıncı, bu tanımlayıcıyla ilgili kurulum için bir kod oluşturabilir. KOVA tanımlayıcıyı otomatik olarak göndermez. Finansal kayıtlara gerek yoktur. Tanımlayıcıyı içeren mesajlar için bu bölümdeki yazışmaları işleme ve saklama kuralları geçerlidir. Uygulama kodu kontrol eder ve etkinleştirme durumunu cihazınızda saklar.
 
 Yerel kullanım, yayıncıya bilgi gönderilmesini gerektirmez. Uygulama dışında iletişime geçerseniz iletişim adresinizi, mesajınızı ve gönüllü eklerinizi alabilir. Gerekmedikçe eksiksiz bir veritabanı, yedek şifre, anahtarlar veya gerçek finansal bilgiler göndermeyin. Bu belge bunlara yönelik taleplere izin vermez.
 

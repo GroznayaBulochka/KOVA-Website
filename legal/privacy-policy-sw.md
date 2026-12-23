@@ -1,6 +1,6 @@
 # Sera ya Faragha ya KOVA — LOCAL FREEMIUM V1
 
-**Tarehe ya marekebisho:** 2026-12-17
+**Tarehe ya marekebisho:** 2026-12-23
 
 Vladyslav Konohrai · Poland · contact@kovacompass.app
 
@@ -30,6 +30,10 @@ Usiweke manenosiri ya benki yasiyo ya lazima, misimbo ya uthibitishaji, maelezo 
 Orodha za vichujio vya utafutaji wa sarafu na lugha kwenye kifaa chako; hoja hizi hazitumwi kwa mchapishaji au huduma ya utafutaji mtandaoni. Orodha ya sarafu, majina ya lugha na picha za bendera zimewekwa pamoja na programu. Bendera ni kifaa cha kuona, si uamuzi wa eneo lako, uraia au makazi ya kodi. Mapendeleo ya lugha na sarafu huhifadhiwa ndani. Katika kichagua lugha, kuchagua safu hutayarisha mabadiliko; Utumaji huihifadhi, huku ukifunga bila kutumia huhifadhi lugha ya awali.
 
 **Utafutaji wa hiari wa nembo za kampuni.** Kwa kawaida KOVA hutumia aikoni zilizo kwenye simu yako. Unapoanzisha utafutaji mtandaoni tu, KOVA hutuma jina la kampuni uliloandika na lugha ya utafutaji kwa Wikidata. KOVA hupakua picha kutoka Wikimedia Commons kwa ajili ya onyesho la kukagua. Wikimedia inaweza kuona anwani yako ya IP na vitambulisho vya nembo zilizoombwa. KOVA haitumi kiotomatiki orodha ya programu zilizosakinishwa wala taarifa zako za kifedha kwa utafutaji huu. Nembo uliyochagua huhifadhiwa kwenye kifaa chako.
+
+**KOVA Split.** Jina la kikundi, majina au majina ya utani ya washiriki, michango, sehemu ya gharama ya kila mshiriki na malipo ya kurejesha fedha huhifadhiwa kwenye simu yako. Unaweza kutumia majina ya washiriki wa kikundi cha familia. Nakala rudufu unayounda mwenyewe inajumuisha vikundi vya Split, lakini vikundi vyenyewe havisawazishwi kati ya simu. Miamala iliyounganishwa hufuata mipangilio yake ya usawazishaji.
+
+Unapochagua kunakili au kushiriki matokeo tu ndipo KOVA hutuma maandishi ya onyesho la kukagua kwenye ubao wa kunakili au programu unayochagua. Maandishi hayo yana jina la kikundi, kiasi cha fedha na majina yanayoonyesha nani anapaswa kumlipa nani. Unaweza pia kujumuisha mchanganuo wa gharama za kila mshiriki. Vidokezo na risiti hazijumuishwi. Kagua matokeo kabla ya kuyashiriki. KOVA haihamishi fedha.
 
 ## 3. Fedha za ndani na ununuzi wa hiari
 
@@ -61,11 +65,13 @@ Kufungua hati ya umma katika kivinjari cha nje ni tofauti na kusoma hati zilizou
 
 ## 4. Ruhusa, OCR na kifaa
 
-Kamera ni ya hiari kwa picha za risiti. Badala yake unaweza kuchagua picha kupitia kiteua mfumo bila ruhusa ya kamera. OCR hutumia miundo iliyounganishwa na programu, bila kutuma picha kwa utambuzi wa mbali. Angalia kiasi, sarafu, tarehe na maudhui kabla ya kuhifadhi: utambuzi unaweza kuwa mbaya.
+Ukipenda, unaweza kutumia kamera kupiga picha za risiti au kuongeza picha kwenye vidokezo. Badala yake unaweza kuchagua picha kupitia kiteua mfumo bila ruhusa ya kamera. OCR hutumia miundo iliyounganishwa na programu, bila kutuma picha kwa utambuzi wa mbali. Angalia kiasi, sarafu, tarehe na maudhui kabla ya kuhifadhi: utambuzi unaweza kuwa mbaya.
 
 Arifa hutoa vikumbusho vya karibu nawe na hutegemea mipangilio ya Android. Biometriska ya hiari hutumia uthibitishaji wa mfumo; KOVA haipokei alama za vidole au violezo vya uso. Unaweza kubadilisha ruhusa katika mipangilio ya Android. Kukataa kunaweka kikomo kipengele husika na si ruhusa ya kusambaza data. Toleo hili halitumii kitambulisho cha utangazaji au huduma za eneo. Upatikanaji wa faili iliyochaguliwa pia inategemea mtoaji wake.
 
-Ukichagua kutaja matumizi kwa sauti, Android hufungua huduma ya utambuzi wa sauti uliyochagua. Huduma hiyo inaweza kutuma sauti kupitia intaneti kulingana na mipangilio yake. KOVA hupokea maandishi yaliyotambuliwa na kupendekeza kiasi na aina ya matumizi ili uhakiki. KOVA hairekodi wala kuhifadhi sauti, haihifadhi nakala ya maneno uliyosema, wala haiandiki matumizi kiotomatiki.
+Ukichagua kutaja matumizi kwa sauti, Android hufungua huduma ya utambuzi wa sauti uliyochagua. Huduma hiyo inaweza kutuma sauti kupitia intaneti kulingana na mipangilio yake. KOVA hupokea maandishi yaliyotambuliwa na kupendekeza kiasi na aina ya matumizi ili uhakiki. Inapotambua kiasi na aina ya matumizi, KOVA hairekodi wala kuhifadhi sauti, haihifadhi nakala ya maneno uliyosema, wala haiandiki matumizi kiotomatiki.
+
+Kwenye KOVA Wear unaweza pia kuandika kidokezo cha muamala kwa sauti. Ukithibitisha muamala, maandishi ya kidokezo hicho yanaweza kutumwa kwenye simu iliyooanishwa na saa yako na kuhifadhiwa pamoja na muamala.
 
 **Utambuzi wa arifa za malipo.** Kipengele hiki ni cha hiari na huzimwa kwa chaguomsingi. Lazima ukiwashe ndani ya KOVA na uruhusu ufikiaji wa arifa katika Android. Arifa za Google Wallet zinatumika; kusoma arifa za programu za benki zinazotumika kunawashwa kando ndani ya KOVA. Android inaweza kuwasilisha arifa za programu nyingine, lakini KOVA huzichuja kulingana na chanzo kabla ya kuchakata maudhui. KOVA huchakata kichwa na maandishi ya arifa zinazotumika kwenye kifaa, hata ikiwa KOVA haijafunguliwa, ili kupendekeza rekodi. Haiunganishwi na benki wala haisomi SMS au barua pepe moja kwa moja. Arifa kutoka Samsung Wallet na Curve Pay huchakatwa tu ukiwasha chaguo la pochi nyingine kando.
 
@@ -94,6 +100,8 @@ Rekodi za ndani husalia kwenye kifaa hadi utakapoziondoa au kuzibadilisha. Data 
 Faili zilizohamishwa, nakala zinazoshikiliwa na watoa huduma wa nje, picha asili na nakala zilizoshirikiwa na wengine lazima ziondolewe kando. Kufuta rekodi hakuahidi kubandikwa salama kwa kila njia ya hifadhi. Usanidi huu wa toleo huzima chelezo kiotomatiki cha Android na uhamishaji wa kifaa wa data ya KOVA; hii si mbadala wa chelezo mwongozo.
 
 ## 8. Mawasiliano, data na haki zinazoshikiliwa na opereta
+
+**Msimbo wa mjaribu programu.** Katika toleo la 1.0.10.0.0.0 (30), ukipenda unaweza kumtumia mchapishaji kitambulisho cha jina bandia kilichotengenezwa kwa ofa hii tu kupitia barua pepe ya contact@kovacompass.app. Mchapishaji hukitumia kutoa msimbo kwa usakinishaji huu pekee. KOVA haitumi kitambulisho hicho kiotomatiki. Huhitaji kutuma rekodi za fedha. Masharti ya kushughulikia na kuhifadhi mawasiliano katika sehemu hii yanahusu pia ujumbe ulio na kitambulisho hicho. Programu hukagua msimbo na kuhifadhi hali ya kuwezeshwa kwake kwenye kifaa chako.
 
 Matumizi ya ndani hauhitaji kutuma habari kwa mchapishaji. Ukiwasiliana nayo nje ya programu, inaweza kupokea anwani yako ya mawasiliano, ujumbe na viambatisho vya hiari. Usitume hifadhidata kamili, nenosiri la chelezo, funguo au taarifa halisi za kifedha isipokuwa lazima. Hati hii haiidhinishi madai yao.
 

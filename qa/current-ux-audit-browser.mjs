@@ -2,6 +2,7 @@
 // no third-party network. Obsolete analytics/video-dialog assumptions are
 // deliberately not inherited from the earlier site-smoke harness.
 import assert from 'node:assert/strict';
+import {revision} from './alpha-documents.mjs';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {resolve,join,extname} from 'node:path';
 import {homedir} from 'node:os';
@@ -65,7 +66,7 @@ async function pageState(p,page,lang,width,scripts=true){
     const notes=p.locator('[data-product-notes]');
     assert.ok(await notes.isVisible(),page+'/'+lang+': product update visible above archived text');
     const text=await notes.textContent();
-    assert.ok(text.includes('2026-12-16') && (page==='privacy'
+    assert.ok(text.includes(revision) && (page==='privacy'
       ? text.includes('Frankfurter') && text.includes('NBP')
       : text.includes('KOVA Pro')),page+'/'+lang+': current product disclosures');
     if(scripts){

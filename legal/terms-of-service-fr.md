@@ -1,6 +1,6 @@
 # Conditions de KOVA — LOCAL FREEMIUM V1
 
-**Version du document:** 2026-12-17
+**Version du document:** 2026-12-23
 
 Vladyslav Konohrai · Pologne · contact@kovacompass.app
 
@@ -26,13 +26,15 @@ L’essai commence uniquement après confirmation de l’achat d’une offre à 
 
 Les données enregistrées restent accessibles. Les nouvelles opérations de ce module nécessitent Premium. Sauvegarde et export restent gratuits.
 
-Annulez le renouvellement ou gérez un forfait via Paramètres → Premium → Gérer l'abonnement ou Google Play. La désinstallation de KOVA ou la suppression des données financières n'annule pas un abonnement. L'annulation ne supprime pas elle-même la période payée restante ; les suspensions et la perte de droits peuvent restreindre les nouvelles opérations avancées. Les remboursements sont traités conformément à la loi applicable et aux politiques Play applicables ; Les recours légaux ne dépendent pas de l'approbation discrétionnaire du magasin. Ces conditions ne limitent pas vos droits. Un remboursement n’entraîne pas automatiquement la révocation de l’accès.
+Annulez le renouvellement ou gérez un forfait via Paramètres → KOVA Pro et assistance → KOVA Pro → Gérer l'abonnement ou via Google Play. La désinstallation de KOVA ou la suppression des données financières n'annule pas un abonnement. L'annulation ne supprime pas elle-même la période payée restante ; les suspensions et la perte de droits peuvent restreindre les nouvelles opérations avancées. Les remboursements sont traités conformément à la loi applicable et aux politiques Play applicables ; Les recours légaux ne dépendent pas de l'approbation discrétionnaire du magasin. Ces conditions ne limitent pas vos droits. Un remboursement n’entraîne pas automatiquement la révocation de l’accès.
 
 Le propriétaire a sélectionné la vérification des achats client-only avec la vérification de signature par clé publique de Google, sans serveur KOVA. L'application ne peut pas distinguer de manière fiable tous les résultats d'expiration/remboursement/grâce/conservation/pause ni afficher une date d'expiration confirmée. Voir Google Play pour les dates d'abonnement et l'état de paiement. La politique d'accès hors ligne de cette version est au maximum de 48 heures après un cycle de requête Play connecté. Le redémarrage du téléphone, des informations de démarrage fiables indisponibles ou un écart d'horloge dépassant les minutes 2 nécessitent une autre vérification. Le simple fait de fermer et de rouvrir KOVA ne réinitialise ni n'étend cette fenêtre. Cela peut restreindre temporairement les nouvelles opérations Premium même pendant une période payante si l'application ne peut pas actualiser l'accès. L'utilisation de base, les données stockées et la sauvegarde/exportation restent disponibles. Les retards de lecture du cache et les appareils modifiés sont des limitations reconnues et non une revendication de sécurité équivalente au backend.
 
 La restauration des achats via Google Play ne synchronise pas les données financières. Premium couvre les profils locaux de cette installation et peut être rétabli sur un autre appareil éligible. L’importation de données ne donne pas accès à Premium. L’expiration de l’abonnement n’efface pas les données existantes. Les frais liés à l’appareil, au réseau et à la boutique sont distincts. Aucune future fonctionnalité cloud n’est garantie. Les droits acquis antérieurement restent soumis à un examen au cas par cas.
 
 Les modifications de prix ne modifient pas rétroactivement les frais pour une période déjà achetée. Vérifiez la prochaine charge et sa date dans Google Play. Un changement de prix futur doit être communiqué conformément à la loi applicable et aux règles du magasin, avec le consentement si nécessaire. Vous pouvez annuler le renouvellement avant le prochain débit. Ces conditions ne constituent pas un consentement à des augmentations de prix arbitraires. Si un achat a été facturé mais que l'accès n'a pas été accordé, utilisez Restaurer les achats avec le même compte Play ou signalez le problème ; acheter un deuxième abonnement n’est pas un remède au premier.
+
+**Code gratuit pour les testeurs.** Dans la version 1.0.10.0.0.0 (30), les testeurs peuvent utiliser un code dans les 7 jours suivant son émission. La première activation donne accès à KOVA Pro pendant 30 jours au maximum, uniquement pour cette installation. Un autre code ne prolonge pas l’accès. La mise à jour vers une autre version ou la réinstallation met fin à l’accès par code. Il n’y a ni frais ni renouvellement automatique. Le code ne lance pas de période d’essai sur Google Play et ne modifie aucun abonnement existant.
 
 ## 2. Accès, exigences et arrêt de l'utilisation
 
@@ -41,6 +43,8 @@ Vous avez besoin d'un téléphone compatible Android 7.0/API24 ou plus récent, 
 KOVA est destiné aux personnes âgées de 13 et plus, et non aux enfants de moins de 13. La distribution mondiale est prévue sous réserve de la disponibilité en magasin et des exigences locales. Cela ne signifie pas que chaque enfant de 13 dans chaque pays peut conclure un contrat de manière indépendante. Lorsque la loi applicable exige le consentement ou l'action d'un parent ou d'un tuteur, cette exigence doit être remplie ; ces conditions ne remplacent pas le consentement requis ou sa vérification. Les conditions et la politique doivent être disponibles avant utilisation. La reconnaissance de la politique ne constitue pas un consentement marketing ou une renonciation aux droits. Vous pouvez cesser d'utiliser l'application sans pénalité ; conserver les données nécessaires avant la désinstallation. Si vous avez acheté Premium, annulez le renouvellement séparément dans Google Play ; la désinstallation ne l'annule pas.
 
 ## 3. Portée des fonctionnalités locales
+
+**KOVA Split.** Cette fonctionnalité gratuite calcule les parts et suggère des remboursements à partir de vos saisies. Elle ne déclenche aucun paiement et ne confirme pas la réception de fonds. Vérifiez les participants et les montants avant de partager le résultat.
 
 La portée comprend les comptes financiers pris en charge, les transactions, les catégories, les budgets, les dettes, les objectifs, la valeur nette, les paiements récurrents, les profils et les heures de travail, les rapports, le calendrier, les notes, les statistiques locales, l'OCR et l'exportation/importation cryptée manuellement. Les calculs nécessitent des données et une configuration correctes. Des données manquantes ou un taux de change peuvent empêcher un résultat ; un résultat indisponible n’est pas un solde nul.
 
@@ -70,11 +74,11 @@ La sauvegarde manuelle protégée par mot de passe inclut les enregistrements pr
 
 Après confirmation, l'importation remplace les données prises en charge par le profil sélectionné ; conservez une copie antérieure et vérifiez le fichier et le profil de destination. Une sauvegarde locale actuelle compatible peut être attribuée à une autre installation après confirmation, sans adopter automatiquement un compte cloud ou les données de quelqu'un d'autre. La perte de fichier, de mot de passe, de clé d'installation ou de données peut empêcher la récupération. L'éditeur ne dispose pas de copie à distance ou de clé de récupération pour votre mot de passe de sauvegarde. Ceci décrit les limites techniques ; cela ne vous rend pas responsable de chaque défaut d’application.
 
-## 7. Privacy and external programs
+## 7. Confidentialité et programmes externes
 
 La [Politique de confidentialité](privacy-policy-fr.md) décrit le traitement, les garanties, la suppression et l'exportation. Le chiffrement de la base de données locale ne couvre pas automatiquement chaque fichier ou écran. Les navigateurs externes, les magasins et les fournisseurs de fichiers fonctionnent selon leurs propres conditions. Le choix d'un dossier cloud peut amener ce fournisseur à envoyer le fichier, et non la synchronisation automatique KOVA. Selon l'éditeur, le service cloud précédent n'était utilisé que pour les tests privés et les comptes de test, et non par des utilisateurs externes non-testeurs. Cela ne signifie pas que les ressources de test ont été supprimées.
 
-## 8. App license and third-party rights
+## 8. Licence de l’application et droits des tiers
 
 Dans le cadre des droits de l'éditeur, vous recevez une autorisation non exclusive pour installer et utiliser cette version pour vos propres dossiers. Cela ne transfère pas les droits sur le nom, le code ou les éléments tiers. Les composants tiers conservent leurs licences et avis applicables dans les paramètres. Ces conditions ne restreignent pas les droits plus larges accordés par ces licences ou cette loi. La distribution en magasin n'implique pas l'approbation des calculs par Google.
 
@@ -84,7 +88,7 @@ Les indicateurs de devise et de langue groupés utilisent les icônes de drapeau
 
 Les obligations de conformité légale et de mise à jour restent intactes. Au-delà de ces obligations, ce contrat ne crée aucune garantie contractuelle des versions futures, de l'actualité complète des règles fiscales, de la compatibilité avec chaque système ou de l'hébergement futur des données. Cela n'autorise pas la suppression arbitraire des droits acquis. Les futurs frais ou services en ligne nécessitent des conditions claires et distinctes ; ils ne sont pas activés en restaurant les paramètres ou en modifiant ce texte.
 
-## 10. Support, complaints and remedies
+## 10. Assistance, réclamations et recours
 
 Envoyez les problèmes et les plaintes à contact@kovacompass.app. Fournir un contact de réponse, le problème et la solution demandée ; la version KOVA/Android et les étapes de reproduction sont utiles mais ne constituent pas des conditions pour l'exercice des droits légaux. N'envoyez pas de mots de passe, de clés, de jetons d'achat, de sauvegarde complète ou de données financières inutiles. Le traitement d’une plainte ne doit pas dépendre de la fourniture de l’intégralité de la base de données. Les réponses doivent indiquer la décision, les raisons et les prochaines étapes sur un support durable, tel qu'un courrier électronique. Lorsque l'article 7a de la loi polonaise sur les droits des consommateurs s'applique, le délai est de 14 jours à compter de la réception ; les droits applicables plus favorables restent intacts.
 

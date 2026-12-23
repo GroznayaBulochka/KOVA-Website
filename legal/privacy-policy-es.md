@@ -1,6 +1,6 @@
 # KOVA Política de privacidad — FREEMIUM LOCAL V1
 
-**Revisión del documento:** 2026-12-17
+**Revisión del documento:** 2026-12-23
 
 Vladyslav Konohrai · Polonia · contact@kovacompass.app
 
@@ -30,6 +30,10 @@ No ingrese contraseñas bancarias innecesarias, códigos de autenticación, deta
 Listas de filtros de búsqueda de moneda e idioma en su dispositivo; Estas consultas no se envían al editor ni a un servicio de búsqueda en línea. El catálogo de divisas, los nombres de los idiomas y las imágenes de las banderas se incluyen con la aplicación. Una bandera es una ayuda visual, no una determinación de su ubicación, ciudadanía o residencia fiscal. Las preferencias de idioma y moneda se almacenan localmente. En el selector de idioma, al seleccionar una fila se prepara un cambio; Aplicar lo guarda, mientras que cerrar sin aplicar mantiene el idioma anterior.
 
 **Búsqueda opcional de logotipos de empresas.** De forma predeterminada, KOVA usa los iconos del teléfono. Solo cuando inicias una búsqueda en línea, KOVA envía a Wikidata el nombre de la empresa que has escrito y el idioma de búsqueda. KOVA descarga las imágenes de Wikimedia Commons para mostrar las vistas previas. Wikimedia puede ver tu dirección IP y los identificadores de los logotipos solicitados. KOVA no envía automáticamente la lista de aplicaciones instaladas ni tus datos financieros para esta búsqueda. El logotipo elegido se guarda en tu dispositivo.
+
+**KOVA Split.** El nombre del grupo, los nombres o apodos de los participantes, las aportaciones, las partes correspondientes a cada persona y los reembolsos se guardan en su teléfono. Puede usar nombres de un grupo familiar. Las copias de seguridad manuales incluyen los grupos de Split, pero los grupos en sí no se sincronizan entre teléfonos. Las transacciones vinculadas siguen sus propios ajustes de sincronización.
+
+KOVA solo envía el texto de la vista previa al portapapeles o a la aplicación que elija si decide copiar o compartir el resultado. El texto incluye el nombre del grupo, los importes y los nombres que indican quién debe dinero a quién. Puede añadir el desglose de las partes individuales. No se incluyen notas ni recibos. Revise la vista previa antes de compartirla. KOVA no transfiere dinero.
 
 ## 3. Finanzas locales y compras opcionales.
 
@@ -61,11 +65,13 @@ Abrir un documento público en un navegador externo es independiente de leer doc
 
 ## 4. Permisos, OCR y el dispositivo
 
-La cámara es opcional para fotografías de recibos. En su lugar, puede seleccionar una imagen a través del selector del sistema sin el permiso de la cámara. OCR utiliza modelos incluidos con la aplicación, sin enviar la imagen para el reconocimiento remoto. Verifique montos, moneda, fechas y contenido antes de guardar: el reconocimiento puede ser erróneo.
+Si lo desea, puede usar la cámara para fotografiar recibos o añadir fotos a las notas. En su lugar, puede seleccionar una imagen a través del selector del sistema sin el permiso de la cámara. OCR utiliza modelos incluidos con la aplicación, sin enviar la imagen para el reconocimiento remoto. Verifique montos, moneda, fechas y contenido antes de guardar: el reconocimiento puede ser erróneo.
 
 Las notificaciones proporcionan recordatorios locales y dependen de la configuración de Android. Autenticación del sistema de uso biométrico opcional; KOVA no recibe plantillas de huellas dactilares o rostros. Puede cambiar los permisos en la configuración de Android. La negativa limita la característica relevante y no constituye un permiso para transmitir datos. Esta versión no utiliza identificadores de publicidad ni servicios de ubicación. El acceso a un archivo seleccionado también depende de su proveedor.
 
-Si decides dictar un gasto, Android abrirá el servicio de reconocimiento de voz que hayas seleccionado. Según su configuración, ese servicio puede transmitir el audio por internet. KOVA recibe el texto reconocido para proponerte un importe y una categoría que podrás revisar. KOVA no graba ni conserva el audio, no guarda la transcripción ni registra el gasto automáticamente.
+Si decide dictar un gasto, Android abrirá el servicio de reconocimiento de voz que haya seleccionado. Según su configuración, ese servicio puede transmitir el audio por internet. KOVA recibe el texto reconocido para proponerle un importe y una categoría que podrá revisar. Al identificar el importe y la categoría, KOVA no graba ni conserva el audio, no guarda la transcripción ni registra el gasto automáticamente.
+
+En KOVA Wear también puede dictar una nota para una transacción. Cuando confirme la entrada, el texto reconocido de la nota podrá enviarse al teléfono vinculado y guardarse con la transacción.
 
 **Detección de notificaciones de pago.** Esta función es opcional y está desactivada de forma predeterminada. Debe activarla en KOVA y conceder acceso a las notificaciones en Android. La función es compatible con las notificaciones de Google Wallet; la lectura de notificaciones de aplicaciones bancarias compatibles se activa por separado en KOVA. Android puede entregar notificaciones de otras aplicaciones, pero KOVA las filtra por su origen antes de procesar el contenido. KOVA analiza el título y el texto de las notificaciones compatibles en el dispositivo, incluso cuando la aplicación no está abierta, para proponer registros. No se conecta al banco ni lee directamente SMS o correos electrónicos. Los avisos de Samsung Wallet y Curve Pay solo se procesan si activas por separado las otras carteras digitales.
 
@@ -94,6 +100,8 @@ Los registros locales permanecen en el dispositivo hasta que los elimine o reemp
 Los archivos exportados, las copias en poder de proveedores externos, las imágenes originales y las copias compartidas con otros deben eliminarse por separado. Eliminar un registro no promete una sobrescritura física segura de todos los medios de almacenamiento. Esta configuración de versión deshabilita la copia de seguridad automática en la nube Android y la transferencia de datos KOVA al dispositivo; Esto no sustituye a una copia de seguridad manual.
 
 ## 8. Contacto, datos del operador y derechos
+
+**Código de prueba.** En la versión 1.0.10.0.0.0 (30), puede enviar voluntariamente al editor, por correo electrónico a contact@kovacompass.app, un identificador seudónimo generado para esta promoción. El editor lo utiliza para emitir un código para esta instalación. KOVA no envía el identificador de forma automática. No se necesitan datos financieros. A los mensajes que contienen el identificador se les aplican las reglas de tratamiento y conservación de la correspondencia de esta sección. La aplicación comprueba el código y guarda su estado de activación en el dispositivo.
 
 El uso local no requiere el envío de información al editor. Si se comunica con él fuera de la aplicación, puede recibir su dirección de contacto, mensaje y archivos adjuntos voluntarios. No envíes una base de datos completa, contraseña de respaldo, claves o información financiera real a menos que sea necesario. Este documento no autoriza demandas sobre los mismos.
 

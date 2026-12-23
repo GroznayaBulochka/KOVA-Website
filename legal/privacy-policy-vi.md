@@ -1,6 +1,6 @@
 # KOVA Chính sách bảo mật — LOCAL FREEMIUM V1
 
-**Ngày sửa đổi:** 2026-12-17
+**Ngày sửa đổi:** 2026-12-23
 
 Vladyslav Konohrai · Ba Lan · contact@kovacompass.app
 
@@ -30,6 +30,10 @@ Không nhập mật khẩu ngân hàng, mã xác thực, thông tin thẻ đầy
 Danh sách bộ lọc tìm kiếm tiền tệ và ngôn ngữ trên thiết bị của bạn; những truy vấn này không được gửi đến nhà xuất bản hoặc dịch vụ tìm kiếm trực tuyến. Danh mục tiền tệ, tên ngôn ngữ và hình ảnh lá cờ được đính kèm trong ứng dụng. Cờ là một công cụ hỗ trợ trực quan, không phải là yếu tố xác định vị trí, quyền công dân hoặc nơi cư trú thuế của bạn. Tùy chọn ngôn ngữ và tiền tệ được lưu trữ cục bộ. Trong bộ chọn ngôn ngữ, việc chọn một hàng sẽ chuẩn bị thay đổi; Áp dụng sẽ lưu nó, trong khi đóng mà không áp dụng sẽ giữ nguyên ngôn ngữ trước đó.
 
 **Tùy chọn tìm logo công ty.** Theo mặc định, KOVA dùng biểu tượng trên điện thoại. Chỉ khi bạn bắt đầu tìm kiếm trực tuyến, KOVA mới gửi tên công ty bạn nhập và ngôn ngữ tìm kiếm đến Wikidata. KOVA tải hình ảnh từ Wikimedia Commons để hiển thị bản xem trước. Wikimedia có thể thấy địa chỉ IP của bạn và mã định danh của các logo được yêu cầu. KOVA không tự động gửi danh sách ứng dụng đã cài đặt hay dữ liệu tài chính của bạn cho lần tìm kiếm này. Logo bạn chọn được lưu trên thiết bị.
+
+**KOVA Split.** Tên nhóm, tên hoặc biệt danh của người tham gia, số tiền mỗi người đã trả, phần chi phí mỗi người phải chịu và các khoản hoàn trả được lưu trên điện thoại của bạn. Bạn có thể dùng tên thành viên trong nhóm gia đình. Bản sao lưu thủ công bao gồm các nhóm Split, nhưng bản thân các nhóm này không đồng bộ giữa các điện thoại. Các giao dịch được liên kết vẫn tuân theo chế độ đồng bộ riêng.
+
+Chỉ khi bạn chọn sao chép hoặc chia sẻ kết quả, KOVA mới đưa văn bản trong bản xem trước vào bộ nhớ tạm hoặc gửi đến ứng dụng bạn chọn. Văn bản gồm tên nhóm, số tiền và tên cho biết ai cần trả cho ai. Bạn có thể thêm bảng phân chia chi phí. Ghi chú và biên nhận không được gửi kèm. Hãy kiểm tra bản xem trước khi chia sẻ. KOVA không chuyển tiền.
 
 ## 3. Tài chính địa phương và mua hàng tùy chọn
 
@@ -61,11 +65,13 @@ Việc mở tài liệu công cộng trong trình duyệt bên ngoài khác vớ
 
 ## 4. Quyền, OCR và thiết bị
 
-Máy ảnh là tùy chọn để chụp ảnh biên nhận. Thay vào đó, bạn có thể chọn hình ảnh thông qua bộ chọn hệ thống mà không cần sự cho phép của máy ảnh. OCR sử dụng các mô hình đi kèm với ứng dụng mà không gửi hình ảnh để nhận dạng từ xa. Kiểm tra số tiền, loại tiền, ngày tháng và nội dung trước khi lưu: việc nhận dạng có thể sai.
+Bạn có thể dùng máy ảnh để chụp biên nhận hoặc thêm ảnh vào ghi chú nếu muốn. Thay vào đó, bạn có thể chọn hình ảnh thông qua bộ chọn hệ thống mà không cần sự cho phép của máy ảnh. OCR sử dụng các mô hình đi kèm với ứng dụng mà không gửi hình ảnh để nhận dạng từ xa. Kiểm tra số tiền, loại tiền, ngày tháng và nội dung trước khi lưu: việc nhận dạng có thể sai.
 
 Thông báo cung cấp lời nhắc cục bộ và tùy thuộc vào cài đặt Android. Sinh trắc học tùy chọn sử dụng xác thực hệ thống; KOVA không nhận mẫu vân tay hoặc khuôn mặt. Bạn có thể thay đổi quyền trong cài đặt Android. Việc từ chối sẽ giới hạn tính năng liên quan và không được phép truyền dữ liệu. Phiên bản này không sử dụng mã nhận dạng quảng cáo hoặc dịch vụ định vị. Quyền truy cập vào một tập tin đã chọn cũng phụ thuộc vào nhà cung cấp nó.
 
-Nếu bạn chọn đọc thông tin khoản chi, Android sẽ mở dịch vụ nhận dạng giọng nói mà bạn đã chọn. Tùy theo cài đặt, dịch vụ đó có thể gửi âm thanh qua internet. KOVA nhận văn bản đã nhận dạng và gợi ý số tiền cũng như danh mục để bạn kiểm tra. KOVA không ghi âm hay lưu âm thanh, không lưu bản chép lời và không tự động ghi khoản chi.
+Nếu bạn chọn đọc thông tin khoản chi, Android sẽ mở dịch vụ nhận dạng giọng nói mà bạn đã chọn. Tùy theo cài đặt, dịch vụ đó có thể gửi âm thanh qua internet. KOVA nhận văn bản đã nhận dạng và gợi ý số tiền cũng như danh mục để bạn kiểm tra. Khi xác định số tiền và danh mục, KOVA không ghi âm hay lưu âm thanh, không lưu bản chép lời và không tự động ghi khoản chi.
+
+Trên KOVA Wear, bạn cũng có thể đọc ghi chú giao dịch bằng giọng nói. Sau khi bạn xác nhận giao dịch, nội dung ghi chú đã chuyển thành văn bản có thể được gửi tới điện thoại đã ghép nối và lưu cùng giao dịch.
 
 **Phát hiện thông báo thanh toán.** Tính năng này là tùy chọn và tắt theo mặc định. Bạn phải bật tính năng trong KOVA và cấp quyền truy cập thông báo trong Android. Tính năng hỗ trợ thông báo từ Google Wallet; việc đọc thông báo của các ứng dụng ngân hàng được hỗ trợ phải được bật riêng trong KOVA. Android có thể chuyển cả thông báo từ ứng dụng khác, nhưng KOVA lọc theo nguồn trước khi xử lý nội dung. KOVA phân tích tiêu đề và nội dung của các thông báo được hỗ trợ trên thiết bị, kể cả khi KOVA không mở, để đề xuất bản ghi giao dịch. KOVA không kết nối với ngân hàng và không trực tiếp đọc SMS hoặc email. Thông báo từ Samsung Wallet và Curve Pay chỉ được xử lý khi bạn bật riêng tùy chọn ví điện tử khác.
 
@@ -94,6 +100,8 @@ Các bản ghi cục bộ vẫn còn trên thiết bị cho đến khi bạn xó
 Các tệp đã xuất, bản sao do nhà cung cấp bên ngoài nắm giữ, hình ảnh gốc và bản sao được chia sẻ với người khác phải được xóa riêng. Xóa một bản ghi không hứa hẹn ghi đè vật lý an toàn cho mọi phương tiện lưu trữ. Cấu hình phát hành này vô hiệu hóa việc sao lưu đám mây tự động của Android và truyền dữ liệu KOVA vào thiết bị; đây không phải là sự thay thế cho việc sao lưu thủ công.
 
 ## 8. Liên hệ, dữ liệu và quyền do nhà điều hành nắm giữ
+
+**Mã dành cho người thử nghiệm.** Ở phiên bản 1.0.10.0.0.0 (30), bạn có thể tự nguyện gửi cho nhà phát hành qua email contact@kovacompass.app một mã định danh được tạo riêng cho chương trình này, dùng thay cho thông tin nhận dạng trực tiếp. Nhà phát hành dùng mã định danh đó để cấp mã ưu đãi cho lần cài đặt này. KOVA không tự động gửi mã định danh. Bạn không cần cung cấp dữ liệu tài chính. Các quy định về xử lý và lưu giữ thư từ trong mục này áp dụng cho email chứa mã định danh. Ứng dụng kiểm tra mã ưu đãi và lưu trạng thái kích hoạt trên thiết bị.
 
 Việc sử dụng cục bộ không yêu cầu gửi thông tin đến nhà xuất bản. Nếu bạn liên hệ với nó bên ngoài ứng dụng, nó có thể nhận được địa chỉ liên hệ, tin nhắn và các tệp đính kèm tự nguyện của bạn. Không gửi cơ sở dữ liệu đầy đủ, mật khẩu dự phòng, khóa hoặc thông tin tài chính thực trừ khi cần thiết. Tài liệu này không cho phép yêu cầu đối với họ.
 

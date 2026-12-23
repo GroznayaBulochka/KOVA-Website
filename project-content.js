@@ -55,7 +55,7 @@ window.KOVA_PROJECT_PAGES = {
       "label": "Stan projektu",
       "title": "Zamknięte testy alfa KOVA",
       "intro": "Zamknięte testy alfa KOVA na telefon w Google Play — dostęp dla zatwierdzonych kont. Aplikacja nie jest jeszcze dostępna publicznie.",
-      "badge": "2026-12-16 · Wersja rozwojowa 1.0.9.0.3.0 (27)",
+      "badge": "2026-12-23 · Wersja rozwojowa 1.0.10.0.0.0 (30)",
       "cards": [
         [
           "Co przyniesie pierwsze wydanie",
@@ -102,7 +102,7 @@ window.KOVA_PROJECT_PAGES = {
       "label": "Project status",
       "title": "KOVA closed alpha test",
       "intro": "KOVA’s closed phone alpha on Google Play is open to approved accounts. The app is not publicly available yet.",
-      "badge": "2026-12-16 · Development version 1.0.9.0.3.0 (27)",
+      "badge": "2026-12-23 · Development version 1.0.10.0.0.0 (30)",
       "cards": [
         [
           "What the first release brings",
@@ -149,7 +149,7 @@ window.KOVA_PROJECT_PAGES = {
       "label": "Статус проекта",
       "title": "Закрытое альфа-тестирование KOVA",
       "intro": "Закрытая альфа-версия KOVA для телефона доступна в Google Play участникам с одобренными аккаунтами. Приложение пока недоступно для публичного скачивания.",
-      "badge": "2026-12-16 · Версия в разработке 1.0.9.0.3.0 (27)",
+      "badge": "2026-12-23 · Версия в разработке 1.0.10.0.0.0 (30)",
       "cards": [
         [
           "Что будет в первом выпуске",
@@ -514,10 +514,10 @@ window.KOVA_PROJECT_PAGES = {
       "label": "Aktualności",
       "title": "Zmiany w aplikacji",
       "intro": "Udostępnij rodzinie listę zakupów lub wybrane wydatki. Porównaj waluty na wykresie z 7, 30 lub 90 dni. Przy transferze wpisz kwotę wysłaną i otrzymaną, a KOVA obliczy kurs.",
-      "badge": "2026-12-16 · Wersja rozwojowa 1.0.9.0.3.0 (27)",
+      "badge": "2026-12-23 · Wersja rozwojowa 1.0.10.0.0.0 (30)",
       "cards": [
         [
-          "2026-12-16 · Wersja rozwojowa 1.0.9.0.3.0 (27)",
+          "2026-12-23 · Wersja rozwojowa 1.0.10.0.0.0 (30)",
           "Wybierz gotowy portret lub stwórz własny awatar. W ustawieniach wyglądu możesz ograniczyć animacje i wyłączyć dekoracje świąteczne. W wersji Free sprawdzisz kursy walut i dołączysz do jednej rodziny. Utworzenie grupy, dołączenie do kolejnych rodzin i przejęcie roli właściciela wymaga KOVA Pro. Wygaśnięcie subskrypcji nie odbiera dotychczasowego członkostwa, ról ani możliwości dalszego udostępniania."
         ],
         [
@@ -577,10 +577,10 @@ window.KOVA_PROJECT_PAGES = {
       "label": "Updates",
       "title": "Changes in the app",
       "intro": "Share a grocery list or selected spending with your family. Compare currencies, check a 7, 30 or 90-day chart and record a transfer with the amounts sent and received.",
-      "badge": "2026-12-16 · Development version 1.0.9.0.3.0 (27)",
+      "badge": "2026-12-23 · Development version 1.0.10.0.0.0 (30)",
       "cards": [
         [
-          "2026-12-16 · Development version 1.0.9.0.3.0 (27)",
+          "2026-12-23 · Development version 1.0.10.0.0.0 (30)",
           "Choose a portrait or create an avatar. In Appearance, adjust motion or switch seasonal decorations off. Free includes exchange rates and joining one family. Creating a group, joining additional groups or becoming an owner requires KOVA Pro. Expiry does not remove existing memberships, roles or sharing."
         ],
         [
@@ -640,10 +640,10 @@ window.KOVA_PROJECT_PAGES = {
       "label": "Обновления",
       "title": "Изменения в приложении",
       "intro": "Поделитесь с семьёй списком покупок или отдельными расходами. Сравните валюты на графике за 7, 30 или 90 дней. При записи перевода укажите отправленную и полученную суммы, чтобы узнать курс.",
-      "badge": "2026-12-16 · Версия в разработке 1.0.9.0.3.0 (27)",
+      "badge": "2026-12-23 · Версия в разработке 1.0.10.0.0.0 (30)",
       "cards": [
         [
-          "2026-12-16 · Версия в разработке 1.0.9.0.3.0 (27)",
+          "2026-12-23 · Версия в разработке 1.0.10.0.0.0 (30)",
           "Выберите готовый портрет или создайте аватар. В настройках оформления можно ограничить анимацию и отключить праздничные украшения. В Free доступны курсы валют и вступление в одну семью. Для создания группы, вступления в дополнительные семьи или получения роли владельца нужна подписка KOVA Pro. После её окончания сохраняются членство, роли и возможность обмена данными."
         ],
         [

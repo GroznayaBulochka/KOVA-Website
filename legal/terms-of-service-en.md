@@ -1,6 +1,6 @@
 # KOVA Terms
 
-**Document revision:** 2026-12-17
+**Document revision:** 2026-12-23
 
 Vladyslav Konohrai · Poland · contact@kovacompass.app
 
@@ -26,13 +26,15 @@ Only an eligible offer shown by Google Play can start a trial, after you confirm
 
 Saved records remain accessible. Premium is required for new operations in this module. Backup and export remain free.
 
-Cancel renewal or manage a plan through Settings → Premium → Manage subscription, or Google Play. Uninstalling KOVA or deleting financial data does not cancel a subscription. Cancellation does not itself remove the remaining paid period; suspensions and loss of entitlement can restrict new advanced operations. Refunds are handled under applicable law and applicable Play policies; statutory remedies do not depend on the store's discretionary approval. This document does not waive them or infer revocation from every refund.
+Cancel renewal or manage a plan through Settings → KOVA Pro & support → KOVA Pro → Manage subscription, or Google Play. Uninstalling KOVA or deleting financial data does not cancel a subscription. Cancellation does not itself remove the remaining paid period; suspensions and loss of entitlement can restrict new advanced operations. Refunds are handled under applicable law and applicable Play policies; statutory remedies do not depend on the store's discretionary approval. This document does not waive them or infer revocation from every refund.
 
 The owner selected client-only purchase verification with Google's public-key signature check, without a KOVA server. The app cannot reliably distinguish all expiry/refund/grace/hold/pause outcomes or show a confirmed expiry date. See Google Play for subscription dates and payment status. This version's offline access policy is at most 48 hours after a connected Play query cycle. Restarting the phone, unavailable reliable boot information or a clock discrepancy exceeding 2 minutes requires another check. Merely closing and reopening KOVA neither resets nor extends this window. This may temporarily restrict new Premium operations even during a paid period if the app cannot refresh access. Basic use, stored data and backup/export remain available. Play cache delays and modified devices are acknowledged limitations, not a claim of backend-equivalent security.
 
 Restoring purchases through Google Play does not sync financial records. Premium covers local profiles on the installation and can be restored on another eligible device. Importing data does not grant Premium. Expiry does not erase existing records. Device, network and store costs are separate. Future cloud features are not promised. Previously acquired rights remain subject to individual review.
 
 Price changes do not retroactively change the charge for an already purchased period. Check the next charge and its date in Google Play. A future price change must be communicated in accordance with applicable law and store rules, with consent where required. You can cancel renewal before the next charge. These terms are not consent to arbitrary price increases. If a purchase was charged but access was not granted, use Restore purchases with the same Play account or report the issue; buying a second subscription is not a remedy for the first.
+
+**Free tester code.** In version 1.0.10.0.0.0 (30), testers can redeem a code within 7 days of issue. The first activation gives up to 30 days of KOVA Pro for this installation only. Another code does not extend access. Updating to a different version or reinstalling ends code-based access. There is no charge or automatic renewal. The code does not start a Google Play trial or change an existing subscription.
 
 ## 2. Access, requirements and stopping use
 
@@ -41,6 +43,8 @@ You need a compatible Android 7.0/API24 or newer phone, space for the app and re
 KOVA is intended for people aged 13 and over, not children under 13. Worldwide distribution is planned subject to store availability and local requirements. This does not mean that every 13-year-old in every country can enter into a contract independently. Where applicable law requires a parent or guardian's consent or action, that requirement must be met; these terms do not replace required consent or its verification. The terms and policy must be available before use. Acknowledging the policy is not marketing consent or a waiver of rights. You can stop using the app without a penalty; preserve needed data before uninstalling. If you purchased Premium, cancel renewal separately in Google Play; uninstalling does not cancel it.
 
 ## 3. Local feature scope
+
+**KOVA Split.** This free feature calculates shares and suggests settlements based on your entries. It does not initiate payments or confirm receipt of funds. Check the participants and amounts before sharing the result.
 
 The scope includes supported financial accounts, transactions, categories, budgets, debts, goals, net worth, recurring payments, work profiles and hours, reports, calendar, notes, local statistics, OCR and manual encrypted export/import. Calculations need correct data and configuration. Missing data or an exchange rate can prevent a result; an unavailable result is not a zero balance.
 

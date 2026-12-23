@@ -53,7 +53,7 @@
         "Udostępnianie rodzinne i kursy walut",
         "W wersji Free sprawdzisz kursy walut i dołączysz do jednej rodziny. Utworzenie grupy, dołączenie do kolejnych rodzin i przejęcie roli właściciela wymaga KOVA Pro. Wygaśnięcie subskrypcji nie odbiera dotychczasowego członkostwa, ról ani możliwości dalszego udostępniania.",
         "KOVA nie wymienia pieniędzy. Zmiana waluty wyświetlania nie zmienia kwot ani walut pierwotnych wpisów. Podsumowania mogą korzystać z automatycznie pobieranych kursów. Sprawdź datę i źródło: zapisany kurs może być nieaktualny, a brak kursu nie oznacza zera. Przed zapisaniem transferu sprawdź rzeczywisty kurs lub obie kwoty.",
-        null
+        "Przy zmianie waluty konta możesz zachować kwotę lub przeliczyć saldo po potwierdzonym kursie. Starsze wpisy pozostają w pierwotnej walucie na koncie archiwalnym z zerowym saldem, nieuwzględnianym w podsumowaniach. Późniejsze kursy nie zmieniają zapisanych przelewów."
       ],
       [
         "Zanim rozłączysz urządzenia",
@@ -119,7 +119,7 @@
         "Семейный доступ и курсы валют",
         "В Free доступны курсы валют и вступление в одну семью. Для создания группы, вступления в дополнительные семьи или получения роли владельца нужна подписка KOVA Pro. После её окончания сохраняются членство, роли и возможность обмена данными.",
         "KOVA не обменивает деньги. Смена валюты отображения сохраняет исходные операции. Сводки могут использовать автоматически загруженные курсы. Проверяйте источник и дату: сохранённые курсы могут устареть, а отсутствие курса не означает ноль. Перед записью перевода проверьте фактический курс или обе суммы.",
-        null
+        "При смене валюты счёта можно сохранить сумму или пересчитать остаток по подтверждённому курсу. Прежние операции остаются в исходной валюте на архивном счёте с нулевым балансом, который не учитывается в итогах. Новые курсы не меняют записанные переводы."
       ],
       [
         "Перед отключением",
@@ -199,7 +199,7 @@
       '<details class="legal-website-note"><summary>' + escapeHtml(title) + '</summary>' +
       paragraphs.map(text => '<p>' + escapeHtml(text) + '</p>').join('') + '</details>'
     ).join('');
-    return '<p class="document-notice"><time datetime="2026-12-16">2026-12-16</time> · ' +
+    return '<p class="document-notice"><time datetime="2026-12-23">2026-12-23</time> · ' +
       escapeHtml(notes.intro) + '</p>' + details +
       '<p><a href="security.html?lang=' + encodeURIComponent(lang) + '">' + escapeHtml(securityLabel) + '</a></p>';
   }

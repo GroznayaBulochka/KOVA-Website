@@ -1,6 +1,6 @@
 # Polityka prywatności KOVA
 
-**Wersja dokumentu:** 2026-12-17
+**Wersja dokumentu:** 2026-12-23
 
 Vladyslav Konohrai · Polska · contact@kovacompass.app
 
@@ -30,6 +30,10 @@ Nie wpisuj zbędnych haseł bankowych, kodów uwierzytelniających, pełnych dan
 Wyszukiwarki walut i języków filtrują listy na urządzeniu; zapytania nie są wysyłane do wydawcy ani wyszukiwarki internetowej. Katalog walut, nazwy języków i obrazy flag są dołączone do aplikacji. Flaga jest pomocą wizualną, nie ustaleniem Twojej lokalizacji, obywatelstwa ani rezydencji podatkowej. Preferencje języka i waluty są zapisywane lokalnie. W selektorze języka zaznaczenie pozycji przygotowuje zmianę; przycisk Zastosuj ją zapisuje, a zamknięcie bez zastosowania zachowuje poprzedni język.
 
 **Opcjonalne wyszukiwanie logo firm.** Domyślnie KOVA używa ikon z telefonu. Dopiero gdy uruchomisz wyszukiwanie online, KOVA wysyła do Wikidata wpisaną przez Ciebie nazwę firmy i język wyszukiwania. Aby pokazać podgląd, pobiera obrazy z Wikimedia Commons. Wikimedia widzi Twój adres IP i identyfikatory pobieranych logo. KOVA nie wysyła automatycznie listy zainstalowanych aplikacji ani danych finansowych na potrzeby tego wyszukiwania. Wybrane logo zapisuje na urządzeniu.
+
+**KOVA Split.** Na telefonie zapisujesz nazwę rozliczenia, imiona lub pseudonimy uczestników, wpłaty, udziały i zwroty. Możesz użyć imion członków rodziny. Ręczna kopia zapasowa obejmuje grupy Split. Same grupy nie synchronizują się między telefonami. Powiązane transakcje podlegają własnym ustawieniom synchronizacji.
+
+Dopiero gdy wybierzesz kopiowanie lub udostępnienie, KOVA przekaże tekst z podglądu do schowka lub wskazanej aplikacji. Zawiera on nazwę rozliczenia, kwoty i oznaczenia osób uczestniczących w zwrotach. Możesz dołączyć szczegóły udziałów. Notatki i paragony nie są dołączane. Sprawdź podgląd przed udostępnieniem. KOVA nie wykonuje przelewów.
 
 ## 3. Lokalne finanse i opcjonalne zakupy
 
@@ -63,11 +67,13 @@ Otwarcie publicznego dokumentu w zewnętrznej przeglądarce jest odrębne od odc
 
 ## 4. Uprawnienia, OCR i urządzenie
 
-Aparat jest opcjonalny, do zdjęć paragonów. Możesz zamiast tego wybrać zdjęcie przez systemowy selektor; nie wymaga to zgody na aparat. OCR używa modeli dołączonych do aplikacji, bez wysyłania zdjęcia do zdalnego rozpoznawania. Sprawdź kwotę, walutę, datę i treść przed zapisem — rozpoznawanie może się pomylić.
+Z aparatu możesz opcjonalnie skorzystać, aby sfotografować paragon lub dodać zdjęcie do notatki. Możesz zamiast tego wybrać zdjęcie przez systemowy selektor; nie wymaga to zgody na aparat. OCR używa modeli dołączonych do aplikacji, bez wysyłania zdjęcia do zdalnego rozpoznawania. Sprawdź kwotę, walutę, datę i treść przed zapisem — rozpoznawanie może się pomylić.
 
 Powiadomienia służą lokalnym przypomnieniom i zależą od ustawień Androida. Opcjonalna biometria korzysta z systemowego uwierzytelniania; KOVA nie otrzymuje wzorca odcisku ani twarzy. Uprawnienia można zmienić w ustawieniach Androida. Odmowa ogranicza daną funkcję, nie stanowi zgody na przesyłanie danych. Ta wersja nie używa identyfikatora reklamowego ani usług lokalizacji. Dostęp do wybranego pliku zależy także od jego dostawcy.
 
-Jeśli wybierzesz dyktowanie wydatku, Android otworzy wybraną przez Ciebie usługę rozpoznawania mowy. Zależnie od ustawień usługa ta może przesyłać dźwięk przez internet. KOVA otrzymuje rozpoznany tekst i proponuje kwotę oraz kategorię do sprawdzenia. KOVA nie nagrywa ani nie przechowuje dźwięku, nie zapisuje transkrypcji ani nie dodaje wydatku automatycznie.
+Jeśli wybierzesz dyktowanie wydatku, Android otworzy wybraną przez Ciebie usługę rozpoznawania mowy. Zależnie od ustawień usługa ta może przesyłać dźwięk przez internet. KOVA otrzymuje rozpoznany tekst i proponuje kwotę oraz kategorię do sprawdzenia. Przy rozpoznawaniu kwoty i kategorii KOVA nie nagrywa ani nie przechowuje dźwięku, nie zapisuje transkrypcji ani nie dodaje wydatku automatycznie.
+
+Na zegarku KOVA Wear możesz też podyktować notatkę do transakcji. Po zatwierdzeniu wpisu rozpoznany tekst notatki może trafić na sparowany telefon i zostać zapisany razem z transakcją.
 
 **Wykrywanie powiadomień o płatnościach.** Funkcja jest opcjonalna i domyślnie wyłączona. Wymaga włączenia w KOVA i nadania dostępu do powiadomień w ustawieniach Androida. Obsługuje powiadomienia z Portfela Google (Google Wallet). Odczyt powiadomień z obsługiwanych aplikacji bankowych wymaga oddzielnego włączenia w KOVA. Android może przekazywać również powiadomienia z innych aplikacji, ale KOVA filtruje je według źródła przed analizą treści. KOVA analizuje na urządzeniu tytuł i treść obsługiwanego powiadomienia, również kiedy aplikacja nie jest otwarta, aby zaproponować wpis. Nie łączy się z bankiem ani nie odczytuje bezpośrednio SMS-ów czy poczty. KOVA analizuje powiadomienia z Samsung Wallet i Curve Pay tylko po osobnym włączeniu opcji dodatkowych portfeli.
 
@@ -96,6 +102,8 @@ Lokalne rekordy pozostają na urządzeniu do ich usunięcia lub zastąpienia prz
 Pliki wyeksportowane, kopie u zewnętrznych dostawców, oryginalne zdjęcia i kopie przekazane innym osobom trzeba usunąć osobno. Usunięcie rekordu nie jest obietnicą bezpiecznego nadpisania wszystkich fizycznych nośników. Automatyczny backup KOVA do chmury i transfer jej danych mechanizmem Androida są wyłączone w konfiguracji tego wydania; nie zastępuje to ręcznej kopii.
 
 ## 8. Kontakt, dane u operatora i prawa
+
+**Kod testera.** W wersji 1.0.10.0.0.0 (30) możesz dobrowolnie wysłać wydawcy na contact@kovacompass.app pseudonimowy identyfikator wygenerowany dla promocji. Pozwala on wystawić kod dla tej instalacji. KOVA nie wysyła go automatycznie. Nie potrzebujemy danych finansowych. Do wiadomości z identyfikatorem stosujemy opisane w tym punkcie zasady obsługi i przechowywania korespondencji. Aplikacja sprawdza kod i zapisuje stan aktywacji na urządzeniu.
 
 Lokalne działanie nie wymaga przesłania danych wydawcy. Jeżeli skontaktujesz się z nim poza aplikacją, może otrzymać Twój adres kontaktowy, treść wiadomości oraz dobrowolne załączniki. Nie przesyłaj pełnej bazy, hasła kopii, kluczy ani rzeczywistych danych finansowych, jeśli nie jest to konieczne. Dokument nie upoważnia do żądania takich danych.
 

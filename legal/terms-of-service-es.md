@@ -1,6 +1,6 @@
 # Términos KOVA — FREEMIUM LOCAL V1
 
-**Revisión del documento:** 2026-12-17
+**Revisión del documento:** 2026-12-23
 
 Vladyslav Konohrai · Polonia · contact@kovacompass.app
 
@@ -26,13 +26,15 @@ La prueba solo comienza tras confirmar la compra de una oferta disponible para t
 
 Los datos guardados siguen accesibles. Las nuevas operaciones de este módulo requieren Premium. Las copias y la exportación siguen siendo gratuitas.
 
-Cancele la renovación o administre un plan a través de Configuración → Premium → Administrar suscripción o Google Play. Desinstalar KOVA o eliminar datos financieros no cancela una suscripción. La cancelación no elimina por sí misma el período pagado restante; las suspensiones y la pérdida de derechos pueden restringir nuevas operaciones avanzadas. Los reembolsos se manejan según la ley aplicable y las políticas de Play aplicables; Los recursos legales no dependen de la aprobación discrecional de la tienda. Estas condiciones no limitan tus derechos. Un reembolso no implica automáticamente la revocación del acceso.
+Cancele la renovación o administre un plan a través de Ajustes → KOVA Pro y apoyo → KOVA Pro → Gestionar suscripción o a través de Google Play. Desinstalar KOVA o eliminar datos financieros no cancela una suscripción. La cancelación no elimina por sí misma el período pagado restante; las suspensiones y la pérdida de derechos pueden restringir nuevas operaciones avanzadas. Los reembolsos se manejan según la ley aplicable y las políticas de Play aplicables; Los recursos legales no dependen de la aprobación discrecional de la tienda. Estas condiciones no limitan tus derechos. Un reembolso no implica automáticamente la revocación del acceso.
 
 El propietario seleccionó la verificación de compra client-only con la verificación de firma de clave pública de Google, sin un servidor KOVA. La aplicación no puede distinguir de manera confiable todos los resultados de vencimiento/reembolso/gracia/retención/pausa ni mostrar una fecha de vencimiento confirmada. Consulte Google Play para conocer las fechas de suscripción y el estado de pago. La política de acceso sin conexión de esta versión es como máximo 48 horas después de un ciclo de consulta de Play conectado. Reiniciar el teléfono, información de arranque confiable no disponible o una discrepancia de reloj que exceda los minutos 2 requiere otra verificación. Simplemente cerrar y volver a abrir KOVA no restablece ni extiende esta ventana. Esto puede restringir temporalmente nuevas operaciones Premium incluso durante un período pago si la aplicación no puede actualizar el acceso. El uso básico, los datos almacenados y la copia de seguridad/exportación siguen estando disponibles. Los retrasos en la caché de reproducción y los dispositivos modificados son limitaciones reconocidas, no una afirmación de seguridad equivalente al backend.
 
 Restaurar las compras a través de Google Play no sincroniza los registros financieros. Premium cubre los perfiles locales de esta instalación y se puede restaurar en otro dispositivo que cumpla los requisitos. Importar datos no activa Premium. El vencimiento no borra los registros existentes. Los costes del dispositivo, la red y la tienda se cobran aparte. No se garantizan futuras funciones en la nube. Los derechos adquiridos previamente se revisan de forma individual.
 
 Los cambios de precio no cambian retroactivamente el cargo de un período ya comprado. Consulta el próximo cargo y su fecha en Google Play. Un cambio de precio futuro debe comunicarse de acuerdo con la ley aplicable y las reglas de la tienda, con el consentimiento cuando sea necesario. Puedes cancelar la renovación antes del próximo cargo. Estos términos no aceptan aumentos de precios arbitrarios. Si se cobró una compra pero no se le otorgó acceso, use Restaurar compras con la misma cuenta de Play o informe el problema; comprar una segunda suscripción no es un remedio para la primera.
+
+**Código gratuito para participantes en las pruebas.** En la versión 1.0.10.0.0.0 (30), quienes participen en las pruebas pueden canjear un código en los 7 días posteriores a su emisión. La primera activación da acceso a KOVA Pro durante un máximo de 30 días solo en esta instalación. Otro código no prolonga el acceso. Actualizar a otra versión o reinstalar la aplicación pone fin al acceso mediante código. No hay cargos ni renovación automática. El código no inicia una prueba de Google Play ni modifica una suscripción existente.
 
 ## 2. Acceso, requisitos y cese de uso
 
@@ -41,6 +43,8 @@ Necesita un teléfono Android 7.0/API24 o más nuevo compatible, espacio para la
 KOVA está destinado a personas de 13 y mayores, no a niños menores de 13. La distribución mundial está prevista sujeta a la disponibilidad de las tiendas y los requisitos locales. Esto no significa que todos los 13 años de cada país puedan celebrar un contrato de forma independiente. Cuando la ley aplicable requiera el consentimiento o la acción de un padre o tutor, se debe cumplir ese requisito; Estos términos no reemplazan el consentimiento requerido ni su verificación. Los términos y la política deben estar disponibles antes de su uso. Reconocer la política no es un consentimiento de marketing ni una renuncia de derechos. Puedes dejar de usar la aplicación sin penalización; conservar los datos necesarios antes de desinstalar. Si compró Premium, cancele la renovación por separado en Google Play; la desinstalación no lo cancela.
 
 ## 3. Alcance de la característica local
+
+**KOVA Split.** Esta función gratuita calcula la parte de cada persona y propone cómo saldar las deudas según los datos introducidos. No inicia pagos ni confirma la recepción de fondos. Compruebe los participantes y los importes antes de compartir el resultado.
 
 El alcance incluye cuentas financieras admitidas, transacciones, categorías, presupuestos, deudas, objetivos, patrimonio neto, pagos recurrentes, perfiles y horas de trabajo, informes, calendario, notas, estadísticas locales, OCR y exportación/importación cifrada manual. Los cálculos necesitan datos y configuración correctos. La falta de datos o un tipo de cambio puede impedir un resultado; un resultado no disponible no es un saldo cero.
 

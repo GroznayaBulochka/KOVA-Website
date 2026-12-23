@@ -1,6 +1,6 @@
 # Ketentuan KOVA — FREEMIUM LOKAL V1
 
-**Tanggal revisi:** 2026-12-17
+**Tanggal revisi:** 2026-12-23
 
 Vladyslav Konohrai · Polandia · contact@kovacompass.app
 
@@ -26,13 +26,15 @@ Uji coba mung diwiwiti sawise sampeyan ngonfirmasi tuku tawaran sing layak ing G
 
 Data sing disimpen tetep bisa diakses. Tumindak anyar ing modul iki mbutuhake Premium. Serep lan ekspor tetep gratis.
 
-Batal nganyari maneh utawa ngatur rencana liwat Setelan → Premium → Ngatur langganan, utawa Google Play. Mbusak instal KOVA utawa mbusak data finansial ora mbatalake langganan. Pembatalan ora mbusak wektu mbayar sing isih ana; penundaan lan mundhut saka entitlement bisa matesi operasi majeng anyar. Pengembalian dana ditangani miturut hukum sing ditrapake lan kabijakan Play sing ditrapake; obat statutory ora gumantung ing persetujuan discretionary toko. Katemtuan iki ora ngilangi hak kasebut utawa nganggep yen saben dhuwit sing dibalekake mesthi mbatalake hak akses.
+Sampeyan bisa mbatalake perpanjangan otomatis utawa ngatur paket liwat Setelan → KOVA Pro & dhukungan → KOVA Pro → Ngatur langganan utawa liwat Google Play. Mbusak instal KOVA utawa mbusak data finansial ora mbatalake langganan. Pembatalan ora mbusak wektu mbayar sing isih ana; penundaan lan mundhut saka entitlement bisa matesi operasi majeng anyar. Pengembalian dana ditangani miturut hukum sing ditrapake lan kabijakan Play sing ditrapake; obat statutory ora gumantung ing persetujuan discretionary toko. Katemtuan iki ora ngilangi hak kasebut utawa nganggep yen saben dhuwit sing dibalekake mesthi mbatalake hak akses.
 
 Pemilik milih verifikasi tuku client-only kanthi mriksa tanda tangan kunci publik Google, tanpa server KOVA. App ora bisa andal mbedakake kabeh kadaluwarsa / mbalekaken / sih / ditahan / ngaso asil utawa nuduhake tanggal kadaluwarsa dikonfirmasi. Waca Google Play kanggo tanggal langganan lan status pembayaran. Kabijakan akses offline versi iki paling akeh jam 48 sawise siklus pitakon Play sing disambungake. Wiwiti maneh telpon, informasi boot dipercaya ora kasedhiya utawa bedo jam ngluwihi menit 2 mbutuhake mriksa liyane. Mung nutup lan mbukak maneh KOVA ora ngreset utawa ngluwihi jendhela iki. Iki bisa uga matesi operasi Premium anyar sanajan ing wektu mbayar yen app ora bisa refresh akses. Panggunaan dhasar, data sing disimpen lan serep / ekspor tetep kasedhiya. Muter telat cache lan piranti sing diowahi diakoni watesan, dudu pratelan keamanan sing padha karo backend.
 
 Mulihake tuku liwat Google Play ora nyinkronake cathetan keuangan. Premium ditrapake kanggo kabeh profil lokal ing instalasi iki lan bisa dipulihake ing piranti liyane sing nyukupi syarat. Ngimpor data ora menehi akses Premium. Yen langganan entek, cathetan sing wis ana ora dibusak. Ragad piranti, jaringan, lan toko aplikasi diitung dhewe-dhewe. Ora ana janji yen fitur awan bakal kasedhiya ing mbesuk. Hak sing wis dipikolehi sadurunge isih kudu ditliti siji-siji.
 
 Owah-owahan rega ora surut ngganti biaya kanggo periode sing wis dituku. Priksa pangisian daya sabanjure lan tanggale ing Google Play. Owah-owahan rega ing mangsa ngarep kudu disampekake miturut hukum lan aturan toko sing ditrapake, kanthi idin yen dibutuhake. Sampeyan bisa mbatalake nganyari maneh sadurunge biaya sabanjure. Ketentuan kasebut ora setuju karo kenaikan rega kanthi sewenang-wenang. Yen tuku dikenani biaya nanging akses ora diwenehake, gunakake Mulihake tuku kanthi akun Play sing padha utawa laporake masalah kasebut; tuku langganan kaloro ora obat kanggo pisanan.
+
+**Kode gratis kanggo panguji.** Ing versi 1.0.10.0.0.0 (30), panguji bisa ngaktifake kode sajrone 7 dina wiwit kode diterbitake. Aktivasi kapisan menehi akses menyang KOVA Pro nganti 30 dina mung kanggo instalasi iki. Kode liyane ora nambah wektu akses. Akses liwat kode mandheg yen sampeyan nganyari aplikasi menyang versi liya utawa nginstal maneh. Ora ana biaya utawa perpanjangan otomatis. Kode iki ora miwiti uji coba Google Play lan ora ngowahi langganan sing wis ana.
 
 ## 2. Akses, syarat lan mandheg nggunakake
 
@@ -41,6 +43,8 @@ Sampeyan mbutuhake Android 7.0/API24 utawa telpon sing luwih anyar, papan kanggo
 KOVA ditrapake kanggo wong sing umure 13 lan luwih, dudu bocah ing ngisor 13. Distribusi ing saindenging jagad direncanakake miturut kasedhiyan toko lan syarat lokal. Iki ora ateges saben taun 13 ing saben negara bisa mlebu kontrak kanthi mandiri. Yen hukum sing ditrapake mbutuhake idin utawa tumindak wong tuwa utawa wali, syarat kasebut kudu ditindakake; istilah iki ora ngganti idin dibutuhake utawa verifikasi sawijining. Syarat lan kabijakan kudu kasedhiya sadurunge digunakake. Ngakoni kabijakan kasebut dudu idin marketing utawa ngilangi hak. Sampeyan bisa mungkasi nggunakake app tanpa paukuman; nyimpen data sing dibutuhake sadurunge instal. Yen sampeyan tuku Premium, mbatalake nganyari maneh kanthi kapisah ing Google Play; uninstalling ora mbatalake.
 
 ## 3. Lingkup fitur lokal
+
+**KOVA Split.** Fitur gratis iki ngitung tanggungan saben peserta lan menehi saran bab carane ngrampungake pambayaran adhedhasar data sing sampeyan lebokake. Fitur iki ora nindakake pambayaran utawa ngonfirmasi yen dhuwit wis ditampa. Priksa jeneng peserta lan jumlah dhuwit sadurunge nuduhake asil.
 
 Lingkup kalebu akun financial didhukung, transaksi, kategori, budget, utang, gol, net worth, pembayaran bola-bali, profil karya lan jam, laporan, tanggalan, cathetan, statistik lokal, OCR lan ekspor / impor ndhelik manual. Petungan mbutuhake data lan konfigurasi sing bener. Data sing ilang utawa kurs bisa nyegah asil; asil ora kasedhiya ora imbangan nul.
 

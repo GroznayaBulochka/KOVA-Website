@@ -1,6 +1,6 @@
 # Syarat KOVA — FREEMIUM TEMPATAN V1
 
-**Tarikh semakan:** 2026-12-17
+**Tarikh semakan:** 2026-12-23
 
 Vladyslav Konohrai · Poland · contact@kovacompass.app
 
@@ -26,13 +26,15 @@ Percubaan hanya bermula selepas anda mengesahkan pembelian tawaran yang layak da
 
 Data tersimpan kekal boleh diakses. Operasi baharu dalam modul ini memerlukan Premium. Sandaran dan eksport kekal percuma.
 
-Batalkan pembaharuan atau urus pelan melalui Tetapan → Premium → Urus langganan, atau Google Play. Menyahpasang KOVA atau memadamkan data kewangan tidak membatalkan langganan. Pembatalan itu sendiri tidak mengeluarkan baki tempoh berbayar; penggantungan dan kehilangan kelayakan boleh menyekat operasi lanjutan baharu. Bayaran balik dikendalikan di bawah undang-undang yang terpakai dan dasar Play yang terpakai; remedi berkanun tidak bergantung pada kelulusan budi bicara kedai. Syarat ini tidak mengetepikan hak tersebut atau menganggap bahawa setiap bayaran balik membatalkan hak akses.
+Anda boleh membatalkan pembaharuan automatik atau mengurus pelan melalui Tetapan → KOVA Pro dan sokongan → KOVA Pro → Urus langganan atau melalui Google Play. Menyahpasang KOVA atau memadamkan data kewangan tidak membatalkan langganan. Pembatalan itu sendiri tidak mengeluarkan baki tempoh berbayar; penggantungan dan kehilangan kelayakan boleh menyekat operasi lanjutan baharu. Bayaran balik dikendalikan di bawah undang-undang yang terpakai dan dasar Play yang terpakai; remedi berkanun tidak bergantung pada kelulusan budi bicara kedai. Syarat ini tidak mengetepikan hak tersebut atau menganggap bahawa setiap bayaran balik membatalkan hak akses.
 
 Pemilik memilih pengesahan pembelian client-only dengan semakan tandatangan kunci awam Google, tanpa pelayan KOVA. Apl tidak boleh membezakan semua hasil tamat tempoh/bayaran balik/tangguh/tahan/jeda dengan pasti atau menunjukkan tarikh tamat tempoh yang disahkan. Lihat Google Play untuk tarikh langganan dan status pembayaran. Dasar akses luar talian versi ini adalah paling banyak 48 jam selepas kitaran pertanyaan Play yang disambungkan. Memulakan semula telefon, maklumat but boleh dipercayai yang tidak tersedia atau percanggahan jam melebihi minit 2 memerlukan pemeriksaan lain. Hanya menutup dan membuka semula KOVA tidak menetapkan semula atau memanjangkan tetingkap ini. Ini mungkin mengehadkan sementara operasi Premium baharu walaupun dalam tempoh berbayar jika apl tidak dapat memuat semula akses. Penggunaan asas, data tersimpan dan sandaran/eksport kekal tersedia. Kelewatan cache main dan peranti yang diubah suai diakui had, bukan tuntutan keselamatan yang setara dengan bahagian belakang.
 
 Memulihkan pembelian melalui Google Play tidak menyegerakkan rekod kewangan. Premium meliputi semua profil setempat dalam pemasangan ini dan boleh dipulihkan pada peranti lain yang layak. Mengimport data tidak memberikan akses Premium. Rekod sedia ada tidak dipadamkan apabila langganan tamat. Kos peranti, rangkaian dan gedung aplikasi dikira berasingan. Tiada jaminan bahawa ciri awan akan disediakan pada masa hadapan. Hak yang diperoleh sebelum ini masih tertakluk pada semakan kes demi kes.
 
 Perubahan harga tidak mengubah caj secara retroaktif untuk tempoh yang telah dibeli. Semak caj seterusnya dan tarikhnya dalam Google Play. Perubahan harga masa hadapan mesti dimaklumkan mengikut undang-undang dan peraturan kedai yang terpakai, dengan persetujuan jika perlu. Anda boleh membatalkan pembaharuan sebelum caj seterusnya. Terma ini tidak membenarkan kenaikan harga sewenang-wenangnya. Jika pembelian telah dicaj tetapi akses tidak diberikan, gunakan Pulihkan pembelian dengan akaun Play yang sama atau laporkan isu itu; membeli langganan kedua bukan ubat untuk yang pertama.
+
+**Kod percuma untuk penguji.** Dalam versi 1.0.10.0.0.0 (30), penguji boleh mengaktifkan kod dalam tempoh 7 hari selepas kod dikeluarkan. Pengaktifan pertama memberikan akses kepada KOVA Pro selama maksimum 30 hari untuk pemasangan ini sahaja. Kod lain tidak melanjutkan tempoh akses. Akses melalui kod tamat jika anda mengemas kini apl kepada versi lain atau memasang semula apl. Tiada caj atau pembaharuan automatik. Penggunaan kod tidak memulakan percubaan Google Play atau mengubah langganan sedia ada.
 
 ## 2. Akses, keperluan dan menghentikan penggunaan
 
@@ -41,6 +43,8 @@ Anda memerlukan telefon Android 7.0/API24 atau lebih baharu yang serasi, ruang u
 KOVA ditujukan untuk orang yang berumur 13 dan ke atas, bukan kanak-kanak di bawah 13. Pengedaran seluruh dunia dirancang tertakluk kepada ketersediaan kedai dan keperluan tempatan. Ini tidak bermakna bahawa setiap 13 tahun di setiap negara boleh membuat kontrak secara bebas. Jika undang-undang yang terpakai memerlukan persetujuan atau tindakan ibu bapa atau penjaga, keperluan itu mesti dipenuhi; syarat ini tidak menggantikan persetujuan yang diperlukan atau pengesahannya. Terma dan polisi mesti tersedia sebelum digunakan. Mengakui dasar bukanlah persetujuan pemasaran atau penepian hak. Anda boleh berhenti menggunakan aplikasi tanpa penalti; simpan data yang diperlukan sebelum menyahpasang. Jika anda membeli Premium, batalkan pembaharuan secara berasingan dalam Google Play; menyahpasang tidak membatalkannya.
 
 ## 3. Skop ciri tempatan
+
+**KOVA Split.** Ciri percuma ini mengira bahagian kos setiap peserta dan mencadangkan cara menyelesaikan bayaran berdasarkan maklumat yang anda masukkan. Ciri ini tidak memulakan pembayaran atau mengesahkan penerimaan wang. Semak peserta dan amaun sebelum berkongsi hasilnya.
 
 Skop termasuk akaun kewangan yang disokong, urus niaga, kategori, belanjawan, hutang, matlamat, nilai bersih, pembayaran berulang, profil kerja dan waktu kerja, laporan, kalendar, nota, statistik tempatan, OCR dan eksport/import disulitkan manual. Pengiraan memerlukan data dan konfigurasi yang betul. Data yang hilang atau kadar pertukaran boleh menghalang keputusan; keputusan yang tidak tersedia bukan baki sifar.
 

@@ -1,13 +1,13 @@
 {
   "contract": "KOVA_PHONE_LOCAL_FREEMIUM_V1",
-  "verifiedOn": "2026-12-17",
+  "verifiedOn": "2026-12-23",
   "verificationScope": "CURRENT_LOCAL_SOURCE_FACTS_NOT_RELEASE_QUALIFICATION",
   "appStage": "BETA_PRE_RELEASE",
-  "appVersionName": "1.0.9.0.3.0",
-  "appVersionCode": 27,
+  "appVersionName": "1.0.10.0.0.0",
+  "appVersionCode": 30,
   "appVersionScope": "DEVELOPMENT_SOURCE_NOT_PUBLIC_PLAY",
   "appVersionSource": "../KOVA-App/release.properties",
-  "appVersionSourceRevision": "70497f70",
+  "appVersionSourceRevision": "4a5f6c68",
   "lastDocumentedReleaseCandidate": {
     "date": "2026-11-29",
     "versionCode": 14,
@@ -48,7 +48,7 @@
   "publicationProfile": "PRELAUNCH_WEBSITE",
   "publicationApproved": true,
   "publicationApprovalScope": "INFORMATIONAL_PRELAUNCH_WEBSITE_ONLY",
-  "publicationApprovalEvidence": "DIRECT_OWNER_REQUEST_2026-12-17_PUBLISH_INFORMATIONAL_SITE_AND_CLOSED_ALPHA_DOCUMENTS",
+  "publicationApprovalEvidence": "DIRECT_OWNER_REQUEST_2026-12-23_PUBLISH_INFORMATIONAL_SITE_AND_CLOSED_ALPHA_DOCUMENTS",
   "analyticsReceiver": null,
   "websiteAnalytics": {
     "enabled": false,
@@ -141,7 +141,7 @@
   "presentationVersionCode": 17,
   "presentationSource": "ee1219dbe84a48e81dee81bea8893b359bc1f623",
   "closedAlphaDocuments": {
-    "revision": "2026-12-17",
+    "revision": "2026-12-23",
     "effective": "ON_PUBLICATION_NOT_RETROACTIVE",
     "contactScope": "NAME_COUNTRY_EMAIL_ONLY",
     "phone": "CLOSED_ALPHA",

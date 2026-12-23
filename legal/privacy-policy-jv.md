@@ -1,6 +1,6 @@
 # KOVA Kebijakan Privasi — FREEMIUM LOKAL V1
 
-**Tanggal revisi:** 2026-12-17
+**Tanggal revisi:** 2026-12-23
 
 Vladyslav Konohrai · Polandia · contact@kovacompass.app
 
@@ -30,6 +30,10 @@ Aja ketik sandhi bank sing ora perlu, kode bukti asli, rincian kertu lengkap uta
 Dhaptar saringan telusuran mata uang lan basa ing piranti sampeyan; pitakon iki ora dikirim menyang penerbit utawa layanan telusuran online. Katalog mata uang, jeneng basa lan gambar panji dibundel karo app. Gendéra minangka bantuan visual, dudu nemtokake lokasi, kewarganegaraan, utawa panggonan pajak. Preferensi basa lan mata uang disimpen sacara lokal. Ing pamilih basa, milih baris nyiapake owah-owahan; Aplikasi nyimpen, nalika nutup tanpa nglamar tetep basa sadurunge.
 
 **Panelusuran logo perusahaan minangka pilihan.** Biasane KOVA nggunakake ikon ing telpon sampeyan. Mung yen sampeyan miwiti panelusuran online, KOVA ngirim jeneng perusahaan sing sampeyan ketik lan basa panelusuran menyang Wikidata. KOVA ngundhuh gambar saka Wikimedia Commons kanggo pratinjau. Wikimedia bisa ndeleng alamat IP sampeyan lan ID logo sing dijaluk. KOVA ora kanthi otomatis ngirim dhaptar aplikasi sing diinstal utawa data keuangan sampeyan kanggo panelusuran iki. Logo sing sampeyan pilih disimpen ing piranti sampeyan.
+
+**KOVA Split.** Jeneng grup, jeneng utawa sesebutan peserta, dhuwit sing wis dibayar, tanggungan saben peserta lan pambayaran bali disimpen ing telpon sampeyan. Sampeyan bisa nggunakake jeneng anggota grup kulawarga. Grup Split klebu ing serep manual, nanging grup kasebut ora disinkronake antarane telpon. Transaksi sing digandhengake manut setelan sinkronisasi dhewe-dhewe.
+
+KOVA mung ngirim teks pratinjau menyang papan klip utawa aplikasi sing sampeyan pilih yen sampeyan milih nyalin utawa nuduhake asil. Teks kasebut ngemot jeneng grup, jumlah dhuwit lan jeneng sing nuduhake sapa sing kudu mbayar lan sapa sing kudu nampa. Sampeyan bisa nambah rincian tanggungan saben peserta. Cathetan lan kuitansi ora disertakake. Priksa pratinjau sadurunge nuduhake asil. KOVA ora nransfer dhuwit.
 
 ## 3. Keuangan lokal lan tuku opsional
 
@@ -61,11 +65,13 @@ Mbukak dokumen umum ing browser eksternal kapisah saka maca dokumen bundled. Coo
 
 ## 4. Idin, OCR lan piranti
 
-Kamera opsional kanggo foto resi. Sampeyan bisa milih gambar liwat pamilih sistem tanpa ijin kamera. OCR nggunakake model sing dibundel karo app, tanpa ngirim gambar kanggo pangenalan remot. Priksa jumlah, mata uang, tanggal lan isi sadurunge nyimpen: pangenalan bisa salah.
+Yen perlu, sampeyan bisa nggunakake kamera kanggo motret kuitansi utawa nambah foto ing cathetan. Sampeyan bisa milih gambar liwat pamilih sistem tanpa ijin kamera. OCR nggunakake model sing dibundel karo app, tanpa ngirim gambar kanggo pangenalan remot. Priksa jumlah, mata uang, tanggal lan isi sadurunge nyimpen: pangenalan bisa salah.
 
 Kabar menehi pangeling lokal lan gumantung ing setelan Android. Biometrik opsional nggunakake otentikasi sistem; KOVA ora nampa cithakan bekas driji utawa pasuryan. Sampeyan bisa ngganti ijin ing setelan Android. Penolakan mbatesi fitur sing cocog lan ora ijin kanggo ngirim data. Versi iki ora nggunakake pengenal iklan utawa layanan lokasi. Akses menyang file sing dipilih uga gumantung saka panyedhiya.
 
-Yen sampeyan milih nyebutake pengeluaran nganggo swara, Android mbukak layanan pangenal wicara sing sampeyan pilih. Gumantung ing setelane, layanan kasebut bisa ngirim audio liwat internet. KOVA nampa teks asile lan ngusulake jumlah lan kategori kanggo sampeyan priksa. KOVA ora ngrekam utawa nyimpen audio, ora nyimpen transkrip, lan ora nyathet pengeluaran kanthi otomatis.
+Yen sampeyan milih nyebutake pengeluaran nganggo swara, Android mbukak layanan pangenal wicara sing sampeyan pilih. Gumantung ing setelane, layanan kasebut bisa ngirim audio liwat internet. KOVA nampa teks asile lan ngusulake jumlah lan kategori kanggo sampeyan priksa. Nalika nemtokake jumlah lan kategori, KOVA ora ngrekam utawa nyimpen audio, ora nyimpen transkrip, lan ora nyathet pengeluaran kanthi otomatis.
+
+Ing KOVA Wear, sampeyan uga bisa ngetik cathetan transaksi nganggo swara. Sawise sampeyan konfirmasi transaksi kasebut, teks cathetan asil pangenal wicara bisa dikirim menyang telpon sing dipasangake lan disimpen bareng karo transaksi.
 
 **Deteksi kabar pembayaran.** Fitur iki opsional lan wiwitane mati. Sampeyan kudu nguripake ing KOVA lan menehi idin akses kabar ing Android. Fitur iki ndhukung kabar saka Google Wallet; kanggo maca kabar saka aplikasi bank sing didhukung, sampeyan kudu nguripake setelan kapisah ing KOVA. Android bisa maringi kabar saka aplikasi liyane, nanging KOVA nyaring sumber sadurunge maca isine. KOVA ngolah judhul lan teks kabar sing didhukung ing piranti, kalebu nalika KOVA ora kabukak, kanggo menehi saran cathetan transaksi. KOVA ora nyambung menyang bank lan ora maca SMS utawa email kanthi langsung. Kabar saka Samsung Wallet lan Curve Pay mung diproses yèn pilihan dompet tambahan diuripaké kanthi kapisah.
 
@@ -94,6 +100,8 @@ Cathetan lokal tetep ing piranti nganti sampeyan mbusak utawa ngganti. Data tamb
 File sing diekspor, salinan sing dicekel panyedhiya eksternal, gambar asli lan salinan sing dienggo bareng karo wong liya kudu dibusak kanthi kapisah. Mbusak rekaman ora njanjeni timpa fisik sing aman kanggo saben media panyimpenan. Konfigurasi rilis iki mateni serep maya otomatis Android lan transfer piranti data KOVA; iki ora sulih kanggo serep manual.
 
 ## 8. Kontak, data lan hak sing dicekel operator
+
+**Kode kanggo panguji.** Ing versi 1.0.10.0.0.0 (30), yen gelem sampeyan bisa ngirim ID samaran sing digawe khusus kanggo promosi iki menyang penerbit liwat email ing contact@kovacompass.app. Penerbit nggunakake ID kasebut kanggo nerbitake kode khusus kanggo instalasi iki. KOVA ora ngirim ID kanthi otomatis. Sampeyan ora perlu menehi cathetan keuangan. Aturan pangolahan lan panyimpenan layang ing bagean iki uga ditrapake kanggo email sing ngemot ID kasebut. Aplikasi mriksa kode lan nyimpen status aktivasi ing piranti sampeyan.
 
 Panggunaan lokal ora mbutuhake ngirim informasi menyang penerbit. Yen sampeyan ngubungi ing njaba app, bisa uga nampa alamat kontak, pesen lan lampiran sukarela. Aja ngirim database lengkap, sandi serep, tombol utawa informasi financial nyata kajaba perlu. Dokumen iki ora ngidini panjaluk kasebut.
 

@@ -1,6 +1,6 @@
 # KOVA Dasar Privasi — FREEMIUM TEMPATAN V1
 
-**Tarikh semakan:** 2026-12-17
+**Tarikh semakan:** 2026-12-23
 
 Vladyslav Konohrai · Poland · contact@kovacompass.app
 
@@ -30,6 +30,10 @@ Jangan masukkan kata laluan bank yang tidak diperlukan, kod pengesahan, butiran 
 Senarai penapis carian mata wang dan bahasa pada peranti anda; pertanyaan ini tidak dihantar kepada penerbit atau perkhidmatan carian dalam talian. Katalog mata wang, nama bahasa dan imej bendera digabungkan dengan aplikasi. Bendera ialah bantuan visual, bukan penentuan lokasi, kewarganegaraan atau kediaman cukai anda. Pilihan bahasa dan mata wang disimpan secara tempatan. Dalam pemilih bahasa, memilih baris menyediakan perubahan; Gunakan menyimpannya, sambil menutup tanpa memohon mengekalkan bahasa sebelumnya.
 
 **Carian logo syarikat secara pilihan.** Secara lalai, KOVA menggunakan ikon pada telefon anda. Hanya apabila anda memulakan carian dalam talian, KOVA menghantar nama syarikat yang anda taip dan bahasa carian kepada Wikidata. KOVA memuat turun imej daripada Wikimedia Commons untuk pratonton. Wikimedia boleh melihat alamat IP anda dan pengecam logo yang diminta. KOVA tidak menghantar senarai aplikasi yang dipasang atau data kewangan anda secara automatik untuk carian ini. Logo pilihan anda disimpan pada peranti anda.
+
+**KOVA Split.** Nama kumpulan, nama atau nama panggilan peserta, jumlah yang dibayar, bahagian kos setiap peserta dan bayaran balik disimpan pada telefon anda. Anda boleh menggunakan nama ahli kumpulan keluarga. Sandaran manual merangkumi kumpulan Split, tetapi kumpulan itu sendiri tidak disegerakkan antara telefon. Transaksi yang dipautkan mengikut tetapan penyegerakan masing-masing.
+
+Hanya apabila anda memilih untuk menyalin atau berkongsi hasil, KOVA menghantar teks pratonton ke papan klip atau apl pilihan anda. Teks tersebut merangkumi nama kumpulan, amaun dan nama yang menunjukkan siapa perlu membayar siapa. Anda boleh menyertakan pecahan kos setiap peserta. Nota dan resit tidak disertakan. Semak pratonton sebelum berkongsi. KOVA tidak memindahkan wang.
 
 ## 3. Kewangan tempatan dan pembelian pilihan
 
@@ -61,11 +65,13 @@ Membuka dokumen awam dalam penyemak imbas luaran adalah berasingan daripada memb
 
 ## 4. Kebenaran, OCR dan peranti
 
-Kamera adalah pilihan untuk foto resit. Sebaliknya anda boleh memilih imej melalui pemilih sistem tanpa kebenaran kamera. OCR menggunakan model yang digabungkan dengan apl, tanpa menghantar imej untuk pengecaman jauh. Semak amaun, mata wang, tarikh dan kandungan sebelum menyimpan: pengiktirafan boleh menjadi salah.
+Anda boleh menggunakan kamera untuk mengambil gambar resit atau menambahkan foto pada nota jika mahu. Sebaliknya anda boleh memilih imej melalui pemilih sistem tanpa kebenaran kamera. OCR menggunakan model yang digabungkan dengan apl, tanpa menghantar imej untuk pengecaman jauh. Semak amaun, mata wang, tarikh dan kandungan sebelum menyimpan: pengiktirafan boleh menjadi salah.
 
 Pemberitahuan memberikan peringatan setempat dan bergantung pada tetapan Android. Biometrik pilihan menggunakan pengesahan sistem; KOVA tidak menerima templat cap jari atau muka. Anda boleh menukar kebenaran dalam tetapan Android. Penolakan mengehadkan ciri yang berkaitan dan bukan kebenaran untuk menghantar data. Versi ini tidak menggunakan pengecam pengiklanan atau perkhidmatan lokasi. Akses kepada fail yang dipilih juga bergantung pada pembekalnya.
 
-Jika anda memilih untuk menyebut butiran perbelanjaan, Android membuka perkhidmatan pengecaman pertuturan pilihan anda. Bergantung pada tetapannya, perkhidmatan itu mungkin menghantar audio melalui internet. KOVA menerima teks yang dikenal pasti dan mencadangkan amaun serta kategori untuk semakan anda. KOVA tidak merakam atau menyimpan audio, tidak menyimpan transkrip dan tidak merekodkan perbelanjaan secara automatik.
+Jika anda memilih untuk menyebut butiran perbelanjaan, Android membuka perkhidmatan pengecaman pertuturan pilihan anda. Bergantung pada tetapannya, perkhidmatan itu mungkin menghantar audio melalui internet. KOVA menerima teks yang dikenal pasti dan mencadangkan amaun serta kategori untuk semakan anda. Semasa mengenal pasti amaun dan kategori, KOVA tidak merakam atau menyimpan audio, tidak menyimpan transkrip dan tidak merekodkan perbelanjaan secara automatik.
+
+Di KOVA Wear, anda juga boleh memasukkan nota transaksi melalui suara. Selepas anda mengesahkan transaksi, teks nota yang dikenal pasti boleh dihantar ke telefon yang dipasangkan dan disimpan bersama transaksi.
 
 **Pengesanan pemberitahuan pembayaran.** Ciri ini pilihan dan dimatikan secara lalai. Aktifkannya dalam KOVA dan berikan akses pemberitahuan dalam Android. Pemberitahuan Google Wallet disokong; pembacaan pemberitahuan daripada aplikasi bank yang disokong diaktifkan secara berasingan dalam KOVA. Android mungkin turut menghantar pemberitahuan aplikasi lain, tetapi KOVA menapis mengikut sumber sebelum memproses kandungan. Tajuk dan teks pemberitahuan yang disokong diproses pada peranti, termasuk semasa KOVA tidak dibuka, untuk mencadangkan rekod transaksi. KOVA tidak bersambung ke bank dan tidak membaca SMS atau e-mel secara terus. Pemberitahuan daripada Samsung Wallet dan Curve Pay hanya diproses jika anda mengaktifkan dompet tambahan secara berasingan.
 
@@ -94,6 +100,8 @@ Rekod tempatan kekal pada peranti sehingga anda mengalih keluar atau menggantika
 Fail yang dieksport, salinan yang dipegang oleh pembekal luaran, imej asal dan salinan yang dikongsi dengan orang lain mesti dialih keluar secara berasingan. Memadamkan rekod tidak menjanjikan penimpaan fizikal yang selamat bagi setiap medium storan. Konfigurasi keluaran ini melumpuhkan sandaran awan automatik Android dan pemindahan peranti data KOVA; ini bukan pengganti sandaran manual.
 
 ## 8. Kenalan, data dan hak yang dipegang pengendali
+
+**Kod penguji.** Dalam versi 1.0.10.0.0.0 (30), anda boleh memilih untuk menghantar pengecam samaran yang dijana khas untuk promosi ini melalui e-mel kepada penerbit di contact@kovacompass.app. Penerbit menggunakan pengecam itu untuk mengeluarkan kod khusus bagi pemasangan ini. KOVA tidak menghantar pengecam secara automatik. Rekod kewangan tidak diperlukan. Peraturan pengendalian dan penyimpanan surat-menyurat dalam bahagian ini terpakai kepada e-mel yang mengandungi pengecam tersebut. Apl menyemak kod dan menyimpan status pengaktifan pada peranti anda.
 
 Penggunaan tempatan tidak memerlukan penghantaran maklumat kepada penerbit. Jika anda menghubunginya di luar apl, ia mungkin menerima alamat hubungan, mesej dan lampiran sukarela anda. Jangan hantar pangkalan data lengkap, kata laluan sandaran, kunci atau maklumat kewangan sebenar melainkan perlu. Dokumen ini tidak membenarkan permintaan untuk mereka.
 

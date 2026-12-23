@@ -1,6 +1,6 @@
 # Masharti ya KOVA — LOCAL FREEMIUM V1
 
-**Tarehe ya marekebisho:** 2026-12-17
+**Tarehe ya marekebisho:** 2026-12-23
 
 Vladyslav Konohrai · Poland · contact@kovacompass.app
 
@@ -26,13 +26,15 @@ Jaribio huanza tu baada ya kuthibitisha ununuzi wa ofa unayostahiki katika Googl
 
 Data iliyohifadhiwa hubaki kupatikana. Operesheni mpya katika moduli hii zinahitaji Premium. Nakala rudufu na uhamishaji hubaki bure.
 
-Ghairi kusasisha au kudhibiti mpango kupitia Mipangilio → Premium → Dhibiti usajili, au Google Play. Kuondoa KOVA au kufuta data ya fedha hakughairi usajili. Kughairi yenyewe hakuondoi kipindi kilichobaki cha kulipwa; kusimamishwa na kupoteza haki kunaweza kuzuia shughuli mpya za juu. Urejeshaji fedha hushughulikiwa chini ya sheria inayotumika na sera zinazotumika za Google Play; suluhu za kisheria hazitegemei idhini ya hiari ya duka. Masharti haya hayaondoi haki hizo wala hayamaanishi kwamba kila urejeshaji wa pesa unafuta haki ya kutumia huduma.
+Unaweza kughairi uongezaji wa muda kiotomatiki au kudhibiti mpango wako kupitia Mipangilio → KOVA Pro & usaidizi → KOVA Pro → Dhibiti usajili au kupitia Google Play. Kuondoa KOVA au kufuta data ya fedha hakughairi usajili. Kughairi yenyewe hakuondoi kipindi kilichobaki cha kulipwa; kusimamishwa na kupoteza haki kunaweza kuzuia shughuli mpya za juu. Urejeshaji fedha hushughulikiwa chini ya sheria inayotumika na sera zinazotumika za Google Play; suluhu za kisheria hazitegemei idhini ya hiari ya duka. Masharti haya hayaondoi haki hizo wala hayamaanishi kwamba kila urejeshaji wa pesa unafuta haki ya kutumia huduma.
 
 Mmiliki alichagua uthibitishaji wa ununuzi wa client-only kwa kuangalia sahihi ya ufunguo wa umma wa Google, bila seva ya KOVA. Programu haiwezi kutofautisha kwa uhakika matokeo yote ya kuisha muda/rejesho la fedha/neema/kushikilia/kusitisha au kuonyesha tarehe ya mwisho ya matumizi iliyothibitishwa. Tazama Google Play kwa tarehe za usajili na hali ya malipo. Sera ya ufikiaji wa nje ya mtandao ya toleo hili ni saa zaidi ya 48 baada ya kipindi kilichounganishwa cha hoja ya Google Play. Kuanzisha upya simu, taarifa za kuaminika za kuwasha hazipatikani au tofauti ya saa inayozidi dakika za 2 inahitaji ukaguzi mwingine. Kufunga tu na kufungua tena KOVA hakuwezi kuweka upya wala kuongeza dirisha hili. Huenda hii ikazuia kwa muda utendakazi mpya wa Premium hata katika kipindi cha malipo ikiwa programu haiwezi kuonyesha upya ufikiaji. Matumizi ya kimsingi, data iliyohifadhiwa na chelezo/usafirishaji bado unapatikana. Ucheleweshaji wa akiba ya kucheza na vifaa vilivyorekebishwa ni vikwazo vinavyokubalika, si dai la usalama sawa na wa nyuma.
 
 Kurejesha manunuzi kupitia Google Play hakusawazishi rekodi za fedha. Premium inatumika kwa wasifu wote wa ndani katika usakinishaji huu na inaweza kurejeshwa kwenye kifaa kingine kinachokidhi masharti. Kuingiza data hakukupi ufikiaji wa Premium. Muda wa usajili ukiisha, rekodi zilizopo hazifutwi. Gharama za kifaa, mtandao na duka la programu ni tofauti. Hakuna ahadi kwamba vipengele vya wingu vitapatikana baadaye. Haki zilizopatikana awali bado zitakaguliwa moja moja.
 
 Mabadiliko ya bei hayabadilishi malipo kwa kipindi ambacho tayari umenunua. Angalia malipo yanayofuata na tarehe yake katika Google Play. Mabadiliko ya bei ya siku zijazo lazima yawasilishwe kwa mujibu wa sheria zinazotumika na kanuni za duka, kwa idhini inapohitajika. Unaweza kughairi usasishaji kabla ya kutozwa tena. Masharti haya si ridhaa ya ongezeko la bei kiholela. Ikiwa ununuzi ulitozwa lakini ufikiaji haukutolewa, tumia Rejesha ununuzi ukitumia akaunti sawa ya Google Play au ripoti tatizo; kununua usajili wa pili sio dawa ya kwanza.
+
+**Msimbo wa bure kwa wanaojaribu programu.** Katika toleo la 1.0.10.0.0.0 (30), wanaojaribu programu wanaweza kuwezesha msimbo ndani ya siku 7 tangu utolewe. Ukiuwezesha kwa mara ya kwanza, unaweza kutumia KOVA Pro kwa muda usiozidi siku 30 kwenye usakinishaji huu pekee. Msimbo mwingine hauongezi muda huo. Ukisasisha programu hadi toleo jingine au ukiisakinisha upya, ufikiaji uliotolewa kwa msimbo utaisha. Hakuna malipo wala uongezaji wa muda kiotomatiki. Msimbo huu hauanzishi kipindi cha majaribio cha Google Play wala kubadili usajili uliopo.
 
 ## 2. Ufikiaji, mahitaji na kuacha matumizi
 
@@ -41,6 +43,8 @@ Unahitaji Android 7.0/API24 au simu mpya zaidi, nafasi ya programu na rekodi, na
 KOVA imekusudiwa watu wenye umri wa 13 na zaidi, sio watoto walio chini ya 13. Usambazaji ulimwenguni kote umepangwa kulingana na upatikanaji wa duka na mahitaji ya ndani. Hii haimaanishi kwamba kila mwenye umri wa miaka 13 katika kila nchi anaweza kuingia mkataba kwa kujitegemea. Pale ambapo sheria inayotumika inahitaji idhini au hatua ya mzazi au mlezi, sharti hilo lazima litimizwe; masharti haya hayachukui nafasi ya idhini inayohitajika au uthibitishaji wake. Sheria na masharti lazima yapatikane kabla ya matumizi. Kukubali sera si ridhaa ya uuzaji au uondoaji wa haki. Unaweza kuacha kutumia programu bila adhabu; kuhifadhi data inayohitajika kabla ya kusanidua. Ikiwa ulinunua Premium, ghairi usasishaji tofauti katika Google Play; kuiondoa hakughairi.
 
 ## 3. Upeo wa kipengele cha ndani
+
+**KOVA Split.** Kipengele hiki cha bure hukokotoa sehemu ya gharama ya kila mshiriki na kupendekeza jinsi ya kulipana kulingana na taarifa ulizoingiza. Hakianzishi malipo wala kuthibitisha kupokewa kwa fedha. Hakiki washiriki na kiasi cha fedha kabla ya kushiriki matokeo.
 
 Upeo ni pamoja na akaunti za fedha zinazotumika, miamala, kategoria, bajeti, madeni, malengo, thamani halisi, malipo ya mara kwa mara, wasifu na saa za kazi, ripoti, kalenda, madokezo, takwimu za ndani, OCR na usafirishaji/uagizaji uliosimbwa kwa mikono. Mahesabu yanahitaji data sahihi na usanidi. Kukosekana kwa data au kiwango cha ubadilishaji kunaweza kuzuia matokeo; matokeo yasiyopatikana sio salio la sifuri.
 

@@ -1,6 +1,6 @@
 # KOVA Koşulları — YEREL FREEMIUM V1
 
-**Belge sürümü:** 2026-12-17
+**Belge sürümü:** 2026-12-23
 
 Vladyslav Konohrai · Polonya · contact@kovacompass.app
 
@@ -26,13 +26,15 @@ Deneme yalnızca Google Play’de uygun olduğunuz teklifin satın alımını on
 
 Kayıtlı veriler erişilebilir kalır. Bu modülde yeni işlemler Premium gerektirir. Yedekleme ve dışa aktarma ücretsizdir.
 
-Ayarlar → Premium → Aboneliği yönet veya Google Play aracılığıyla yenilemeyi iptal edin veya bir planı yönetin. KOVA'nin kaldırılması veya mali verilerin silinmesi aboneliği iptal etmez. İptal, kalan ödenmiş süreyi tek başına ortadan kaldırmaz; askıya almalar ve yetki kaybı, yeni gelişmiş operasyonları kısıtlayabilir. Geri ödemeler geçerli yasalara ve geçerli Play politikalarına uygun olarak gerçekleştirilir; yasal çözümler mağazanın takdirine bağlı onayına bağlı değildir. Bu koşullar haklarınızı kısıtlamaz. Para iadesi, erişimin otomatik olarak iptal edileceği anlamına gelmez.
+Yenilemeyi iptal etmek veya planınızı yönetmek için Ayarlar → KOVA Pro ve destek → KOVA Pro → Aboneliği yönet yolunu izleyin ya da Google Play’i kullanın. KOVA'nin kaldırılması veya mali verilerin silinmesi aboneliği iptal etmez. İptal, kalan ödenmiş süreyi tek başına ortadan kaldırmaz; askıya almalar ve yetki kaybı, yeni gelişmiş operasyonları kısıtlayabilir. Geri ödemeler geçerli yasalara ve geçerli Play politikalarına uygun olarak gerçekleştirilir; yasal çözümler mağazanın takdirine bağlı onayına bağlı değildir. Bu koşullar haklarınızı kısıtlamaz. Para iadesi, erişimin otomatik olarak iptal edileceği anlamına gelmez.
 
 Ürün sahibi, KOVA sunucusu olmadan Google'ın genel anahtar imza kontrolüyle client-only satın alma doğrulamasını seçti. Uygulama, tüm son kullanma/geri ödeme/ödeme/bekletme/duraklatma sonuçlarını güvenilir bir şekilde ayırt edemiyor veya onaylanmış bir son kullanma tarihi gösteremiyor. Abonelik tarihleri ​​ve ödeme durumu için Google Play'ye bakın. Bu sürümün çevrimdışı erişim politikası, bağlı bir Play sorgu döngüsünden sonra en fazla 48 saattir. Telefonun yeniden başlatılması, güvenilir önyükleme bilgilerinin kullanılamaması veya 2 dakikayı aşan saat tutarsızlığı başka bir kontrol gerektirir. Yalnızca KOVA'yi kapatıp yeniden açmak bu pencereyi sıfırlamaz veya genişletmez. Bu, uygulamanın erişimi yenileyememesi durumunda ücretli bir süre içinde bile yeni Premium işlemlerini geçici olarak kısıtlayabilir. Temel kullanım, saklanan veriler ve yedekleme/dışa aktarma kullanılabilir durumda kalır. Oynatma önbelleği gecikmeleri ve değiştirilmiş cihazlar, arka uç eşdeğeri güvenlik iddiası değil, kabul edilen sınırlamalardır.
 
 Satın alma işlemlerini Google Play üzerinden geri yüklemek finansal kayıtları eşitlemez. Premium bu kurulumdaki yerel profilleri kapsar ve uygun başka bir cihazda geri yüklenebilir. Verileri içe aktarmak Premium erişimi sağlamaz. Aboneliğin sona ermesi mevcut kayıtları silmez. Cihaz, ağ ve mağaza ücretleri ayrıdır. Gelecekte bulut özellikleri sunulacağı taahhüt edilmez. Daha önce edinilmiş haklar ayrı ayrı değerlendirilir.
 
 Fiyat değişiklikleri, halihazırda satın alınmış bir döneme ait ücreti geriye dönük olarak değiştirmez. Google Play'de bir sonraki ödemeyi ve tarihini kontrol edin. Gelecekteki bir fiyat değişikliği, gerektiğinde izin alınarak geçerli yasa ve mağaza kurallarına uygun olarak iletilmelidir. Bir sonraki ücretlendirmeden önce yenilemeyi iptal edebilirsiniz. Bu koşullar keyfi fiyat artışlarına izin vermemektedir. Bir satın alma işlemi için ödeme yapıldıysa ancak erişim izni verilmediyse aynı Play hesabıyla satın alma işlemlerini geri yükle seçeneğini kullanın veya sorunu bildirin; ikinci bir abonelik satın almak ilkine çare değildir.
+
+**Ücretsiz test kodu.** 1.0.10.0.0.0 (30) sürümünde test kullanıcıları, kodu verildiği tarihten itibaren 7 gün içinde etkinleştirebilir. İlk etkinleştirme yalnızca bu kurulumda en fazla 30 gün KOVA Pro erişimi sağlar. Başka bir kod bu süreyi uzatmaz. Farklı bir sürüme güncellemek veya uygulamayı yeniden yüklemek kodla sağlanan erişimi sonlandırır. Ücret alınmaz ve otomatik yenileme yapılmaz. Kod, Google Play deneme süresi başlatmaz ve mevcut bir aboneliği değiştirmez.
 
 ## 2. Erişim, gereksinimler ve kullanımın durdurulması
 
@@ -41,6 +43,8 @@ Uyumlu bir Android 7.0/API24 veya daha yeni bir telefona, uygulama ve kayıtlar 
 KOVA, 13'nin altındaki çocuklara değil, 13 ve üzeri yaştaki kişilere yöneliktir. Dünya çapında dağıtım, mağazanın kullanılabilirliğine ve yerel gereksinimlere bağlı olarak planlanmaktadır. Bu, her ülkedeki her 13 yaşındaki çocuğun bağımsız olarak sözleşme yapabileceği anlamına gelmez. Yürürlükteki yasanın bir ebeveynin veya velinin rızasını veya eylemini gerektirdiği durumlarda, bu gereklilik karşılanmalıdır; bu şartlar gerekli onayın veya onayın yerine geçmez. Şartlar ve politika kullanımdan önce mevcut olmalıdır. Politikanın kabul edilmesi, pazarlama izni veya haklardan feragat anlamına gelmez. Herhangi bir ceza ödemeden uygulamayı kullanmayı bırakabilirsiniz; Kaldırmadan önce gerekli verileri koruyun. Premium satın aldıysanız yenileme işlemini Google Play'de ayrıca iptal edin; kaldırma işlemi onu iptal etmez.
 
 ## 3. Yerel özellik kapsamı
+
+**KOVA Split.** Bu ücretsiz özellik girdiğiniz bilgilere göre payları hesaplar ve borçların nasıl kapatılabileceğini önerir. Ödeme başlatmaz veya paranın alındığını doğrulamaz. Sonucu paylaşmadan önce katılımcıları ve tutarları kontrol edin.
 
 Kapsam, desteklenen finansal hesapları, işlemleri, kategorileri, bütçeleri, borçları, hedefleri, net değeri, yinelenen ödemeleri, iş profillerini ve saatlerini, raporları, takvimi, notları, yerel istatistikleri, OCR'yi ve manuel şifreli dışa aktarma/içe aktarmayı içerir. Hesaplamalar doğru verilere ve konfigürasyona ihtiyaç duyar. Eksik veriler veya döviz kuru bir sonucu engelleyebilir; kullanılamayan bir sonuç sıfır bakiye değildir.
 

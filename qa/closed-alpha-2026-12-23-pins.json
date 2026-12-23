@@ -1,0 +1,223 @@
+{
+  "contract": "KOVA_PHONE_LOCAL_FREEMIUM_V1",
+  "scope": "CLOSED_ALPHA_PUBLISHED_TERMS",
+  "revision": "2026-12-23",
+  "artifacts": [
+    {
+      "path": "legal/privacy-policy-ar.md",
+      "sha256": "1b00330a8009073ad4931bc014859058446787c53160e247ccab68abf9af3d18"
+    },
+    {
+      "path": "legal/privacy-policy-bn.md",
+      "sha256": "0e3f3a5eb95879a86a4b7fde7ba875b6542061792efbc2b7f732451051e69527"
+    },
+    {
+      "path": "legal/privacy-policy-de.md",
+      "sha256": "5b24342f9a05a003457db43535fdfee0443bfdd89e020d2d942e59a80a6ad220"
+    },
+    {
+      "path": "legal/privacy-policy-en.md",
+      "sha256": "dd58eca29d6648c3cbbffd43143419edfcdcee0efca0867013fdd1a2f4e905c5"
+    },
+    {
+      "path": "legal/privacy-policy-es.md",
+      "sha256": "de15ace298c6f7ed27734a6d2b237d34d5a0b9461ca15805dc5dd9672b741bbc"
+    },
+    {
+      "path": "legal/privacy-policy-fa.md",
+      "sha256": "b0e20692fe7ab52c39222c9741602d8b4b59961425d610c0d3c610811b39dd75"
+    },
+    {
+      "path": "legal/privacy-policy-fr.md",
+      "sha256": "3109d1af99bf8693615838d78855a5cb24c59760bd08945d58c2e625546d58a6"
+    },
+    {
+      "path": "legal/privacy-policy-hi.md",
+      "sha256": "c6c5a0d5372bf669d0bb11f30b800cd0819eeeae15135b8ccc6e86c05553b2da"
+    },
+    {
+      "path": "legal/privacy-policy-it.md",
+      "sha256": "fa7a8ad179b9c0a37161de4fdc5539ded0628bb9378a322fdf46baa609120fff"
+    },
+    {
+      "path": "legal/privacy-policy-ja.md",
+      "sha256": "534d9c14f09add5f5113396841f161947ec9c4b296bef0abab6c083d8ea8cac5"
+    },
+    {
+      "path": "legal/privacy-policy-jv.md",
+      "sha256": "42fa931c83f88898a12aeeb491d82b98cfb64eb21535b0b6a9d1726594fd44f9"
+    },
+    {
+      "path": "legal/privacy-policy-ko.md",
+      "sha256": "592d84572fa7252c7781fbc4d9f076a0d9d925a6d6b54dc471811a698ed7f024"
+    },
+    {
+      "path": "legal/privacy-policy-mr.md",
+      "sha256": "c386288881fc65bfc159e273f9f4943b5efc96affc927594d8bc2b1b4f669cce"
+    },
+    {
+      "path": "legal/privacy-policy-ms.md",
+      "sha256": "2cce49f1c2fb42cb5e03a71cc06af5787ac9c488afd36d47a9942d860f73e4d7"
+    },
+    {
+      "path": "legal/privacy-policy-pl.md",
+      "sha256": "e60720505d521ac1c5f0bc0ffdbd3298699bc9474c477f70c5c2c79e443109f9"
+    },
+    {
+      "path": "legal/privacy-policy-pnb.md",
+      "sha256": "b43c8bdc6f37a0bc943ce0c043ca75461c21a365bd87b4074e7d03f1a6792bba"
+    },
+    {
+      "path": "legal/privacy-policy-pt.md",
+      "sha256": "f71c3de0a5a83b6270ed6c9d51e0f181dc0676d112a8bc123d4a8756cb92ed3f"
+    },
+    {
+      "path": "legal/privacy-policy-ru.md",
+      "sha256": "45ebd30616924f50029d71bb38f9263fe3b010d362b8ff6056c85c12154e52ea"
+    },
+    {
+      "path": "legal/privacy-policy-sw.md",
+      "sha256": "7da63760dd813aedc13bd113f2b2de8212626fce9c08b314407b9803fe076702"
+    },
+    {
+      "path": "legal/privacy-policy-ta.md",
+      "sha256": "feed1291113f6de666a3d46a64b4b39aef86cd0df0f74f089b7e91bbeaa09c44"
+    },
+    {
+      "path": "legal/privacy-policy-te.md",
+      "sha256": "8ef2703d796695a813ee77e7b77a381d6cf179d79e094ebfbe60800019fb35bd"
+    },
+    {
+      "path": "legal/privacy-policy-tr.md",
+      "sha256": "f2f36be8e9f4a03314d5afbc1f49e8197e66e5132b4ab10393533b926e8b7d79"
+    },
+    {
+      "path": "legal/privacy-policy-uk.md",
+      "sha256": "13348116822e9eb7bfab41ce8f390ff4394bfc61c48175026bce7fbbacc47661"
+    },
+    {
+      "path": "legal/privacy-policy-ur.md",
+      "sha256": "61c3aeaac2772cb104396c350efb778015f2a6ee6887b3ee02524465da919d5a"
+    },
+    {
+      "path": "legal/privacy-policy-vi.md",
+      "sha256": "77246494ab4bb2acc0a33af2e8c241ada95058166d7af8c5f767be26e4d1b4ed"
+    },
+    {
+      "path": "legal/privacy-policy-yue.md",
+      "sha256": "f74f082476ee691e47442fe6cb15932e783c3f8c118bb5d7652b3a203fef3fb0"
+    },
+    {
+      "path": "legal/privacy-policy-zh.md",
+      "sha256": "97797ee5e8e7af28c771e4801f28a325684f2533247ebd27f393c4d883f649be"
+    },
+    {
+      "path": "legal/terms-of-service-ar.md",
+      "sha256": "006679961fbf18607d0ac16d840bd1f25245c4a76808d6c2b8663406212e69f6"
+    },
+    {
+      "path": "legal/terms-of-service-bn.md",
+      "sha256": "565e1272f0e7bc5f2350a2ce2e89a2f1e015f66e0790a75ad2aaf04db7349c22"
+    },
+    {
+      "path": "legal/terms-of-service-de.md",
+      "sha256": "9bcdd6f091be449e5aa5ada08f0a7426cf66a216402093d34d4972f2b3807daa"
+    },
+    {
+      "path": "legal/terms-of-service-en.md",
+      "sha256": "eee96dcbe3ac5326ba63606dc3d1b04efb096b7669feb454bd62e91b5487ae1b"
+    },
+    {
+      "path": "legal/terms-of-service-es.md",
+      "sha256": "34405118041950cf1682ee5b3c4b31e9c5fada3649e64d7e86ae6e19f6907408"
+    },
+    {
+      "path": "legal/terms-of-service-fa.md",
+      "sha256": "53b677ed35fab7259e32c19cbdd0a3433baa13162a9410b13003f9e43b5ee87f"
+    },
+    {
+      "path": "legal/terms-of-service-fr.md",
+      "sha256": "e72ae8297e368348c7e7efe88840d92a89bb35352825f4b756fd513a785dfed8"
+    },
+    {
+      "path": "legal/terms-of-service-hi.md",
+      "sha256": "cad8927640755fdf4b42a4c818ed69c1f4efcdb070cd86ad243501a354a7aa02"
+    },
+    {
+      "path": "legal/terms-of-service-it.md",
+      "sha256": "3fbbf821954d97507ac2d80073a89404fea6459611a3821356ae0132bff5c1a4"
+    },
+    {
+      "path": "legal/terms-of-service-ja.md",
+      "sha256": "27b7f7bc30d1ffb24b513e9cd5e9bee1bf74d79bb79f3365812535d505a994ae"
+    },
+    {
+      "path": "legal/terms-of-service-jv.md",
+      "sha256": "5419c96fcf457d66a86ab9fc01cdddf015a4f2f0d8f641313723e55d4f49106c"
+    },
+    {
+      "path": "legal/terms-of-service-ko.md",
+      "sha256": "ee4603a773f95f77af1abdb2492111e884a125b56e0bd2bb2215789fa3395a1d"
+    },
+    {
+      "path": "legal/terms-of-service-mr.md",
+      "sha256": "e2b03e2e28ece8a230fe3eb6311db809e5aa61fd752aff91b9694b3ef7bc4d3d"
+    },
+    {
+      "path": "legal/terms-of-service-ms.md",
+      "sha256": "bab2a5a638a6d88b2c5a0c8404a8ed3f4a531bc1528947907283ce5e67d32006"
+    },
+    {
+      "path": "legal/terms-of-service-pl.md",
+      "sha256": "9f47354cc9cf8846c2b40dd503528e2760d52c7f9ac4b305d7a45f956e87c709"
+    },
+    {
+      "path": "legal/terms-of-service-pnb.md",
+      "sha256": "ccf182e5499a9a6b80b6a9271d1c263ce093eef9a5468fd691c64077b0e9922d"
+    },
+    {
+      "path": "legal/terms-of-service-pt.md",
+      "sha256": "53fc920c8a319c3415a0700d6e1ef1510c78f678ed556202951f94644aeedeee"
+    },
+    {
+      "path": "legal/terms-of-service-ru.md",
+      "sha256": "8ddadd3369a4f1afb8e5a10d60f35a522ddd80bca4a70dc79762a368a8a908bf"
+    },
+    {
+      "path": "legal/terms-of-service-sw.md",
+      "sha256": "f9ee568cb2cb4d444ad2fafafde26406bfda48cadd7ad5620455def45e20e3b9"
+    },
+    {
+      "path": "legal/terms-of-service-ta.md",
+      "sha256": "5a72eb529103dcf5c3beb8ee057e7f38589a3845ed30e34d230380c90a1f6475"
+    },
+    {
+      "path": "legal/terms-of-service-te.md",
+      "sha256": "a6017855d83e220ec98aa69bcdfc9a048643e3b6578f3ea4fc33b2171640b923"
+    },
+    {
+      "path": "legal/terms-of-service-tr.md",
+      "sha256": "3aaddaa66e04b9ecca0edade33df3d64bef3122c8e51765c7ab2e95651b997b1"
+    },
+    {
+      "path": "legal/terms-of-service-uk.md",
+      "sha256": "eaf5a11b8a4923193419b2b930d483004775e97e9f0932e3410fdaf8946f72d3"
+    },
+    {
+      "path": "legal/terms-of-service-ur.md",
+      "sha256": "9645b688f86386f68ae0e56d8feeaec4e8999e7b3fd4fe948e25a45735746111"
+    },
+    {
+      "path": "legal/terms-of-service-vi.md",
+      "sha256": "f4dffceaa99bc65bbd21c6b1633d47945330f76a047a5f2347898294a3d6f254"
+    },
+    {
+      "path": "legal/terms-of-service-yue.md",
+      "sha256": "bece1dd9823aa246d1f51c73beac4c481c2d31dc58661c52f4b34bc86bda5002"
+    },
+    {
+      "path": "legal/terms-of-service-zh.md",
+      "sha256": "680c2435ae1038ddcda19ec9bfd7b310ed4d6a3ef928f554e07a3aa00172a764"
+    }
+  ]
+}

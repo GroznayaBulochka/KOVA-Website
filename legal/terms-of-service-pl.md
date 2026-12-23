@@ -1,6 +1,6 @@
 # Regulamin KOVA
 
-**Wersja dokumentu:** 2026-12-17
+**Wersja dokumentu:** 2026-12-23
 
 Vladyslav Konohrai · Polska · contact@kovacompass.app
 
@@ -26,13 +26,15 @@ Okres próbny można rozpocząć wyłącznie po potwierdzeniu w Google Play udos
 
 Zapisane dane pozostają dostępne. Nowe operacje w tym module wymagają Premium. Backup i eksport pozostają bezpłatne.
 
-Odnowienie anulujesz lub planem zarządzisz przez Ustawienia → Premium → Zarządzaj subskrypcją albo Google Play. Odinstalowanie KOVA i usunięcie finansów nie anulują subskrypcji. Anulowanie samo nie odbiera pozostałego opłaconego okresu; zawieszenie i utrata uprawnienia mogą ograniczyć nowe rozszerzone operacje. Zwroty są obsługiwane zgodnie z właściwym prawem i mającymi zastosowanie zasadami Play; ustawowe środki ochrony nie zależą od uznaniowej zgody sklepu. Regulamin nie wyłącza tych praw i nie uznaje każdego zwrotu automatycznie za odebranie dostępu.
+Odnowienie anulujesz lub planem zarządzisz przez Ustawienia → KOVA Pro i wsparcie → KOVA Pro → Zarządzaj subskrypcją albo Google Play. Odinstalowanie KOVA i usunięcie finansów nie anulują subskrypcji. Anulowanie samo nie odbiera pozostałego opłaconego okresu; zawieszenie i utrata uprawnienia mogą ograniczyć nowe rozszerzone operacje. Zwroty są obsługiwane zgodnie z właściwym prawem i mającymi zastosowanie zasadami Play; ustawowe środki ochrony nie zależą od uznaniowej zgody sklepu. Regulamin nie wyłącza tych praw i nie uznaje każdego zwrotu automatycznie za odebranie dostępu.
 
 Właściciel wybrał kontrolę client-only z weryfikacją podpisu publicznym kluczem Google, bez serwera KOVA. Aplikacja nie odróżnia niezawodnie wszystkich przypadków wygaśnięcia, zwrotów, okresu ulgowego, wstrzymania i pauzy ani nie podaje potwierdzonej daty wygaśnięcia. Daty i stan płatności sprawdzisz w Google Play. Polityka dostępu offline w tej wersji: do 48 godzin po cyklu sprawdzenia Play z połączeniem. Ponowne uruchomienie telefonu, brak wiarygodnej informacji o jego uruchomieniu lub rozbieżność zegarów przekraczająca 2 minuty wymaga nowego sprawdzenia. Samo zamknięcie i ponowne otwarcie KOVA nie resetuje tego okna ani go nie przedłuża. Może to czasowo ograniczyć nowe funkcje Premium także w opłaconym okresie, jeśli odświeżenie nie jest możliwe. Baza, zapisane dane i backup/eksport pozostają dostępne. Opóźnienia pamięci Play i zmodyfikowane urządzenia są ograniczeniami, nie równoważnikiem zabezpieczeń serwerowych.
 
 Przywrócenie zakupów przez Google Play nie synchronizuje finansów. Premium obejmuje lokalne profile w ramach instalacji i można je przywrócić na innym uprawnionym urządzeniu. Import danych nie przyznaje Premium. Wygaśnięcie dostępu nie usuwa zapisów. Koszty urządzenia, połączenia i sklepu są odrębne. Nie obiecujemy przyszłych funkcji chmurowych. Wcześniej nabyte prawa pozostają w mocy i wymagają indywidualnej oceny.
 
 Zmiany cen nie zmieniają wstecz opłaty za już zakupiony okres. Cenę i datę kolejnego obciążenia sprawdzisz w Google Play. Zmiana przyszłej ceny musi być zakomunikowana zgodnie z właściwym prawem i zasadami sklepu, z wymaganą zgodą, jeśli ma zastosowanie. Możesz anulować odnowienie przed kolejnym obciążeniem. Ten regulamin nie stanowi zgody na dowolną podwyżkę. Jeśli zakup został obciążony, lecz dostęp nie został przyznany, użyj Przywróć zakupy na tym samym koncie Play lub zgłoś problem; nie należy kupować drugiej subskrypcji w celu naprawy pierwszej.
+
+**Bezpłatny kod testera.** W wersji 1.0.10.0.0.0 (30) tester może aktywować kod w ciągu 7 dni od wystawienia. Pierwsza aktywacja zapewnia do 30 dni KOVA Pro wyłącznie w tej instalacji. Kolejny kod nie przedłuża dostępu. Aktualizacja do innej wersji lub ponowna instalacja kończy dostęp z kodu. Nie pobieramy opłat i nie odnawiamy go automatycznie. Kod nie uruchamia okresu próbnego Google Play i nie zmienia istniejącej subskrypcji.
 
 ## 2. Dostęp, wymagania i zakończenie korzystania
 
@@ -41,6 +43,8 @@ Potrzebny jest zgodny telefon Android 7.0/API24 lub nowszy, miejsce na aplikacj�
 KOVA jest przeznaczona dla osób w wieku 13 lat i starszych, nie dla dzieci poniżej 13 lat. Planowana jest dystrybucja światowa z uwzględnieniem dostępności sklepu i wymogów lokalnych. Nie oznacza to, że każdy 13-latek w każdym kraju może samodzielnie zawrzeć umowę. Jeżeli właściwe prawo wymaga zgody lub działania rodzica/opiekuna, należy spełnić ten wymóg; regulamin nie zastępuje wymaganej zgody ani jej weryfikacji. Przed korzystaniem należy udostępnić regulamin i politykę. Potwierdzenie zapoznania się z polityką nie jest zgodą marketingową ani zrzeczeniem się praw. Możesz zaprzestać korzystania bez kary; przed usunięciem aplikacji zabezpiecz potrzebne dane. Jeśli kupiono Premium, odnowienie należy anulować osobno w Google Play; odinstalowanie aplikacji nie anuluje go.
 
 ## 3. Zakres lokalnych funkcji
+
+**KOVA Split.** Ta bezpłatna funkcja oblicza udziały i proponuje rozliczenia na podstawie wpisanych danych. Nie zleca płatności ani nie potwierdza otrzymania pieniędzy. Przed udostępnieniem wyniku sprawdź uczestników i kwoty.
 
 Zakres obejmuje obsługiwane konta finansowe, transakcje, kategorie, budżety, długi, cele, majątek, płatności cykliczne, profile i godziny pracy, raporty, kalendarz, notatki, lokalne statystyki, OCR i ręczny szyfrowany eksport/import. Dostępne obliczenia wymagają poprawnych danych i konfiguracji. Brak wystarczających danych lub kursu walut może uniemożliwić wynik; komunikat o braku wyniku nie oznacza salda zero.
 

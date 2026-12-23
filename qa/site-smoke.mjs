@@ -271,7 +271,7 @@ try {
         if (document.querySelector('[data-legal-content]')) {
           const article = document.querySelector('[data-legal-content]');
           legalContentLoaded = legalContentLoaded && article.getAttribute('aria-busy') === 'false'
-            && article.querySelectorAll('h2').length >= 10 && article.textContent.includes('2026-12-17')
+            && article.querySelectorAll('h2').length >= 10 && article.textContent.includes('2026-12-23')
             && !/DRAFT|SZKIC|ЧЕРНОВИК|OWNER_INPUT_REQUIRED/i.test(document.querySelector('main').textContent);
           const nativeFetch = window.fetch;
           window.fetch = async (...args) => { if (String(args[0]).includes('-pl.md')) await new Promise(resolve => setTimeout(resolve, 700)); return nativeFetch(...args); };
