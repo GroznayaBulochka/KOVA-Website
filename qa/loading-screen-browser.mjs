@@ -49,7 +49,7 @@ for(const name of published)if(name.endsWith('.html')&&!homeFiles.has(name)){
 if(screenshotDir)await mkdir(screenshotDir,{recursive:true});
 
 const heroPath=/^assets\/screenshots\/thumbs\/current-\d{8}-(?:dark|light)-home-(?:360|720)\.webp$/;
-const tabletPath=/^assets\/tablet\/home-(?:dark|light)\.webp$/;
+const tabletPath=/^assets\/preview\/tablet\/home-(?:dark|light)\.webp$/;
 const runtimePath='landing.js';
 const minimumMs=3000,capMs=5500;
 const contentTypes={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.jpg':'image/jpeg','.xml':'application/xml','.webmanifest':'application/manifest+json','.md':'text/plain; charset=utf-8','.txt':'text/plain; charset=utf-8'};

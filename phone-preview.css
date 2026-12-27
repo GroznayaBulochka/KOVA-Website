@@ -73,13 +73,13 @@
    the surrounding hardware. Load the face that contrasts with the site's own theme,
    including when JS is unavailable and the system preference takes over. */
 .wear-watch {
-  --wear-screen:url("assets/wear/home-dark.webp");
+  --wear-screen:url("assets/preview/wear/home-dark.webp");
   position:relative; isolation:isolate; display:grid; place-items:center;
   width:100%; aspect-ratio:1/1.53; pointer-events:none;
 }
-:root[data-theme=dark] .wear-watch { --wear-screen:url("assets/wear/home-light.webp"); }
+:root[data-theme=dark] .wear-watch { --wear-screen:url("assets/preview/wear/home-light.webp"); }
 @media(prefers-color-scheme:dark) {
-  :root:not([data-theme]) .wear-watch { --wear-screen:url("assets/wear/home-light.webp"); }
+  :root:not([data-theme]) .wear-watch { --wear-screen:url("assets/preview/wear/home-light.webp"); }
 }
 .wear-watch::before {
   content:""; position:absolute; inset:0 23%; z-index:-1;

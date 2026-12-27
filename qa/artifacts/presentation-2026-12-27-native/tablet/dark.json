@@ -1,0 +1,472 @@
+[
+ {
+  "label": "daily-gallery-viewport",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   2240,
+   1260
+  ]
+ },
+ {
+  "label": "home-pinned-header",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   2240,
+   976
+  ]
+ },
+ {
+  "label": "header_traversal_group",
+  "action": false,
+  "bounds": [
+   26,
+   6,
+   2214,
+   970
+  ]
+ },
+ {
+  "label": "header_traversal_top",
+  "action": false,
+  "bounds": [
+   26,
+   6,
+   2214,
+   83
+  ]
+ },
+ {
+  "label": "Profile",
+  "action": true,
+  "bounds": [
+   26,
+   6,
+   103,
+   83
+  ]
+ },
+ {
+  "label": "KOVA",
+  "action": false,
+  "bounds": [
+   1117,
+   33,
+   1178,
+   56
+  ]
+ },
+ {
+  "label": "notification-bell | Notifications",
+  "action": true,
+  "bounds": [
+   2137,
+   6,
+   2214,
+   83
+  ]
+ },
+ {
+  "label": "header_traversal_overview",
+  "action": false,
+  "bounds": [
+   26,
+   93,
+   762,
+   170
+  ]
+ },
+ {
+  "label": "home-period-navigation",
+  "action": false,
+  "bounds": [
+   26,
+   93,
+   672,
+   170
+  ]
+ },
+ {
+  "label": "home-period-previous | Previous period",
+  "action": true,
+  "bounds": [
+   26,
+   93,
+   103,
+   170
+  ]
+ },
+ {
+  "label": "home-period-picker | Nov 2026",
+  "action": true,
+  "bounds": [
+   105,
+   93,
+   593,
+   170
+  ]
+ },
+ {
+  "label": "home-period-next | Next period",
+  "action": true,
+  "bounds": [
+   595,
+   93,
+   672,
+   170
+  ]
+ },
+ {
+  "label": "home-period-reset | Reset: This week",
+  "action": true,
+  "bounds": [
+   685,
+   93,
+   762,
+   170
+  ]
+ },
+ {
+  "label": "header_traversal_balance",
+  "action": false,
+  "bounds": [
+   26,
+   183,
+   2214,
+   970
+  ]
+ },
+ {
+  "label": "Total balance",
+  "action": false,
+  "bounds": [
+   52,
+   228,
+   190,
+   254
+  ]
+ },
+ {
+  "label": "Hide amounts",
+  "action": true,
+  "bounds": [
+   209,
+   202,
+   286,
+   279
+  ]
+ },
+ {
+  "label": "overview-account-filter | Choose account | All accounts",
+  "action": true,
+  "bounds": [
+   1962,
+   202,
+   2188,
+   279
+  ]
+ },
+ {
+  "label": "$19,766.79",
+  "action": false,
+  "bounds": [
+   52,
+   282,
+   2188,
+   349
+  ]
+ },
+ {
+  "label": "- 33%",
+  "action": false,
+  "bounds": [
+   65,
+   368,
+   116,
+   388
+  ]
+ },
+ {
+  "label": "vs previous 30 days",
+  "action": false,
+  "bounds": [
+   142,
+   368,
+   2188,
+   388
+  ]
+ },
+ {
+  "label": "home-visible-chart",
+  "action": false,
+  "bounds": [
+   52,
+   413,
+   2188,
+   701
+  ]
+ },
+ {
+  "label": "Cash flow",
+  "action": true,
+  "bounds": [
+   52,
+   413,
+   2188,
+   611
+  ]
+ },
+ {
+  "label": "home-chart-range-7D | 7D",
+  "action": true,
+  "bounds": [
+   847,
+   624,
+   924,
+   701
+  ]
+ },
+ {
+  "label": "home-chart-range-30D | 30D",
+  "action": true,
+  "bounds": [
+   937,
+   624,
+   1014,
+   701
+  ]
+ },
+ {
+  "label": "home-chart-range-3M | 3M",
+  "action": true,
+  "bounds": [
+   1027,
+   624,
+   1104,
+   701
+  ]
+ },
+ {
+  "label": "home-chart-range-1Y | 1Y",
+  "action": true,
+  "bounds": [
+   1117,
+   624,
+   1194,
+   701
+  ]
+ },
+ {
+  "label": "home-chart-range-All | All",
+  "action": true,
+  "bounds": [
+   1207,
+   624,
+   1284,
+   701
+  ]
+ },
+ {
+  "label": "home-chart-range-Custom | Custom",
+  "action": true,
+  "bounds": [
+   1297,
+   624,
+   1394,
+   701
+  ]
+ },
+ {
+  "label": "header-income-metric | Income $3,829.00",
+  "action": true,
+  "bounds": [
+   52,
+   720,
+   1113,
+   810
+  ]
+ },
+ {
+  "label": "header-expense-metric | Expenses $1,805.55",
+  "action": true,
+  "bounds": [
+   1126,
+   720,
+   2188,
+   810
+  ]
+ },
+ {
+  "label": "home-all-transactions | All transactions",
+  "action": true,
+  "bounds": [
+   1082,
+   727,
+   1159,
+   804
+  ]
+ },
+ {
+  "label": "home-quick-actions",
+  "action": false,
+  "bounds": [
+   52,
+   823,
+   2188,
+   951
+  ]
+ },
+ {
+  "label": "Expense",
+  "action": true,
+  "bounds": [
+   55,
+   823,
+   649,
+   951
+  ]
+ },
+ {
+  "label": "Income",
+  "action": true,
+  "bounds": [
+   668,
+   823,
+   1262,
+   951
+  ]
+ },
+ {
+  "label": "Notes",
+  "action": true,
+  "bounds": [
+   1281,
+   823,
+   1875,
+   951
+  ]
+ },
+ {
+  "label": "Transactions",
+  "action": true,
+  "bounds": [
+   1894,
+   823,
+   2188,
+   951
+  ]
+ },
+ {
+  "label": "home-money-summary",
+  "action": false,
+  "bounds": [
+   26,
+   995,
+   2214,
+   1132
+  ]
+ },
+ {
+  "label": "home-summary-toggle | Money Summary Updated just now",
+  "action": true,
+  "bounds": [
+   52,
+   1021,
+   2111,
+   1098
+  ]
+ },
+ {
+  "label": "home-summary-options | More options",
+  "action": true,
+  "bounds": [
+   2118,
+   1028,
+   2182,
+   1092
+  ]
+ },
+ {
+  "label": "home-summary-orbit | Spending chart. Total: $2,023.45. Categories: 6.",
+  "action": false,
+  "bounds": [
+   52,
+   1111,
+   2188,
+   1132
+  ]
+ },
+ {
+  "label": "Paycheck | 61%",
+  "action": true,
+  "bounds": [
+   1075,
+   1118,
+   1165,
+   1132
+  ]
+ },
+ {
+  "label": "home-add-action | Add transaction",
+  "action": true,
+  "bounds": [
+   2067,
+   946,
+   2214,
+   1093
+  ]
+ },
+ {
+  "label": "kova_bottom_navigation",
+  "action": false,
+  "bounds": [
+   0,
+   1132,
+   2240,
+   1260
+  ]
+ },
+ {
+  "label": "Home | Home",
+  "action": true,
+  "bounds": [
+   39,
+   1158,
+   579,
+   1235
+  ]
+ },
+ {
+  "label": "Notes | Notes",
+  "action": true,
+  "bounds": [
+   579,
+   1158,
+   1119,
+   1235
+  ]
+ },
+ {
+  "label": "Scan | Scan",
+  "action": true,
+  "bounds": [
+   1119,
+   1158,
+   1660,
+   1235
+  ]
+ },
+ {
+  "label": "More | More",
+  "action": true,
+  "bounds": [
+   1660,
+   1158,
+   2201,
+   1235
+  ]
+ }
+]

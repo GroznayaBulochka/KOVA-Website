@@ -413,106 +413,106 @@ window.KOVA_PHONE_DATA = Object.freeze({
       "titleKey": "income_goal_tab",
       "captionKey": "income_goal_description",
       "icon": "chart",
-      "image": "assets/screenshots/current-20261204-dark-income-goal.png",
-      "captureDate": "2026-12-04",
+      "image": "assets/screenshots/current-20261227-dark-income-goal.png",
+      "captureDate": "2026-12-27",
       "width": 1080,
       "height": 2400,
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            37,
-            84,
-            126,
-            126
+            36,
+            54,
+            108,
+            108
           ],
           "sourceBounds": [
-            37,
-            84,
-            163,
-            210
+            36,
+            54,
+            144,
+            162
           ],
           "uiLabel": "Back"
         },
         {
-          "target": "income-detail",
-          "bounds": [
-            42,
-            1158,
-            996,
-            223
-          ],
-          "sourceBounds": [
-            42,
-            1158,
-            1038,
-            1381
-          ],
-          "uiLabel": "Salary"
-        },
-        {
           "target": "budgets",
           "bounds": [
-            42,
-            236,
-            490,
-            126
+            36,
+            185,
+            497,
+            108
           ],
           "sourceBounds": [
-            42,
-            236,
-            532,
-            362
+            36,
+            185,
+            533,
+            293
           ],
-          "uiLabel": "Expense limit"
+          "uiLabel": "goal-type-EXPENSES | Expense limit Control spending"
+        },
+        {
+          "target": "income-detail",
+          "bounds": [
+            36,
+            447,
+            1008,
+            339
+          ],
+          "sourceBounds": [
+            36,
+            447,
+            1044,
+            786
+          ],
+          "uiLabel": "goal-row-goal-gallery-freelance | Freelance income Income goal · Nov 1, 2026 – Nov 30, 2026 $380.00 / $550.00 69% Period ended"
         },
         {
           "target": "home",
           "bounds": [
-            63,
-            2169,
-            238,
-            126
+            54,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            63,
-            2169,
-            301,
-            2295
+            54,
+            2256,
+            297,
+            2364
           ],
-          "uiLabel": "Home"
+          "uiLabel": "Home | Home"
         },
         {
           "target": "notes",
           "bounds": [
-            301,
-            2169,
-            238,
-            126
+            297,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            301,
-            2169,
-            539,
-            2295
+            297,
+            2256,
+            540,
+            2364
           ],
-          "uiLabel": "Notes"
+          "uiLabel": "Notes | Notes"
         },
         {
           "target": "more",
           "bounds": [
-            778,
-            2169,
-            239,
-            126
+            783,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            778,
-            2169,
-            1017,
-            2295
+            783,
+            2256,
+            1026,
+            2364
           ],
-          "uiLabel": "More"
+          "uiLabel": "More | More"
         }
       ]
     },
@@ -520,75 +520,75 @@ window.KOVA_PHONE_DATA = Object.freeze({
       "id": "settings",
       "titleKey": "settings",
       "captionKey": "settings_subtitle",
-      "image": "assets/screenshots/current-20261204-dark-settings.png",
+      "image": "assets/screenshots/current-20261227-dark-settings.png",
       "icon": "workspace",
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            42,
-            84,
-            126,
-            126
+            36,
+            54,
+            108,
+            108
           ],
           "sourceBounds": [
-            42,
-            84,
-            168,
-            210
+            36,
+            54,
+            144,
+            162
           ],
-          "uiLabel": "Back"
+          "uiLabel": "settings-back | Back"
         },
         {
           "target": "home",
           "bounds": [
-            63,
-            2169,
-            238,
-            126
+            54,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            63,
-            2169,
-            301,
-            2295
+            54,
+            2256,
+            297,
+            2364
           ],
-          "uiLabel": "Home"
+          "uiLabel": "Home | Home"
         },
         {
           "target": "notes",
           "bounds": [
-            301,
-            2169,
-            238,
-            126
+            297,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            301,
-            2169,
-            539,
-            2295
+            297,
+            2256,
+            540,
+            2364
           ],
-          "uiLabel": "Notes"
+          "uiLabel": "Notes | Notes"
         },
         {
           "target": "more",
           "bounds": [
-            778,
-            2169,
-            239,
-            126
+            783,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            778,
-            2169,
-            1017,
-            2295
+            783,
+            2256,
+            1026,
+            2364
           ],
-          "uiLabel": "More"
+          "uiLabel": "More | More"
         }
       ],
-      "captureDate": "2026-12-04",
+      "captureDate": "2026-12-27",
       "width": 1080,
       "height": 2400
     },
@@ -599,26 +599,122 @@ window.KOVA_PHONE_DATA = Object.freeze({
       "captionKey": "income_goal_description",
       "catalog": false,
       "icon": "chart",
-      "image": "assets/screenshots/current-20261204-dark-income-detail.png",
-      "captureDate": "2026-12-04",
+      "image": "assets/screenshots/current-20261227-dark-income-detail.png",
+      "captureDate": "2026-12-27",
       "width": 1080,
       "height": 2400,
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            933,
-            1449,
-            126,
-            126
+            36,
+            54,
+            108,
+            108
           ],
           "sourceBounds": [
-            933,
-            1449,
-            1059,
-            1575
+            36,
+            54,
+            144,
+            162
           ],
-          "uiLabel": "Close"
+          "uiLabel": "Back"
+        },
+        {
+          "target": "budgets",
+          "bounds": [
+            36,
+            185,
+            497,
+            108
+          ],
+          "sourceBounds": [
+            36,
+            185,
+            533,
+            293
+          ],
+          "uiLabel": "goal-type-EXPENSES | Expense limit Control spending"
+        },
+        {
+          "target": "income-goal",
+          "bounds": [
+            547,
+            185,
+            497,
+            108
+          ],
+          "sourceBounds": [
+            547,
+            185,
+            1044,
+            293
+          ],
+          "uiLabel": "goal-type-INCOME | Income goal Grow your income"
+        },
+        {
+          "target": "income-goal",
+          "bounds": [
+            36,
+            447,
+            1008,
+            396
+          ],
+          "sourceBounds": [
+            36,
+            447,
+            1044,
+            843
+          ],
+          "uiLabel": "goal-row-goal-gallery-freelance | Freelance income Income goal · Nov 1, 2026 – Nov 30, 2026 $380.00 / $550.00 69% Left: $170.00 Period ended"
+        },
+        {
+          "target": "home",
+          "bounds": [
+            54,
+            2256,
+            243,
+            108
+          ],
+          "sourceBounds": [
+            54,
+            2256,
+            297,
+            2364
+          ],
+          "uiLabel": "Home | Home"
+        },
+        {
+          "target": "notes",
+          "bounds": [
+            297,
+            2256,
+            243,
+            108
+          ],
+          "sourceBounds": [
+            297,
+            2256,
+            540,
+            2364
+          ],
+          "uiLabel": "Notes | Notes"
+        },
+        {
+          "target": "more",
+          "bounds": [
+            783,
+            2256,
+            243,
+            108
+          ],
+          "sourceBounds": [
+            783,
+            2256,
+            1026,
+            2364
+          ],
+          "uiLabel": "More | More"
         }
       ]
     },
@@ -628,716 +724,876 @@ window.KOVA_PHONE_DATA = Object.freeze({
       "captionCopyKey": "featureExpensesCopy",
       "catalog": false,
       "icon": "wallet",
-      "image": "assets/screenshots/current-20261204-dark-add-expense.png",
-      "captureDate": "2026-12-04",
+      "image": "assets/screenshots/current-20261227-dark-add-expense.png",
+      "captureDate": "2026-12-27",
       "width": 1080,
       "height": 2400,
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            42,
-            105,
-            126,
-            126
+            36,
+            54,
+            108,
+            108
           ],
           "sourceBounds": [
-            42,
-            105,
-            168,
-            231
+            36,
+            54,
+            144,
+            162
           ],
           "uiLabel": "Back"
+        },
+        {
+          "target": "home",
+          "bounds": [
+            54,
+            2256,
+            243,
+            108
+          ],
+          "sourceBounds": [
+            54,
+            2256,
+            297,
+            2364
+          ],
+          "uiLabel": "Home | Home"
+        },
+        {
+          "target": "notes",
+          "bounds": [
+            297,
+            2256,
+            243,
+            108
+          ],
+          "sourceBounds": [
+            297,
+            2256,
+            540,
+            2364
+          ],
+          "uiLabel": "Notes | Notes"
+        },
+        {
+          "target": "more",
+          "bounds": [
+            783,
+            2256,
+            243,
+            108
+          ],
+          "sourceBounds": [
+            783,
+            2256,
+            1026,
+            2364
+          ],
+          "uiLabel": "More | More"
         }
       ]
     }
   ],
   "overrides": {
     "home": {
-      "image": "assets/screenshots/current-20261204-dark-home.png",
-      "captureDate": "2026-12-04",
+      "image": "assets/screenshots/current-20261227-dark-home.png",
+      "captureDate": "2026-12-27",
       "width": 1080,
       "height": 2400,
       "hotspots": [
         {
-          "target": "add-expense",
+          "target": "transactions",
           "bounds": [
-            796,
-            1822,
-            242,
-            242
+            486,
+            1026,
+            108,
+            108
           ],
           "sourceBounds": [
-            796,
-            1822,
-            1038,
-            2064
+            486,
+            1026,
+            594,
+            1134
           ],
-          "uiLabel": "Add transaction"
+          "uiLabel": "home-all-transactions | All transactions"
+        },
+        {
+          "target": "add-expense",
+          "bounds": [
+            77,
+            1162,
+            244,
+            180
+          ],
+          "sourceBounds": [
+            77,
+            1162,
+            321,
+            1342
+          ],
+          "uiLabel": "Expense"
         },
         {
           "target": "notes",
           "bounds": [
-            301,
-            2169,
-            238,
-            126
+            619,
+            1162,
+            244,
+            180
           ],
           "sourceBounds": [
-            301,
-            2169,
-            539,
-            2295
+            619,
+            1162,
+            863,
+            1342
           ],
           "uiLabel": "Notes"
         },
         {
-          "target": "more",
+          "target": "transactions",
           "bounds": [
-            778,
-            2169,
-            239,
-            126
+            890,
+            1162,
+            118,
+            180
           ],
           "sourceBounds": [
-            778,
-            2169,
-            1017,
-            2295
+            890,
+            1162,
+            1008,
+            1342
           ],
-          "uiLabel": "More"
+          "uiLabel": "Transactions"
+        },
+        {
+          "target": "add-expense",
+          "bounds": [
+            837,
+            1959,
+            207,
+            207
+          ],
+          "sourceBounds": [
+            837,
+            1959,
+            1044,
+            2166
+          ],
+          "uiLabel": "home-add-action | Add transaction"
+        },
+        {
+          "target": "notes",
+          "bounds": [
+            297,
+            2256,
+            243,
+            108
+          ],
+          "sourceBounds": [
+            297,
+            2256,
+            540,
+            2364
+          ],
+          "uiLabel": "Notes | Notes"
+        },
+        {
+          "target": "more",
+          "bounds": [
+            783,
+            2256,
+            243,
+            108
+          ],
+          "sourceBounds": [
+            783,
+            2256,
+            1026,
+            2364
+          ],
+          "uiLabel": "More | More"
         }
       ]
     },
     "accounts": {
-      "image": "assets/screenshots/current-20261204-dark-accounts.png",
-      "captureDate": "2026-12-04",
+      "image": "assets/screenshots/current-20261227-dark-accounts.png",
+      "captureDate": "2026-12-27",
       "width": 1080,
       "height": 2400,
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            42,
-            99,
-            126,
-            126
+            36,
+            54,
+            108,
+            108
           ],
           "sourceBounds": [
-            42,
-            99,
-            168,
-            225
+            36,
+            54,
+            144,
+            162
           ],
           "uiLabel": "Back"
         },
         {
           "target": "home",
           "bounds": [
-            63,
-            2169,
-            238,
-            126
+            54,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            63,
-            2169,
-            301,
-            2295
+            54,
+            2256,
+            297,
+            2364
           ],
-          "uiLabel": "Home"
+          "uiLabel": "Home | Home"
         },
         {
           "target": "notes",
           "bounds": [
-            301,
-            2169,
-            238,
-            126
+            297,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            301,
-            2169,
-            539,
-            2295
+            297,
+            2256,
+            540,
+            2364
           ],
-          "uiLabel": "Notes"
+          "uiLabel": "Notes | Notes"
         },
         {
           "target": "more",
           "bounds": [
-            778,
-            2169,
-            239,
-            126
+            783,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            778,
-            2169,
-            1017,
-            2295
+            783,
+            2256,
+            1026,
+            2364
           ],
-          "uiLabel": "More"
+          "uiLabel": "More | More"
         }
       ]
     },
     "transactions": {
-      "image": "assets/screenshots/current-20261204-dark-transactions.png",
-      "captureDate": "2026-12-04",
+      "image": "assets/screenshots/current-20261227-dark-transactions.png",
+      "captureDate": "2026-12-27",
       "width": 1080,
       "height": 2400,
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            63,
-            105,
-            126,
-            126
+            36,
+            54,
+            108,
+            108
           ],
           "sourceBounds": [
-            63,
-            105,
-            189,
-            231
+            36,
+            54,
+            144,
+            162
           ],
           "uiLabel": "Back"
         },
         {
           "target": "add-expense",
           "bounds": [
-            788,
-            942,
-            229,
-            126
+            847,
+            770,
+            197,
+            108
           ],
           "sourceBounds": [
-            788,
-            942,
-            1017,
-            1068
+            847,
+            770,
+            1044,
+            878
           ],
-          "uiLabel": "Add"
+          "uiLabel": "transactions-add | Add"
         },
         {
           "target": "home",
           "bounds": [
-            63,
-            2169,
-            238,
-            126
+            54,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            63,
-            2169,
-            301,
-            2295
+            54,
+            2256,
+            297,
+            2364
           ],
-          "uiLabel": "Home"
+          "uiLabel": "Home | Home"
         },
         {
           "target": "notes",
           "bounds": [
-            301,
-            2169,
-            238,
-            126
+            297,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            301,
-            2169,
-            539,
-            2295
+            297,
+            2256,
+            540,
+            2364
           ],
-          "uiLabel": "Notes"
+          "uiLabel": "Notes | Notes"
         },
         {
           "target": "more",
           "bounds": [
-            778,
-            2169,
-            239,
-            126
+            783,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            778,
-            2169,
-            1017,
-            2295
+            783,
+            2256,
+            1026,
+            2364
           ],
-          "uiLabel": "More"
+          "uiLabel": "More | More"
         }
       ]
     },
     "budgets": {
-      "image": "assets/screenshots/current-20261204-dark-budgets.png",
-      "captureDate": "2026-12-04",
+      "image": "assets/screenshots/current-20261227-dark-budgets.png",
+      "captureDate": "2026-12-27",
       "width": 1080,
       "height": 2400,
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            37,
-            84,
-            126,
-            126
+            36,
+            54,
+            108,
+            108
           ],
           "sourceBounds": [
-            37,
-            84,
-            163,
-            210
+            36,
+            54,
+            144,
+            162
           ],
           "uiLabel": "Back"
         },
         {
           "target": "income-goal",
           "bounds": [
-            548,
-            236,
-            490,
-            126
+            547,
+            185,
+            497,
+            108
           ],
           "sourceBounds": [
-            548,
-            236,
-            1038,
-            362
+            547,
+            185,
+            1044,
+            293
           ],
-          "uiLabel": "Income goal"
+          "uiLabel": "goal-type-INCOME | Income goal Grow your income"
         },
         {
           "target": "home",
           "bounds": [
-            63,
-            2169,
-            238,
-            126
+            54,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            63,
-            2169,
-            301,
-            2295
+            54,
+            2256,
+            297,
+            2364
           ],
-          "uiLabel": "Home"
+          "uiLabel": "Home | Home"
         },
         {
           "target": "notes",
           "bounds": [
-            301,
-            2169,
-            238,
-            126
+            297,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            301,
-            2169,
-            539,
-            2295
+            297,
+            2256,
+            540,
+            2364
           ],
-          "uiLabel": "Notes"
+          "uiLabel": "Notes | Notes"
         },
         {
           "target": "more",
           "bounds": [
-            778,
-            2169,
-            239,
-            126
+            783,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            778,
-            2169,
-            1017,
-            2295
+            783,
+            2256,
+            1026,
+            2364
           ],
-          "uiLabel": "More"
+          "uiLabel": "More | More"
         }
       ]
     },
     "recurring": {
-      "image": "assets/screenshots/current-20261204-dark-recurring.png",
-      "captureDate": "2026-12-04",
+      "image": "assets/screenshots/current-20261227-dark-recurring.png",
+      "captureDate": "2026-12-27",
       "width": 1080,
       "height": 2400,
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            37,
-            84,
-            126,
-            126
+            46,
+            63,
+            90,
+            90
           ],
           "sourceBounds": [
-            37,
-            84,
-            163,
-            210
+            46,
+            63,
+            136,
+            153
           ],
           "uiLabel": "Back"
         },
         {
           "target": "home",
           "bounds": [
-            63,
-            2169,
-            238,
-            126
+            54,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            63,
-            2169,
-            301,
-            2295
+            54,
+            2256,
+            297,
+            2364
           ],
-          "uiLabel": "Home"
+          "uiLabel": "Home | Home"
         },
         {
           "target": "notes",
           "bounds": [
-            301,
-            2169,
-            238,
-            126
+            297,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            301,
-            2169,
-            539,
-            2295
+            297,
+            2256,
+            540,
+            2364
           ],
-          "uiLabel": "Notes"
+          "uiLabel": "Notes | Notes"
         },
         {
           "target": "more",
           "bounds": [
-            778,
-            2169,
-            239,
-            126
+            783,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            778,
-            2169,
-            1017,
-            2295
+            783,
+            2256,
+            1026,
+            2364
           ],
-          "uiLabel": "More"
+          "uiLabel": "More | More"
         }
       ]
     },
     "reports": {
-      "image": "assets/screenshots/current-20261204-dark-reports.png",
-      "captureDate": "2026-12-04",
+      "image": "assets/screenshots/current-20261227-dark-reports.png",
+      "captureDate": "2026-12-27",
       "width": 1080,
       "height": 2400,
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            42,
-            109,
-            126,
-            126
+            36,
+            54,
+            108,
+            108
           ],
           "sourceBounds": [
-            42,
-            109,
-            168,
-            235
+            36,
+            54,
+            144,
+            162
           ],
           "uiLabel": "Back"
         },
         {
           "target": "home",
           "bounds": [
-            63,
-            2169,
-            238,
-            126
+            54,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            63,
-            2169,
-            301,
-            2295
+            54,
+            2256,
+            297,
+            2364
           ],
-          "uiLabel": "Home"
+          "uiLabel": "Home | Home"
         },
         {
           "target": "notes",
           "bounds": [
-            301,
-            2169,
-            238,
-            126
+            297,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            301,
-            2169,
-            539,
-            2295
+            297,
+            2256,
+            540,
+            2364
           ],
-          "uiLabel": "Notes"
+          "uiLabel": "Notes | Notes"
         },
         {
           "target": "more",
           "bounds": [
-            778,
-            2169,
-            239,
-            126
+            783,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            778,
-            2169,
-            1017,
-            2295
+            783,
+            2256,
+            1026,
+            2364
           ],
-          "uiLabel": "More"
+          "uiLabel": "More | More"
         }
       ]
     },
     "calendar": {
-      "image": "assets/screenshots/current-20261204-dark-calendar.png",
-      "captureDate": "2026-12-04",
+      "image": "assets/screenshots/current-20261227-dark-calendar.png",
+      "captureDate": "2026-12-27",
       "width": 1080,
       "height": 2400,
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            37,
-            87,
-            126,
-            126
+            36,
+            0,
+            108,
+            108
           ],
           "sourceBounds": [
-            37,
-            87,
-            163,
-            213
+            36,
+            0,
+            144,
+            108
           ],
           "uiLabel": "Back"
         },
         {
           "target": "home",
           "bounds": [
-            63,
-            2169,
-            238,
-            126
+            54,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            63,
-            2169,
-            301,
-            2295
+            54,
+            2256,
+            297,
+            2364
           ],
-          "uiLabel": "Home"
+          "uiLabel": "Home | Home"
         },
         {
           "target": "notes",
           "bounds": [
-            301,
-            2169,
-            238,
-            126
+            297,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            301,
-            2169,
-            539,
-            2295
+            297,
+            2256,
+            540,
+            2364
           ],
-          "uiLabel": "Notes"
+          "uiLabel": "Notes | Notes"
         },
         {
           "target": "more",
           "bounds": [
-            778,
-            2169,
-            239,
-            126
+            783,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            778,
-            2169,
-            1017,
-            2295
+            783,
+            2256,
+            1026,
+            2364
           ],
-          "uiLabel": "More"
+          "uiLabel": "More | More"
         }
       ]
     },
     "notes": {
-      "image": "assets/screenshots/current-20261204-dark-notes.png",
-      "captureDate": "2026-12-04",
+      "image": "assets/screenshots/current-20261227-dark-notes.png",
+      "captureDate": "2026-12-27",
       "width": 1080,
       "height": 2400,
       "hotspots": [
         {
           "target": "home",
           "bounds": [
-            63,
-            2169,
-            238,
-            126
+            54,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            63,
-            2169,
-            301,
-            2295
+            54,
+            2256,
+            297,
+            2364
           ],
-          "uiLabel": "Home"
+          "uiLabel": "Home | Home"
         },
         {
           "target": "more",
           "bounds": [
-            778,
-            2169,
-            239,
-            126
+            783,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            778,
-            2169,
-            1017,
-            2295
+            783,
+            2256,
+            1026,
+            2364
           ],
-          "uiLabel": "More"
+          "uiLabel": "More | More"
         }
       ]
     },
     "work": {
-      "image": "assets/screenshots/current-20261204-dark-work.png",
-      "captureDate": "2026-12-04",
+      "image": "assets/screenshots/current-20261227-dark-work-profile.png",
+      "captureDate": "2026-12-27",
       "width": 1080,
       "height": 2400,
       "hotspots": [
         {
           "target": "back",
           "bounds": [
-            32,
-            84,
-            126,
-            126
+            36,
+            54,
+            108,
+            108
           ],
           "sourceBounds": [
-            32,
-            84,
-            158,
-            210
+            36,
+            54,
+            144,
+            162
           ],
-          "uiLabel": "Back"
-        }
-      ]
-    },
-    "more": {
-      "image": "assets/screenshots/current-20261204-dark-more.png",
-      "captureDate": "2026-12-04",
-      "width": 1080,
-      "height": 2400,
-      "hotspots": [
-        {
-          "target": "accounts",
-          "bounds": [
-            42,
-            921,
-            996,
-            241
-          ],
-          "sourceBounds": [
-            42,
-            921,
-            1038,
-            1162
-          ],
-          "uiLabel": "Accounts"
-        },
-        {
-          "target": "work",
-          "bounds": [
-            42,
-            649,
-            996,
-            240
-          ],
-          "sourceBounds": [
-            42,
-            649,
-            1038,
-            889
-          ],
-          "uiLabel": "Work & Income"
-        },
-        {
-          "target": "reports",
-          "bounds": [
-            42,
-            1466,
-            996,
-            293
-          ],
-          "sourceBounds": [
-            42,
-            1466,
-            1038,
-            1759
-          ],
-          "uiLabel": "Reports"
-        },
-        {
-          "target": "calendar",
-          "bounds": [
-            42,
-            1791,
-            996,
-            240
-          ],
-          "sourceBounds": [
-            42,
-            1791,
-            1038,
-            2031
-          ],
-          "uiLabel": "Financial Calendar"
+          "uiLabel": "work-profiles-back | Back"
         },
         {
           "target": "home",
           "bounds": [
-            63,
-            2169,
-            238,
-            126
+            54,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            63,
-            2169,
-            301,
-            2295
+            54,
+            2256,
+            297,
+            2364
           ],
-          "uiLabel": "Home"
+          "uiLabel": "Home | Home"
         },
         {
           "target": "notes",
           "bounds": [
-            301,
-            2169,
-            238,
-            126
+            297,
+            2256,
+            243,
+            108
           ],
           "sourceBounds": [
-            301,
-            2169,
-            539,
-            2295
+            297,
+            2256,
+            540,
+            2364
           ],
-          "uiLabel": "Notes"
+          "uiLabel": "Notes | Notes"
+        },
+        {
+          "target": "more",
+          "bounds": [
+            783,
+            2256,
+            243,
+            108
+          ],
+          "sourceBounds": [
+            783,
+            2256,
+            1026,
+            2364
+          ],
+          "uiLabel": "More | More"
+        }
+      ]
+    },
+    "more": {
+      "image": "assets/screenshots/current-20261227-dark-more.png",
+      "captureDate": "2026-12-27",
+      "width": 1080,
+      "height": 2400,
+      "hotspots": [
+        {
+          "target": "work",
+          "bounds": [
+            36,
+            501,
+            1008,
+            180
+          ],
+          "sourceBounds": [
+            36,
+            501,
+            1044,
+            681
+          ],
+          "uiLabel": "more_feature_WORK_INCOME | Work & Income Profiles, schedules, earnings and payroll estimates"
+        },
+        {
+          "target": "accounts",
+          "bounds": [
+            36,
+            708,
+            1008,
+            206
+          ],
+          "sourceBounds": [
+            36,
+            708,
+            1044,
+            914
+          ],
+          "uiLabel": "more_feature_ACCOUNTS | Accounts Manage balances Active: 3"
+        },
+        {
+          "target": "reports",
+          "bounds": [
+            36,
+            1380,
+            1008,
+            205
+          ],
+          "sourceBounds": [
+            36,
+            1380,
+            1044,
+            1585
+          ],
+          "uiLabel": "more_feature_REPORTS_BASIC | Reports Cashflow, categories, goals, limits, accounts and recurring commitments in one place."
+        },
+        {
+          "target": "calendar",
+          "bounds": [
+            36,
+            1612,
+            1008,
+            180
+          ],
+          "sourceBounds": [
+            36,
+            1612,
+            1044,
+            1792
+          ],
+          "uiLabel": "more_feature_TIMELINE | Financial Calendar Calendar, agenda and timeline for money events."
+        },
+        {
+          "target": "home",
+          "bounds": [
+            54,
+            2256,
+            243,
+            108
+          ],
+          "sourceBounds": [
+            54,
+            2256,
+            297,
+            2364
+          ],
+          "uiLabel": "Home | Home"
+        },
+        {
+          "target": "notes",
+          "bounds": [
+            297,
+            2256,
+            243,
+            108
+          ],
+          "sourceBounds": [
+            297,
+            2256,
+            540,
+            2364
+          ],
+          "uiLabel": "Notes | Notes"
         }
       ]
     }

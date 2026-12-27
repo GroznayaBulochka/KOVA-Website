@@ -24,9 +24,8 @@ export async function verifyPublicAssetPins(pins,expectedPaths,readAsset,label='
  }
 }
 
-// Supplemental feature cards are captured independently of the pinned phone,
-// tablet and Wear gallery. Their source/derivative sets must be exact; old
-// component screenshots remain historical QA source files, not public assets.
+// Historical, independently captured cards. Retain the native source checks
+// for offline QA, but no longer publish these or the prior payment component.
 export const featureCaptureEvidence='qa/artifacts/feature-preview-2026-12-04/feature-captures-provenance.json';
 // The dated asset namespace describes the fictional ledger's reference day,
 // not the wall-clock date of each frame (the run may finish after midnight).
@@ -43,10 +42,10 @@ function featureCapturePath(id,theme,width){
 export const featureCaptureAssets=Object.freeze(featureCaptureThemes.flatMap(theme=>featureCaptureIds.flatMap(id=>[
  featureCapturePath(id,theme),...featureCaptureWidths.map(width=>featureCapturePath(id,theme,width))
 ])));
-export const retiredFeatureCaptureAssets=Object.freeze(featureCaptureThemes.flatMap(theme=>[
+export const retiredFeatureCaptureAssets=Object.freeze([...featureCaptureAssets,...featureCaptureThemes.flatMap(theme=>[
  `assets/features/current-20261204-${theme}-payment-suggestions.png`,
  ...featureCaptureWidths.map(width=>`assets/features/thumbs/current-20261204-${theme}-payment-suggestions-${width}.webp`)
-]));
+])]);
 
 const warsawDate=new Intl.DateTimeFormat('sv-SE',{timeZone:featureCaptureTimezone,year:'numeric',month:'2-digit',day:'2-digit'});
 function captureInstant(value,label){
@@ -192,6 +191,61 @@ export async function verifyFeatureCapturePins(proof,readAsset,{disallowedSource
    throw Error('Feature capture dimensions/size mismatch: '+path);
   return bytes;
  },'Native feature');
+}
+
+// The feature explorer now reuses the same verified frames and browser cache
+// as the interactive phone. The Home tour's "work" is not a work profile.
+export const galleryFeatureScreens=Object.freeze({
+ expenses:'add-expense',budgets:'budgets',goals:'income-goal',accounts:'accounts',
+ payments:'recurring',work:'work',calendar:'calendar',reports:'reports'
+});
+const galleryFeatureDate='2026-12-27';
+export function galleryFeaturePaths(id,theme){
+ const screen=galleryFeatureScreens[id];
+ if(!Object.hasOwn(galleryFeatureScreens,id)||!featureCaptureThemes.includes(theme))
+  throw Error('Unknown feature or capture theme: '+id+'/'+theme);
+ const name='current-'+galleryFeatureDate.replaceAll('-','')+'-'+theme+'-'+(screen==='work'?'work-profile':screen);
+ return ['assets/screenshots/'+name+'.png',...featureCaptureWidths.map(width=>'assets/screenshots/thumbs/'+name+'-'+width+'.webp')];
+}
+
+export async function verifyGalleryFeatures(proof,readAsset,config){
+ verifyPresentationPin(config,proof);
+ if(proof.schema!=='compose-gallery-v1'||proof.privateData!==false||proof.payments!==0||proof.capturedAt!==galleryFeatureDate)
+  throw Error('Features require dated, synthetic-only Compose gallery evidence');
+ const originals=[...proof.screenshots,...proof.alternates];
+ const inputs=[...originals,...proof.derivatives];
+ const byAsset=new Map(inputs.map(pin=>[pin.asset,pin]));
+ if(byAsset.size!==inputs.length)throw Error('Duplicate gallery capture path');
+ const screenshots=[],derivatives=[],paths=[];
+ for(const [id,screen] of Object.entries(galleryFeatureScreens)){
+  for(const theme of featureCaptureThemes){
+   const [original,...thumbs]=galleryFeaturePaths(id,theme);
+   const pin=byAsset.get(original);
+   if(!pin||!originals.includes(pin)||pin.id!==screen||pin.theme!==theme||pin.edited!==false||
+      pin.width!==1080||pin.height!==2400||pin.capturedAt!==undefined&&pin.capturedAt!==proof.capturedAt||
+      pin.original!==undefined&&pin.original!==original)
+    throw Error('Feature requires an unedited, dated phone capture: '+original);
+   screenshots.push(pin);
+   paths.push(original,...thumbs);
+   for(const [i,path] of thumbs.entries()){
+    const thumb=byAsset.get(path),width=featureCaptureWidths[i];
+    if(!thumb||!proof.derivatives.includes(thumb)||thumb.sourceSha256!==pin.sha256||
+       thumb.width!==width||thumb.height!==Math.round(pin.height*width/pin.width))
+     throw Error('Gallery feature thumbnail lacks matching original geometry/hash: '+path);
+    derivatives.push(thumb);
+   }
+  }
+ }
+ const pins=[...screenshots,...derivatives];
+ if(new Set(pins.map(pin=>pin.sha256)).size!==pins.length)throw Error('Duplicate feature image');
+ await verifyPublicAssetPins(pins,paths,async path=>{
+  const bytes=await readAsset(path),pin=byAsset.get(path);
+  const [width,height]=actualCaptureDimensions(bytes,path);
+  if(width!==pin.width||height!==pin.height||pin.bytes!==undefined&&bytes.length!==pin.bytes)
+   throw Error('Feature preview dimensions/size mismatch: '+path);
+  return bytes;
+ },'Gallery feature');
+ return {screenshots,derivatives};
 }
 
 export function validClosedTestingUrl(url) {

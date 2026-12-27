@@ -1,0 +1,242 @@
+[
+ {
+  "label": "daily-gallery-viewport",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "Notebook",
+  "action": false,
+  "bounds": [
+   36,
+   61,
+   918,
+   114
+  ]
+ },
+ {
+  "label": "5 notes · 1 shopping list · 3 tasks",
+  "action": false,
+  "bounds": [
+   36,
+   123,
+   918,
+   155
+  ]
+ },
+ {
+  "label": "notebook-search-toggle | Search",
+  "action": true,
+  "bounds": [
+   936,
+   54,
+   1044,
+   162
+  ]
+ },
+ {
+  "label": "Notes",
+  "action": true,
+  "bounds": [
+   32,
+   208,
+   371,
+   316
+  ]
+ },
+ {
+  "label": "Shopping",
+  "action": true,
+  "bounds": [
+   371,
+   208,
+   710,
+   316
+  ]
+ },
+ {
+  "label": "Tasks",
+  "action": true,
+  "bounds": [
+   710,
+   208,
+   1048,
+   316
+  ]
+ },
+ {
+  "label": "notebook-category-menu | All notes",
+  "action": true,
+  "bounds": [
+   41,
+   344,
+   531,
+   452
+  ]
+ },
+ {
+  "label": "notebook-sort-menu | Sort | Last edited",
+  "action": true,
+  "bounds": [
+   549,
+   344,
+   1039,
+   452
+  ]
+ },
+ {
+  "label": "Dinner for the week Lentil soup on Monday, tacos on Tuesday. Pick up limes, tortillas and fresh spinach. Nov 30",
+  "action": true,
+  "bounds": [
+   27,
+   461,
+   1053,
+   747
+  ]
+ },
+ {
+  "label": "notebook-note-options-note-0 | More: Dinner for the week",
+  "action": true,
+  "bounds": [
+   909,
+   461,
+   1017,
+   569
+  ]
+ },
+ {
+  "label": "Winter weekend away Look for a cabin near the trailhead. Keep two nights and train tickets under $320. Nov 28",
+  "action": true,
+  "bounds": [
+   27,
+   770,
+   1053,
+   1056
+  ]
+ },
+ {
+  "label": "notebook-note-options-note-1 | More: Winter weekend away",
+  "action": true,
+  "bounds": [
+   909,
+   770,
+   1017,
+   878
+  ]
+ },
+ {
+  "label": "Payday routine Move $225 to rainy day savings. Check next month’s rent before ordering gifts. Nov 26",
+  "action": true,
+  "bounds": [
+   27,
+   1079,
+   1053,
+   1365
+  ]
+ },
+ {
+  "label": "notebook-note-options-note-2 | More: Payday routine",
+  "action": true,
+  "bounds": [
+   909,
+   1079,
+   1017,
+   1187
+  ]
+ },
+ {
+  "label": "Freelance follow-up Winter illustrations delivered. Set aside Friday morning for the next brief. Nov 24",
+  "action": true,
+  "bounds": [
+   27,
+   1388,
+   1053,
+   1674
+  ]
+ },
+ {
+  "label": "notebook-note-options-note-3 | More: Freelance follow-up",
+  "action": true,
+  "bounds": [
+   909,
+   1388,
+   1017,
+   1496
+  ]
+ },
+ {
+  "label": "Books to borrow Ask at the library about the printmaking guide before buying a copy. Nov 22",
+  "action": true,
+  "bounds": [
+   27,
+   1697,
+   1053,
+   1983
+  ]
+ },
+ {
+  "label": "notebook-note-options-note-4 | More: Books to borrow",
+  "action": true,
+  "bounds": [
+   909,
+   1697,
+   1017,
+   1805
+  ]
+ },
+ {
+  "label": "kova_bottom_navigation",
+  "action": false,
+  "bounds": [
+   0,
+   2220,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "Home | Home",
+  "action": true,
+  "bounds": [
+   54,
+   2256,
+   297,
+   2364
+  ]
+ },
+ {
+  "label": "Notes | Notes",
+  "action": true,
+  "bounds": [
+   297,
+   2256,
+   540,
+   2364
+  ]
+ },
+ {
+  "label": "Scan | Scan",
+  "action": true,
+  "bounds": [
+   540,
+   2256,
+   783,
+   2364
+  ]
+ },
+ {
+  "label": "More | More",
+  "action": true,
+  "bounds": [
+   783,
+   2256,
+   1026,
+   2364
+  ]
+ }
+]

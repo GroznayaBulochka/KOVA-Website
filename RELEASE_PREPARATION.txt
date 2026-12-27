@@ -1,5 +1,17 @@
 KOVA: Money & Budget — current website preparation
 
+27 DECEMBER 2026 — INFORMATIONAL SITE ONLY
+Current screenshots: qa/artifacts/presentation-2026-12-27-native/provenance.json.
+Phone development build 32; app revision f3bc4086. The capture hosts render
+real Compose screens from synthetic inputs via Robolectric API 35. They are
+not APK instrumentation runs or physical-device results. QA sources, fixtures,
+and semantics stay outside dist. Phone navigation uses measured action bounds.
+The eight feature panels share verified gallery images. The 4 December
+presentation and independent feature captures are historical evidence only.
+Terms and privacy: keep the approved 23 December revision. Reconcile the
+build-specific tester promo (30 in the approved text, 32 in development)
+before distributing the new build. This is not a new approval for sales.
+
 CLOSED ALPHA — 23 DECEMBER 2026 (OWNER APPROVED FOR PUBLICATION)
 Phone development source: ../KOVA-App/release.properties at 4a5f6c68,
 1.0.10.0.0.0 (30). This is not a Play version or an approval for sales.

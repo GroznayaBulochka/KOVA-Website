@@ -1,0 +1,522 @@
+[
+ {
+  "label": "daily-gallery-viewport",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "recurring-list",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2220
+  ]
+ },
+ {
+  "label": "Back",
+  "action": true,
+  "bounds": [
+   46,
+   63,
+   136,
+   153
+  ]
+ },
+ {
+  "label": "Recurring payments",
+  "action": false,
+  "bounds": [
+   163,
+   61,
+   568,
+   114
+  ]
+ },
+ {
+  "label": "Manage subscriptions, rent and bills",
+  "action": false,
+  "bounds": [
+   163,
+   123,
+   632,
+   155
+  ]
+ },
+ {
+  "label": "recurring-summary-0 | Monthly equivalent $1,270.99 Estimated",
+  "action": true,
+  "bounds": [
+   32,
+   194,
+   531,
+   361
+  ]
+ },
+ {
+  "label": "recurring-summary-1 | Annual equivalent $15,251.88 Estimated",
+  "action": true,
+  "bounds": [
+   549,
+   194,
+   1048,
+   361
+  ]
+ },
+ {
+  "label": "recurring-summary-2 | Next 7 days $1,228.00 2 payments",
+  "action": true,
+  "bounds": [
+   32,
+   379,
+   531,
+   546
+  ]
+ },
+ {
+  "label": "recurring-summary-3 | Active commitments 4 Total: 4",
+  "action": true,
+  "bounds": [
+   549,
+   379,
+   1048,
+   546
+  ]
+ },
+ {
+  "label": "recurring-equivalent-scope | At the current rate; not the remaining amount due.",
+  "action": false,
+  "bounds": [
+   32,
+   564,
+   655,
+   603
+  ]
+ },
+ {
+  "label": "QUICK TIMELINE",
+  "action": false,
+  "bounds": [
+   32,
+   652,
+   540,
+   691
+  ]
+ },
+ {
+  "label": "recurring-calendar | Next 14 days",
+  "action": true,
+  "bounds": [
+   540,
+   617,
+   1048,
+   725
+  ]
+ },
+ {
+  "label": "recurring-timeline",
+  "action": false,
+  "bounds": [
+   32,
+   739,
+   486,
+   957
+  ]
+ },
+ {
+  "label": "recurring-timeline-regular-payment:43e08f10-e8d1-3e6e-95c3-c7caa6cf490c | Apartment rent | Tomorrow $1,180.00",
+  "action": true,
+  "bounds": [
+   32,
+   739,
+   176,
+   957
+  ]
+ },
+ {
+  "label": "recurring-timeline-regular-payment:06e0df3c-43df-3125-8b1b-a5f607a0fefe | Home internet | Sat 5 $48.00",
+  "action": true,
+  "bounds": [
+   187,
+   739,
+   331,
+   957
+  ]
+ },
+ {
+  "label": "recurring-timeline-regular-payment:55ea22b9-ee80-346c-b192-350f57b6db90 | Music subscription | Sat 12 $10.99",
+  "action": true,
+  "bounds": [
+   342,
+   739,
+   486,
+   957
+  ]
+ },
+ {
+  "label": "PAYMENTS & SUBSCRIPTIONS",
+  "action": false,
+  "bounds": [
+   32,
+   989,
+   445,
+   1028
+  ]
+ },
+ {
+  "label": "recurring-search | Search payments and subscriptions… | Search payments and subscriptions…",
+  "action": true,
+  "bounds": [
+   32,
+   1042,
+   922,
+   1150
+  ]
+ },
+ {
+  "label": "recurring-filters | Filters",
+  "action": true,
+  "bounds": [
+   940,
+   1042,
+   1048,
+   1150
+  ]
+ },
+ {
+  "label": "recurring-kinds",
+  "action": false,
+  "bounds": [
+   32,
+   1164,
+   996,
+   1272
+  ]
+ },
+ {
+  "label": "All",
+  "action": true,
+  "bounds": [
+   36,
+   1178,
+   137,
+   1259
+  ]
+ },
+ {
+  "label": "Subscriptions",
+  "action": true,
+  "bounds": [
+   154,
+   1178,
+   365,
+   1259
+  ]
+ },
+ {
+  "label": "Rent",
+  "action": true,
+  "bounds": [
+   379,
+   1178,
+   498,
+   1259
+  ]
+ },
+ {
+  "label": "Loans",
+  "action": true,
+  "bounds": [
+   512,
+   1178,
+   646,
+   1259
+  ]
+ },
+ {
+  "label": "Insurance",
+  "action": true,
+  "bounds": [
+   660,
+   1178,
+   832,
+   1259
+  ]
+ },
+ {
+  "label": "Custom",
+  "action": true,
+  "bounds": [
+   846,
+   1178,
+   996,
+   1259
+  ]
+ },
+ {
+  "label": "recurring-payment-bill-apartment-rent",
+  "action": false,
+  "bounds": [
+   32,
+   1286,
+   1048,
+   1551
+  ]
+ },
+ {
+  "label": "recurring-details-bill-apartment-rent | Payment details | Apartment rent Rent · Monthly 01 Dec 2026 · Planned",
+  "action": true,
+  "bounds": [
+   50,
+   1295,
+   1030,
+   1425
+  ]
+ },
+ {
+  "label": "recurring-amount-bill-apartment-rent",
+  "action": false,
+  "bounds": [
+   50,
+   1466,
+   778,
+   1511
+  ]
+ },
+ {
+  "label": "$1,180.00",
+  "action": false,
+  "bounds": [
+   50,
+   1466,
+   778,
+   1511
+  ]
+ },
+ {
+  "label": "recurring-track-bill-apartment-rent | Track in KOVA: Apartment rent",
+  "action": true,
+  "bounds": [
+   796,
+   1434,
+   904,
+   1542
+  ]
+ },
+ {
+  "label": "recurring-actions-bill-apartment-rent | Payment actions",
+  "action": true,
+  "bounds": [
+   922,
+   1434,
+   1030,
+   1542
+  ]
+ },
+ {
+  "label": "recurring-payment-bill-home-internet",
+  "action": false,
+  "bounds": [
+   32,
+   1565,
+   1048,
+   1830
+  ]
+ },
+ {
+  "label": "recurring-details-bill-home-internet | Payment details | Home internet Internet · Monthly 05 Dec 2026 · Planned",
+  "action": true,
+  "bounds": [
+   50,
+   1574,
+   1030,
+   1704
+  ]
+ },
+ {
+  "label": "recurring-amount-bill-home-internet",
+  "action": false,
+  "bounds": [
+   50,
+   1745,
+   778,
+   1790
+  ]
+ },
+ {
+  "label": "$48.00",
+  "action": false,
+  "bounds": [
+   50,
+   1745,
+   778,
+   1790
+  ]
+ },
+ {
+  "label": "recurring-track-bill-home-internet | Track in KOVA: Home internet",
+  "action": true,
+  "bounds": [
+   796,
+   1713,
+   904,
+   1821
+  ]
+ },
+ {
+  "label": "recurring-actions-bill-home-internet | Payment actions",
+  "action": true,
+  "bounds": [
+   922,
+   1713,
+   1030,
+   1821
+  ]
+ },
+ {
+  "label": "recurring-payment-bill-music-subscription",
+  "action": false,
+  "bounds": [
+   32,
+   1844,
+   1048,
+   2109
+  ]
+ },
+ {
+  "label": "recurring-details-bill-music-subscription | Payment details | Music subscription Streaming · Monthly 12 Dec 2026 · Planned",
+  "action": true,
+  "bounds": [
+   50,
+   1853,
+   1030,
+   1983
+  ]
+ },
+ {
+  "label": "recurring-amount-bill-music-subscription",
+  "action": false,
+  "bounds": [
+   50,
+   2024,
+   778,
+   2069
+  ]
+ },
+ {
+  "label": "$10.99",
+  "action": false,
+  "bounds": [
+   50,
+   2024,
+   778,
+   2069
+  ]
+ },
+ {
+  "label": "recurring-track-bill-music-subscription | Track in KOVA: Music subscription",
+  "action": true,
+  "bounds": [
+   796,
+   1992,
+   904,
+   2100
+  ]
+ },
+ {
+  "label": "recurring-actions-bill-music-subscription | Payment actions",
+  "action": true,
+  "bounds": [
+   922,
+   1992,
+   1030,
+   2100
+  ]
+ },
+ {
+  "label": "recurring-payment-bill-gym-membership",
+  "action": false,
+  "bounds": [
+   32,
+   2123,
+   1048,
+   2220
+  ]
+ },
+ {
+  "label": "recurring-details-bill-gym-membership | Payment details | Gym membership Gym · Monthly 16 Dec 2026 · Planned",
+  "action": true,
+  "bounds": [
+   50,
+   2132,
+   1030,
+   2220
+  ]
+ },
+ {
+  "label": "recurring-add-fab | Add payment",
+  "action": true,
+  "bounds": [
+   837,
+   1959,
+   1044,
+   2166
+  ]
+ },
+ {
+  "label": "kova_bottom_navigation",
+  "action": false,
+  "bounds": [
+   0,
+   2220,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "Home | Home",
+  "action": true,
+  "bounds": [
+   54,
+   2256,
+   297,
+   2364
+  ]
+ },
+ {
+  "label": "Notes | Notes",
+  "action": true,
+  "bounds": [
+   297,
+   2256,
+   540,
+   2364
+  ]
+ },
+ {
+  "label": "Scan | Scan",
+  "action": true,
+  "bounds": [
+   540,
+   2256,
+   783,
+   2364
+  ]
+ },
+ {
+  "label": "More | More",
+  "action": true,
+  "bounds": [
+   783,
+   2256,
+   1026,
+   2364
+  ]
+ }
+]

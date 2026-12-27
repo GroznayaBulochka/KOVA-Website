@@ -1,0 +1,45 @@
+Printing with useUnmergedTree = 'false'
+Node #860 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+ |-Node #861 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'wear-viewport'
+   Shape = 'RectangleShape'
+    |-Node #1055 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+      Shape = 'RectangleShape'
+       |-Node #1056 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'watch_work_screen'
+          |-Node #1058 at (l=0.0, t=-19.0, r=384.0, b=403.0)px
+            CollectionInfo = 'CollectionInfo(rowCount=7, columnCount=1)'
+            Focused = 'true'
+            IsTraversalGroup = 'true'
+            Shape = 'RectangleShape'
+            VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=100.0, reverseScrolling=false)'
+            Actions = [GetScrollViewportLength, IndexForKey, RequestFocus, ScrollBy, ScrollByOffset, ScrollToIndex]
+             |-Node #1060 at (l=65.687836, t=50.0, r=343.68784, b=90.0)px
+             |  |-Node #1061 at (l=65.687836, t=50.0, r=343.68784, b=90.0)px
+             |    Text = '[Work]'
+             |    [Heading]
+             |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |    MergeDescendants = 'true'
+             |-Node #1066 at (l=157.08353, t=98.0, r=228.08353, b=128.0)px
+             |  |-Node #1067 at (l=157.08353, t=98.0, r=228.08353, b=128.0)px
+             |    Text = '[Office]'
+             |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #1069 at (l=32.0, t=140.0, r=352.0, b=292.0)px
+             |  |-Node #1070 at (l=44.0, t=156.0, r=340.0, b=276.0)px
+             |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 17.0.dp), topEnd = CornerSize(size = 17.0.dp), bottomEnd = CornerSize(size = 17.0.dp), bottomStart = CornerSize(size = 17.0.dp))'
+             |     |-Node #1071 at (l=141.0, t=156.0, r=244.0, b=186.0)px
+             |     | Text = '[On break]'
+             |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |     |-Node #1075 at (l=44.0, t=186.0, r=340.0, b=243.0)px, Tag: 'watch_work_break_timer'
+             |     | Text = '[00:03:00]'
+             |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |     |-Node #1073 at (l=44.0, t=243.0, r=340.0, b=276.0)px, Tag: 'watch_work_paused_hours'
+             |       Text = '[Hours worked, 01:00:00]'
+             |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |       MergeDescendants = 'true'
+             |-Node #1081 at (l=63.56122, t=304.0, r=357.56122, b=400.0)px
+                |-Node #1082 at (l=63.56122, t=304.0, r=357.56122, b=400.0)px, Tag: 'watch_work_resume'
+                  Focused = 'false'
+                  Role = 'Button'
+                  Shape = 'RoundedCornerShape(topStart = CornerSize(size = 30.0.dp), topEnd = CornerSize(size = 30.0.dp), bottomEnd = CornerSize(size = 30.0.dp), bottomStart = CornerSize(size = 30.0.dp))'
+                  Text = '[Resume work]'
+                  Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+                  MergeDescendants = 'true'

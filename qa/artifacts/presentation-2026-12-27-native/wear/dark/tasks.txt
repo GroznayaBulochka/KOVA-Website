@@ -1,0 +1,47 @@
+Printing with useUnmergedTree = 'false'
+Node #1 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+ |-Node #2 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'wear-viewport'
+   Shape = 'RectangleShape'
+    |-Node #254 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+      Shape = 'RectangleShape'
+       |-Node #255 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'watch_tasks_screen'
+         CollectionInfo = 'CollectionInfo(rowCount=6, columnCount=1)'
+         IsTraversalGroup = 'true'
+         Shape = 'RectangleShape'
+         VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=100.0, reverseScrolling=false)'
+         Actions = [GetScrollViewportLength, IndexForKey, ScrollBy, ScrollByOffset, ScrollToIndex]
+          |-Node #257 at (l=68.0, t=46.0, r=317.0, b=86.0)px
+          | Text = '[Tasks]'
+          | [Heading]
+          | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          | MergeDescendants = 'true'
+          |-Node #265 at (l=28.0, t=96.0, r=356.0, b=225.0)px, Tag: 'watch_tasks_item_next-week-0'
+          | ContentDataType = 'AndroidContentDataType(androidAutofillType=2)'
+          | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@13964168'
+          | Focused = 'false'
+          | Role = 'Checkbox'
+          | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 17.0.dp), topEnd = CornerSize(size = 17.0.dp), bottomEnd = CornerSize(size = 17.0.dp), bottomStart = CornerSize(size = 17.0.dp))'
+          | Text = '[Compare train tickets, Tap to complete]'
+          | ToggleableState = 'Off'
+          | Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, OnFillData, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          | MergeDescendants = 'true'
+          |-Node #271 at (l=28.0, t=235.0, r=356.0, b=364.0)px, Tag: 'watch_tasks_item_next-week-1'
+          | ContentDataType = 'AndroidContentDataType(androidAutofillType=2)'
+          | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@4be4b1ad'
+          | Focused = 'false'
+          | Role = 'Checkbox'
+          | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 17.0.dp), topEnd = CornerSize(size = 17.0.dp), bottomEnd = CornerSize(size = 17.0.dp), bottomStart = CornerSize(size = 17.0.dp))'
+          | Text = '[Confirm cabin dates, Tap to complete]'
+          | ToggleableState = 'Off'
+          | Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, OnFillData, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          | MergeDescendants = 'true'
+          |-Node #277 at (l=28.0, t=374.0, r=356.0, b=503.0)px, Tag: 'watch_tasks_item_next-week-2'
+            ContentDataType = 'AndroidContentDataType(androidAutofillType=2)'
+            FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@9e242d8'
+            Focused = 'false'
+            Role = 'Checkbox'
+            Shape = 'RoundedCornerShape(topStart = CornerSize(size = 17.0.dp), topEnd = CornerSize(size = 17.0.dp), bottomEnd = CornerSize(size = 17.0.dp), bottomStart = CornerSize(size = 17.0.dp))'
+            Text = '[Send November invoice, Tap to undo]'
+            ToggleableState = 'On'
+            Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, OnFillData, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+            MergeDescendants = 'true'

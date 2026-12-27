@@ -55,6 +55,17 @@ for(const page of pages)for(const lang of languages){
   assert.ok(!/href="workspace.html"/.test(html));
   const schema=JSON.parse(find(html,/<script type="application\/ld\+json" id="kova-structured-data">([\s\S]*?)<\/script>/));
   assert.equal(schema['@context'],'https://schema.org');
+  if(page==='index'){
+    const app=schema['@graph'].find(n=>n['@type']==='MobileApplication');
+    assert.ok(app && schema['@graph'].some(n=>n.mainEntity?.['@id']===app['@id']));
+    assert.equal(new Set(app.screenshot).size,4);
+    for (const url of app.screenshot) {
+      const {origin:host,pathname}=new URL(url);
+      assert.equal(host,origin);
+      assert.match(pathname,/^\/assets\/screenshots\/current-\d{8}-dark-[\w-]+\.png$/);
+      assert.ok(build.files.some(pin=>pin.path===pathname.slice(1)), 'Screenshot is part of the published build');
+    }
+  }
   assert.ok(schema['@graph'].some(n=>n['@type']==='WebSite'&&n.name==='KOVA'));
   assert.ok(schema['@graph'].some(n=>n.url===origin+urlPath(page,lang)&&n.inLanguage===lang));
   assert.ok(!/aggregateRating|ratingValue|downloadUrl|offers|SearchAction/.test(JSON.stringify(schema)));

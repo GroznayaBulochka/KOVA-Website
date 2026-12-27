@@ -1,0 +1,202 @@
+[
+ {
+  "label": "daily-gallery-viewport",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "More",
+  "action": false,
+  "bounds": [
+   36,
+   61,
+   918,
+   114
+  ]
+ },
+ {
+  "label": "All features. One place.",
+  "action": false,
+  "bounds": [
+   36,
+   123,
+   918,
+   155
+  ]
+ },
+ {
+  "label": "more-options | Options",
+  "action": true,
+  "bounds": [
+   936,
+   54,
+   1044,
+   162
+  ]
+ },
+ {
+  "label": "Search features, screens and settings | Search features, screens and settings",
+  "action": true,
+  "bounds": [
+   155,
+   225,
+   1008,
+   333
+  ]
+ },
+ {
+  "label": "CORE FEATURES",
+  "action": false,
+  "bounds": [
+   36,
+   378,
+   273,
+   415
+  ]
+ },
+ {
+  "label": "Touch and hold a card, then drag it.",
+  "action": false,
+  "bounds": [
+   36,
+   442,
+   491,
+   474
+  ]
+ },
+ {
+  "label": "more_feature_WORK_INCOME | Work & Income Profiles, schedules, earnings and payroll estimates",
+  "action": true,
+  "bounds": [
+   36,
+   501,
+   1044,
+   681
+  ]
+ },
+ {
+  "label": "more_feature_ACCOUNTS | Accounts Manage balances Active: 3",
+  "action": true,
+  "bounds": [
+   36,
+   708,
+   1044,
+   914
+  ]
+ },
+ {
+  "label": "more_feature_CATEGORIES | Categories Organize income and expense categories.",
+  "action": true,
+  "bounds": [
+   36,
+   941,
+   1044,
+   1121
+  ]
+ },
+ {
+  "label": "more_feature_EXCHANGE_RATES | Exchange rates Check a rate, view its history and convert an amount.",
+  "action": true,
+  "bounds": [
+   36,
+   1148,
+   1044,
+   1353
+  ]
+ },
+ {
+  "label": "more_feature_REPORTS_BASIC | Reports Cashflow, categories, goals, limits, accounts and recurring commitments in one place.",
+  "action": true,
+  "bounds": [
+   36,
+   1380,
+   1044,
+   1585
+  ]
+ },
+ {
+  "label": "more_feature_TIMELINE | Financial Calendar Calendar, agenda and timeline for money events.",
+  "action": true,
+  "bounds": [
+   36,
+   1612,
+   1044,
+   1792
+  ]
+ },
+ {
+  "label": "more_feature_LIFE_PLANNER | Life Planner Long-term financial scenarios and decisions",
+  "action": true,
+  "bounds": [
+   36,
+   1819,
+   1044,
+   1999
+  ]
+ },
+ {
+  "label": "more_feature_TAX_CENTER | Tax Center Review yearly income and expense data",
+  "action": true,
+  "bounds": [
+   36,
+   2026,
+   1044,
+   2206
+  ]
+ },
+ {
+  "label": "kova_bottom_navigation",
+  "action": false,
+  "bounds": [
+   0,
+   2220,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "Home | Home",
+  "action": true,
+  "bounds": [
+   54,
+   2256,
+   297,
+   2364
+  ]
+ },
+ {
+  "label": "Notes | Notes",
+  "action": true,
+  "bounds": [
+   297,
+   2256,
+   540,
+   2364
+  ]
+ },
+ {
+  "label": "Scan | Scan",
+  "action": true,
+  "bounds": [
+   540,
+   2256,
+   783,
+   2364
+  ]
+ },
+ {
+  "label": "More | More",
+  "action": true,
+  "bounds": [
+   783,
+   2256,
+   1026,
+   2364
+  ]
+ }
+]

@@ -1,0 +1,63 @@
+Printing with useUnmergedTree = 'false'
+Node #1 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+ |-Node #2 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'wear-viewport'
+   Shape = 'RectangleShape'
+    |-Node #284 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+      Shape = 'RectangleShape'
+       |-Node #285 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'watch_header_clock'
+       |  |-Node #286 at (l=227.99998, t=43.00002, r=300.0, b=79.000015)px
+       |    ContentDescription = '[10:46]'
+       |-Node #287 at (l=0.0, t=48.0, r=384.0, b=384.0)px
+         Shape = 'RectangleShape'
+          |-Node #292 at (l=0.0, t=32.0, r=384.0, b=400.0)px
+            CollectionInfo = 'CollectionInfo(rowCount=13, columnCount=1)'
+            Focused = 'true'
+            IsTraversalGroup = 'true'
+            Shape = 'RectangleShape'
+            VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=100.0, reverseScrolling=false)'
+            Actions = [GetScrollViewportLength, IndexForKey, RequestFocus, ScrollBy, ScrollByOffset, ScrollToIndex]
+             |-Node #294 at (l=57.6317, t=64.0, r=377.6317, b=112.0)px
+             |  |-Node #295 at (l=57.6317, t=64.0, r=377.6317, b=112.0)px, Tag: 'watch_brand_header'
+             |     |-Node #298 at (l=185.28159, t=64.0, r=268.2816, b=112.0)px
+             |       Text = '[KOVA]'
+             |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #300 at (l=81.73241, t=114.0, r=303.73242, b=156.0)px
+             |  |-Node #301 at (l=81.73241, t=114.0, r=303.73242, b=156.0)px
+             |    Text = '[Add expense]'
+             |    [Heading]
+             |    Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+             |-Node #303 at (l=32.0, t=166.0, r=352.0, b=262.0)px
+             |  |-Node #304 at (l=32.0, t=166.0, r=352.0, b=262.0)px, Tag: 'watch_transaction_types'
+             |    [SelectableGroup]
+             |     |-Node #307 at (l=32.0, t=166.0, r=187.0, b=262.0)px
+             |     | Focused = 'false'
+             |     | Role = 'RadioButton'
+             |     | Selected = 'true'
+             |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 18.0.dp), topEnd = CornerSize(size = 18.0.dp), bottomEnd = CornerSize(size = 18.0.dp), bottomStart = CornerSize(size = 18.0.dp))'
+             |     | Text = '[Expense]'
+             |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+             |     | MergeDescendants = 'true'
+             |     |-Node #311 at (l=197.0, t=166.0, r=352.0, b=262.0)px
+             |       Focused = 'false'
+             |       Role = 'RadioButton'
+             |       Selected = 'false'
+             |       Shape = 'RoundedCornerShape(topStart = CornerSize(size = 18.0.dp), topEnd = CornerSize(size = 18.0.dp), bottomEnd = CornerSize(size = 18.0.dp), bottomStart = CornerSize(size = 18.0.dp))'
+             |       Text = '[Income]'
+             |       Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+             |       MergeDescendants = 'true'
+             |-Node #316 at (l=35.319046, t=272.0, r=355.31903, b=368.0)px
+             |  |-Node #317 at (l=35.319046, t=272.0, r=355.31903, b=368.0)px
+             |    Focused = 'false'
+             |    Role = 'Button'
+             |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 22.0.dp), topEnd = CornerSize(size = 22.0.dp), bottomEnd = CornerSize(size = 22.0.dp), bottomStart = CornerSize(size = 22.0.dp))'
+             |    Text = '[Transfer]'
+             |    Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+             |    MergeDescendants = 'true'
+             |-Node #323 at (l=79.40116, t=376.0, r=399.40115, b=472.0)px
+                |-Node #324 at (l=79.40116, t=376.0, r=399.40115, b=472.0)px
+                  Focused = 'false'
+                  Role = 'Button'
+                  Shape = 'RoundedCornerShape(topStart = CornerSize(size = 22.0.dp), topEnd = CornerSize(size = 22.0.dp), bottomEnd = CornerSize(size = 22.0.dp), bottomStart = CornerSize(size = 22.0.dp))'
+                  Text = '[Refund]'
+                  Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+                  MergeDescendants = 'true'

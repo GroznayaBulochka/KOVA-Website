@@ -1,0 +1,47 @@
+Printing with useUnmergedTree = 'false'
+Node #860 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+ |-Node #861 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'wear-viewport'
+   Shape = 'RectangleShape'
+    |-Node #1087 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+      Shape = 'RectangleShape'
+       |-Node #1088 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'watch_shopping_screen'
+         CollectionInfo = 'CollectionInfo(rowCount=7, columnCount=1)'
+         IsTraversalGroup = 'true'
+         Shape = 'RectangleShape'
+         VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=100.0, reverseScrolling=false)'
+         Actions = [GetScrollViewportLength, IndexForKey, ScrollBy, ScrollByOffset, ScrollToIndex]
+          |-Node #1090 at (l=68.0, t=46.0, r=317.0, b=86.0)px
+          | Text = '[Shopping list]'
+          | [Heading]
+          | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          | MergeDescendants = 'true'
+          |-Node #1098 at (l=28.0, t=96.0, r=356.0, b=196.0)px, Tag: 'watch_shopping_item_supper-shop-0'
+          | ContentDataType = 'AndroidContentDataType(androidAutofillType=2)'
+          | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@d2ef45a'
+          | Focused = 'false'
+          | Role = 'Checkbox'
+          | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 17.0.dp), topEnd = CornerSize(size = 17.0.dp), bottomEnd = CornerSize(size = 17.0.dp), bottomStart = CornerSize(size = 17.0.dp))'
+          | Text = '[Corn tortillas]'
+          | ToggleableState = 'Off'
+          | Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, OnFillData, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          | MergeDescendants = 'true'
+          |-Node #1103 at (l=28.0, t=206.0, r=356.0, b=306.0)px, Tag: 'watch_shopping_item_supper-shop-1'
+          | ContentDataType = 'AndroidContentDataType(androidAutofillType=2)'
+          | FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@529caec2'
+          | Focused = 'false'
+          | Role = 'Checkbox'
+          | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 17.0.dp), topEnd = CornerSize(size = 17.0.dp), bottomEnd = CornerSize(size = 17.0.dp), bottomStart = CornerSize(size = 17.0.dp))'
+          | Text = '[Fresh spinach]'
+          | ToggleableState = 'Off'
+          | Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, OnFillData, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          | MergeDescendants = 'true'
+          |-Node #1108 at (l=28.0, t=316.0, r=356.0, b=416.0)px, Tag: 'watch_shopping_item_supper-shop-2'
+            ContentDataType = 'AndroidContentDataType(androidAutofillType=2)'
+            FillableData = 'androidx.compose.ui.autofill.AndroidFillableData@744fd834'
+            Focused = 'false'
+            Role = 'Checkbox'
+            Shape = 'RoundedCornerShape(topStart = CornerSize(size = 17.0.dp), topEnd = CornerSize(size = 17.0.dp), bottomEnd = CornerSize(size = 17.0.dp), bottomStart = CornerSize(size = 17.0.dp))'
+            Text = '[Limes]'
+            ToggleableState = 'Off'
+            Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, OnFillData, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+            MergeDescendants = 'true'

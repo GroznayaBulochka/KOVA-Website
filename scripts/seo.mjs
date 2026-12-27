@@ -141,8 +141,11 @@ export function metadata(page,lang,origin){
  const website={'@type':'WebSite','@id':origin+'/#website',url:origin+'/',name:'KOVA',inLanguage:languages};
  const schema={'@context':'https://schema.org','@graph':[
    website,
-   {'@type':page==='contact'?'ContactPage':'WebPage','@id':canonical+'#page',url:canonical,name:title,description:description,inLanguage:lang,isPartOf:{'@id':website['@id']}},
-   ...(page==='index'?[{'@type':'MobileApplication','@id':origin+'/#app',name:'KOVA',applicationCategory:'FinanceApplication',operatingSystem:'Android',description:description,url:canonical,image:origin+'/assets/social/kova.png'}]:[]),
+   {'@type':page==='contact'?'ContactPage':'WebPage','@id':canonical+'#page',url:canonical,name:title,description,inLanguage:lang,isPartOf:{'@id':website['@id']},
+    ...(page==='index'?{mainEntity:{'@id':origin+'/#app'}}:{})},
+   ...(page==='index'?[{'@type':'MobileApplication','@id':origin+'/#app',name:'KOVA',applicationCategory:'FinanceApplication',operatingSystem:'Android',description,url:canonical,image:origin+'/assets/social/kova.png',
+    screenshot:['home','overview','reports','calendar'].map(id=>origin+'/assets/screenshots/current-20261227-dark-'+id+'.png')
+   }]:[]),
    ...(page!=='index'&&page!=='404'?[{'@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'KOVA',item:origin+urlPath('index',lang)},{'@type':'ListItem',position:2,name:title,item:canonical}]}]:[])
  ]};
  return {title,description,canonical,schema,ogLocale,imageAlt};

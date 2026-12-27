@@ -64,7 +64,7 @@
     "screenFeatures": "Tema chiaro",
     "screenFeaturesCopy": "Stessi dati, aspetto diverso",
     "screenWork": "Note locali",
-    "screenWorkCopy": "Dati dimostrativi fittizi · EN · USD · 2026-12-04",
+    "screenWorkCopy": "Dati dimostrativi fittizi · EN · USD · 2026-12-27",
     "securityKicker": "Privacy",
     "securityTitle": "Dati finanziari sul tuo dispositivo.",
     "securityCopy": "Per impostazione predefinita, i dati restano sul tuo dispositivo. Scegli tu cosa condividere con altri dispositivi o con i familiari. Dopo una verifica dell’acquisto da parte di Google Play, Pro può restare disponibile offline fino a 48 ore. Riavviare il telefono o cambiare l’ora può richiedere un’altra verifica. I dati e gli strumenti di base restano disponibili.",
@@ -135,7 +135,7 @@
     "faqOcrQ": "La scansione delle ricevute funziona offline?",
     "faqOcrA": "OCR utilizza un modello in bundle con l'app. Scatta una foto o scegline una dalla tua galleria tramite il selettore Android. Il riconoscimento può essere errato: controlla l'importo, la valuta e la data prima di salvare. Negare l'accesso alla fotocamera non blocca la selezione del file. Pro: I dati salvati restano accessibili. Le nuove operazioni in questo modulo richiedono Premium. Backup ed esportazione restano gratuiti.",
     "faqDeviceQ": "A quali dispositivi e pubblico è rivolto KOVA?",
-    "faqDeviceA": "KOVA è in preparazione per i telefoni Android che eseguono Android 7.0 o versioni successive. L’interfaccia di KOVA supporta 27 lingue; la compatibilità e la revisione della lingua sono in corso. Destinato alle persone dai 13 anni in su, soggetto ai requisiti locali e del negozio. Non è disponibile un’app per iOS. Questa è un’anteprima della versione in sviluppo. Il test chiuso su Google Play riguarda solo i telefoni. La versione per orologio non è disponibile per il download pubblico.",
+    "faqDeviceA": "KOVA è in preparazione per i telefoni Android che eseguono Android 7.0 o versioni successive. L’interfaccia di KOVA supporta 27 lingue; la compatibilità e la revisione della lingua sono in corso. Destinato alle persone dai 13 anni in su, soggetto ai requisiti locali e del negozio. Non è disponibile un’app per iOS. Questa è un’anteprima della versione in sviluppo. Le app per telefono e orologio hanno test alfa chiusi separati su Google Play. La versione per orologio non è disponibile per il download pubblico.",
     "aboutKicker": "Cos'è KOVA?",
     "aboutTitle": "Un registro delle finanze quotidiane.",
     "aboutCopy": "KOVA è un’app per Android dedicata alla registrazione manuale delle finanze personali. Organizza transazioni, conti e budget e, se il reddito varia, usa gli strumenti facoltativi di Premium.",
@@ -153,14 +153,14 @@
     "followLaunch": "Partecipa al test alpha",
     "downloadApp": "Ottienilo su Google Play",
     "launchChannel": "contact@kovacompass.app",
-    "workScreenNote": "Dati dimostrativi fittizi · Pro · EN · USD · 2026-12-04",
+    "workScreenNote": "Dati dimostrativi fittizi · Pro · EN · USD · 2026-12-27",
     "plansKicker": "Previsto per la prima uscita",
     "plansTitle": "Funzioni Free e Premium",
     "plansCopy": "La versione di test può contenere errori. I diritti dei consumatori restano validi. Le analisi richiedono dati sufficienti. Imposte: solo paesi e anni supportati. Nessuna sincronizzazione cloud.",
     "planFreeTitle": "KOVA Free",
     "planFreeCopy": "Registrazione e controllo quotidiano dei propri dati. Con l’accesso facoltativo alle notifiche Android, KOVA riconosce alcuni pagamenti sul dispositivo. Sei tu a verificare e confermare ogni suggerimento.",
     "planFreeOne": "Conti, transazioni e categorie",
-    "planFreeTwo": "Budget · Obiettivi · Pagamenti ricorrenti · Note · Debiti",
+    "planFreeTwo": "Budget · Obiettivi · Pagamenti ricorrenti · Note · Debiti · KOVA Split",
     "planFreeThree": "Crittografia, backup ed esportazione dei dati · Tassi di cambio e possibilità di unirti a una famiglia",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "Abbonamento facoltativo per strumenti locali avanzati. La finanza quotidiana, i tuoi record e il backup rimangono gratuiti. Nessun account KOVA richiesto.",
@@ -178,11 +178,11 @@
     "faqDataA": "<p>Puoi registrare spese e budget fin dall’inizio. I report di base richiedono 5 transazioni in almeno 3 giorni diversi.</p><ul><li>Stima delle spese variabili: almeno 7 giorni di osservazione e 2 spese negli ultimi 3 mesi. È la soglia di un componente del calcolo, non di tutto Premium.</li><li>Report avanzati: almeno 60 giorni di storico, 75 transazioni, 20 giorni con transazioni e almeno 1 budget o obiettivo. Tutte le condizioni devono essere soddisfatte.</li><li>Previsioni: almeno 90 giorni di storico, 100 transazioni in 3 mesi diversi e un reddito regolare o un pagamento ricorrente (registrato o rilevato). Tutte le condizioni devono essere soddisfatte.</li></ul><p>L’acquisto di Premium non sostituisce lo storico necessario. Contano i dati del profilo, anche quelli importati correttamente; la sola data di installazione non basta. Le previsioni restano stime.</p>",
     "storyGoalTitle": "Obiettivo di reddito",
     "storyGoalCopy": "Imposta un obiettivo di reddito e segui le entrate nel periodo scelto. È una funzione separata: le spese non aumentano i progressi verso questo obiettivo.",
-    "storyDemo": "Dati dimostrativi fittizi · Versione in sviluppo · EN · USD · 2026-12-04",
+    "storyDemo": "Dati dimostrativi fittizi · Versione in sviluppo · EN · USD · 2026-12-27",
     "storyMotion": "Animazioni allo scorrimento",
     "betaVersionLabel": "Versione in sviluppo",
-    "featurePaymentSuggestions": "Suggerimenti di pagamento",
-    "featurePaymentSuggestionsCopy": "Con l’accesso facoltativo alle notifiche Android, KOVA riconosce alcuni pagamenti sul dispositivo. Sei tu a verificare e confermare ogni suggerimento.",
+    "featurePaymentSuggestions": "Pagamenti ricorrenti",
+    "featurePaymentSuggestionsCopy": "Controlla le scadenze e lo storico dei pagamenti di affitto, bollette e abbonamenti. KOVA non trasferisce né riscuote denaro.",
     "featureAccounts": "Conti",
     "featureAccountsCopy": "Gestisci conti, saldi e visibilità dei conti. Puoi registrare il numero di banconote e monete indipendentemente dal saldo.",
     "galleryHistoricalNote": "L’anteprima mostra alcune schermate senza permettere l’inserimento o il salvataggio dei dati.",
@@ -192,7 +192,7 @@
     "wearOverview": "Sul quadrante puoi vedere il saldo e la quota di ogni categoria. Puoi anche controllare i progressi degli obiettivi e i limiti di spesa impostati sul telefono.",
     "wearActions": "Inserisci una spesa o un’entrata sull’orologio: è il telefono a confermare il salvataggio. Spunta gli acquisti e le attività oppure, con Premium, registra l’inizio e la fine di un turno. Su un orologio abbinato puoi consultare anche saldi, obiettivi ed elenchi condivisi in famiglia. Le viste familiari sono in sola lettura.",
     "wearAppearance": "Usa la sfumatura del telefono o scegli due colori solo per l’orologio. La modalità chiara o scura dipende da Wear OS.",
-    "wearAvailability": "Questa è un’anteprima della versione in sviluppo. Il test chiuso su Google Play riguarda solo i telefoni. La versione per orologio non è disponibile per il download pubblico.",
+    "wearAvailability": "Questa è un’anteprima della versione in sviluppo. Le app per telefono e orologio hanno test alfa chiusi separati su Google Play. La versione per orologio non è disponibile per il download pubblico.",
     "wearMoreScreens": "Mostra altri",
     "wearShotAccounts": "Scegli conto",
     "wearShotActive": "Turno in corso",
@@ -221,7 +221,7 @@
     "videoAction": "Guarda il video",
     "featurePreviewHint": "Passa il cursore su una funzione o selezionala per vedere la sua schermata e la descrizione.",
     "featurePreviewNote": "Dati dimostrativi fittizi",
-    "featurePaymentPreviewNote": "Esempio di schermata dei suggerimenti di pagamento · Dati fittizi · EN · USD",
+    "featurePaymentPreviewNote": "Dati dimostrativi fittizi · EN · USD",
     "videoUnavailable": "La riproduzione direttamente su questo sito non è al momento disponibile. Puoi guardare il video su YouTube."
   },
   "slides": [
@@ -334,7 +334,7 @@
         ],
         [
           "KOVA al polso",
-          "Questa è un’anteprima della versione in sviluppo. Il test chiuso su Google Play riguarda solo i telefoni. La versione per orologio non è disponibile per il download pubblico. Su un orologio abbinato puoi consultare anche saldi, obiettivi ed elenchi condivisi in famiglia. Le viste familiari sono in sola lettura."
+          "Questa è un’anteprima della versione in sviluppo. Le app per telefono e orologio hanno test alfa chiusi separati su Google Play. La versione per orologio non è disponibile per il download pubblico. Su un orologio abbinato puoi consultare anche saldi, obiettivi ed elenchi condivisi in famiglia. Le viste familiari sono in sola lettura."
         ]
       ],
       "note": "KOVA Development è il marchio del progetto. L'app non è ancora disponibile al pubblico; i risultati dei test non equivalgono all'approvazione delle vendite pubbliche.",
@@ -385,7 +385,7 @@
         ],
         [
           "KOVA al polso",
-          "Sul quadrante puoi vedere il saldo e la quota di ogni categoria. Puoi anche controllare i progressi degli obiettivi e i limiti di spesa impostati sul telefono. Questa è un’anteprima della versione in sviluppo. Il test chiuso su Google Play riguarda solo i telefoni. La versione per orologio non è disponibile per il download pubblico."
+          "Sul quadrante puoi vedere il saldo e la quota di ogni categoria. Puoi anche controllare i progressi degli obiettivi e i limiti di spesa impostati sul telefono. Questa è un’anteprima della versione in sviluppo. Le app per telefono e orologio hanno test alfa chiusi separati su Google Play. La versione per orologio non è disponibile per il download pubblico."
         ]
       ],
       "actions": [

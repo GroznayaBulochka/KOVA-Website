@@ -1,0 +1,57 @@
+Printing with useUnmergedTree = 'false'
+Node #1 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+ |-Node #2 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'wear-viewport'
+   Shape = 'RectangleShape'
+    |-Node #589 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+      Shape = 'RectangleShape'
+       |-Node #594 at (l=0.0, t=-19.0, r=384.0, b=403.0)px
+         CollectionInfo = 'CollectionInfo(rowCount=16, columnCount=1)'
+         Focused = 'true'
+         IsTraversalGroup = 'true'
+         Shape = 'RectangleShape'
+         VerticalScrollAxisRange = 'ScrollAxisRange(value=876.0, maxValue=976.0, reverseScrolling=false)'
+         Actions = [GetScrollViewportLength, IndexForKey, RequestFocus, ScrollBy, ScrollByOffset, ScrollToIndex]
+          |-Node #638 at (l=56.965088, t=-258.0, r=440.9651, b=126.0)px
+          |  |-Node #639 at (l=56.965088, t=-258.0, r=440.9651, b=126.0)px, Tag: 'watch_balance_overview'
+          |    Focused = 'false'
+          |    Shape = 'RectangleShape'
+          |    Text = '[Total balance · USD, 19,766.79, 11/30/26]'
+          |    [Heading]
+          |    Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          |    MergeDescendants = 'true'
+          |     |-Node #649 at (l=90.723816, t=-103.27252, r=378.72382, b=-78.27252)px
+          |     | Text = '[Income, $1,724.50]'
+          |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |     | MergeDescendants = 'true'
+          |     |-Node #651 at (l=90.723816, t=-81.47, r=378.72382, b=-56.47)px
+          |       Text = '[Expense, $6.50]'
+          |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |       MergeDescendants = 'true'
+          |-Node #668 at (l=7.848343, t=20.0, r=391.84833, b=116.0)px
+          |  |-Node #670 at (l=30.8673, t=20.0, r=366.8673, b=116.0)px, Tag: 'watch_open_goals'
+          |    Focused = 'false'
+          |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 18.0.dp), topEnd = CornerSize(size = 18.0.dp), bottomEnd = CornerSize(size = 18.0.dp), bottomStart = CornerSize(size = 18.0.dp))'
+          |    Text = '[Goals & limits]'
+          |    Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          |    MergeDescendants = 'true'
+          |-Node #676 at (l=0.0, t=120.0, r=384.0, b=216.0)px
+          |  |-Node #678 at (l=24.0, t=120.0, r=360.0, b=216.0)px, Tag: 'watch_open_work'
+          |    Focused = 'false'
+          |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 18.0.dp), topEnd = CornerSize(size = 18.0.dp), bottomEnd = CornerSize(size = 18.0.dp), bottomStart = CornerSize(size = 18.0.dp))'
+          |    Text = '[Work]'
+          |    Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          |    MergeDescendants = 'true'
+          |-Node #683 at (l=0.0, t=224.0, r=384.0, b=320.0)px
+          |  |-Node #685 at (l=24.0, t=224.0, r=360.0, b=320.0)px, Tag: 'watch_open_shopping'
+          |    Focused = 'false'
+          |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 18.0.dp), topEnd = CornerSize(size = 18.0.dp), bottomEnd = CornerSize(size = 18.0.dp), bottomStart = CornerSize(size = 18.0.dp))'
+          |    Text = '[Shopping list]'
+          |    Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          |    MergeDescendants = 'true'
+          |-Node #691 at (l=37.825104, t=327.5, r=421.8251, b=423.5)px
+             |-Node #693 at (l=57.096966, t=327.5, r=393.09695, b=423.5)px, Tag: 'watch_open_tasks'
+               Focused = 'false'
+               Shape = 'RoundedCornerShape(topStart = CornerSize(size = 18.0.dp), topEnd = CornerSize(size = 18.0.dp), bottomEnd = CornerSize(size = 18.0.dp), bottomStart = CornerSize(size = 18.0.dp))'
+               Text = '[Tasks]'
+               Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+               MergeDescendants = 'true'

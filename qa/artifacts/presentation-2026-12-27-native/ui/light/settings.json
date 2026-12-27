@@ -1,0 +1,212 @@
+[
+ {
+  "label": "daily-gallery-viewport",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "settings-screen",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2220
+  ]
+ },
+ {
+  "label": "settings-back | Back",
+  "action": true,
+  "bounds": [
+   36,
+   54,
+   144,
+   162
+  ]
+ },
+ {
+  "label": "Settings",
+  "action": false,
+  "bounds": [
+   162,
+   82,
+   1026,
+   135
+  ]
+ },
+ {
+  "label": "settings-search | Search settings | Search settings",
+  "action": true,
+  "bounds": [
+   36,
+   194,
+   1044,
+   302
+  ]
+ },
+ {
+  "label": "General",
+  "action": false,
+  "bounds": [
+   43,
+   336,
+   186,
+   388
+  ]
+ },
+ {
+  "label": "settings-row-Language | Language English",
+  "action": true,
+  "bounds": [
+   36,
+   411,
+   1044,
+   519
+  ]
+ },
+ {
+  "label": "settings-row-Main currency | Main currency USD",
+  "action": true,
+  "bounds": [
+   36,
+   521,
+   1044,
+   629
+  ]
+ },
+ {
+  "label": "settings-section-Appearance | Appearance",
+  "action": true,
+  "bounds": [
+   36,
+   631,
+   1044,
+   739
+  ]
+ },
+ {
+  "label": "settings-section-Experience | Experience",
+  "action": true,
+  "bounds": [
+   36,
+   741,
+   1044,
+   849
+  ]
+ },
+ {
+  "label": "Security & data",
+  "action": false,
+  "bounds": [
+   43,
+   888,
+   324,
+   940
+  ]
+ },
+ {
+  "label": "settings-section-Security | Security Passcode off",
+  "action": true,
+  "bounds": [
+   36,
+   963,
+   1044,
+   1071
+  ]
+ },
+ {
+  "label": "settings-section-Data | Data",
+  "action": true,
+  "bounds": [
+   36,
+   1073,
+   1044,
+   1181
+  ]
+ },
+ {
+  "label": "Tools & support",
+  "action": false,
+  "bounds": [
+   43,
+   1220,
+   336,
+   1272
+  ]
+ },
+ {
+  "label": "settings-section-Tools & licenses | Tools & licenses",
+  "action": true,
+  "bounds": [
+   36,
+   1295,
+   1044,
+   1403
+  ]
+ },
+ {
+  "label": "settings-section-KOVA Pro & support | KOVA Pro & support",
+  "action": true,
+  "bounds": [
+   36,
+   1405,
+   1044,
+   1513
+  ]
+ },
+ {
+  "label": "kova_bottom_navigation",
+  "action": false,
+  "bounds": [
+   0,
+   2220,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "Home | Home",
+  "action": true,
+  "bounds": [
+   54,
+   2256,
+   297,
+   2364
+  ]
+ },
+ {
+  "label": "Notes | Notes",
+  "action": true,
+  "bounds": [
+   297,
+   2256,
+   540,
+   2364
+  ]
+ },
+ {
+  "label": "Scan | Scan",
+  "action": true,
+  "bounds": [
+   540,
+   2256,
+   783,
+   2364
+  ]
+ },
+ {
+  "label": "More | More",
+  "action": true,
+  "bounds": [
+   783,
+   2256,
+   1026,
+   2364
+  ]
+ }
+]

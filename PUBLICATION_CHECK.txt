@@ -1,4 +1,12 @@
 KOVA — zgodność publikacji i pamięć podręczna
+27.12.2026 — Galeria i prezentacja funkcji: źródła f3bc4086, telefon 1.0.10.0.0.0 (32).
+28 ekranów telefonu, 2 tabletu i 26 Wear OS, w dwóch motywach, ze sztucznymi danymi.
+To widoki natywnego UI w Robolectric, nie potwierdzenie dostępności w Google Play.
+Dokumenty są nadal zatwierdzoną wersją z 23.12. Kod testera w tej rewizji
+dotyczy kompilacji 30; przed dystrybucją kompilacji 32 uzgodnić kolejną rewizję
+z opisem kodu dla tej kompilacji i zaktualizować oba repozytoria razem.
+
+HISTORIA
 17.12.2026 — zgoda na publikację informacyjnej strony i dokumentów zamkniętej alfy.
 23.12.2026 — właściciel zatwierdził publikację aktualizacji strony i 54 dokumentów alfy.
 Źródła telefonu: 1.0.10.0.0.0 (30). Galeria z 04.12 pozostaje przy kompilacji 17.

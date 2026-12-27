@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { resolve, dirname } from 'node:path';
 import { createHash } from 'node:crypto';
 import {pages,languages,file,prepareRenderer,sitemap,robots} from './seo.mjs';
-import {publicRelease,verifyPresentationPin,verifyPublicAssetPins,featureCaptureEvidence,featureCaptureAssets,retiredFeatureCaptureAssets,verifyFeatureCapturePins} from './release-data.mjs';
+import {publicRelease,verifyPresentationPin,verifyPublicAssetPins,featureCaptureEvidence,verifyGalleryFeatures,retiredFeatureCaptureAssets,verifyFeatureCapturePins} from './release-data.mjs';
 import {buildVersion,versionReferences,sha256} from './asset-versioning.mjs';
 import {publicationBlockers} from './publication-policy.mjs';
 const root = fileURLToPath(new URL('..',import.meta.url));
@@ -27,6 +27,7 @@ const legacyScreens=[
 ];
 let publicScreens=legacyScreens;
 let publicTablets=[];
+const heroPreviews=['tablet','wear'].flatMap(device=>['dark','light'].map(theme=>'assets/preview/'+device+'/home-'+theme+'.webp'));
 let publicWatchScreens=[];
 const existingGalleryHashes=new Set();
 const nativeScreenPath=/^assets\/screenshots\/(?:current-\d{8}-[a-z0-9-]+\.png|thumbs\/current-\d{8}-[a-z0-9-]+-(?:360|720)\.webp)$/;
@@ -37,7 +38,7 @@ if(nativeCapture){
   const phonePins=[...capture.screenshots,...(capture.alternates??[]),...capture.derivatives];
   for(const pin of [...capture.screenshots,...(capture.alternates??[])])existingGalleryHashes.add(pin.sha256);
   publicScreens=phonePins.map(pin=>pin.asset);
-  if(capture.schema==='coherent-device-gallery-v1'){
+  if(['coherent-device-gallery-v1','compose-gallery-v1'].includes(capture.schema)){
     publicTablets=['assets/tablet/home-dark.webp','assets/tablet/home-light.webp'];
     if(!publicTablets.every(path=>capture.companions.some(pin=>pin.asset===path)))
       throw Error('Both native tablet themes are required.');
@@ -47,14 +48,20 @@ if(nativeCapture){
       throw Error('The wearable gallery requires a verified native shot for each view and theme.');
     await verifyPublicAssetPins(capture.companions,[...publicTablets,'assets/wear/home-dark.webp','assets/wear/home-light.webp'],name=>readFile(resolve(root,name)),'Native companion');
     await verifyPublicAssetPins(capture.watchScreens,publicWatchScreens,name=>readFile(resolve(root,name)),'Native Wear');
+    await verifyPublicAssetPins(capture.heroPreviews,heroPreviews,name=>readFile(resolve(root,name)),'Fitted hero images');
+    for (const preview of capture.heroPreviews) {
+      const source=capture.companions.find(pin=>pin.asset===preview.asset.replace('/preview/','/'));
+      if(!source || preview.sourceSha256!==source.sha256 || preview.width*source.height!==preview.height*source.width)
+        throw Error('Hero preview does not match companion original: '+preview.asset);
+    }
   }
   if(publicScreens.length!==new Set(publicScreens).size||publicScreens.some(path=>!nativeScreenPath.test(path)))
     throw Error('Unexpected public native screenshot path.');
   await verifyPublicAssetPins(phonePins,publicScreens,name=>readFile(resolve(root,name)),'Native phone');
 }
-// Supplemental feature cards have a separate, synthetic-only native capture
-// run, not the existing coherent phone/tablet/Wear gallery. Verify every
-// original and derivative pin before selecting that exact public asset set.
+// The eight feature panels are a verified subset of publicScreens. Keep the
+// retired independent capture run checked offline only, never on the site.
+await verifyGalleryFeatures(JSON.parse(await readFile(resolve(root,config.presentationEvidence),'utf8')),name=>readFile(resolve(root,name)),config);
 const featureProof=JSON.parse(await readFile(resolve(root,featureCaptureEvidence),'utf8'));
 const formerFeatureEvidence='qa/artifacts/feature-preview-2026-12-04/payment-suggestions-provenance.json';
 const formerFeatureProof=JSON.parse(await readFile(resolve(root,formerFeatureEvidence),'utf8'));
@@ -71,13 +78,13 @@ if(tour.synthetic!==true||tour.privateData!==false||tour.capture!=='LOCAL_ROBOLE
   throw Error('Home tour requires dated, synthetic-only Compose screenshots');
 await verifyPublicAssetPins(tour.assets,tourFiles,name=>readFile(resolve(root,name)),'Home tour');
 const files=[
-  ...tourFiles,
+  ...tourFiles.filter(path=>!publicScreens.includes(path)),
   ...pages.map(p=>p+'.html'),
   'product-story.css','product-story.js','phone-preview.css','landing.css','site-ui.css','theme.css','styles.css','workspace.css',
   'phone-preview-data.js','phone-preview.js','site-video.js','feature-preview.js','site-theme.js','language-config.js','language-options.js','landing.js','site-shell.js','site-consent.js','site-seo.js','language-picker.js','project-content.js','project-pages.js','legal-document.js','document-language.js','runtime-bootstrap.js','release-public.js','site-release.js',
   'site.webmanifest','CNAME','assets/logo.svg','assets/icons.svg','assets/hero-visual.webp','assets/social/kova.png','assets/video/kova-demo.jpg',
   'assets/wear/home-dark.webp','assets/wear/home-light.webp',
-  ...publicWatchScreens,...publicTablets,...publicScreens,...featureCaptureAssets,
+  ...heroPreviews,...publicWatchScreens,...publicTablets,...publicScreens,
   ...languages.filter(l=>!['pl','en','ru'].includes(l)).map(l=>`locales/${l}.json`),
   ...['privacy-policy','terms-of-service'].flatMap(k=>languages.map(l=>`legal/${k}-${l}.md`))
 ];

@@ -1,0 +1,762 @@
+[
+ {
+  "label": "daily-gallery-viewport",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "calendar-content",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2220
+  ]
+ },
+ {
+  "label": "Back",
+  "action": true,
+  "bounds": [
+   36,
+   0,
+   144,
+   108
+  ]
+ },
+ {
+  "label": "financial-calendar-title | Financial Calendar",
+  "action": false,
+  "bounds": [
+   162,
+   27,
+   810,
+   81
+  ]
+ },
+ {
+  "label": "Filters",
+  "action": true,
+  "bounds": [
+   819,
+   0,
+   927,
+   108
+  ]
+ },
+ {
+  "label": "calendar-add | Add event",
+  "action": true,
+  "bounds": [
+   936,
+   0,
+   1044,
+   108
+  ]
+ },
+ {
+  "label": "calendar-tab-MONTH | Month",
+  "action": true,
+  "bounds": [
+   36,
+   131,
+   360,
+   239
+  ]
+ },
+ {
+  "label": "calendar-tab-AGENDA | Agenda",
+  "action": true,
+  "bounds": [
+   378,
+   131,
+   702,
+   239
+  ]
+ },
+ {
+  "label": "calendar-tab-TIMELINE | Timeline",
+  "action": true,
+  "bounds": [
+   720,
+   131,
+   1044,
+   239
+  ]
+ },
+ {
+  "label": "calendar-previous-month | Previous month",
+  "action": true,
+  "bounds": [
+   27,
+   262,
+   135,
+   370
+  ]
+ },
+ {
+  "label": "calendar-month-picker | November 2026",
+  "action": true,
+  "bounds": [
+   144,
+   262,
+   567,
+   370
+  ]
+ },
+ {
+  "label": "calendar-next-month | Next month",
+  "action": true,
+  "bounds": [
+   576,
+   262,
+   684,
+   370
+  ]
+ },
+ {
+  "label": "calendar-today | Today",
+  "action": true,
+  "bounds": [
+   693,
+   262,
+   819,
+   370
+  ]
+ },
+ {
+  "label": "calendar-search-open | Search events, payments, goals…",
+  "action": true,
+  "bounds": [
+   828,
+   262,
+   936,
+   370
+  ]
+ },
+ {
+  "label": "calendar-filters | Filter financial calendar",
+  "action": true,
+  "bounds": [
+   945,
+   262,
+   1053,
+   370
+  ]
+ },
+ {
+  "label": "calendar-month",
+  "action": false,
+  "bounds": [
+   27,
+   384,
+   1053,
+   1195
+  ]
+ },
+ {
+  "label": "calendar-day-viewport",
+  "action": false,
+  "bounds": [
+   27,
+   384,
+   1053,
+   1195
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-01 | Nov 1, 2026, Sunday. Events: 2. Income: 0. Expenses: 2.",
+  "action": true,
+  "bounds": [
+   27,
+   431,
+   173,
+   539
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-02 | Nov 2, 2026, Monday. Events: 2. Income: 0. Expenses: 2.",
+  "action": true,
+  "bounds": [
+   173,
+   431,
+   319,
+   539
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-03 | Nov 3, 2026, Tuesday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   319,
+   431,
+   465,
+   539
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-04 | Nov 4, 2026, Wednesday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   465,
+   431,
+   612,
+   539
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-05 | Nov 5, 2026, Thursday. Events: 3. Income: 0. Expenses: 3.",
+  "action": true,
+  "bounds": [
+   612,
+   431,
+   759,
+   539
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-06 | Nov 6, 2026, Friday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   759,
+   431,
+   906,
+   539
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-07 | Nov 7, 2026, Saturday. Events: 2. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   906,
+   431,
+   1053,
+   539
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-08 | Nov 8, 2026, Sunday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   27,
+   539,
+   173,
+   647
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-09 | Nov 9, 2026, Monday. Events: 2. Income: 0. Expenses: 2.",
+  "action": true,
+  "bounds": [
+   173,
+   539,
+   319,
+   647
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-10 | Nov 10, 2026, Tuesday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   319,
+   539,
+   465,
+   647
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-11 | Nov 11, 2026, Wednesday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   465,
+   539,
+   612,
+   647
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-12 | Nov 12, 2026, Thursday. Events: 3. Income: 0. Expenses: 3.",
+  "action": true,
+  "bounds": [
+   612,
+   539,
+   759,
+   647
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-13 | Nov 13, 2026, Friday. Events: 2. Income: 0. Expenses: 2.",
+  "action": true,
+  "bounds": [
+   759,
+   539,
+   906,
+   647
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-14 | Nov 14, 2026, Saturday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   906,
+   539,
+   1053,
+   647
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-15 | Nov 15, 2026, Sunday. Events: 3. Income: 1. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   27,
+   647,
+   173,
+   755
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-16 | Nov 16, 2026, Monday. Events: 2. Income: 0. Expenses: 2.",
+  "action": true,
+  "bounds": [
+   173,
+   647,
+   319,
+   755
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-17 | Nov 17, 2026, Tuesday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   319,
+   647,
+   465,
+   755
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-18 | Nov 18, 2026, Wednesday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   465,
+   647,
+   612,
+   755
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-19 | Nov 19, 2026, Thursday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   612,
+   647,
+   759,
+   755
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-20 | Nov 20, 2026, Friday. Events: 3. Income: 1. Expenses: 2.",
+  "action": true,
+  "bounds": [
+   759,
+   647,
+   906,
+   755
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-21 | Nov 21, 2026, Saturday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   906,
+   647,
+   1053,
+   755
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-22 | Nov 22, 2026, Sunday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   27,
+   755,
+   173,
+   863
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-23 | Nov 23, 2026, Monday. Events: 2. Income: 0. Expenses: 2.",
+  "action": true,
+  "bounds": [
+   173,
+   755,
+   319,
+   863
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-24 | Nov 24, 2026, Tuesday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   319,
+   755,
+   465,
+   863
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-25 | Nov 25, 2026, Wednesday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   465,
+   755,
+   612,
+   863
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-26 | Nov 26, 2026, Thursday. Events: 2. Income: 0. Expenses: 2.",
+  "action": true,
+  "bounds": [
+   612,
+   755,
+   759,
+   863
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-27 | Nov 27, 2026, Friday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   759,
+   755,
+   906,
+   863
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-28 | Nov 28, 2026, Saturday. Events: 1. Income: 0. Expenses: 1.",
+  "action": true,
+  "bounds": [
+   906,
+   755,
+   1053,
+   863
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-29 | Nov 29, 2026, Sunday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   27,
+   863,
+   173,
+   971
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-11-30 | Nov 30, 2026, selected. Events: 4. Income: 1. Expenses: 2.",
+  "action": true,
+  "bounds": [
+   173,
+   863,
+   319,
+   971
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-12-01 | Dec 1, 2026, Tuesday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   319,
+   863,
+   465,
+   971
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-12-02 | Dec 2, 2026, Wednesday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   465,
+   863,
+   612,
+   971
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-12-03 | Dec 3, 2026, Thursday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   612,
+   863,
+   759,
+   971
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-12-04 | Dec 4, 2026, Friday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   759,
+   863,
+   906,
+   971
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-12-05 | Dec 5, 2026, Saturday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   906,
+   863,
+   1053,
+   971
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-12-06 | Dec 6, 2026, Sunday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   27,
+   971,
+   173,
+   1079
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-12-07 | Dec 7, 2026, Monday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   173,
+   971,
+   319,
+   1079
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-12-08 | Dec 8, 2026, Tuesday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   319,
+   971,
+   465,
+   1079
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-12-09 | Dec 9, 2026, Wednesday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   465,
+   971,
+   612,
+   1079
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-12-10 | Dec 10, 2026, Thursday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   612,
+   971,
+   759,
+   1079
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-12-11 | Dec 11, 2026, Friday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   759,
+   971,
+   906,
+   1079
+  ]
+ },
+ {
+  "label": "financial_calendar_day_2026-12-12 | Dec 12, 2026, Saturday. Events: 0. Income: 0. Expenses: 0.",
+  "action": true,
+  "bounds": [
+   906,
+   971,
+   1053,
+   1079
+  ]
+ },
+ {
+  "label": "Payments",
+  "action": false,
+  "bounds": [
+   260,
+   1103,
+   385,
+   1139
+  ]
+ },
+ {
+  "label": "Money in",
+  "action": false,
+  "bounds": [
+   432,
+   1103,
+   546,
+   1139
+  ]
+ },
+ {
+  "label": "Work & pay",
+  "action": false,
+  "bounds": [
+   593,
+   1103,
+   733,
+   1139
+  ]
+ },
+ {
+  "label": "Other",
+  "action": false,
+  "bounds": [
+   780,
+   1103,
+   849,
+   1139
+  ]
+ },
+ {
+  "label": "Bars: 2 or more planned payments",
+  "action": false,
+  "bounds": [
+   353,
+   1148,
+   778,
+   1184
+  ]
+ },
+ {
+  "label": "Events on Nov 30, 2026",
+  "action": false,
+  "bounds": [
+   27,
+   1250,
+   365,
+   1291
+  ]
+ },
+ {
+  "label": "Events: 4",
+  "action": false,
+  "bounds": [
+   383,
+   1252,
+   496,
+   1288
+  ]
+ },
+ {
+  "label": "Add",
+  "action": true,
+  "bounds": [
+   514,
+   1216,
+   624,
+   1324
+  ]
+ },
+ {
+  "label": "calendar-event-gallery-92 | Rainy day savings Transactions $225.00 Completed",
+  "action": true,
+  "bounds": [
+   27,
+   1338,
+   1053,
+   1456
+  ]
+ },
+ {
+  "label": "calendar-event-gallery-94 | Corner Cup Transactions -$3.75 Completed",
+  "action": true,
+  "bounds": [
+   27,
+   1470,
+   1053,
+   1588
+  ]
+ },
+ {
+  "label": "calendar-event-gallery-91 | Cedar Street Studio Transactions +$1,724.50 Completed",
+  "action": true,
+  "bounds": [
+   27,
+   1602,
+   1053,
+   1720
+  ]
+ },
+ {
+  "label": "calendar-event-gallery-93 | City Metro Transactions -$2.75 Completed",
+  "action": true,
+  "bounds": [
+   27,
+   1734,
+   1053,
+   1852
+  ]
+ },
+ {
+  "label": "kova_bottom_navigation",
+  "action": false,
+  "bounds": [
+   0,
+   2220,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "Home | Home",
+  "action": true,
+  "bounds": [
+   54,
+   2256,
+   297,
+   2364
+  ]
+ },
+ {
+  "label": "Notes | Notes",
+  "action": true,
+  "bounds": [
+   297,
+   2256,
+   540,
+   2364
+  ]
+ },
+ {
+  "label": "Scan | Scan",
+  "action": true,
+  "bounds": [
+   540,
+   2256,
+   783,
+   2364
+  ]
+ },
+ {
+  "label": "More | More",
+  "action": true,
+  "bounds": [
+   783,
+   2256,
+   1026,
+   2364
+  ]
+ }
+]

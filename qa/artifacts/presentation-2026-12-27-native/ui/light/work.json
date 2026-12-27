@@ -1,0 +1,402 @@
+[
+ {
+  "label": "daily-gallery-viewport",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "work-profile-list",
+  "action": false,
+  "bounds": [
+   0,
+   180,
+   1080,
+   2220
+  ]
+ },
+ {
+  "label": "work-profile-toggle-office | Office Active · Hourly",
+  "action": true,
+  "bounds": [
+   36,
+   194,
+   1044,
+   316
+  ]
+ },
+ {
+  "label": "work-profile-previous-month | Previous month",
+  "action": true,
+  "bounds": [
+   36,
+   336,
+   144,
+   444
+  ]
+ },
+ {
+  "label": "work-v3-month | November 2026",
+  "action": true,
+  "bounds": [
+   144,
+   336,
+   936,
+   444
+  ]
+ },
+ {
+  "label": "work-profile-next-month | Next month",
+  "action": true,
+  "bounds": [
+   936,
+   336,
+   1044,
+   444
+  ]
+ },
+ {
+  "label": "work-profile-expanded-office",
+  "action": false,
+  "bounds": [
+   36,
+   464,
+   1044,
+   1586
+  ]
+ },
+ {
+  "label": "work-period-metrics",
+  "action": false,
+  "bounds": [
+   36,
+   464,
+   1044,
+   905
+  ]
+ },
+ {
+  "label": "Gross earned",
+  "action": false,
+  "bounds": [
+   68,
+   498,
+   773,
+   539
+  ]
+ },
+ {
+  "label": "work-period-metric-2 | USD 360.00",
+  "action": false,
+  "bounds": [
+   68,
+   539,
+   773,
+   624
+  ]
+ },
+ {
+  "label": "From logged hours",
+  "action": false,
+  "bounds": [
+   68,
+   624,
+   302,
+   660
+  ]
+ },
+ {
+  "label": "Estimated net",
+  "action": false,
+  "bounds": [
+   117,
+   706,
+   550,
+   745
+  ]
+ },
+ {
+  "label": "work-period-metric-3 | USD 280.00",
+  "action": false,
+  "bounds": [
+   564,
+   701,
+   1012,
+   749
+  ]
+ },
+ {
+  "label": "Actually received",
+  "action": false,
+  "bounds": [
+   117,
+   791,
+   890,
+   830
+  ]
+ },
+ {
+  "label": "work-profile-actual-amount | Not recorded in KOVA",
+  "action": false,
+  "bounds": [
+   68,
+   830,
+   380,
+   871
+  ]
+ },
+ {
+  "label": "work-v3-payment | Add payment",
+  "action": true,
+  "bounds": [
+   904,
+   777,
+   1012,
+   885
+  ]
+ },
+ {
+  "label": "work-v3-time",
+  "action": false,
+  "bounds": [
+   36,
+   925,
+   1044,
+   1294
+  ]
+ },
+ {
+  "label": "work-v3-orbit | Planned hours completed",
+  "action": false,
+  "bounds": [
+   56,
+   945,
+   263,
+   1152
+  ]
+ },
+ {
+  "label": "Working time",
+  "action": false,
+  "bounds": [
+   290,
+   953,
+   1024,
+   1001
+  ]
+ },
+ {
+  "label": "work-period-metric-1 | Worked hours: 8 hr | 8 hr",
+  "action": false,
+  "bounds": [
+   290,
+   1006,
+   375,
+   1063
+  ]
+ },
+ {
+  "label": "work-period-metric-0 | Planned hours: 8 hr | \/ 8 hr",
+  "action": false,
+  "bounds": [
+   389,
+   1014,
+   466,
+   1055
+  ]
+ },
+ {
+  "label": "Worked hours \/ Planned hours",
+  "action": false,
+  "bounds": [
+   290,
+   1068,
+   667,
+   1104
+  ]
+ },
+ {
+  "label": "Approved: 8 hr",
+  "action": false,
+  "bounds": [
+   333,
+   1109,
+   513,
+   1145
+  ]
+ },
+ {
+  "label": "work-center-log-hours | Log hours",
+  "action": true,
+  "bounds": [
+   56,
+   1166,
+   1024,
+   1274
+  ]
+ },
+ {
+  "label": "work-v3-payday | Next payment Payment timing needs more information. —",
+  "action": true,
+  "bounds": [
+   63,
+   1314,
+   1017,
+   1449
+  ]
+ },
+ {
+  "label": "work-v3-shift | Next shift 09:00–17:00 · America\/New_York Dec 1, 2026",
+  "action": true,
+  "bounds": [
+   63,
+   1451,
+   1017,
+   1586
+  ]
+ },
+ {
+  "label": "Recent work logs",
+  "action": false,
+  "bounds": [
+   172,
+   1655,
+   434,
+   1698
+  ]
+ },
+ {
+  "label": "work-profile-log-0 | Nov 30, 2026 Confirmed 8 hr",
+  "action": true,
+  "bounds": [
+   63,
+   1739,
+   1017,
+   1856
+  ]
+ },
+ {
+  "label": "work-v3-history | History",
+  "action": true,
+  "bounds": [
+   63,
+   1876,
+   1017,
+   1984
+  ]
+ },
+ {
+  "label": "work-profile-details-toggle | Work details",
+  "action": true,
+  "bounds": [
+   63,
+   2058,
+   1017,
+   2166
+  ]
+ },
+ {
+  "label": "tax-schedule-2027 | Tax rates · 2027 United States · USD",
+  "action": true,
+  "bounds": [
+   36,
+   2213,
+   1044,
+   2220
+  ]
+ },
+ {
+  "label": "work-profiles-back | Back",
+  "action": true,
+  "bounds": [
+   36,
+   54,
+   144,
+   162
+  ]
+ },
+ {
+  "label": "Work Profile",
+  "action": false,
+  "bounds": [
+   162,
+   82,
+   810,
+   135
+  ]
+ },
+ {
+  "label": "work-v3-visibility | Hide amounts",
+  "action": true,
+  "bounds": [
+   828,
+   54,
+   936,
+   162
+  ]
+ },
+ {
+  "label": "work-v3-menu | Menu",
+  "action": true,
+  "bounds": [
+   936,
+   54,
+   1044,
+   162
+  ]
+ },
+ {
+  "label": "kova_bottom_navigation",
+  "action": false,
+  "bounds": [
+   0,
+   2220,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "Home | Home",
+  "action": true,
+  "bounds": [
+   54,
+   2256,
+   297,
+   2364
+  ]
+ },
+ {
+  "label": "Notes | Notes",
+  "action": true,
+  "bounds": [
+   297,
+   2256,
+   540,
+   2364
+  ]
+ },
+ {
+  "label": "Scan | Scan",
+  "action": true,
+  "bounds": [
+   540,
+   2256,
+   783,
+   2364
+  ]
+ },
+ {
+  "label": "More | More",
+  "action": true,
+  "bounds": [
+   783,
+   2256,
+   1026,
+   2364
+  ]
+ }
+]

@@ -201,8 +201,13 @@ try{
         const phone=p.locator('[data-phone-preview]');
         const phoneAt=async id=>p.waitForFunction(id=>{const host=document.querySelector('[data-phone-preview]'),img=host?.querySelector('[data-phone-image]');return host?.dataset.phoneScreen===id&&img?.complete&&img.naturalWidth>0&&!host.querySelector('.phone-display').hasAttribute('aria-busy');},id);
         await phoneAt('home');
-        const add=phone.locator('[data-phone-target="add-expense"]');assert.ok(await add.getAttribute('aria-label'));await add.click();await phoneAt('add-expense');
-        await p.keyboard.press('Escape');await phoneAt('home');
+        const add=phone.locator('[data-phone-target="add-expense"]');
+        assert.equal(await add.count(),2,'Expense shortcut and floating add action');
+        for(const target of [add.first(),add.last()]){
+          assert.ok(await target.getAttribute('aria-label'));
+          await target.click();await phoneAt('add-expense');
+          await p.keyboard.press('Escape');await phoneAt('home');
+        }
         const catalog=phone.locator('.phone-catalog');await catalog.locator('summary').click();
         const available=await catalog.locator('[data-phone-screen]').evaluateAll(nodes=>nodes.map(n=>n.dataset.phoneScreen));
         assert.deepEqual(available,['home','accounts','transactions','budgets','recurring','reports','calendar','notes','work','income-goal','settings'],'All eleven catalog routes; two detailed views reached through hotspots, plus More');

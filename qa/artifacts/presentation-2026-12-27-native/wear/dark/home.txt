@@ -1,0 +1,100 @@
+Printing with useUnmergedTree = 'false'
+Node #1 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+ |-Node #2 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'wear-viewport'
+   Shape = 'RectangleShape'
+    |-Node #4 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+      Shape = 'RectangleShape'
+       |-Node #9 at (l=0.0, t=-19.0, r=384.0, b=403.0)px
+         CollectionInfo = 'CollectionInfo(rowCount=16, columnCount=1)'
+         Focused = 'true'
+         IsTraversalGroup = 'true'
+         Shape = 'RectangleShape'
+         VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=100.0, reverseScrolling=false)'
+         Actions = [GetScrollViewportLength, IndexForKey, RequestFocus, ScrollBy, ScrollByOffset, ScrollToIndex]
+          |-Node #11 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+          |  |-Node #14 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'watch_money_orbit'
+          |    IsTraversalGroup = 'true'
+          |     |-Node #16 at (l=74.0, t=23.0, r=170.0, b=119.0)px, Tag: 'watch_orbit_category_0'
+          |     | ContentDescription = '[Paycheck, Income: 61%]'
+          |     | Focused = 'false'
+          |     | Role = 'Button'
+          |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     | Text = '[61%]'
+          |     | TraversalIndex = '2.0'
+          |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          |     | MergeDescendants = 'true'
+          |     |-Node #21 at (l=214.0, t=23.0, r=310.0, b=119.0)px, Tag: 'watch_orbit_category_1'
+          |     | ContentDescription = '[Rent, Expense: 21%]'
+          |     | Focused = 'false'
+          |     | Role = 'Button'
+          |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     | Text = '[21%]'
+          |     | TraversalIndex = '3.0'
+          |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          |     | MergeDescendants = 'true'
+          |     |-Node #26 at (l=284.0, t=144.0, r=380.0, b=240.0)px, Tag: 'watch_orbit_category_2'
+          |     | ContentDescription = '[Freelance, Income: 7%]'
+          |     | Focused = 'false'
+          |     | Role = 'Button'
+          |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     | Text = '[7%]'
+          |     | TraversalIndex = '4.0'
+          |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          |     | MergeDescendants = 'true'
+          |     |-Node #31 at (l=214.0, t=265.0, r=310.0, b=361.0)px, Tag: 'watch_orbit_category_3'
+          |     | ContentDescription = '[Groceries, Expense: 5%]'
+          |     | Focused = 'false'
+          |     | Role = 'Button'
+          |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     | Text = '[5%]'
+          |     | TraversalIndex = '5.0'
+          |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          |     | MergeDescendants = 'true'
+          |     |-Node #36 at (l=74.0, t=265.0, r=170.0, b=361.0)px, Tag: 'watch_orbit_category_4'
+          |     | ContentDescription = '[Dining out, Expense: 2%]'
+          |     | Focused = 'false'
+          |     | Role = 'Button'
+          |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     | Text = '[2%]'
+          |     | TraversalIndex = '6.0'
+          |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          |     | MergeDescendants = 'true'
+          |     |-Node #41 at (l=4.0, t=144.0, r=100.0, b=240.0)px, Tag: 'watch_orbit_category_5'
+          |     | ContentDescription = '[Utilities, Expense: 1%]'
+          |     | Focused = 'false'
+          |     | Role = 'Button'
+          |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |     | Text = '[1%]'
+          |     | TraversalIndex = '7.0'
+          |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+          |     | MergeDescendants = 'true'
+          |     |-Node #47 at (l=120.0, t=121.0, r=265.0, b=149.0)px
+          |     | ClearAndSetSemantics = 'true'
+          |     |-Node #48 at (l=112.0, t=149.0, r=273.0, b=187.0)px, Tag: 'watch_orbit_amount'
+          |     | ContentDescription = '[Total balance: $19,766.79]'
+          |     | TraversalIndex = '0.0'
+          |     | ClearAndSetSemantics = 'true'
+          |     |-Node #49 at (l=145.0, t=187.0, r=241.0, b=283.0)px, Tag: 'watch_orbit_add'
+          |       ContentDescription = '[Add transaction]'
+          |       Focused = 'false'
+          |       Role = 'Button'
+          |       Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+          |       TraversalIndex = '1.0'
+          |       Actions = [OnClick, RequestFocus]
+          |       MergeDescendants = 'true'
+          |-Node #53 at (l=0.0, t=392.0, r=384.0, b=776.0)px
+             |-Node #54 at (l=0.0, t=392.0, r=384.0, b=776.0)px, Tag: 'watch_balance_overview'
+               Focused = 'false'
+               Shape = 'RectangleShape'
+               Text = '[Total balance · USD, 19,766.79, 11/30/26]'
+               [Heading]
+               Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+               MergeDescendants = 'true'
+                |-Node #64 at (l=48.0, t=612.0, r=336.0, b=637.0)px
+                | Text = '[Income, $1,724.50]'
+                | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                | MergeDescendants = 'true'
+                |-Node #66 at (l=48.0, t=643.0, r=336.0, b=668.0)px
+                  Text = '[Expense, $6.50]'
+                  Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                  MergeDescendants = 'true'

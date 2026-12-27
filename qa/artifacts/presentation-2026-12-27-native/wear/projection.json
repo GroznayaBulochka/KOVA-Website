@@ -1,0 +1,48 @@
+{
+  "home": {
+    "currency": "USD",
+    "asOf": "2026-11-30",
+    "balanceMinor": 1976679,
+    "accounts": [
+      {"id":"everyday","name":"Everyday checking"},
+      {"id":"rainy-day","name":"Rainy day savings"},
+      {"id":"pocket","name":"Pocket cash"}
+    ],
+    "orbit": [
+      {"name":"Paycheck","iconName":"Work","colorArgb":-10894176,"percent":61,"isIncome":true},
+      {"name":"Rent","iconName":"Home","colorArgb":-5601048,"percent":21,"isIncome":false},
+      {"name":"Freelance","iconName":"LaptopMac","colorArgb":-9920786,"percent":7,"isIncome":true},
+      {"name":"Groceries","iconName":"ShoppingCart","colorArgb":-12404340,"percent":5,"isIncome":false},
+      {"name":"Dining out","iconName":"Restaurant","colorArgb":-1278617,"percent":2,"isIncome":false},
+      {"name":"Utilities","iconName":"Wifi","colorArgb":-9846051,"percent":1,"isIncome":false}
+    ]
+  },
+  "categories": [
+    {"id":"gallery-groceries","name":"Groceries","type":"expense"},
+    {"id":"gallery-dining","name":"Dining out","type":"expense"},
+    {"id":"gallery-transit","name":"Transit","type":"expense"},
+    {"id":"gallery-coffee","name":"Coffee","type":"expense"},
+    {"id":"gallery-paycheck","name":"Paycheck","type":"income"},
+    {"id":"gallery-freelance","name":"Freelance","type":"income"}
+  ],
+  "goals": [
+    {"id":"goal-gallery-groceries","kind":"EXPENSE_LIMIT","name":"Groceries","target":47000,"progress":30212},
+    {"id":"goal-gallery-freelance","kind":"INCOME_GOAL","name":"Freelance","target":55000,"progress":38000}
+  ],
+  "work": {"id":"office","name":"Office","minutes":480,"net":28000},
+  "shopping": [
+    {"id":"supper-shop-0","text":"Corn tortillas","checked":false},
+    {"id":"supper-shop-1","text":"Fresh spinach","checked":false},
+    {"id":"supper-shop-2","text":"Limes","checked":false},
+    {"id":"supper-shop-3","text":"Red lentils","checked":true}
+  ],
+  "tasks": [
+    {"id":"next-week-0","text":"Compare train tickets","checked":false},
+    {"id":"next-week-1","text":"Confirm cabin dates","checked":false},
+    {"id":"next-week-2","text":"Send November invoice","checked":true}
+  ],
+  "todayIncome": 172450,
+  "todayExpenses": 650,
+  "monthExpenses": 180555,
+  "monthIncome": 382900
+}

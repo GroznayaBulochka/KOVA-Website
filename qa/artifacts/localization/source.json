@@ -64,7 +64,7 @@
     "screenFeatures": "Light theme",
     "screenFeaturesCopy": "The same data, a different look",
     "screenWork": "Local notes",
-    "screenWorkCopy": "Fictional demo data · EN · USD · 2026-12-04",
+    "screenWorkCopy": "Fictional demo data · EN · USD · 2026-12-27",
     "securityKicker": "Privacy",
     "securityTitle": "Financial data on your device.",
     "securityCopy": "Your records stay local by default. You choose what to share with other devices or family members. A Google Play purchase check can keep Pro available offline for up to 48 hours. Restarting your phone or changing its clock may require another check. Your records and basic tools remain available.",
@@ -135,7 +135,7 @@
     "faqOcrQ": "Does receipt scanning work offline?",
     "faqOcrA": "OCR uses a model bundled with the app. Take a photo or choose one from your gallery through the Android picker. Recognition can be wrong — check the amount, currency, and date before saving. Denying camera access does not block file selection. Pro: Saved records remain accessible. Premium is required for new operations in this module. Backup and export remain free.",
     "faqDeviceQ": "Which devices and audience is KOVA for?",
-    "faqDeviceA": "KOVA is being prepared for Android phones running Android 7.0 or later. KOVA’s interface supports 27 languages; compatibility and language review are ongoing. Intended for ages 13+, subject to store and local requirements. There’s no iOS app. This is a development preview. The closed Google Play test is for phones only. There’s no public watch download.",
+    "faqDeviceA": "KOVA is being prepared for Android phones running Android 7.0 or later. KOVA’s interface supports 27 languages; compatibility and language review are ongoing. Intended for ages 13+, subject to store and local requirements. There’s no iOS app. This is a development preview. The phone and watch apps have separate closed alpha tests on Google Play. The watch app isn’t available for public download.",
     "aboutKicker": "What is KOVA?",
     "aboutTitle": "A record of everyday finances.",
     "aboutCopy": "KOVA is an Android app for manually recording personal finances. Organize transactions, accounts and budgets, and use optional Premium tools if your income varies.",
@@ -153,14 +153,14 @@
     "followLaunch": "Join the alpha test",
     "downloadApp": "Get it on Google Play",
     "launchChannel": "contact@kovacompass.app",
-    "workScreenNote": "Fictional demo data · Pro · EN · USD · 2026-12-04",
+    "workScreenNote": "Fictional demo data · Pro · EN · USD · 2026-12-27",
     "plansKicker": "Planned for the first release",
     "plansTitle": "Free and Premium features",
     "plansCopy": "Test version — errors may occur. Consumer rights remain unchanged. Analyses need sufficient data. Tax tools cover supported countries and years only. No cloud sync.",
     "planFreeTitle": "KOVA Free",
     "planFreeCopy": "Everyday recording and control of your own data. With optional Android notification access, KOVA recognises selected payments locally. You review and confirm each suggestion yourself.",
     "planFreeOne": "Accounts, transactions and categories",
-    "planFreeTwo": "Budgets · Goals · Recurring payments · Notes · Debts",
+    "planFreeTwo": "Budgets · Goals · Recurring payments · Notes · Debts · KOVA Split",
     "planFreeThree": "Encryption, backup & data export · Exchange rates and joining one family",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "Optional subscription for advanced local tools. Everyday finance, your records and backup remain free. No KOVA account required.",
@@ -178,11 +178,11 @@
     "faqDataA": "<p>You can record expenses and budgets from the start. Basic reports need 5 transactions across at least 3 different days.</p><ul><li>Variable spending estimate: at least 7 observation days and 2 expenses from the last 3 months. This is the threshold for one calculation component, not all of Premium.</li><li>Advanced reports: at least 60 days of history, 75 transactions, 20 days with transactions, and at least 1 budget or goal. All these conditions must be met.</li><li>Forecasts: at least 90 days of history, 100 transactions across 3 different months, and regular income or a recurring payment (recorded or detected). All these conditions must be met.</li></ul><p>Buying Premium does not replace the required history. Records in the profile count, including correctly imported data; the installation date alone is not enough. Forecasts remain estimates.</p>",
     "storyGoalTitle": "Income goal",
     "storyGoalCopy": "Set an income target and track incoming funds over your chosen period. This is separate from spending: expenses do not increase its progress.",
-    "storyDemo": "Fictional demo data · Development version · EN · USD · 2026-12-04",
+    "storyDemo": "Fictional demo data · Development version · EN · USD · 2026-12-27",
     "storyMotion": "Scroll animations",
     "betaVersionLabel": "Development version",
-    "featurePaymentSuggestions": "Payment suggestions",
-    "featurePaymentSuggestionsCopy": "With optional Android notification access, KOVA recognises selected payments locally. You review and confirm each suggestion yourself.",
+    "featurePaymentSuggestions": "Recurring payments",
+    "featurePaymentSuggestionsCopy": "Check due dates and payment history for rent, bills and subscriptions. KOVA doesn’t transfer or collect money.",
     "featureAccounts": "Accounts",
     "featureAccountsCopy": "Manage accounts, balances and account visibility. You can record counts of notes and coins independently of the balance.",
     "galleryHistoricalNote": "The preview shows selected screens without allowing data entry or saving.",
@@ -192,7 +192,7 @@
     "wearOverview": "See your balance and the share for each category around the dial. Check progress on the goals and spending limits you set on your phone.",
     "wearActions": "Enter an expense or income on the watch; the phone confirms when it’s saved. Check off shopping items and tasks, or start and end a work shift with Premium. With a paired watch, you can also view shared family balances, goals and lists. Family views are read-only.",
     "wearAppearance": "Use the phone’s gradient or choose two colors just for the watch. Wear OS controls light and dark mode.",
-    "wearAvailability": "This is a development preview. The closed Google Play test is for phones only. There’s no public watch download.",
+    "wearAvailability": "This is a development preview. The phone and watch apps have separate closed alpha tests on Google Play. The watch app isn’t available for public download.",
     "wearMoreScreens": "Show more",
     "wearShotAccounts": "Choose account",
     "wearShotActive": "Working",
@@ -221,7 +221,7 @@
     "videoAction": "See the video",
     "featurePreviewHint": "Hover over or select a feature to see its screen and description.",
     "featurePreviewNote": "Fictional demo data",
-    "featurePaymentPreviewNote": "Example payment-suggestion screen · Fictional data · EN · USD",
+    "featurePaymentPreviewNote": "Fictional demo data · EN · USD",
     "videoUnavailable": "Playback on this website is currently unavailable. You can watch the video on YouTube."
   },
   "slides": [
@@ -334,7 +334,7 @@
         ],
         [
           "KOVA on your watch",
-          "This is a development preview. The closed Google Play test is for phones only. There’s no public watch download. With a paired watch, you can also view shared family balances, goals and lists. Family views are read-only."
+          "This is a development preview. The phone and watch apps have separate closed alpha tests on Google Play. The watch app isn’t available for public download. With a paired watch, you can also view shared family balances, goals and lists. Family views are read-only."
         ]
       ],
       "note": "KOVA Development is the project brand. The app is not publicly available yet; test results do not amount to public-sales approval.",
@@ -385,7 +385,7 @@
         ],
         [
           "KOVA on your watch",
-          "See your balance and the share for each category around the dial. Check progress on the goals and spending limits you set on your phone. This is a development preview. The closed Google Play test is for phones only. There’s no public watch download."
+          "See your balance and the share for each category around the dial. Check progress on the goals and spending limits you set on your phone. This is a development preview. The phone and watch apps have separate closed alpha tests on Google Play. The watch app isn’t available for public download."
         ]
       ],
       "actions": [

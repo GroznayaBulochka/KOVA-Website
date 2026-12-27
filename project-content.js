@@ -75,7 +75,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "KOVA na zegarku",
-          "To podgląd wersji rozwojowej. Zamknięte testy w Google Play dotyczą aplikacji na telefon. Wersja na zegarek nie jest dostępna do publicznego pobrania. Na sparowanym zegarku możesz też sprawdzać wspólne salda, cele i listy. Widok rodzinny jest tylko do odczytu."
+          "To podgląd wersji rozwojowej. Aplikacje na telefon i zegarek mają osobne zamknięte testy alfa w Google Play. Wersja na zegarek nie jest dostępna do publicznego pobrania. Na sparowanym zegarku możesz też sprawdzać wspólne salda, cele i listy. Widok rodzinny jest tylko do odczytu."
         ]
       ],
       "note": "KOVA Development jest marką projektu. Aplikacja nie jest jeszcze publicznie dostępna; wyniki testów nie oznaczają zatwierdzenia publicznej sprzedaży.",
@@ -122,7 +122,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "KOVA on your watch",
-          "This is a development preview. The closed Google Play test is for phones only. There’s no public watch download. With a paired watch, you can also view shared family balances, goals and lists. Family views are read-only."
+          "This is a development preview. The phone and watch apps have separate closed alpha tests on Google Play. The watch app isn’t available for public download. With a paired watch, you can also view shared family balances, goals and lists. Family views are read-only."
         ]
       ],
       "note": "KOVA Development is the project brand. The app is not publicly available yet; test results do not amount to public-sales approval.",
@@ -169,7 +169,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "KOVA на часах",
-          "Это предварительный показ версии в разработке. Закрытое тестирование в Google Play касается только телефонов. Версии для часов в открытом доступе нет. На сопряжённых часах также можно просматривать общие остатки, цели и списки. Семейные данные доступны только для чтения."
+          "Это предварительный показ версии в разработке. Приложения для телефонов и часов проходят отдельные закрытые альфа-тесты в Google Play. Версии для часов в открытом доступе нет. На сопряжённых часах также можно просматривать общие остатки, цели и списки. Семейные данные доступны только для чтения."
         ]
       ],
       "note": "KOVA Development — бренд проекта. Приложение пока не доступно публично; результаты отдельных тестов не означают готовности к публичным продажам.",
@@ -222,7 +222,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "KOVA na zegarku",
-          "Na tarczy podsumowania widzisz saldo i udział kategorii. Zegarek pokazuje też postęp celów i wykorzystanie limitów z telefonu. To podgląd wersji rozwojowej. Zamknięte testy w Google Play dotyczą aplikacji na telefon. Wersja na zegarek nie jest dostępna do publicznego pobrania."
+          "Na tarczy podsumowania widzisz saldo i udział kategorii. Zegarek pokazuje też postęp celów i wykorzystanie limitów z telefonu. To podgląd wersji rozwojowej. Aplikacje na telefon i zegarek mają osobne zamknięte testy alfa w Google Play. Wersja na zegarek nie jest dostępna do publicznego pobrania."
         ]
       ],
       "actions": [
@@ -264,7 +264,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "KOVA on your watch",
-          "See your balance and the share for each category around the dial. Check progress on the goals and spending limits you set on your phone. This is a development preview. The closed Google Play test is for phones only. There’s no public watch download."
+          "See your balance and the share for each category around the dial. Check progress on the goals and spending limits you set on your phone. This is a development preview. The phone and watch apps have separate closed alpha tests on Google Play. The watch app isn’t available for public download."
         ]
       ],
       "actions": [
@@ -306,7 +306,7 @@ window.KOVA_PROJECT_PAGES = {
         ],
         [
           "KOVA на часах",
-          "На круговом экране видны баланс и доля каждой категории. Здесь же можно посмотреть прогресс по целям и лимитам расходов, заданным на телефоне. Это предварительный показ версии в разработке. Закрытое тестирование в Google Play касается только телефонов. Версии для часов в открытом доступе нет."
+          "На круговом экране видны баланс и доля каждой категории. Здесь же можно посмотреть прогресс по целям и лимитам расходов, заданным на телефоне. Это предварительный показ версии в разработке. Приложения для телефонов и часов проходят отдельные закрытые альфа-тесты в Google Play. Версии для часов в открытом доступе нет."
         ]
       ],
       "actions": [

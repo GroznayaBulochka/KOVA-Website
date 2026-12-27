@@ -1,0 +1,222 @@
+[
+ {
+  "label": "daily-gallery-viewport",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "goals-list",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2220
+  ]
+ },
+ {
+  "label": "goals-tracking-header",
+  "action": false,
+  "bounds": [
+   36,
+   36,
+   1044,
+   311
+  ]
+ },
+ {
+  "label": "Back",
+  "action": true,
+  "bounds": [
+   36,
+   54,
+   144,
+   162
+  ]
+ },
+ {
+  "label": "Goals & limits",
+  "action": false,
+  "bounds": [
+   162,
+   61,
+   918,
+   114
+  ]
+ },
+ {
+  "label": "Take control of your financial future",
+  "action": false,
+  "bounds": [
+   162,
+   123,
+   918,
+   155
+  ]
+ },
+ {
+  "label": "Help",
+  "action": true,
+  "bounds": [
+   936,
+   54,
+   1044,
+   162
+  ]
+ },
+ {
+  "label": "goals-tracking-tabs",
+  "action": false,
+  "bounds": [
+   36,
+   185,
+   1044,
+   293
+  ]
+ },
+ {
+  "label": "goal-type-EXPENSES | Expense limit Control spending",
+  "action": true,
+  "bounds": [
+   36,
+   185,
+   533,
+   293
+  ]
+ },
+ {
+  "label": "goal-type-INCOME | Income goal Grow your income",
+  "action": true,
+  "bounds": [
+   547,
+   185,
+   1044,
+   293
+  ]
+ },
+ {
+  "label": "Current goals",
+  "action": false,
+  "bounds": [
+   36,
+   358,
+   242,
+   401
+  ]
+ },
+ {
+  "label": "See all (2)",
+  "action": true,
+  "bounds": [
+   860,
+   325,
+   1044,
+   433
+  ]
+ },
+ {
+  "label": "goal-row-goal-gallery-freelance | Freelance income Income goal · Nov 1, 2026 – Nov 30, 2026 $380.00 \/ $550.00 69% Period ended",
+  "action": true,
+  "bounds": [
+   36,
+   447,
+   1044,
+   786
+  ]
+ },
+ {
+  "label": "goal-edit-goal-gallery-freelance | Edit: Freelance income",
+  "action": true,
+  "bounds": [
+   841,
+   474,
+   949,
+   582
+  ]
+ },
+ {
+  "label": "goal-row-goal-paycheck | Monthly paycheck Income goal · Nov 1, 2026 – Nov 30, 2026 $3,449.00 \/ $3,500.00 98% Period ended",
+  "action": true,
+  "bounds": [
+   36,
+   800,
+   1044,
+   1139
+  ]
+ },
+ {
+  "label": "goal-edit-goal-paycheck | Edit: Monthly paycheck",
+  "action": true,
+  "bounds": [
+   841,
+   827,
+   949,
+   935
+  ]
+ },
+ {
+  "label": "goal-create-open | Add a limit",
+  "action": true,
+  "bounds": [
+   837,
+   1959,
+   1044,
+   2166
+  ]
+ },
+ {
+  "label": "kova_bottom_navigation",
+  "action": false,
+  "bounds": [
+   0,
+   2220,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "Home | Home",
+  "action": true,
+  "bounds": [
+   54,
+   2256,
+   297,
+   2364
+  ]
+ },
+ {
+  "label": "Notes | Notes",
+  "action": true,
+  "bounds": [
+   297,
+   2256,
+   540,
+   2364
+  ]
+ },
+ {
+  "label": "Scan | Scan",
+  "action": true,
+  "bounds": [
+   540,
+   2256,
+   783,
+   2364
+  ]
+ },
+ {
+  "label": "More | More",
+  "action": true,
+  "bounds": [
+   783,
+   2256,
+   1026,
+   2364
+  ]
+ }
+]

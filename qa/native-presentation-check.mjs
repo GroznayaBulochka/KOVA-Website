@@ -7,19 +7,29 @@ const root=new URL('../',import.meta.url),read=name=>readFile(new URL(name,root)
 const hash=bytes=>createHash('sha256').update(bytes).digest('hex');
 export async function verifyNativePresentation(config){
   const capture=JSON.parse(await read(config.presentationEvidence));
-  const coherent=capture.schema==='coherent-device-gallery-v1';
+  const compose=capture.schema==='compose-gallery-v1';
+  const coherent=compose || capture.schema==='coherent-device-gallery-v1';
   const manifest=JSON.parse(await read('dist/build-manifest.json'));
   const shipped=new Map(manifest.files.map(pin=>[pin.path,pin.sha256]));
   verifyPresentationPin(config,capture);
   for(const change of [{appVersionCode:config.presentationVersionCode+1},{appVersionName:'0.0'},{sourceCommit:'00000000'},{data:'UNKNOWN'},{status:'INCOMPLETE'}]){
     assert.throws(()=>verifyPresentationPin(config,{...capture,...change}),/verified capture/);
   }
-  assert.equal(capture.runtime.premium,'INSTRUMENTATION_ONLY_MOCK_NOT_PLAY');
+  assert.equal(capture.runtime.premium,compose?'COMPOSE_SYNTHETIC_NOT_PLAY':'INSTRUMENTATION_ONLY_MOCK_NOT_PLAY');
   if(!coherent)assert.equal(capture.runtime.startupReadyLogObserved,true);
   assert.equal(capture.payments,0);
   assert.match(capture.fixture.status,/^PASS/);
-  assert.match(capture.targetApkSha256,/^[\da-f]{64}$/i);
-  assert.match(capture.testApkSha256,/^[\da-f]{64}$/i);
+  if (compose) {
+    assert.equal(capture.privateData,false);
+    assert.equal(capture.runtime.capture,'ROBOLECTRIC_NATIVE_COMPOSE');
+    assert.equal(capture.runtime.sdk,35);
+    assert.equal(capture.sourceCommit.slice(0,8),config.appVersionSourceRevision);
+    for(const src of capture.sources)assert.equal(hash(await read(src.path)),src.sha256);
+    assert.ok(capture.sources.length>=8);
+  } else {
+    assert.match(capture.targetApkSha256,/^[a-f0-9]{64}$/i);
+    assert.match(capture.testApkSha256,/^[a-f0-9]{64}$/i);
+  }
   const evidenceDir=config.presentationEvidence.replace(/provenance\.json$/,'');
   if(!coherent)assert.match((await read(evidenceDir+'target-startup.log')).toString(),/Startup sequence successful/,'Real production startup log');
   assert.deepEqual(JSON.parse(await read(evidenceDir+'fixture.json')),capture.fixture);
@@ -50,6 +60,19 @@ export async function verifyNativePresentation(config){
     const projection=JSON.parse(await read(evidenceDir+'projection.json'));
     assert.deepEqual(projection,capture.projection);
     assert.equal(projection.asOf,capture.capturedAt);assert.equal(projection.currency,'USD');
+    if(compose){
+      assert.equal(capture.companions.length,4);
+      for(const pin of capture.companions){
+        const bytes=await read(pin.source);
+        assert.equal(hash(bytes),pin.sourceSha256);
+        assert.equal(hash(await read(pin.uiEvidence)),pin.uiSha256);
+        assert.equal(shipped.get(pin.asset),pin.sha256);
+        assert.ok(!shipped.has(pin.uiEvidence)&&!shipped.has(pin.source));
+      }
+      for(const pin of [...allShots.filter(s=>s.id==='home'||s.id==='accounts'),...capture.companions.filter(p=>p.device==='tablet')]){
+        assert.ok((await read(pin.uiEvidence)).toString().includes('$19,766.79'));
+      }
+    } else {
     const receipts=JSON.parse(await read(evidenceDir+'native-receipts.json'));
     const rawFrames=JSON.parse(await read(evidenceDir+'native-phone-tablet.json'));
     assert.equal(rawFrames.locale,'en-US');assert.equal(rawFrames.balanceMinorUnits,projection.balanceMinor);
@@ -84,11 +107,12 @@ export async function verifyNativePresentation(config){
         assert.equal(companion.sourceSha256,receipts.find(r=>r.device==='tablet'&&r.theme===companion.theme).screens[0].sha256);
       }
     }
+    }
   }
   const reportUi=(await read(captures.get('reports').uiEvidence)).toString();
-  assert.ok(coherent?/financial snapshot/i.test(reportUi)&&/net cash flow|net flow/i.test(reportUi):reportUi.includes('Migawka finansowa')&&reportUi.includes('Przepływ netto'),'Reports frame contains actual settled financial content, not a loader');
+  assert.ok(compose?/reports-period-trigger/i.test(reportUi)&&/net cash flow/i.test(reportUi)&&/cashflow trend/i.test(reportUi):coherent?/financial snapshot/i.test(reportUi)&&/net cash flow|net flow/i.test(reportUi):reportUi.includes('Migawka finansowa')&&reportUi.includes('Przepływ netto'),'Reports frame contains actual settled financial content, not a loader');
   const expenseUi=(await read(captures.get('add-expense').uiEvidence)).toString();
-  assert.ok(coherent?/add expense/i.test(expenseUi)&&!/text="Calculator"/i.test(expenseUi):expenseUi.includes('Dodaj wydatek')&&!expenseUi.includes('text="Kalkulator"'),'The actual full expense form is visible, not the quick-entry calculator');
+  assert.ok(compose?/add_transaction_amount/i.test(expenseUi)&&/add_transaction_save/i.test(expenseUi):coherent?/add expense/i.test(expenseUi)&&!/text="Calculator"/i.test(expenseUi):expenseUi.includes('Dodaj wydatek')&&!expenseUi.includes('text="Kalkulator"'),'The actual full expense form is visible, not the quick-entry calculator');
   for(const shot of allShots){
     const raw=await read(shot.original),asset=await read(shot.asset),xml=await read(shot.uiEvidence);
     assert.equal(hash(raw),shot.sha256,'Unedited native PNG: '+shot.id);
@@ -98,7 +122,8 @@ export async function verifyNativePresentation(config){
     assert.equal(raw.readUInt32BE(16),shot.width);
     assert.equal(raw.readUInt32BE(20),shot.height);
     assert.equal(shot.width*20,shot.height*9);
-    assert.ok(xml.toString().includes('package="'+capture.runtime.packageName+'"'));
+    if(compose)assert.ok(JSON.parse(xml).some(n=>n.label==='daily-gallery-viewport' && n.bounds.join()==='0,0,1080,2400'));
+    else assert.ok(xml.toString().includes('package="'+capture.runtime.packageName+'"'));
     assert.equal(shipped.get(shot.asset),shot.sha256);
     if(runs.size){
       const run=runs.get(shot.captureRun),source=run?.screens.find(s=>s.id===shot.id);
@@ -139,7 +164,10 @@ export async function verifyNativePresentation(config){
       const [x,y,w,h]=route.bounds;
       assert.ok(x>=0&&y>=0&&w>0&&h>0&&x+w<=1080&&y+h<=2400,`Bounds within 1080×2400: ${id}`);
       const [left,top,right,bottom]=route.sourceBounds;
-      assert.ok(hierarchy.includes(`bounds="[${left},${top}][${right},${bottom}]"`),'Hotspot has a real native UI bounding box: '+id);
+      if(compose){
+        assert.ok(JSON.parse(hierarchy).some(row=>row.action&&row.label===route.uiLabel&&row.bounds.join()===route.sourceBounds.join()),'Genuine Compose action: '+id+' / '+route.target);
+        assert.deepEqual([x,y,w,h],[left,top,right-left,bottom-top]);
+      } else assert.ok(hierarchy.includes(`bounds="[${left},${top}][${right},${bottom}]"`),'Hotspot has a real native UI bounding box: '+id);
       assert.ok(route.uiLabel?.trim(),'Hotspot has a native source label');
       for(const other of hotspots.slice(index+1)){
         const [a,b,c,d]=other.bounds;
@@ -168,8 +196,7 @@ export async function verifyNativePresentation(config){
   for(const id of ['home','add-expense','budgets','income-goal']){
     assert.ok(html.includes(captures.get(id).asset.replace('/screenshots/','/screenshots/thumbs/').replace('.png','-720.webp')),'Current story/hero appearance: '+id);
   }
-  // The separate feature cards no longer borrow the work frame. Preserve the
-  // older verified phone simulator's Work route and matching thumbnail.
+  // Work is linked from the feature explorer and simulator.
   const simulatorWork=data.screens.find(s=>s.id==='work')||data.overrides.work;
   assert.equal(simulatorWork.image,captures.get('work').asset);
   const workThumb=simulatorWork.image.replace('/screenshots/','/screenshots/thumbs/').replace('.png','-720.webp');

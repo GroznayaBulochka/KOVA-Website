@@ -64,7 +64,7 @@
     "screenFeatures": "浅色主题",
     "screenFeaturesCopy": "相同的数据，不同的外观",
     "screenWork": "本地笔记",
-    "screenWorkCopy": "虚构演示数据 · EN · USD · 2026-12-04",
+    "screenWorkCopy": "虚构演示数据 · EN · USD · 2026-12-27",
     "securityKicker": "隐私",
     "securityTitle": "财务数据存放在您的设备上。",
     "securityCopy": "记录默认保存在本机。你可以选择与其他设备或家庭成员共享哪些内容。 Google Play 确认购买状态后，你可以离线使用 Pro 最长 48 小时。重启手机或更改系统时间后，可能需要重新核查。你仍可访问自己的记录并使用基本工具。",
@@ -135,7 +135,7 @@
     "faqOcrQ": "收据扫描可以离线使用吗？",
     "faqOcrA": "OCR 使用与应用程序捆绑的模型。拍摄一张照片或通过 Android 选择器从图库中选择一张照片。识别可能是错误的——保存前检查金额、货币和日期。拒绝相机访问不会阻止文件选择。 Pro: 已保存的数据仍可访问。在此模块执行新操作需要 Premium。备份和导出仍然免费。",
     "faqDeviceQ": "KOVA 适用于哪些设备和受众？",
-    "faqDeviceA": "KOVA 正在为运行 Android 7.0 或更高版本的 Android 电话准备。 KOVA 界面支持 27 种语言；兼容性和语言审查正在进行中。适合 13 岁及以上用户，具体取决于商店和当地要求。 目前没有 iOS 版。 这里展示的是开发中的版本。Google Play 封闭测试仅面向手机，手表版尚未开放下载。",
+    "faqDeviceA": "KOVA 正在为运行 Android 7.0 或更高版本的 Android 电话准备。 KOVA 界面支持 27 种语言；兼容性和语言审查正在进行中。适合 13 岁及以上用户，具体取决于商店和当地要求。 目前没有 iOS 版。 这里展示的是开发中的版本。手机版和手表版分别在 Google Play 进行封闭式 Alpha 测试，手表版尚未开放下载。",
     "aboutKicker": "什么是KOVA？",
     "aboutTitle": "日常财务记录。",
     "aboutCopy": "KOVA 是一款用于手动记录个人财务的 Android 应用。整理交易、账户和预算；如果收入不固定，还可选用 Premium 工具。",
@@ -153,14 +153,14 @@
     "followLaunch": "加入 Alpha 测试",
     "downloadApp": "在 Google Play 上获取",
     "launchChannel": "contact@kovacompass.app",
-    "workScreenNote": "虚构演示数据 · Pro · EN · USD · 2026-12-04",
+    "workScreenNote": "虚构演示数据 · Pro · EN · USD · 2026-12-27",
     "plansKicker": "计划首次发布",
     "plansTitle": "Free 和 Premium 功能",
     "plansCopy": "测试版可能存在错误，消费者权利不受影响。 分析需要足够的数据。税务工具仅支持指定国家和年份。不提供云同步。",
     "planFreeTitle": "KOVA Free",
     "planFreeCopy": "日常记录和控制您自己的数据。 在自愿授予 Android 通知权限后，KOVA 会在设备上识别部分付款。每条建议均由你自行检查并确认。",
     "planFreeOne": "账户、交易和类别",
-    "planFreeTwo": "预算 · 目标 · 定期付款 · 笔记 · 债务",
+    "planFreeTwo": "预算 · 目标 · 定期付款 · 笔记 · 债务 · KOVA Split",
     "planFreeThree": "加密、备份与数据导出 · 查看汇率，加入一个家庭群组",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "可选订阅提供高级本地工具。日常财务管理、您的记录和备份仍然免费。无需 KOVA 账号。",
@@ -178,11 +178,11 @@
     "faqDataA": "<p>你可以从一开始就记录支出和预算。基本报表需要至少 3 个不同日期的 5 笔交易。</p><ul><li>可变支出估算：至少观察 7 天，并在最近 3 个月内有 2 笔支出。这只是一个计算组成部分的门槛，并非整个 Premium 的门槛。</li><li>高级报表：至少 60 天历史、75 笔交易、20 个有交易的日期，以及至少 1 个预算或目标。以上条件必须全部满足。</li><li>预测：至少 90 天历史、分布于 3 个不同月份的 100 笔交易，以及固定收入或定期付款（已记录或已识别）。以上条件必须全部满足。</li></ul><p>购买 Premium 不能替代所需的历史记录。系统依据个人资料中的记录，包括正确导入的数据；仅安装日期并不够。预测仍然是估算。</p>",
     "storyGoalTitle": "收入目标",
     "storyGoalCopy": "设定收入目标，跟踪选定期间的收入。这是一项独立功能，支出不会增加目标进度。",
-    "storyDemo": "虚构演示数据 · 开发版本 · EN · USD · 2026-12-04",
+    "storyDemo": "虚构演示数据 · 开发版本 · EN · USD · 2026-12-27",
     "storyMotion": "滚动动画",
     "betaVersionLabel": "开发版本",
-    "featurePaymentSuggestions": "付款建议",
-    "featurePaymentSuggestionsCopy": "在自愿授予 Android 通知权限后，KOVA 会在设备上识别部分付款。每条建议均由你自行检查并确认。",
+    "featurePaymentSuggestions": "定期付款",
+    "featurePaymentSuggestionsCopy": "查看房租、账单和订阅费的到期日与付款记录。KOVA 不会转账或收款。",
     "featureAccounts": "账户",
     "featureAccountsCopy": "管理账户、余额和账户可见性。可以独立于余额记录纸币和硬币的数量。",
     "galleryHistoricalNote": "预览仅展示部分界面，无法输入或保存数据。",
@@ -192,7 +192,7 @@
     "wearOverview": "在圆形界面中央查看余额，周围显示各类别占比。也能查看手机上设定的目标进度和支出限额使用情况。",
     "wearActions": "在手表上输入支出或收入，手机会确认是否保存成功。还可以勾选购物清单和待办事项；Premium 用户还可记录上下班时间。 在已配对的手表上，你也可以查看家庭共享的余额、目标和清单。家庭页面仅供查看，不能编辑。",
     "wearAppearance": "可以沿用手机的渐变色，也可以单独为手表选两种颜色。浅色和深色模式由 Wear OS 控制。",
-    "wearAvailability": "这里展示的是开发中的版本。Google Play 封闭测试仅面向手机，手表版尚未开放下载。",
+    "wearAvailability": "这里展示的是开发中的版本。手机版和手表版分别在 Google Play 进行封闭式 Alpha 测试，手表版尚未开放下载。",
     "wearMoreScreens": "显示更多",
     "wearShotAccounts": "选择账户",
     "wearShotActive": "工作中",
@@ -221,7 +221,7 @@
     "videoAction": "观看视频",
     "featurePreviewHint": "将鼠标悬停在功能上或选择该功能，即可查看其界面和说明。",
     "featurePreviewNote": "虚构演示数据",
-    "featurePaymentPreviewNote": "付款建议示例界面 · 虚构数据 · EN · USD",
+    "featurePaymentPreviewNote": "虚构演示数据 · EN · USD",
     "videoUnavailable": "目前无法直接在此网站播放视频。你可以在 YouTube 上观看。"
   },
   "slides": [
@@ -334,7 +334,7 @@
         ],
         [
           "手腕上的 KOVA",
-          "这里展示的是开发中的版本。Google Play 封闭测试仅面向手机，手表版尚未开放下载。 在已配对的手表上，你也可以查看家庭共享的余额、目标和清单。家庭页面仅供查看，不能编辑。"
+          "这里展示的是开发中的版本。手机版和手表版分别在 Google Play 进行封闭式 Alpha 测试，手表版尚未开放下载。 在已配对的手表上，你也可以查看家庭共享的余额、目标和清单。家庭页面仅供查看，不能编辑。"
         ]
       ],
       "note": "KOVA Development为项目品牌。该应用程序尚未公开发布；测试结果并不等于公开销售的批准。",
@@ -385,7 +385,7 @@
         ],
         [
           "手腕上的 KOVA",
-          "在圆形界面中央查看余额，周围显示各类别占比。也能查看手机上设定的目标进度和支出限额使用情况。 这里展示的是开发中的版本。Google Play 封闭测试仅面向手机，手表版尚未开放下载。"
+          "在圆形界面中央查看余额，周围显示各类别占比。也能查看手机上设定的目标进度和支出限额使用情况。 这里展示的是开发中的版本。手机版和手表版分别在 Google Play 进行封闭式 Alpha 测试，手表版尚未开放下载。"
         ]
       ],
       "actions": [

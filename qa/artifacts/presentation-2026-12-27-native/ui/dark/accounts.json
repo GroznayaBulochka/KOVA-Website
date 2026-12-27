@@ -1,0 +1,332 @@
+[
+ {
+  "label": "daily-gallery-viewport",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "Back",
+  "action": true,
+  "bounds": [
+   36,
+   54,
+   144,
+   162
+  ]
+ },
+ {
+  "label": "Accounts",
+  "action": false,
+  "bounds": [
+   162,
+   59,
+   918,
+   112
+  ]
+ },
+ {
+  "label": "Manage accounts and balances",
+  "action": false,
+  "bounds": [
+   162,
+   121,
+   918,
+   158
+  ]
+ },
+ {
+  "label": "Help",
+  "action": true,
+  "bounds": [
+   936,
+   54,
+   1044,
+   162
+  ]
+ },
+ {
+  "label": "accounts-tab-ALL | All  (3)",
+  "action": true,
+  "bounds": [
+   36,
+   180,
+   360,
+   288
+  ]
+ },
+ {
+  "label": "accounts-tab-PERSONAL | Personal  (3)",
+  "action": true,
+  "bounds": [
+   378,
+   180,
+   702,
+   288
+  ]
+ },
+ {
+  "label": "accounts-tab-ARCHIVED | Archived  (0)",
+  "action": true,
+  "bounds": [
+   720,
+   180,
+   1044,
+   288
+  ]
+ },
+ {
+  "label": "accounts-search-container",
+  "action": false,
+  "bounds": [
+   36,
+   324,
+   918,
+   432
+  ]
+ },
+ {
+  "label": "accounts-search | Search accounts or currencies… | Search accounts or currencies…",
+  "action": true,
+  "bounds": [
+   135,
+   324,
+   882,
+   432
+  ]
+ },
+ {
+  "label": "accounts-filters | Filters",
+  "action": true,
+  "bounds": [
+   936,
+   324,
+   1044,
+   432
+  ]
+ },
+ {
+  "label": "accounts-overview",
+  "action": false,
+  "bounds": [
+   36,
+   468,
+   1044,
+   874
+  ]
+ },
+ {
+  "label": "accounts-balance-info | Total balance",
+  "action": true,
+  "bounds": [
+   72,
+   504,
+   634,
+   612
+  ]
+ },
+ {
+  "label": "currency-field | Currency",
+  "action": true,
+  "bounds": [
+   652,
+   504,
+   918,
+   612
+  ]
+ },
+ {
+  "label": "accounts-total-balance",
+  "action": false,
+  "bounds": [
+   72,
+   630,
+   1008,
+   712
+  ]
+ },
+ {
+  "label": "accounts-money-value",
+  "action": false,
+  "bounds": [
+   72,
+   630,
+   1008,
+   712
+  ]
+ },
+ {
+  "label": "$19,766.79",
+  "action": false,
+  "bounds": [
+   72,
+   630,
+   1008,
+   712
+  ]
+ },
+ {
+  "label": "Accounts: 3 · Currencies: 1",
+  "action": false,
+  "bounds": [
+   72,
+   762,
+   803,
+   807
+  ]
+ },
+ {
+  "label": "accounts-chart | View chart",
+  "action": true,
+  "bounds": [
+   821,
+   730,
+   1008,
+   838
+  ]
+ },
+ {
+  "label": "Your accounts",
+  "action": false,
+  "bounds": [
+   36,
+   910,
+   937,
+   955
+  ]
+ },
+ {
+  "label": "Total: 3",
+  "action": false,
+  "bounds": [
+   937,
+   910,
+   1044,
+   955
+  ]
+ },
+ {
+  "label": "account-row-everyday | Included in total balance Included in statistics | Everyday checking Personal · USD $17,191.70",
+  "action": true,
+  "bounds": [
+   36,
+   991,
+   1044,
+   1158
+  ]
+ },
+ {
+  "label": "account-row-rainy-day | Included in total balance Included in statistics | Rainy day savings Personal · USD $2,375.00",
+  "action": true,
+  "bounds": [
+   36,
+   1176,
+   1044,
+   1343
+  ]
+ },
+ {
+  "label": "account-row-pocket | Included in total balance Included in statistics | Pocket cash Personal · USD $200.09",
+  "action": true,
+  "bounds": [
+   36,
+   1361,
+   1044,
+   1528
+  ]
+ },
+ {
+  "label": "Actions",
+  "action": false,
+  "bounds": [
+   36,
+   1597,
+   152,
+   1640
+  ]
+ },
+ {
+  "label": "accounts-actions-info | View Details",
+  "action": true,
+  "bounds": [
+   152,
+   1564,
+   260,
+   1672
+  ]
+ },
+ {
+  "label": "accounts-create | Create account",
+  "action": true,
+  "bounds": [
+   36,
+   1681,
+   531,
+   1807
+  ]
+ },
+ {
+  "label": "accounts-transfer | Record a transfer",
+  "action": true,
+  "bounds": [
+   549,
+   1681,
+   1044,
+   1807
+  ]
+ },
+ {
+  "label": "kova_bottom_navigation",
+  "action": false,
+  "bounds": [
+   0,
+   2220,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "Home | Home",
+  "action": true,
+  "bounds": [
+   54,
+   2256,
+   297,
+   2364
+  ]
+ },
+ {
+  "label": "Notes | Notes",
+  "action": true,
+  "bounds": [
+   297,
+   2256,
+   540,
+   2364
+  ]
+ },
+ {
+  "label": "Scan | Scan",
+  "action": true,
+  "bounds": [
+   540,
+   2256,
+   783,
+   2364
+  ]
+ },
+ {
+  "label": "More | More",
+  "action": true,
+  "bounds": [
+   783,
+   2256,
+   1026,
+   2364
+  ]
+ }
+]

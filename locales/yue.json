@@ -64,7 +64,7 @@
     "screenFeatures": "淺色主題",
     "screenFeaturesCopy": "同一個數據，唔同嘅外觀",
     "screenWork": "本地筆記",
-    "screenWorkCopy": "虛構示範數據 · EN · USD · 2026-12-04",
+    "screenWorkCopy": "虛構示範數據 · EN · USD · 2026-12-27",
     "securityKicker": "私隱",
     "securityTitle": "財務數據保留喺你嘅裝置。",
     "securityCopy": "預設會將記錄儲存喺本機。你可以揀同其他裝置或者家庭成員共享啲咩。 Google Play 核實購買狀態之後，你可以離線用 Pro 最長 48 個鐘。重新啟動手機或者改動系統時間之後，可能要再核實。你仍然可以查閱記錄同使用基本工具。",
@@ -135,7 +135,7 @@
     "faqOcrQ": "收據掃描係咪可以離線運作？",
     "faqOcrA": "OCR 使用同應用程式捆綁嘅模型。影張相，或者透過 Android 挑選器喺你嘅相簿入面揀一張。識別可能會錯 — 喺儲蓄之前檢查金額、貨幣同日期。拒絕相機存取唔會阻止檔案選擇。 Pro: 已儲存資料仍可存取。喺呢個模組進行新操作需要 Premium。備份同匯出仍然免費。",
     "faqDeviceQ": "KOVA 係針對邊啲裝置同受眾？",
-    "faqDeviceA": "KOVA 正為運行 Android 7.0或更高版本嘅 Android 手機做準備。 KOVA 介面支援 27 種語言；兼容性同語言審查仲進行緊。適合年滿 13 歲嘅用戶，視乎店舖同當地嘅要求而定。 暫時冇 iOS 版。 呢度展示嘅係開發中版本。Google Play 封閉測試只限手機，手錶版未開放下載。",
+    "faqDeviceA": "KOVA 正為運行 Android 7.0或更高版本嘅 Android 手機做準備。 KOVA 介面支援 27 種語言；兼容性同語言審查仲進行緊。適合年滿 13 歲嘅用戶，視乎店舖同當地嘅要求而定。 暫時冇 iOS 版。 呢度展示嘅係開發中版本。手機版同手錶版喺 Google Play 分別進行封閉式 Alpha 測試，手錶版未開放下載。",
     "aboutKicker": "咩係 KOVA ？",
     "aboutTitle": "日常財務記錄。",
     "aboutCopy": "KOVA 係一個用嚟手動記錄個人財務嘅 Android 應用程式。整理交易、帳戶同預算；收入唔固定嘅話，仲可以選用 Premium 工具。",
@@ -153,14 +153,14 @@
     "followLaunch": "加入 Alpha 測試",
     "downloadApp": "喺 Google Play 上面攞到",
     "launchChannel": "contact@kovacompass.app",
-    "workScreenNote": "虛構示範數據 · Pro · EN · USD · 2026-12-04",
+    "workScreenNote": "虛構示範數據 · Pro · EN · USD · 2026-12-27",
     "plansKicker": "計劃咗第一個發佈",
     "plansTitle": "Free 同 Premium 功能",
     "plansCopy": "測試版可能有錯誤，消費者權利不受影響。 分析需要足夠數據。稅務工具只支援指定國家同年份。冇雲端同步。",
     "planFreeTitle": "KOVA Free",
     "planFreeCopy": "每日記錄同控制你自己嘅數據。 自願授予 Android 通知權限後，KOVA 會喺裝置上辨識部分付款。每項建議由你自己檢查同確認。",
     "planFreeOne": "帳戶、交易同類別",
-    "planFreeTwo": "預算 · 目標 · 定期付款 · 筆記 · 債務",
+    "planFreeTwo": "預算 · 目標 · 定期付款 · 筆記 · 債務 · KOVA Split",
     "planFreeThree": "加密、備份同數據匯出 · 查匯率同加入一個家庭群組",
     "planPremiumTitle": "KOVA Premium",
     "planPremiumCopy": "可選擇訂閱高級本地工具。日常財務、你嘅記錄同備份都係免費嘅。唔需要 KOVA 戶口。",
@@ -178,11 +178,11 @@
     "faqDataA": "<p>你一開始就可以記錄開支同預算。基本報表需要最少 3 個唔同日子嘅 5 筆交易。</p><ul><li>浮動開支估算：最少觀察 7 日，同埋最近 3 個月有 2 筆開支。呢個只係一個計算部分嘅門檻，唔係成個 Premium 嘅門檻。</li><li>進階報表：最少 60 日歷史、75 筆交易、20 個有交易嘅日子，同埋最少 1 個預算或目標。全部條件都要符合。</li><li>預測：最少 90 日歷史、分佈喺 3 個唔同月份嘅 100 筆交易，同埋固定收入或定期付款（已記錄或偵測到）。全部條件都要符合。</li></ul><p>買 Premium 唔能夠代替所需歷史。系統會計入個人檔案嘅記錄，包括正確匯入嘅數據；淨係安裝日期唔夠。預測始終係估算。</p>",
     "storyGoalTitle": "收入目標",
     "storyGoalCopy": "設定收入目標，追蹤所選期間嘅收入。呢個係獨立功能，開支唔會增加目標進度。",
-    "storyDemo": "虛構示範數據 · 開發版本 · EN · USD · 2026-12-04",
+    "storyDemo": "虛構示範數據 · 開發版本 · EN · USD · 2026-12-27",
     "storyMotion": "捲動畫面動畫",
     "betaVersionLabel": "開發版本",
-    "featurePaymentSuggestions": "付款建議",
-    "featurePaymentSuggestionsCopy": "自願授予 Android 通知權限後，KOVA 會喺裝置上辨識部分付款。每項建議由你自己檢查同確認。",
+    "featurePaymentSuggestions": "定期付款",
+    "featurePaymentSuggestionsCopy": "查看租金、帳單同訂閱費嘅到期日同付款記錄。KOVA 唔會轉帳或者收錢。",
     "featureAccounts": "戶口",
     "featureAccountsCopy": "管理帳戶、結餘同帳戶顯示。可以獨立於結餘記錄紙幣同硬幣嘅數量。",
     "galleryHistoricalNote": "預覽只展示部分畫面，唔可以輸入或者儲存數據。",
@@ -192,7 +192,7 @@
     "wearOverview": "錶面中間顯示結餘，周圍顯示每個類別佔幾多。你亦可以睇到手機上設定嘅目標進度同開支限額用咗幾多。",
     "wearActions": "喺手錶輸入開支或者收入，由手機確認記錄係咪已經儲存。買咗嘅嘢同做完嘅工作都可以剔走；用 Premium 仲可以記低幾時開工同收工。 你亦可以喺已配對嘅手錶睇到家庭共享嘅結餘、目標同清單。家庭頁面只供查閱，唔可以編輯。",
     "wearAppearance": "可以跟手機嘅漸變色，或者另外揀兩隻色畀手錶。光暗模式就跟 Wear OS 設定。",
-    "wearAvailability": "呢度展示嘅係開發中版本。Google Play 封閉測試只限手機，手錶版未開放下載。",
+    "wearAvailability": "呢度展示嘅係開發中版本。手機版同手錶版喺 Google Play 分別進行封閉式 Alpha 測試，手錶版未開放下載。",
     "wearMoreScreens": "顯示更多",
     "wearShotAccounts": "揀戶口",
     "wearShotActive": "正常運作緊",
@@ -221,7 +221,7 @@
     "videoAction": "睇影片",
     "featurePreviewHint": "將滑鼠移到功能上或者揀選功能，就可以睇到相關畫面同介紹。",
     "featurePreviewNote": "虛構示範數據",
-    "featurePaymentPreviewNote": "付款建議示範畫面 · 虛構數據 · EN · USD",
+    "featurePaymentPreviewNote": "虛構示範數據 · EN · USD",
     "videoUnavailable": "目前未可以直接喺呢個網站播放影片。你可以去 YouTube 觀看。"
   },
   "slides": [
@@ -334,7 +334,7 @@
         ],
         [
           "手腕上嘅 KOVA",
-          "呢度展示嘅係開發中版本。Google Play 封閉測試只限手機，手錶版未開放下載。 你亦可以喺已配對嘅手錶睇到家庭共享嘅結餘、目標同清單。家庭頁面只供查閱，唔可以編輯。"
+          "呢度展示嘅係開發中版本。手機版同手錶版喺 Google Play 分別進行封閉式 Alpha 測試，手錶版未開放下載。 你亦可以喺已配對嘅手錶睇到家庭共享嘅結餘、目標同清單。家庭頁面只供查閱，唔可以編輯。"
         ]
       ],
       "note": "KOVA Development 為項目品牌。呢個應用程式仲未公開；測試結果唔等於公開銷售批准。",
@@ -385,7 +385,7 @@
         ],
         [
           "手腕上嘅 KOVA",
-          "錶面中間顯示結餘，周圍顯示每個類別佔幾多。你亦可以睇到手機上設定嘅目標進度同開支限額用咗幾多。 呢度展示嘅係開發中版本。Google Play 封閉測試只限手機，手錶版未開放下載。"
+          "錶面中間顯示結餘，周圍顯示每個類別佔幾多。你亦可以睇到手機上設定嘅目標進度同開支限額用咗幾多。 呢度展示嘅係開發中版本。手機版同手錶版喺 Google Play 分別進行封閉式 Alpha 測試，手錶版未開放下載。"
         ]
       ],
       "actions": [

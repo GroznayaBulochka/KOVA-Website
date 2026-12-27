@@ -13,7 +13,8 @@ const legacyPresentation = 'qa/artifacts/presentation-2026-12-02-native/provenan
 const release = await json('release-config.json');
 assert.match(release.presentationEvidence, /^qa\/artifacts\/[\w-]+\/provenance\.json$/);
 const proof = await json(release.presentationEvidence);
-const coherent = proof.schema === 'coherent-device-gallery-v1';
+const compose = proof.schema === 'compose-gallery-v1';
+const coherent = compose || proof.schema === 'coherent-device-gallery-v1';
 if (!coherent) assert.equal(release.presentationEvidence, legacyPresentation, 'Unknown provenance schema');
 const base = coherent ? path.dirname(release.presentationEvidence) : historical;
 const dist = await json('dist/build-manifest.json');
@@ -65,8 +66,34 @@ if (coherent) {
   assert.ok(faceRules.some(([_,rule,body]) => rule.includes(':not([data-theme])') && body.includes('home-light.webp')),
     'System mode can flip the watch even without JS');
   const tabletPicture = html.match(/<a\b[^>]*\bclass="[^"]*\bhero-tablet\b[^"]*"[^>]*>[\s\S]*?<\/a>/)?.[0];
-  assert.match(tabletPicture || '', /<source\b[^>]*media="\(prefers-color-scheme:\s*dark\)"[^>]*srcset="assets\/tablet\/home-light\.webp/);
-  assert.match(tabletPicture || '', /<img\b[^>]*src="assets\/tablet\/home-dark\.webp/);
+  assert.match(tabletPicture || '', /<source\b[^>]*media="\(prefers-color-scheme:\s*dark\)"[^>]*srcset="assets\/preview\/tablet\/home-light\.webp/);
+  assert.match(tabletPicture || '', /<img\b[^>]*src="assets\/preview\/tablet\/home-dark\.webp/);
+  if(compose){
+    assert.equal(proof.wearEvidence,'ROBOLECTRIC_NATIVE_COMPOSE');
+    const projection=await json(base+'/wear/projection.json');
+    assert.equal(projection.home.balanceMinor,proof.projection.balanceMinor);
+    assert.equal(projection.home.currency,proof.runtime.currency);
+    assert.equal(projection.home.asOf,proof.fixture.asOf);
+    const all=[...companions.filter(p=>p.device==='wear'),...proof.watchScreens];
+    assert.deepEqual(all.map(s=>s.id+'-'+s.theme).sort(),[...watchViews,'home'].flatMap(id=>themes.map(t=>id+'-'+t)).sort());
+    assert.equal(new Set(all.map(s=>s.sourceSha256)).size,all.length);
+    for(const s of all){
+      assert.equal(s.device,'wear');
+      assert.equal(s.source,base+'/wear/'+s.theme+'/'+s.id+'.png');
+      assert.equal(s.uiEvidence,s.source.replace('.png','.txt'));
+      assert.equal(s.asset,'assets/wear/'+s.id+'-'+s.theme+'.webp');
+      const [raw,webp,out,tree]=await Promise.all([read(s.source),read(s.asset),read('dist/'+s.asset),read(s.uiEvidence)]);
+      assert.equal(sha256(raw),s.sourceSha256);
+      assert.equal(sha256(tree),s.uiSha256);
+      assert.ok(tree.toString().includes('wear-viewport'));
+      assert.deepEqual(pngSize(raw),[384,384]);
+      assert.deepEqual(losslessWebpSize(webp),pngSize(raw));
+      assert.equal(sha256(webp),s.sha256);
+      assert.equal(sha256(out),s.sha256);
+      assert.equal(shipped.get(s.asset),s.sha256);
+      assert.ok(html.includes(s.asset+'?v='+dist.version));
+    }
+  } else {
   const native = base + '/wear/native/';
   const capture = await json(native + 'capture.json');
   assert.equal(capture.package, 'com.kova.budget.wearqa');
@@ -131,6 +158,7 @@ if (coherent) {
     assert.equal(shipped.get(s.asset),s.sha256);
     assert.ok(html.includes(s.asset+'?v='+dist.version),'Reachable versioned Wear gallery capture: '+s.asset);
   }
+  }
 }
 for (const form of forms) {
   const shots = companions.filter(s => s.device === form);
@@ -141,7 +169,7 @@ for (const form of forms) {
   assert.deepEqual([...shipped.keys()].filter(k=>k.startsWith('assets/'+form+'/')).sort(),
     required.sort(), 'Only approved companion assets ship');
   for (const s of shots) {
-    assert.equal(s.source, [base,...(coherent?[form]:[]),s.theme+'.png'].join('/'));
+    assert.equal(s.source,compose&&form==='wear'?base+'/wear/'+s.theme+'/home.png':[base,...(coherent?[form]:[]),s.theme+'.png'].join('/'));
     assert.equal(s.asset, 'assets/'+form+'/home-'+s.theme+'.webp');
     assert.ok(Number.isInteger(s.width) && s.width>0 && Number.isInteger(s.height) && s.height>0);
     assert.ok(form === 'wear' ? s.width === s.height : s.width > s.height, 'Companion form factor');
@@ -152,9 +180,15 @@ for (const form of forms) {
     assert.deepEqual(losslessWebpSize(asset), pngSize(raw));
     assert.equal(sha256(output), s.sha256);
     assert.equal(shipped.get(s.asset), s.sha256, 'Manifest pin: '+s.asset);
-    assert.ok((form==='wear'?css:html).includes(s.asset+'?v='+dist.version), 'UI references built '+s.asset);
+    const preview=s.asset.replace('/'+form+'/','/preview/'+form+'/');
+    assert.ok((form==='wear'?css:html).includes(preview+'?v='+dist.version), 'UI references fitted '+preview);
+    assert.ok(html.includes(s.asset+'?v='+dist.version),'Zoom links to full size '+s.asset);
+    const pin=proof.heroPreviews.find(p=>p.asset===preview);
+    assert.equal(pin.sourceSha256,s.sha256);
+    assert.equal(sha256(await read('dist/'+preview)),pin.sha256);
+    assert.ok(pin.size<asset.length,'Hero uses a smaller image');
     if(form==='tablet'){
-      assert.equal(s.uiEvidence, base+'/tablet/'+s.theme+'.xml');
+      assert.equal(s.uiEvidence, base+'/tablet/'+s.theme+(compose?'.json':'.xml'));
       assert.equal(sha256(await read(s.uiEvidence)),s.uiSha256,'Tablet screenshot has genuine native UI evidence');
     }
   }

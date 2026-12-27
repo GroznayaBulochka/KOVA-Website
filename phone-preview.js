@@ -15,11 +15,10 @@
   const screens=()=>{
     const {language,copy,slides}=content();
     return [...slides.map((s,i)=>({id:baseIds[i],title:s.title[language],caption:s.caption[language],image:s.image,icon:icons[i],...data.overrides?.[baseIds[i]]})),
-      {id:'work',title:copy.featureWork,caption:copy.featureWorkCopy,image:'assets/screenshots/current-20261204-dark-work.png',icon:'briefcase',...data.overrides?.work},
+      {id:'work',title:copy.featureWork,caption:copy.featureWorkCopy,image:'assets/screenshots/current-20261227-dark-work-profile.png',icon:'briefcase',...data.overrides?.work},
       ...data.screens.map(s=>({...s,title:ui()[s.titleKey]+(s.titleSuffixKey?' — '+ui()[s.titleSuffixKey]:''),caption:s.captionCopyKey?copy[s.captionCopyKey]:s.captionKey?ui()[s.captionKey]:copy.featureGoalsCopy})),
       {id:'more',title:ui().more,caption:ui().more_subtitle,icon:'workspace',...data.overrides?.more}];
   };
-  const imageUrl=screen=>asset('assets/screenshots/thumbs/'+new URL(capture(screen.image),location.href).pathname.split('/').pop().replace('.png','-720.webp'));
   let current='home',history=[],revision=0,ready=false,pending=null;
   host.innerHTML=`<div class="phone-preview-info"><p class="phone-preview-label"></p><h3 data-phone-title></h3><p data-phone-caption></p><p class="phone-preview-instruction"></p><div class="phone-shortcuts"><button type="button" data-phone-shortcut="back">${svg('chevron-left')}<span></span></button><button type="button" data-phone-shortcut="home">${svg('home')}<span></span></button><button type="button" data-phone-shortcut="more">${svg('workspace')}<span></span></button></div></div><div class="phone-preview-device"><div class="demo-phone"><div class="phone-display" role="group" tabindex="-1"><img data-phone-image width="1080" height="2400" alt=""><div class="phone-hotspots"></div><section class="phone-screen-menu" hidden><header class="phone-menu-heading"><button type="button" data-phone-back>${svg('chevron-left')}</button><img src="${asset('assets/logo.svg')}" alt="KOVA" width="28" height="28"><span>KOVA</span></header><div class="phone-menu-scroll"><h4></h4><p></p><nav class="phone-screen-list"></nav></div><nav class="phone-bottom-nav"><button type="button" data-phone-home>${svg('home')}<span></span></button><button type="button" data-phone-notes>${svg('file')}<span></span></button><button type="button" data-phone-more aria-current="page">${svg('workspace')}<span></span></button></nav></section></div></div><a class="phone-original" data-phone-original href="#" hidden></a><p class="phone-preview-status" aria-live="polite" aria-atomic="true"></p></div>`;
   // A web-only screen selector gives access to all captured views, including
@@ -28,6 +27,34 @@
   const stage=host.querySelector('.phone-display'),image=host.querySelector('[data-phone-image]'),hotspots=host.querySelector('.phone-hotspots'),menu=host.querySelector('.phone-screen-menu'),catalog=host.querySelector('.phone-screen-list'),status=host.querySelector('.phone-preview-status');
   const screenPicker=host.querySelector('.phone-catalog'),screenPickerList=host.querySelector('.phone-catalog-list');
   const menuPart=host.querySelector('[data-phone-menu-part]');
+  const thumbnail=(screen,width)=>asset('assets/screenshots/thumbs/'+new URL(capture(screen.image),location.href).pathname.split('/').pop().replace('.png','-'+width+'.webp'));
+  // The host starts hidden, so the first frame has no measured width. Reuse
+  // the hero's actual candidate only if its version, theme and screen match.
+  let near=!window.IntersectionObserver;
+  const needsLarge=()=>(stage.clientWidth||354)*(window.devicePixelRatio||2)>360;
+  function imageUrl(screen){
+    if(!near&&screen.id==='home'){
+      const hero=document.querySelector('.hero-device img')?.currentSrc;
+      if(hero&&[360,720].some(w=>new URL(thumbnail(screen,w),location.href).href===hero))return hero;
+    }
+    return thumbnail(screen,needsLarge()?720:360);
+  }
+  // Upgrade in place as the simulator approaches. A resolution change must
+  // not rebuild hotspots, move focus, or commit a new navigation entry.
+  async function sharpen(){
+    if(!near||!ready||pending||image.hidden||!needsLarge()||!image.src.includes('-360.webp'))return;
+    const ticket=revision,larger=new Image();
+    larger.src=image.src.replace('-360.webp','-720.webp');
+    try{await larger.decode();}catch{return;} // The smaller frame remains usable offline.
+    if(ticket===revision)image.src=larger.src;
+  }
+  if(window.IntersectionObserver){
+    new IntersectionObserver(([entry])=>{
+      near=entry.isIntersecting;
+      if(near)sharpen();
+    },{rootMargin:'320px 0px'}).observe(stage);
+  }
+  if(window.ResizeObserver)new ResizeObserver(sharpen).observe(stage);
   function hit(target,bounds,label){
     if(target!=='back'&&!ids.includes(target))return;
     const button=document.createElement('button');button.type='button';button.className='phone-hotspot';
@@ -133,6 +160,7 @@
     current=id;if(preload){image.setAttribute('width',String(screen.width||1080));image.setAttribute('height',String(screen.height||2400));image.src=preload.src;}
     renderText();stage.removeAttribute('aria-busy');
     host.hidden=false;document.getElementById('all-screens').hidden=true;ready=true;
+    sharpen();
     if(focus){
       stage.focus({preventScroll:true});
       const bounds=stage.getBoundingClientRect();

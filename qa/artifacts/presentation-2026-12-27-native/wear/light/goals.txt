@@ -1,0 +1,51 @@
+Printing with useUnmergedTree = 'false'
+Node #860 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+ |-Node #861 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'wear-viewport'
+   Shape = 'RectangleShape'
+    |-Node #942 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+      Shape = 'RectangleShape'
+       |-Node #943 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+         Shape = 'RectangleShape'
+          |-Node #945 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'watch_goals_screen'
+             |-Node #947 at (l=0.0, t=-19.0, r=384.0, b=403.0)px
+               CollectionInfo = 'CollectionInfo(rowCount=4, columnCount=1)'
+               Focused = 'true'
+               IsTraversalGroup = 'true'
+               Shape = 'RectangleShape'
+               VerticalScrollAxisRange = 'ScrollAxisRange(value=0.0, maxValue=100.0, reverseScrolling=false)'
+               Actions = [GetScrollViewportLength, IndexForKey, RequestFocus, ScrollBy, ScrollByOffset, ScrollToIndex]
+                |-Node #949 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+                |  |-Node #950 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'watch_goal_goal-gallery-groceries'
+                |     |-Node #951 at (l=46.0, t=48.0, r=338.0, b=83.0)px
+                |     | Text = '[Goals & limits]'
+                |     | [Heading]
+                |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |     |-Node #952 at (l=35.0, t=83.0, r=350.0, b=179.0)px, Tag: 'watch_goals_selector'
+                |     | Focused = 'false'
+                |     | Role = 'Button'
+                |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 17.0.dp), topEnd = CornerSize(size = 17.0.dp), bottomEnd = CornerSize(size = 17.0.dp), bottomStart = CornerSize(size = 17.0.dp))'
+                |     | Text = '[Groceries, Expense limit]'
+                |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, OnClick, RequestFocus, SetTextSubstitution, ShowTextSubstitution]
+                |     | MergeDescendants = 'true'
+                |     |-Node #960 at (l=42.0, t=179.0, r=342.0, b=237.0)px
+                |     | Text = '[64%, used]'
+                |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |     | MergeDescendants = 'true'
+                |     |-Node #964 at (l=73.0, t=243.0, r=311.0, b=251.0)px
+                |     | Shape = 'RoundedCornerShape(topStart = CornerSize(size = 50.0%), topEnd = CornerSize(size = 50.0%), bottomEnd = CornerSize(size = 50.0%), bottomStart = CornerSize(size = 50.0%))'
+                |     |-Node #966 at (l=67.0, t=261.0, r=317.0, b=286.0)px
+                |     | Text = '[Spent, $302.12]'
+                |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |     | MergeDescendants = 'true'
+                |     |-Node #967 at (l=67.0, t=286.0, r=317.0, b=311.0)px
+                |     | Text = '[Limit, $470.00]'
+                |     | Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |     | MergeDescendants = 'true'
+                |     |-Node #968 at (l=67.0, t=311.0, r=317.0, b=336.0)px
+                |       Text = '[Left, $167.88]'
+                |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+                |       MergeDescendants = 'true'
+                |-Node #982 at (l=78.0, t=392.0, r=307.0, b=420.0)px
+                   |-Node #983 at (l=78.0, t=392.0, r=307.0, b=420.0)px
+                     Text = '[11/1/26 – 11/30/26]'
+                     Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]

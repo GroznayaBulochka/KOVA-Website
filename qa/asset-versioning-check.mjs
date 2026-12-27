@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {buildVersion,versionReferences,sha256} from '../scripts/asset-versioning.mjs';
 import {verifyDeployment,publicFramePolicy} from '../scripts/verify-deployment.mjs';
-import {verifyPublicAssetPins,featureCaptureEvidence,featureCaptureAssets,retiredFeatureCaptureAssets,verifyFeatureCapturePins,featureFixtureAsOf,verifyFeatureCaptureChronology} from '../scripts/release-data.mjs';
+import {verifyPublicAssetPins,featureCaptureEvidence,verifyGalleryFeatures,retiredFeatureCaptureAssets,verifyFeatureCapturePins,featureFixtureAsOf,verifyFeatureCaptureChronology} from '../scripts/release-data.mjs';
 const root=new URL('../dist/',import.meta.url);
 const sourceRoot=new URL('../',import.meta.url);
 const manifest=JSON.parse(await readFile(new URL('build-manifest.json',root),'utf8'));
@@ -53,16 +53,43 @@ const readSourceAsset=path=>readFile(new URL(path,sourceRoot));
 const releaseConfig=JSON.parse(await readSourceAsset('release-config.json'));
 const primaryGallery=JSON.parse(await readSourceAsset(releaseConfig.presentationEvidence));
 const formerFeatures=JSON.parse(await readSourceAsset('qa/artifacts/feature-preview-2026-12-04/payment-suggestions-provenance.json'));
-const disallowedSourceHashes=[...primaryGallery.screenshots,...(primaryGallery.alternates??[]),...formerFeatures.screenshots].map(pin=>pin.sha256);
+const originalGallery=JSON.parse(await readSourceAsset('qa/artifacts/presentation-2026-12-04-native/provenance.json'));
+const disallowedSourceHashes=[...originalGallery.screenshots,...originalGallery.alternates,...formerFeatures.screenshots].map(pin=>pin.sha256);
 await verifyFeatureCapturePins(featureProof,readSourceAsset,{disallowedSourceHashes});
-await verifyFeatureCapturePins(featureProof,path=>readFile(new URL(path,root)),{disallowedSourceHashes});
-checks+=2;
-check('Only the 48 reviewed feature previews are in public output',()=>{
- const published=manifest.files.filter(pin=>pin.path.startsWith('assets/features/')).map(pin=>pin.path).sort();
- assert.deepEqual(published,[...featureCaptureAssets].sort());
+const currentFeatures=await verifyGalleryFeatures(primaryGallery,readSourceAsset,releaseConfig);
+await verifyGalleryFeatures(primaryGallery,path=>readFile(new URL(path,root)),releaseConfig);
+checks+=3;
+check('The 48 feature images ship only once, as part of the current native gallery',()=>{
+ const published=manifest.files.map(pin=>pin.path);
+ assert.ok(!published.some(path=>path.startsWith('assets/features/')));
  assert.ok(retiredFeatureCaptureAssets.every(path=>!published.includes(path)));
- assert.ok(!manifest.files.some(pin=>pin.path===featureCaptureEvidence));
+ assert.ok(!published.includes(featureCaptureEvidence)&&!published.includes(releaseConfig.presentationEvidence));
+ const selected=[...currentFeatures.screenshots,...currentFeatures.derivatives];
+ assert.equal(selected.length,48);
+ for(const {asset} of selected)assert.equal(published.filter(path=>path===asset).length,1,asset);
 });
+for(const patch of [{privateData:true},{payments:1},{capturedAt:'2026-12-04'},{sourceCommit:'unverified'}]){
+ await assert.rejects(verifyGalleryFeatures({...primaryGallery,...patch},readSourceAsset,releaseConfig),/synthetic-only|verified capture/);checks++;
+}
+const [first,second]=currentFeatures.screenshots;
+const [thumb,otherThumb]=currentFeatures.derivatives;
+for(const [target,change,error] of [
+ [first,{edited:true},/unedited/],
+ [first,{theme:'invalid'},/unedited/],
+ [first,{id:second.id+'-wrong'},/unedited/],
+ [thumb,{width:240},/geometry\/hash/],
+ [thumb,{sourceSha256:second.sha256},/geometry\/hash/],
+ [thumb,{sha256:otherThumb.sha256},/Duplicate feature image/]
+]){
+ const modified={...primaryGallery};
+ for(const array of ['screenshots','alternates','derivatives'])modified[array]=primaryGallery[array].map(pin=>pin===target?{...pin,...change}:pin);
+ await assert.rejects(verifyGalleryFeatures(modified,readSourceAsset,releaseConfig),error);checks++;
+}
+await assert.rejects(verifyGalleryFeatures(primaryGallery,async path=>{
+ const bytes=await readSourceAsset(path);
+ if(path===first.asset)bytes[bytes.length-1]^=1;
+ return bytes;
+},releaseConfig),/SHA-256 pin mismatch/);checks++;
 for(const flag of ['actualDeviceNotificationsRead','userFinancialRecordsRead','userFinancialRecordsWritten']){
  const changed={...featureProof,[flag]:true};
  await assert.rejects(verifyFeatureCapturePins(changed,readSourceAsset),/isolated synthetic-only/);checks++;

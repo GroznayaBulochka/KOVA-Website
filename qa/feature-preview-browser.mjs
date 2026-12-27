@@ -6,6 +6,7 @@ import {resolve,join,extname} from 'node:path';
 import {homedir} from 'node:os';
 import {fileURLToPath} from 'node:url';
 import {createRequire} from 'node:module';
+import {galleryFeaturePaths,verifyGalleryFeatures} from '../scripts/release-data.mjs';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
 const read=name=>readFile(resolve(root,name));
@@ -19,14 +20,8 @@ assert.ok(csp,'Public CSP must be available');
 const manifest=JSON.parse(await read('dist/build-manifest.json'));
 const published=new Set(manifest.files.map(p=>p.path));
 const publishedHashes=new Map(manifest.files.map(p=>[p.path,p.sha256]));
-const provenance=JSON.parse(await read('qa/artifacts/feature-preview-2026-12-04/feature-captures-provenance.json'));
-assert.equal(provenance.schema,'native-feature-preview-v1');
-assert.equal(provenance.status,'PASS');
-assert.equal(provenance.data,'FICTIONAL_SYNTHETIC_ONLY');
-assert.equal(provenance.actualDeviceNotificationsRead,false);
-assert.equal(provenance.userFinancialRecordsRead,false);
-assert.equal(provenance.userFinancialRecordsWritten,false);
-assert.equal(provenance.paymentsExecuted,0);
+const config=JSON.parse(await read('release-config.json'));
+const provenance=await verifyGalleryFeatures(JSON.parse(await read(config.presentationEvidence)),read,config);
 assert.equal(provenance.screenshots.length,16);
 assert.equal(provenance.derivatives.length,32);
 const captured=new Map([...provenance.screenshots,...provenance.derivatives].map(p=>[p.asset,p]));
@@ -94,6 +89,12 @@ try {
         await body.waitFor({state:'visible'});
         const copy=body.locator(`[data-i18n="feature${names[id]}Copy"]`);
         assert.equal((await copy.innerText()).trim(),translations[lang][`feature${names[id]}Copy`],label+'/'+id+': localized concrete description');
+        if(scripts){
+          const jump=body.locator('a.feature-plans');
+          assert.equal((await jump.innerText()).trim(),translations[lang].plansTitle,label+'/'+id+': localized plan link');
+          assert.equal(await jump.getAttribute('href'),'#plans');
+          assert.ok(await body.locator('a[data-lightbox] .feature-zoom').isVisible(),label+'/'+id+': visible zoom affordance');
+        }
         const shot=body.locator('img:visible').first();
         await shot.waitFor({state:'visible'});
         await shot.scrollIntoViewIfNeeded();
@@ -106,7 +107,7 @@ try {
         assert.equal(url.origin,origin,label+'/'+id+': screenshot uses local assets');
         assert.ok(published.has(path),label+'/'+id+': screenshot included in public manifest: '+path);
         const expectedTheme=theme==='light'?'dark':'light'; // Intentional contrast with website theme.
-        assert.match(path,new RegExp(`^assets/features/(?:thumbs/)?current-20261204-${expectedTheme}-feature-${id}(?:-(?:360|720))?\\.(?:png|webp)$`),label+'/'+id+': feature-specific capture and actual theme variant');
+        assert.ok(galleryFeaturePaths(id,expectedTheme).includes(path),label+'/'+id+': matching screen and theme variant');
         const pin=captured.get(path);
         assert.ok(pin,label+'/'+id+': screenshot pinned to real synthetic-data capture: '+path);
         assert.equal(publishedHashes.get(path),pin.sha256,label+'/'+id+': published screenshot hash matches capture evidence');
@@ -184,33 +185,55 @@ try {
 
           // The feature-stage gallery follows exactly the selector order, not
           // the unrelated hero/story/phone/Wear image groups.
-          await opener.click();
+          await opener.locator('.feature-zoom').click();
           await p.waitForFunction(()=>document.querySelector('.lightbox')?.open&&document.querySelector('.lightbox img')?.complete&&document.querySelector('.lightbox img').naturalWidth>0);
           const overlay=p.locator('.lightbox');
           assert.equal((await overlay.locator('[data-lightbox-counter]').innerText()).trim(),'1 / 8');
-          assert.ok((await overlay.locator('img').getAttribute('src')).includes('-feature-expenses.png'));
-          await p.keyboard.press('ArrowRight');await p.waitForFunction(()=>document.querySelector('.lightbox img').src.includes('-feature-budgets.png'));
+          const expectedOriginal=id=>galleryFeaturePaths(id,theme==='light'?'dark':'light')[0];
+          const opened=id=>p.waitForFunction(asset=>new URL(document.querySelector('.lightbox img').src).pathname==='/'+asset,expectedOriginal(id));
+          await opened('expenses');
+          await p.keyboard.press('ArrowRight');await opened('budgets');
           assert.equal((await overlay.locator('[data-lightbox-counter]').innerText()).trim(),'2 / 8');
-          await p.keyboard.press('End');await p.waitForFunction(()=>document.querySelector('.lightbox img').src.includes('-feature-reports.png'));
+          await p.keyboard.press('End');await opened('reports');
           assert.equal((await overlay.locator('[data-lightbox-counter]').innerText()).trim(),'8 / 8');
           await p.keyboard.press('Escape');await p.waitForFunction(()=>!document.querySelector('.lightbox').open);
           assert.ok(await opener.evaluate(n=>document.activeElement===n),label+': lightbox Escape restores feature screenshot focus');
-          // The separate asset directory and naming must continue to work
-          // when a visitor manually changes site theme, not only on reload.
+          // Both zoom and preview must follow manual theme changes immediately.
           const picker=p.locator('.theme-picker'),manual=theme==='light'?'dark':'light';
           await picker.locator('summary').click();await picker.locator(`input[value="${manual}"]`).check();
           const manualCapture=manual==='light'?'dark':'light';
-          await p.waitForFunction(t=>{const n=document.querySelector('[data-feature-panel="expenses"] img');return n?.complete&&n.naturalWidth>0&&n.currentSrc.includes('-'+t+'-feature-expenses-');},manualCapture);
-          assert.ok((await opener.getAttribute('href')).includes(`-${manualCapture}-feature-expenses.png`),label+': full original link follows manual theme');
+          const assertExpenseCapture=async captureTheme=>{
+            const [original,...thumbs]=galleryFeaturePaths('expenses',captureTheme);
+            await p.waitForFunction(paths=>{
+              const n=document.querySelector('[data-feature-panel="expenses"] img');
+              return n?.complete&&n.naturalWidth>0&&paths.includes(new URL(n.currentSrc).pathname.slice(1));
+            },thumbs);
+            assert.equal(new URL(await opener.getAttribute('href'),origin).pathname,'/'+original,label+': original link follows '+captureTheme+' capture');
+          };
+          await assertExpenseCapture(manualCapture);
           await picker.locator('summary').click();await picker.locator('input[value="auto"]').check();
-          const initialCapture=theme==='light'?'dark':'light';
-          await p.waitForFunction(t=>{const n=document.querySelector('[data-feature-panel="expenses"] img');return n?.complete&&n.naturalWidth>0&&n.currentSrc.includes('-'+t+'-feature-expenses-');},initialCapture);
-          assert.ok((await opener.getAttribute('href')).includes(`-${initialCapture}-feature-expenses.png`),label+': auto theme restores matching original');
+          await assertExpenseCapture(theme==='light'?'dark':'light');
         }else if(lang==='ar'){
           await tab('reports').focus();await p.keyboard.press('Home');await selected('expenses');
           await p.keyboard.press('ArrowLeft');await selected('budgets');
           await p.keyboard.press('ArrowRight');await selected('expenses');
         }
+        if(touch){
+          const pager=stage.locator('.feature-pager');
+          const next=pager.getByRole('button',{name:translations[lang].next,exact:true});
+          const previous=pager.getByRole('button',{name:translations[lang].previous,exact:true});
+          await tab('reports').tap();
+          await next.tap();await selected('expenses');
+          assert.equal((await pager.getByRole('status').textContent()).trim(),translations[lang].featureExpenses);
+          await previous.focus();await p.keyboard.press('Enter');await selected('reports');
+          assert.ok(await previous.evaluate(button=>document.activeElement===button),label+': pager preserves keyboard focus');
+          await panel('reports').locator('.feature-zoom').tap();
+          await p.waitForFunction(()=>document.querySelector('.lightbox').open);
+          assert.equal((await p.locator('[data-lightbox-counter]').innerText()).trim(),'8 / 8');
+          await p.keyboard.press('Escape');
+          await panel('reports').locator('.feature-plans').tap();
+          await p.waitForURL('**#plans');
+        }else assert.ok(!await stage.locator('.feature-pager').isVisible(),label+': wide display keeps adjacent grid');
       }else{
         assert.equal(await tabList.isVisible(),false,label+': no enhanced tabs without JS');
         assert.equal(await stage.isVisible(),false,label+': no duplicate stage without JS');

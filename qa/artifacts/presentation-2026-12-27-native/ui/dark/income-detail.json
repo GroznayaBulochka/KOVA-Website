@@ -1,0 +1,392 @@
+[
+ {
+  "label": "daily-gallery-viewport",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "goals-list",
+  "action": false,
+  "bounds": [
+   0,
+   0,
+   1080,
+   2220
+  ]
+ },
+ {
+  "label": "goals-tracking-header",
+  "action": false,
+  "bounds": [
+   36,
+   36,
+   1044,
+   311
+  ]
+ },
+ {
+  "label": "Back",
+  "action": true,
+  "bounds": [
+   36,
+   54,
+   144,
+   162
+  ]
+ },
+ {
+  "label": "Goals & limits",
+  "action": false,
+  "bounds": [
+   162,
+   61,
+   918,
+   114
+  ]
+ },
+ {
+  "label": "Take control of your financial future",
+  "action": false,
+  "bounds": [
+   162,
+   123,
+   918,
+   155
+  ]
+ },
+ {
+  "label": "Help",
+  "action": true,
+  "bounds": [
+   936,
+   54,
+   1044,
+   162
+  ]
+ },
+ {
+  "label": "goals-tracking-tabs",
+  "action": false,
+  "bounds": [
+   36,
+   185,
+   1044,
+   293
+  ]
+ },
+ {
+  "label": "goal-type-EXPENSES | Expense limit Control spending",
+  "action": true,
+  "bounds": [
+   36,
+   185,
+   533,
+   293
+  ]
+ },
+ {
+  "label": "goal-type-INCOME | Income goal Grow your income",
+  "action": true,
+  "bounds": [
+   547,
+   185,
+   1044,
+   293
+  ]
+ },
+ {
+  "label": "Current goals",
+  "action": false,
+  "bounds": [
+   36,
+   358,
+   242,
+   401
+  ]
+ },
+ {
+  "label": "See all (2)",
+  "action": true,
+  "bounds": [
+   860,
+   325,
+   1044,
+   433
+  ]
+ },
+ {
+  "label": "goal-row-goal-gallery-freelance | Freelance income Income goal · Nov 1, 2026 – Nov 30, 2026 $380.00 \/ $550.00 69% Left: $170.00 Period ended",
+  "action": true,
+  "bounds": [
+   36,
+   447,
+   1044,
+   843
+  ]
+ },
+ {
+  "label": "goal-edit-goal-gallery-freelance | Edit: Freelance income",
+  "action": true,
+  "bounds": [
+   841,
+   474,
+   949,
+   582
+  ]
+ },
+ {
+  "label": "goal-panel-goal-gallery-freelance",
+  "action": false,
+  "bounds": [
+   36,
+   857,
+   1044,
+   1370
+  ]
+ },
+ {
+  "label": "goals-month-summary",
+  "action": false,
+  "bounds": [
+   36,
+   857,
+   1044,
+   1370
+  ]
+ },
+ {
+  "label": "goals-summary-details",
+  "action": false,
+  "bounds": [
+   63,
+   884,
+   889,
+   992
+  ]
+ },
+ {
+  "label": "Freelance income",
+  "action": false,
+  "bounds": [
+   63,
+   895,
+   355,
+   940
+  ]
+ },
+ {
+  "label": "Nov 1, 2026 – Nov 30, 2026",
+  "action": false,
+  "bounds": [
+   63,
+   945,
+   403,
+   981
+  ]
+ },
+ {
+  "label": "Custom",
+  "action": false,
+  "bounds": [
+   907,
+   920,
+   1017,
+   957
+  ]
+ },
+ {
+  "label": "goals-progress-ring | 69% of goal reached. Recorded: $380.00. Remaining: $170.00. | 69% $550.00",
+  "action": false,
+  "bounds": [
+   63,
+   1010,
+   288,
+   1235
+  ]
+ },
+ {
+  "label": "69% of goal reached",
+  "action": false,
+  "bounds": [
+   372,
+   1080,
+   644,
+   1119
+  ]
+ },
+ {
+  "label": "Period ended",
+  "action": false,
+  "bounds": [
+   320,
+   1134,
+   488,
+   1166
+  ]
+ },
+ {
+  "label": "Target",
+  "action": false,
+  "bounds": [
+   108,
+   1253,
+   188,
+   1289
+  ]
+ },
+ {
+  "label": "$550.00",
+  "action": false,
+  "bounds": [
+   63,
+   1298,
+   190,
+   1343
+  ]
+ },
+ {
+  "label": "Received",
+  "action": false,
+  "bounds": [
+   432,
+   1253,
+   544,
+   1289
+  ]
+ },
+ {
+  "label": "$380.00",
+  "action": false,
+  "bounds": [
+   387,
+   1298,
+   514,
+   1343
+  ]
+ },
+ {
+  "label": "Left",
+  "action": false,
+  "bounds": [
+   756,
+   1253,
+   807,
+   1289
+  ]
+ },
+ {
+  "label": "$170.00",
+  "action": false,
+  "bounds": [
+   711,
+   1298,
+   838,
+   1343
+  ]
+ },
+ {
+  "label": "goal-ledger-goal-gallery-freelance | Booked transactions",
+  "action": true,
+  "bounds": [
+   36,
+   1384,
+   1044,
+   1492
+  ]
+ },
+ {
+  "label": "goal-contribution-79 | Paper Lantern Press Income · Fri, 20 Nov 2026 +$380.00",
+  "action": true,
+  "bounds": [
+   36,
+   1506,
+   1044,
+   1653
+  ]
+ },
+ {
+  "label": "goal-row-goal-paycheck | Monthly paycheck Income goal · Nov 1, 2026 – Nov 30, 2026 $3,449.00 \/ $3,500.00 98% Period ended",
+  "action": true,
+  "bounds": [
+   36,
+   1667,
+   1044,
+   2006
+  ]
+ },
+ {
+  "label": "goal-edit-goal-paycheck | Edit: Monthly paycheck",
+  "action": true,
+  "bounds": [
+   841,
+   1694,
+   949,
+   1802
+  ]
+ },
+ {
+  "label": "goal-create-open | Add a limit",
+  "action": true,
+  "bounds": [
+   837,
+   1959,
+   1044,
+   2166
+  ]
+ },
+ {
+  "label": "kova_bottom_navigation",
+  "action": false,
+  "bounds": [
+   0,
+   2220,
+   1080,
+   2400
+  ]
+ },
+ {
+  "label": "Home | Home",
+  "action": true,
+  "bounds": [
+   54,
+   2256,
+   297,
+   2364
+  ]
+ },
+ {
+  "label": "Notes | Notes",
+  "action": true,
+  "bounds": [
+   297,
+   2256,
+   540,
+   2364
+  ]
+ },
+ {
+  "label": "Scan | Scan",
+  "action": true,
+  "bounds": [
+   540,
+   2256,
+   783,
+   2364
+  ]
+ },
+ {
+  "label": "More | More",
+  "action": true,
+  "bounds": [
+   783,
+   2256,
+   1026,
+   2364
+  ]
+ }
+]

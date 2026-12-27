@@ -1,0 +1,53 @@
+Printing with useUnmergedTree = 'false'
+Node #860 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+ |-Node #861 at (l=0.0, t=0.0, r=384.0, b=384.0)px, Tag: 'wear-viewport'
+   Shape = 'RectangleShape'
+    |-Node #1558 at (l=0.0, t=0.0, r=384.0, b=384.0)px
+      Shape = 'RectangleShape'
+       |-Node #1563 at (l=0.0, t=-19.0, r=384.0, b=403.0)px
+         CollectionInfo = 'CollectionInfo(rowCount=16, columnCount=1)'
+         Focused = 'true'
+         IsTraversalGroup = 'true'
+         Shape = 'RectangleShape'
+         VerticalScrollAxisRange = 'ScrollAxisRange(value=3604.0, maxValue=3704.0, reverseScrolling=false)'
+         Actions = [GetScrollViewportLength, IndexForKey, RequestFocus, ScrollBy, ScrollByOffset, ScrollToIndex]
+          |-Node #1713 at (l=56.591797, t=-68.5, r=440.5918, b=43.5)px
+          |  |-Node #1715 at (l=90.44385, t=-51.573975, r=378.44385, b=12.426025)px
+          |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 18.0.dp), topEnd = CornerSize(size = 18.0.dp), bottomEnd = CornerSize(size = 18.0.dp), bottomStart = CornerSize(size = 18.0.dp))'
+          |     |-Node #1716 at (l=90.44385, t=-43.81621, r=132.44385, b=-1.8162117)px
+          |     | ClearAndSetSemantics = 'true'
+          |     |-Node #1718 at (l=129.93791, t=-51.573975, r=361.93793, b=12.426025)px
+          |       Text = '[Paycheck, Income: 61%]'
+          |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |-Node #1680 at (l=4.2904663, t=18.5, r=388.29047, b=130.5)px
+          |  |-Node #1682 at (l=51.21785, t=41.96369, r=339.21783, b=105.96369)px
+          |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 18.0.dp), topEnd = CornerSize(size = 18.0.dp), bottomEnd = CornerSize(size = 18.0.dp), bottomStart = CornerSize(size = 18.0.dp))'
+          |     |-Node #1683 at (l=51.21785, t=52.717884, r=93.21785, b=94.71788)px
+          |     | ClearAndSetSemantics = 'true'
+          |     |-Node #1685 at (l=105.96646, t=41.96369, r=337.96646, b=105.96369)px
+          |       Text = '[Rent, Expense: 21%]'
+          |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |-Node #1687 at (l=0.0, t=136.0, r=384.0, b=248.0)px
+          |  |-Node #1689 at (l=48.0, t=160.0, r=336.0, b=224.0)px
+          |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 18.0.dp), topEnd = CornerSize(size = 18.0.dp), bottomEnd = CornerSize(size = 18.0.dp), bottomStart = CornerSize(size = 18.0.dp))'
+          |     |-Node #1690 at (l=48.0, t=171.0, r=90.0, b=213.0)px
+          |     | ClearAndSetSemantics = 'true'
+          |     |-Node #1692 at (l=104.0, t=160.0, r=336.0, b=224.0)px
+          |       Text = '[Freelance, Income: 7%]'
+          |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |-Node #1694 at (l=4.2904663, t=255.5, r=388.29047, b=367.5)px
+          |  |-Node #1696 at (l=51.21785, t=278.96368, r=339.21783, b=342.96368)px
+          |    Shape = 'RoundedCornerShape(topStart = CornerSize(size = 18.0.dp), topEnd = CornerSize(size = 18.0.dp), bottomEnd = CornerSize(size = 18.0.dp), bottomStart = CornerSize(size = 18.0.dp))'
+          |     |-Node #1697 at (l=51.21785, t=289.7179, r=93.21785, b=331.7179)px
+          |     | ClearAndSetSemantics = 'true'
+          |     |-Node #1699 at (l=105.96646, t=278.96368, r=337.96646, b=342.96368)px
+          |       Text = '[Groceries, Expense: 5%]'
+          |       Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
+          |-Node #1700 at (l=56.591797, t=372.5, r=440.5918, b=484.5)px
+             |-Node #1702 at (l=90.44385, t=389.42603, r=378.44385, b=453.42603)px
+               Shape = 'RoundedCornerShape(topStart = CornerSize(size = 18.0.dp), topEnd = CornerSize(size = 18.0.dp), bottomEnd = CornerSize(size = 18.0.dp), bottomStart = CornerSize(size = 18.0.dp))'
+                |-Node #1703 at (l=90.44385, t=397.18378, r=132.44385, b=439.18378)px
+                | ClearAndSetSemantics = 'true'
+                |-Node #1705 at (l=129.93791, t=389.42603, r=361.93793, b=453.42603)px
+                  Text = '[Dining out, Expense: 2%]'
+                  Actions = [ClearTextSubstitution, GetTextLayoutResult, SetTextSubstitution, ShowTextSubstitution]
