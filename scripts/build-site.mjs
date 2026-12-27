@@ -60,7 +60,18 @@ const formerFeatureEvidence='qa/artifacts/feature-preview-2026-12-04/payment-sug
 const formerFeatureProof=JSON.parse(await readFile(resolve(root,formerFeatureEvidence),'utf8'));
 for(const pin of formerFeatureProof.screenshots)existingGalleryHashes.add(pin.sha256);
 await verifyFeatureCapturePins(featureProof,name=>readFile(resolve(root,name)),{disallowedSourceHashes:existingGalleryHashes});
+// This synthetic Home walkthrough is independent of the historical multi-device demo.
+const tourEvidence='qa/home-tour-20261227.json';
+const tour=JSON.parse(await readFile(resolve(root,tourEvidence),'utf8'));
+const tourFiles=['home','summary','overview','work'].flatMap(id=>['light','dark'].flatMap(theme=>{
+  const name='current-20261227-'+theme+'-'+id;
+  return ['assets/screenshots/'+name+'.png', ...[360,720].map(w=>'assets/screenshots/thumbs/'+name+'-'+w+'.webp')];
+}));
+if(tour.synthetic!==true||tour.privateData!==false||tour.capture!=='LOCAL_ROBOLECTRIC_COMPOSE'||tour.capturedAt!=='2026-12-27')
+  throw Error('Home tour requires dated, synthetic-only Compose screenshots');
+await verifyPublicAssetPins(tour.assets,tourFiles,name=>readFile(resolve(root,name)),'Home tour');
 const files=[
+  ...tourFiles,
   ...pages.map(p=>p+'.html'),
   'product-story.css','product-story.js','phone-preview.css','landing.css','site-ui.css','theme.css','styles.css','workspace.css',
   'phone-preview-data.js','phone-preview.js','site-video.js','feature-preview.js','site-theme.js','language-config.js','language-options.js','landing.js','site-shell.js','site-consent.js','site-seo.js','language-picker.js','project-content.js','project-pages.js','legal-document.js','document-language.js','runtime-bootstrap.js','release-public.js','site-release.js',
@@ -75,7 +86,7 @@ const out=resolve(root,'dist');
 const generated=['robots.txt','_headers','sitemap.xml','build-manifest.json',...pages.flatMap(p=>languages.filter(l=>l!=='pl').map(l=>file(p,l)))];
 const permitted=new Set([...files,...generated]);
 const assets=new Set(files.filter(name=>!name.endsWith('.html')&&name!=='CNAME'));
-const inputs=await Promise.all([...files,featureCaptureEvidence,formerFeatureEvidence,...(nativeCapture?[config.presentationEvidence]:[]),'language-registry.json','seo-locales.json','release-config.json','scripts/seo.mjs','scripts/render-screen-gallery.mjs','scripts/build-site.mjs','scripts/publication-policy.mjs','scripts/asset-versioning.mjs','scripts/release-data.mjs'].map(async name=>[name,await readFile(resolve(root,name))]));
+const inputs=await Promise.all([...files,tourEvidence,featureCaptureEvidence,formerFeatureEvidence,...(nativeCapture?[config.presentationEvidence]:[]),'language-registry.json','seo-locales.json','release-config.json','scripts/seo.mjs','scripts/render-screen-gallery.mjs','scripts/build-site.mjs','scripts/publication-policy.mjs','scripts/asset-versioning.mjs','scripts/release-data.mjs'].map(async name=>[name,await readFile(resolve(root,name))]));
 const version=buildVersion([...inputs,['mode',isRelease?'release':'preview']]);
 async function list(dir,prefix='') {
   let entries; try { entries=await readdir(dir,{withFileTypes:true}); } catch(e) { if(e.code==='ENOENT')return []; throw e; }

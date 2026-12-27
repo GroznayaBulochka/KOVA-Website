@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · Ba Lan · contact@kovacompass.app
 
-Phiên bản này có hiệu lực kể từ khi công bố và không áp dụng hồi tố. Văn bản áp dụng cho bản alpha thử nghiệm kín trên điện thoại Android. Ứng dụng đồng hồ chỉ được thử nghiệm nội bộ. Việc công bố không đồng nghĩa với việc phê duyệt mở bán rộng rãi.
+Phiên bản này có hiệu lực kể từ khi công bố và không áp dụng hồi tố. Văn bản áp dụng cho bản alpha thử nghiệm kín trên điện thoại Android. Ứng dụng KOVA Wear dành cho đồng hồ cũng đang trong giai đoạn thử nghiệm alpha kín. Việc công bố không đồng nghĩa với việc phê duyệt mở bán rộng rãi.
 
 URL chính sách bảo mật công khai (phiên bản tiếng Anh): [https://kovacompass.app/privacy.html?lang=en](https://kovacompass.app/privacy.html?lang=en).
 

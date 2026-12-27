@@ -272,3 +272,57 @@
   .product-hero .hero-support { padding-top:10px; border-top:1px solid var(--theme-line); }
   .product-hero .hero-support-links { margin-inline-start:0; }
 }
+
+/* Native Home tour. The radio group also works without scripting or autoplay. */
+.ht-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;color:var(--theme-accent);font-size:14px;font-weight:650;min-height:44px;text-underline-offset:4px}
+.ht-link .icon{width:16px;height:16px}
+.product-hero .hero-demo-note{max-width:100%;padding-inline:6px;text-wrap:balance}
+.hero-demo-note bdi,.ht-caption bdi{white-space:nowrap}
+.home-tour{background:var(--theme-raised);color:var(--theme-ink);border-bottom:1px solid var(--theme-line)}
+.ht-layout.section{display:grid;grid-template-columns:1fr minmax(0,1.05fr);align-content:center;align-items:center;column-gap:clamp(36px,6vw,92px);padding-block:clamp(50px,7vw,100px);grid-template-rows:1fr repeat(8,auto) 1fr}
+.ht-intro,.ht-option,.ht-description{grid-column:2;min-width:0;max-width:560px;overflow-wrap:anywhere}
+.ht-intro{align-self:end;margin-bottom:26px}
+.ht-intro .eyebrow{color:var(--theme-accent);margin-bottom:14px}
+.ht-intro h2#home-tour-title{color:var(--theme-ink);font-weight:650;letter-spacing:-.032em;text-wrap:balance;line-height:1.12}
+.ht-choice{position:absolute;height:1px;width:1px;opacity:0;pointer-events:none}
+.ht-option{display:grid;align-items:center;grid-template-columns:auto 1fr auto;gap:18px;cursor:pointer;padding:18px 20px;min-height:66px;color:var(--theme-muted);border:1px solid transparent;border-top-color:var(--theme-line-strong);font-size:clamp(17px,1.55vw,21px);line-height:1.35;font-weight:600}
+.ht-option .icon{width:24px;height:24px;color:var(--theme-accent)}
+.ht-option .ht-arrow{opacity:0;width:19px;height:19px}
+.ht-option:hover,.ht-choice:checked+.ht-option{color:var(--theme-ink)}
+.ht-choice:checked+.ht-option,.ht-description{background:var(--theme-tint);border:1px solid var(--theme-tint-line)}
+.ht-choice:checked+.ht-option{border-radius:20px 20px 0 0;border-bottom:none;padding-bottom:7px}
+.ht-choice:checked+.ht-option .ht-arrow{opacity:1;transform:rotate(180deg)}
+[dir=rtl] .ht-choice:checked+.ht-option .ht-arrow{transform:none}
+.ht-choice:focus-visible+.ht-option,.ht-shot a:focus-visible{outline:3px solid var(--theme-accent);outline-offset:3px}
+.ht-description{display:none;margin:0 0 10px;padding:0 22px 18px;padding-inline-start:62px;border-top:none;border-radius:0 0 20px 20px;line-height:1.55;color:var(--theme-ink);font-size:16px}
+.ht-choice:checked+.ht-option+.ht-description{display:block}
+.ht-stage{position:relative;grid-column:1;grid-row:1 / -1;isolation:isolate;display:grid;place-items:center;align-self:center;gap:25px;min-width:0}
+.ht-orbits{position:absolute;width:87%;aspect-ratio:1;border-radius:50%;border:1px solid var(--theme-tint-line);background:radial-gradient(closest-side,var(--theme-tint) 62%,transparent);pointer-events:none;z-index:-1}
+.ht-orbits::before,.ht-orbits::after{content:"";position:absolute;inset:-9%;border:1px solid var(--theme-tint-line);border-radius:50%;opacity:.55}
+.ht-orbits::after{inset:10%;opacity:.75}
+.ht-shot.product-phone{display:none;width:min(78%,clamp(236px,31svh,310px));position:relative}
+.ht-shot a,.ht-shot picture{display:block;cursor:zoom-in;border-radius:inherit}
+.ht-shot a::after{content:"";position:absolute;bottom:7%;inset-inline-end:-20px;width:44px;height:44px;cursor:zoom-in}
+.ht-zoom{position:absolute;bottom:7%;inset-inline-end:-20px;box-sizing:border-box;width:44px;height:44px;padding:12px;border-radius:50%;color:#19150a;background:#ffc34f;pointer-events:none;box-shadow:0 6px 26px #0003}
+.ht-caption{max-width:380px;color:var(--theme-muted);text-align:center;line-height:1.55;font-size:12px;text-wrap:balance;margin:0}
+#ht-home:checked~.ht-stage [data-home-shot="home"],
+#ht-summary:checked~.ht-stage [data-home-shot="summary"],
+#ht-overview:checked~.ht-stage [data-home-shot="overview"],
+#ht-work:checked~.ht-stage [data-home-shot="work"]{display:block}
+@media (max-width:800px){
+  .ht-layout.section{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto auto auto auto auto;gap:10px;justify-items:stretch;padding-block-start:28px}
+  .ht-intro,.ht-description,.ht-stage{grid-column:1/-1;max-width:none}
+  .ht-intro{margin-bottom:13px;text-align:center}
+  .ht-intro .eyebrow{justify-content:center}
+  .ht-stage{grid-row:5}
+  .ht-description{grid-row:4;text-align:center;padding:5px 0;margin:0 auto 6px;max-width:47ch;font-size:15px;line-height:1.5;border:none;background:none;min-height:4.8em;text-wrap:balance}
+  .ht-option,.ht-choice:checked+.ht-option{grid-column:auto;align-self:stretch;display:flex;justify-content:center;align-items:center;text-align:center;font-size:14px;min-height:52px;padding:10px 8px;gap:6px;border:1px solid var(--theme-line-strong);border-radius:15px}
+  .ht-option{background:var(--theme-surface)}
+  .ht-choice:checked+.ht-option{border-color:var(--theme-accent);box-shadow:inset 0 0 0 1px var(--theme-accent)}
+  .ht-option .ht-arrow{display:none}
+  .ht-option .icon{width:18px;height:18px;flex-shrink:0}
+  .ht-orbits{max-width:385px}
+  .ht-shot.product-phone{width:min(77%,288px)}
+}
+@media(max-width:440px){.ht-option .icon{display:none}}
+@media(forced-colors:active){.ht-choice:checked+.ht-option{border:3px solid Highlight}}

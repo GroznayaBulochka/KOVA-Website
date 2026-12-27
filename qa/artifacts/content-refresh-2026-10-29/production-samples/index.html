@@ -122,15 +122,97 @@
             <div class="hero-orbit" aria-hidden="true"></div>
             <div class="device-collection">
               <a class="capture-default hero-tablet" href="assets/tablet/home-dark.webp" data-lightbox="assets/tablet/home-dark.webp"><picture class="app-capture"><source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/tablet/home-light.webp"><img src="assets/tablet/home-dark.webp" alt="Tablet — KOVA: Finanse na dziś — Fikcyjne dane demonstracyjne" data-i18n-alt="altTablet" width="1600" height="1000" decoding="async" /></picture></a><noscript><a class="capture-system-dark hero-tablet" href="assets/tablet/home-light.webp"><picture class="app-capture"><source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/tablet/home-light.webp"><img src="assets/tablet/home-dark.webp" alt="Tablet — KOVA: Finanse na dziś — Fikcyjne dane demonstracyjne" data-i18n-alt="altTablet" width="1600" height="1000" decoding="async" /></picture></a></noscript>
-              <div class="hero-device product-phone"><picture class="app-capture"><source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261204-light-home-360.webp 360w, assets/screenshots/thumbs/current-20261204-light-home-720.webp 720w" sizes="(max-width:800px) min(37vw, 182px), min(21vw, 253px)"><img src="assets/screenshots/thumbs/current-20261204-dark-home-720.webp" srcset="assets/screenshots/thumbs/current-20261204-dark-home-360.webp 360w, assets/screenshots/thumbs/current-20261204-dark-home-720.webp 720w" sizes="(max-width:800px) min(37vw, 182px), min(21vw, 253px)" alt="KOVA: Finanse na dziś — Fikcyjne dane demonstracyjne" data-i18n-alt="altHome" aria-describedby="hero-phone-demo" width="1080" height="2400" fetchpriority="high" data-kova-loading-image /></picture></div>
+              <a class="hero-device product-phone" href="#home-tour" data-i18n-aria="homeTourKicker" aria-label="Nowy ekran główny"><picture class="app-capture"><source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261227-light-home-360.webp 360w, assets/screenshots/thumbs/current-20261227-light-home-720.webp 720w" sizes="(max-width:800px) min(37vw, 182px), min(21vw, 253px)"><img src="assets/screenshots/thumbs/current-20261227-dark-home-720.webp" srcset="assets/screenshots/thumbs/current-20261227-dark-home-360.webp 360w, assets/screenshots/thumbs/current-20261227-dark-home-720.webp 720w" sizes="(max-width:800px) min(37vw, 182px), min(21vw, 253px)" alt="KOVA: Finanse na dziś — Fikcyjne dane demonstracyjne" data-i18n-alt="altHome" aria-describedby="hero-phone-demo" width="1080" height="2400" fetchpriority="high" data-kova-loading-image /></picture></a>
               <a class="hero-watch-link" href="#wear"><span class="wear-watch" aria-hidden="true"><span class="wear-bezel"><span class="wear-face"></span></span></span><span class="sr-only" data-i18n="wearHomeAlt">Ekran główny KOVA na zegarku z Wear OS</span></a>
             </div>
             <div class="device-legend" aria-hidden="true"><span>Android</span><i></i><span data-i18n="deviceTablet">Tablet</span><i></i><span>Wear OS</span></div>
-            <p class="hero-demo-note" id="hero-phone-demo" data-i18n="storyDemo">Fikcyjne dane demonstracyjne · Wersja rozwojowa · EN · USD · 2026-12-04</p>
+            <a class="ht-link" href="#home-tour"><span data-i18n="homeTourKicker">Nowy ekran główny</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chevron-down"></use></svg></a>
+            <p class="hero-demo-note" id="hero-phone-demo"><span data-i18n="featurePreviewNote">Fikcyjne dane demonstracyjne</span> · <span data-i18n="betaVersionLabel">Wersja rozwojowa</span> · <bdi>EN · USD</bdi><br>Android · <bdi>2026-12-27</bdi> · <span data-i18n="deviceTablet">Tablet</span> / Wear OS · <bdi>2026-12-04</bdi></p>
           </div>
           <div class="hero-support">
             <ul class="release-facts"><li data-i18n="factAndroid">Android 7.0+</li><li data-i18n="factOffline">Podstawowe funkcje bez opłat</li><li data-i18n="factAccount">Opcjonalne Premium</li></ul>
-            <p class="version-note"><span data-i18n="betaVersionLabel">Wersja rozwojowa</span><code data-development-version>1.0.9.0.3.0</code></p>
+            <p class="version-note"><span data-i18n="betaVersionLabel">Wersja rozwojowa</span><code data-development-version>1.0.10.0.0.0</code></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="home-tour" class="home-tour" aria-labelledby="home-tour-title">
+        <div class="section ht-layout" role="group" aria-labelledby="home-tour-title">
+          <div class="ht-intro">
+            <p class="eyebrow" data-i18n="homeTourKicker">Nowy ekran główny</p>
+            <h2 id="home-tour-title" data-i18n="homeTourTitle">Ile zostanie po opłaceniu rachunków?</h2>
+          </div>
+          <input type="radio" name="home-tour" class="ht-choice" id="ht-home" aria-describedby="ht-desc-home">
+          <label for="ht-home" class="ht-option">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#wallet"></use></svg>
+            <span data-i18n="homeTourBalance">Saldo i wydatki</span>
+            <svg class="icon ht-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg>
+          </label>
+          <p class="ht-description" id="ht-desc-home" data-i18n="homeTourBalanceCopy">Wybierz konto i okres, żeby porównać przychody z wydatkami.</p>
+          <input type="radio" name="home-tour" class="ht-choice" id="ht-summary" aria-describedby="ht-desc-summary">
+          <label for="ht-summary" class="ht-option">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#target"></use></svg>
+            <span data-i18n="homeTourSummary">Wydatki według kategorii</span>
+            <svg class="icon ht-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg>
+          </label>
+          <p class="ht-description" id="ht-desc-summary" data-i18n="homeTourSummaryCopy">Dotknij kategorii, żeby zobaczyć, które transakcje składają się na jej sumę.</p>
+          <input type="radio" name="home-tour" class="ht-choice" id="ht-overview" aria-describedby="ht-desc-overview" checked>
+          <label for="ht-overview" class="ht-option">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chart"></use></svg>
+            <span data-i18n="homeTourFinance">Przegląd finansów</span>
+            <svg class="icon ht-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg>
+          </label>
+          <p class="ht-description" id="ht-desc-overview" data-i18n="homeTourFinanceCopy">Sprawdź KOVA Score, prognozę salda i majątek netto w jednym miejscu.</p>
+          <input type="radio" name="home-tour" class="ht-choice" id="ht-work" aria-describedby="ht-desc-work">
+          <label for="ht-work" class="ht-option">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#briefcase"></use></svg>
+            <span data-i18n="homeTourWork">Praca i budżet</span>
+            <svg class="icon ht-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg>
+          </label>
+          <p class="ht-description" id="ht-desc-work" data-i18n="homeTourWorkCopy">Zobacz najbliższą zmianę, szacowane zarobki i kwotę, która może zostać po opłaceniu rachunków.</p>
+          <div class="ht-stage">
+            <div class="ht-orbits" aria-hidden="true"></div>
+            <div class="ht-shot product-phone" data-home-shot="home">
+              <a class="capture-default" href="assets/screenshots/current-20261227-dark-home.png" data-lightbox="assets/screenshots/current-20261227-dark-home.png" data-lightbox-group="home-tour">
+                <picture class="app-capture">
+                  <source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261227-light-home-360.webp 360w, assets/screenshots/thumbs/current-20261227-light-home-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px">
+                  <img src="assets/screenshots/thumbs/current-20261227-dark-home-720.webp" srcset="assets/screenshots/thumbs/current-20261227-dark-home-360.webp 360w, assets/screenshots/thumbs/current-20261227-dark-home-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px" width="1080" height="2400" loading="lazy" decoding="async" alt="Saldo i wydatki" data-i18n-alt="homeTourBalance" aria-describedby="ht-caption">
+                </picture>
+              </a>
+              <noscript><a class="capture-system-dark" href="assets/screenshots/current-20261227-light-home.png"><img src="assets/screenshots/thumbs/current-20261227-light-home-720.webp" width="1080" height="2400" loading="lazy" alt="Saldo i wydatki" data-i18n-alt="homeTourBalance" aria-describedby="ht-caption"></a></noscript>
+              <svg class="icon ht-zoom" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
+            </div>
+            <div class="ht-shot product-phone" data-home-shot="summary">
+              <a class="capture-default" href="assets/screenshots/current-20261227-dark-summary.png" data-lightbox="assets/screenshots/current-20261227-dark-summary.png" data-lightbox-group="home-tour">
+                <picture class="app-capture">
+                  <source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261227-light-summary-360.webp 360w, assets/screenshots/thumbs/current-20261227-light-summary-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px">
+                  <img src="assets/screenshots/thumbs/current-20261227-dark-summary-720.webp" srcset="assets/screenshots/thumbs/current-20261227-dark-summary-360.webp 360w, assets/screenshots/thumbs/current-20261227-dark-summary-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px" width="1080" height="2400" loading="lazy" decoding="async" alt="Wydatki według kategorii" data-i18n-alt="homeTourSummary" aria-describedby="ht-caption">
+                </picture>
+              </a>
+              <noscript><a class="capture-system-dark" href="assets/screenshots/current-20261227-light-summary.png"><img src="assets/screenshots/thumbs/current-20261227-light-summary-720.webp" width="1080" height="2400" loading="lazy" alt="Wydatki według kategorii" data-i18n-alt="homeTourSummary" aria-describedby="ht-caption"></a></noscript>
+              <svg class="icon ht-zoom" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
+            </div>
+            <div class="ht-shot product-phone" data-home-shot="overview">
+              <a class="capture-default" href="assets/screenshots/current-20261227-dark-overview.png" data-lightbox="assets/screenshots/current-20261227-dark-overview.png" data-lightbox-group="home-tour">
+                <picture class="app-capture">
+                  <source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261227-light-overview-360.webp 360w, assets/screenshots/thumbs/current-20261227-light-overview-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px">
+                  <img src="assets/screenshots/thumbs/current-20261227-dark-overview-720.webp" srcset="assets/screenshots/thumbs/current-20261227-dark-overview-360.webp 360w, assets/screenshots/thumbs/current-20261227-dark-overview-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px" width="1080" height="2400" loading="lazy" decoding="async" alt="Przegląd finansów" data-i18n-alt="homeTourFinance" aria-describedby="ht-caption">
+                </picture>
+              </a>
+              <noscript><a class="capture-system-dark" href="assets/screenshots/current-20261227-light-overview.png"><img src="assets/screenshots/thumbs/current-20261227-light-overview-720.webp" width="1080" height="2400" loading="lazy" alt="Przegląd finansów" data-i18n-alt="homeTourFinance" aria-describedby="ht-caption"></a></noscript>
+              <svg class="icon ht-zoom" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
+            </div>
+            <div class="ht-shot product-phone" data-home-shot="work">
+              <a class="capture-default" href="assets/screenshots/current-20261227-dark-work.png" data-lightbox="assets/screenshots/current-20261227-dark-work.png" data-lightbox-group="home-tour">
+                <picture class="app-capture">
+                  <source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261227-light-work-360.webp 360w, assets/screenshots/thumbs/current-20261227-light-work-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px">
+                  <img src="assets/screenshots/thumbs/current-20261227-dark-work-720.webp" srcset="assets/screenshots/thumbs/current-20261227-dark-work-360.webp 360w, assets/screenshots/thumbs/current-20261227-dark-work-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px" width="1080" height="2400" loading="lazy" decoding="async" alt="Praca i budżet" data-i18n-alt="homeTourWork" aria-describedby="ht-caption">
+                </picture>
+              </a>
+              <noscript><a class="capture-system-dark" href="assets/screenshots/current-20261227-light-work.png"><img src="assets/screenshots/thumbs/current-20261227-light-work-720.webp" width="1080" height="2400" loading="lazy" alt="Praca i budżet" data-i18n-alt="homeTourWork" aria-describedby="ht-caption"></a></noscript>
+              <svg class="icon ht-zoom" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
+            </div>
+            <p class="ht-caption" id="ht-caption"><span data-i18n="featurePreviewNote">Fikcyjne dane demonstracyjne</span> · <span data-i18n="betaVersionLabel">Wersja rozwojowa</span> · <bdi>EN · USD · 2026-12-27</bdi></p>
           </div>
         </div>
       </section>

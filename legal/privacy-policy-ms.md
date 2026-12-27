@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · Poland · contact@kovacompass.app
 
-Edisi ini terpakai kepada ujian alfa tertutup KOVA untuk telefon. Edisi ini berkuat kuasa apabila diterbitkan dan tidak terpakai secara retrospektif. KOVA Wear hanya untuk ujian dalaman.
+Edisi ini terpakai kepada ujian alfa tertutup KOVA untuk telefon. Edisi ini berkuat kuasa apabila diterbitkan dan tidak terpakai secara retrospektif. KOVA Wear juga dalam fasa ujian alfa tertutup.
 
 URL dasar privasi awam (versi Inggeris): [https://kovacompass.app/privacy.html?lang=en](https://kovacompass.app/privacy.html?lang=en).
 

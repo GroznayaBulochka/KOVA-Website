@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · ポーランド · contact@kovacompass.app
 
-対象はスマートフォン版 KOVA のクローズドアルファテストです。本改訂版は公開時から効力を生じ、遡及適用されません。KOVA Wear は内部テスト専用です。
+対象はスマートフォン版 KOVA のクローズドアルファテストです。本改訂版は公開時から効力を生じ、遡及適用されません。KOVA Wear もクローズドアルファテストの対象です。
 
 公開プライバシー ポリシー URL (英語版): [https://kovacompass.app/privacy.html?lang=en](https://kovacompass.app/privacy.html?lang=en).
 

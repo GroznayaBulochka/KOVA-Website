@@ -28,6 +28,10 @@ check('An official opt-in link cannot be treated as a public download',{...confi
 check('Prelaunch cannot enable sales',{...config,premium:{...config.premium,salesAvailable:true}},['prelaunch.premium.salesAvailable=false']);
 check('Prelaunch cannot enable analytics',{...config,websiteAnalytics:{...config.websiteAnalytics,enabled:true}},['prelaunch.websiteAnalytics.enabled=false','websiteAnalytics.accountConfigurationVerified']);
 assert.equal(config.legalState,'CLOSED_ALPHA_PUBLISHED_TERMS');
+for(const device of ['phone','wear']){
+ const closedAlphaDocuments={...config.closedAlphaDocuments,[device]:'INTERNAL_TEST'};
+ check('Reject stale internal-test scope for '+device,{...config,closedAlphaDocuments},['prelaunch.closedAlphaDocuments.'+device+'=CLOSED_ALPHA']);
+}
 for(const legalState of ['DRAFT_OWNER_INPUT_REQUIRED','APPROVED',undefined]){
  check('Only the closed-alpha documents may accompany the prelaunch site',{...config,legalState},['prelaunch.legalState=CLOSED_ALPHA_PUBLISHED_TERMS']);
 }

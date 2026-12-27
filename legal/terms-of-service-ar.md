@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · بولندا · contact@kovacompass.app
 
-نسخة ألفا مغلقة للهواتف، وليست للبيع العام. يقتصر إصدار KOVA Wear على الاختبارات الداخلية. تسري هذه الوثيقة من تاريخ نشرها دون أثر رجعي. الناشر مُدرج في Google Play بصفة تاجر (Trader).
+نسخة ألفا مغلقة للهواتف، وليست للبيع العام. يخضع إصدار KOVA Wear أيضًا لاختبار ألفا مغلق. تسري هذه الوثيقة من تاريخ نشرها دون أثر رجعي. الناشر مُدرج في Google Play بصفة تاجر (Trader).
 
 عنوان URL لشروط الاستخدام العامة (النسخة الإنجليزية): [https://kovacompass.app/terms.html?lang=en](https://kovacompass.app/terms.html?lang=en).
 

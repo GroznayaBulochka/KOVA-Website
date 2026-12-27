@@ -122,15 +122,97 @@
             <div class="hero-orbit" aria-hidden="true"></div>
             <div class="device-collection">
               <a class="capture-default hero-tablet" href="assets/tablet/home-dark.webp" data-lightbox="assets/tablet/home-dark.webp"><picture class="app-capture"><source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/tablet/home-light.webp"><img src="assets/tablet/home-dark.webp" alt="Tablet — KOVA: Your finances today — Fictional demo data" data-i18n-alt="altTablet" width="1600" height="1000" decoding="async" /></picture></a><noscript><a class="capture-system-dark hero-tablet" href="assets/tablet/home-light.webp"><picture class="app-capture"><source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/tablet/home-light.webp"><img src="assets/tablet/home-dark.webp" alt="Tablet — KOVA: Your finances today — Fictional demo data" data-i18n-alt="altTablet" width="1600" height="1000" decoding="async" /></picture></a></noscript>
-              <div class="hero-device product-phone"><picture class="app-capture"><source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261204-light-home-360.webp 360w, assets/screenshots/thumbs/current-20261204-light-home-720.webp 720w" sizes="(max-width:800px) min(37vw, 182px), min(21vw, 253px)"><img src="assets/screenshots/thumbs/current-20261204-dark-home-720.webp" srcset="assets/screenshots/thumbs/current-20261204-dark-home-360.webp 360w, assets/screenshots/thumbs/current-20261204-dark-home-720.webp 720w" sizes="(max-width:800px) min(37vw, 182px), min(21vw, 253px)" alt="KOVA: Your finances today — Fictional demo data" data-i18n-alt="altHome" aria-describedby="hero-phone-demo" width="1080" height="2400" fetchpriority="high" data-kova-loading-image /></picture></div>
+              <a class="hero-device product-phone" href="#home-tour" data-i18n-aria="homeTourKicker" aria-label="New Home screen"><picture class="app-capture"><source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261227-light-home-360.webp 360w, assets/screenshots/thumbs/current-20261227-light-home-720.webp 720w" sizes="(max-width:800px) min(37vw, 182px), min(21vw, 253px)"><img src="assets/screenshots/thumbs/current-20261227-dark-home-720.webp" srcset="assets/screenshots/thumbs/current-20261227-dark-home-360.webp 360w, assets/screenshots/thumbs/current-20261227-dark-home-720.webp 720w" sizes="(max-width:800px) min(37vw, 182px), min(21vw, 253px)" alt="KOVA: Your finances today — Fictional demo data" data-i18n-alt="altHome" aria-describedby="hero-phone-demo" width="1080" height="2400" fetchpriority="high" data-kova-loading-image /></picture></a>
               <a class="hero-watch-link" href="#wear"><span class="wear-watch" aria-hidden="true"><span class="wear-bezel"><span class="wear-face"></span></span></span><span class="sr-only" data-i18n="wearHomeAlt">KOVA home screen on a Wear OS watch</span></a>
             </div>
             <div class="device-legend" aria-hidden="true"><span>Android</span><i></i><span data-i18n="deviceTablet">Tablet</span><i></i><span>Wear OS</span></div>
-            <p class="hero-demo-note" id="hero-phone-demo" data-i18n="storyDemo">Fictional demo data · Development version · EN · USD · 2026-12-04</p>
+            <a class="ht-link" href="#home-tour"><span data-i18n="homeTourKicker">New Home screen</span><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chevron-down"></use></svg></a>
+            <p class="hero-demo-note" id="hero-phone-demo"><span data-i18n="featurePreviewNote">Fictional demo data</span> · <span data-i18n="betaVersionLabel">Development version</span> · <bdi>EN · USD</bdi><br>Android · <bdi>2026-12-27</bdi> · <span data-i18n="deviceTablet">Tablet</span> / Wear OS · <bdi>2026-12-04</bdi></p>
           </div>
           <div class="hero-support">
             <ul class="release-facts"><li data-i18n="factAndroid">Android 7.0+</li><li data-i18n="factOffline">Free core features</li><li data-i18n="factAccount">Optional Premium</li></ul>
-            <p class="version-note"><span data-i18n="betaVersionLabel">Development version</span><code data-development-version>1.0.9.0.3.0</code></p>
+            <p class="version-note"><span data-i18n="betaVersionLabel">Development version</span><code data-development-version>1.0.10.0.0.0</code></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="home-tour" class="home-tour" aria-labelledby="home-tour-title">
+        <div class="section ht-layout" role="group" aria-labelledby="home-tour-title">
+          <div class="ht-intro">
+            <p class="eyebrow" data-i18n="homeTourKicker">New Home screen</p>
+            <h2 id="home-tour-title" data-i18n="homeTourTitle">What’s left after bills?</h2>
+          </div>
+          <input type="radio" name="home-tour" class="ht-choice" id="ht-home" aria-describedby="ht-desc-home">
+          <label for="ht-home" class="ht-option">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#wallet"></use></svg>
+            <span data-i18n="homeTourBalance">Balance and spending</span>
+            <svg class="icon ht-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg>
+          </label>
+          <p class="ht-description" id="ht-desc-home" data-i18n="homeTourBalanceCopy">Choose an account and a date range to compare income and expenses.</p>
+          <input type="radio" name="home-tour" class="ht-choice" id="ht-summary" aria-describedby="ht-desc-summary">
+          <label for="ht-summary" class="ht-option">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#target"></use></svg>
+            <span data-i18n="homeTourSummary">Spending by category</span>
+            <svg class="icon ht-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg>
+          </label>
+          <p class="ht-description" id="ht-desc-summary" data-i18n="homeTourSummaryCopy">Tap a category to see the transactions behind the total.</p>
+          <input type="radio" name="home-tour" class="ht-choice" id="ht-overview" aria-describedby="ht-desc-overview" checked>
+          <label for="ht-overview" class="ht-option">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#chart"></use></svg>
+            <span data-i18n="homeTourFinance">Financial overview</span>
+            <svg class="icon ht-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg>
+          </label>
+          <p class="ht-description" id="ht-desc-overview" data-i18n="homeTourFinanceCopy">See your KOVA Score, balance forecast and net worth in one place.</p>
+          <input type="radio" name="home-tour" class="ht-choice" id="ht-work" aria-describedby="ht-desc-work">
+          <label for="ht-work" class="ht-option">
+            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#briefcase"></use></svg>
+            <span data-i18n="homeTourWork">Work and budget</span>
+            <svg class="icon ht-arrow" aria-hidden="true"><use href="assets/icons.svg#arrow-right"></use></svg>
+          </label>
+          <p class="ht-description" id="ht-desc-work" data-i18n="homeTourWorkCopy">Check your next shift, estimated earnings and how much you could have left after bills.</p>
+          <div class="ht-stage">
+            <div class="ht-orbits" aria-hidden="true"></div>
+            <div class="ht-shot product-phone" data-home-shot="home">
+              <a class="capture-default" href="assets/screenshots/current-20261227-dark-home.png" data-lightbox="assets/screenshots/current-20261227-dark-home.png" data-lightbox-group="home-tour">
+                <picture class="app-capture">
+                  <source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261227-light-home-360.webp 360w, assets/screenshots/thumbs/current-20261227-light-home-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px">
+                  <img src="assets/screenshots/thumbs/current-20261227-dark-home-720.webp" srcset="assets/screenshots/thumbs/current-20261227-dark-home-360.webp 360w, assets/screenshots/thumbs/current-20261227-dark-home-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px" width="1080" height="2400" loading="lazy" decoding="async" alt="Balance and spending" data-i18n-alt="homeTourBalance" aria-describedby="ht-caption">
+                </picture>
+              </a>
+              <noscript><a class="capture-system-dark" href="assets/screenshots/current-20261227-light-home.png"><img src="assets/screenshots/thumbs/current-20261227-light-home-720.webp" width="1080" height="2400" loading="lazy" alt="Balance and spending" data-i18n-alt="homeTourBalance" aria-describedby="ht-caption"></a></noscript>
+              <svg class="icon ht-zoom" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
+            </div>
+            <div class="ht-shot product-phone" data-home-shot="summary">
+              <a class="capture-default" href="assets/screenshots/current-20261227-dark-summary.png" data-lightbox="assets/screenshots/current-20261227-dark-summary.png" data-lightbox-group="home-tour">
+                <picture class="app-capture">
+                  <source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261227-light-summary-360.webp 360w, assets/screenshots/thumbs/current-20261227-light-summary-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px">
+                  <img src="assets/screenshots/thumbs/current-20261227-dark-summary-720.webp" srcset="assets/screenshots/thumbs/current-20261227-dark-summary-360.webp 360w, assets/screenshots/thumbs/current-20261227-dark-summary-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px" width="1080" height="2400" loading="lazy" decoding="async" alt="Spending by category" data-i18n-alt="homeTourSummary" aria-describedby="ht-caption">
+                </picture>
+              </a>
+              <noscript><a class="capture-system-dark" href="assets/screenshots/current-20261227-light-summary.png"><img src="assets/screenshots/thumbs/current-20261227-light-summary-720.webp" width="1080" height="2400" loading="lazy" alt="Spending by category" data-i18n-alt="homeTourSummary" aria-describedby="ht-caption"></a></noscript>
+              <svg class="icon ht-zoom" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
+            </div>
+            <div class="ht-shot product-phone" data-home-shot="overview">
+              <a class="capture-default" href="assets/screenshots/current-20261227-dark-overview.png" data-lightbox="assets/screenshots/current-20261227-dark-overview.png" data-lightbox-group="home-tour">
+                <picture class="app-capture">
+                  <source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261227-light-overview-360.webp 360w, assets/screenshots/thumbs/current-20261227-light-overview-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px">
+                  <img src="assets/screenshots/thumbs/current-20261227-dark-overview-720.webp" srcset="assets/screenshots/thumbs/current-20261227-dark-overview-360.webp 360w, assets/screenshots/thumbs/current-20261227-dark-overview-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px" width="1080" height="2400" loading="lazy" decoding="async" alt="Financial overview" data-i18n-alt="homeTourFinance" aria-describedby="ht-caption">
+                </picture>
+              </a>
+              <noscript><a class="capture-system-dark" href="assets/screenshots/current-20261227-light-overview.png"><img src="assets/screenshots/thumbs/current-20261227-light-overview-720.webp" width="1080" height="2400" loading="lazy" alt="Financial overview" data-i18n-alt="homeTourFinance" aria-describedby="ht-caption"></a></noscript>
+              <svg class="icon ht-zoom" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
+            </div>
+            <div class="ht-shot product-phone" data-home-shot="work">
+              <a class="capture-default" href="assets/screenshots/current-20261227-dark-work.png" data-lightbox="assets/screenshots/current-20261227-dark-work.png" data-lightbox-group="home-tour">
+                <picture class="app-capture">
+                  <source data-light-capture media="(prefers-color-scheme: dark)" srcset="assets/screenshots/thumbs/current-20261227-light-work-360.webp 360w, assets/screenshots/thumbs/current-20261227-light-work-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px">
+                  <img src="assets/screenshots/thumbs/current-20261227-dark-work-720.webp" srcset="assets/screenshots/thumbs/current-20261227-dark-work-360.webp 360w, assets/screenshots/thumbs/current-20261227-dark-work-720.webp 720w" sizes="(max-width: 380px) 75vw, 310px" width="1080" height="2400" loading="lazy" decoding="async" alt="Work and budget" data-i18n-alt="homeTourWork" aria-describedby="ht-caption">
+                </picture>
+              </a>
+              <noscript><a class="capture-system-dark" href="assets/screenshots/current-20261227-light-work.png"><img src="assets/screenshots/thumbs/current-20261227-light-work-720.webp" width="1080" height="2400" loading="lazy" alt="Work and budget" data-i18n-alt="homeTourWork" aria-describedby="ht-caption"></a></noscript>
+              <svg class="icon ht-zoom" aria-hidden="true"><use href="assets/icons.svg#search"></use></svg>
+            </div>
+            <p class="ht-caption" id="ht-caption"><span data-i18n="featurePreviewNote">Fictional demo data</span> · <span data-i18n="betaVersionLabel">Development version</span> · <bdi>EN · USD · 2026-12-27</bdi></p>
           </div>
         </div>
       </section>

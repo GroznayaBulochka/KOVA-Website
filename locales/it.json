@@ -12,6 +12,16 @@
     "navRoadmap": "Piano di sviluppo",
     "heroKicker": "KOVA: Money & Budget · Android · Test alpha",
     "heroTitle": "Budget e spese<br><em>sul tuo telefono.</em>",
+    "homeTourKicker": "Nuova schermata Home",
+    "homeTourTitle": "Quanto ti resta dopo aver pagato le bollette?",
+    "homeTourBalance": "Saldo e spese",
+    "homeTourBalanceCopy": "Scegli un conto e un periodo per confrontare entrate e uscite.",
+    "homeTourSummary": "Spese per categoria",
+    "homeTourSummaryCopy": "Tocca una categoria per vedere le transazioni che compongono il totale.",
+    "homeTourFinance": "Panoramica finanziaria",
+    "homeTourFinanceCopy": "Consulta il tuo KOVA Score, il saldo previsto e il patrimonio netto in un’unica schermata.",
+    "homeTourWork": "Lavoro e budget",
+    "homeTourWorkCopy": "Controlla il prossimo turno, i guadagni stimati e quanto potrebbe restarti dopo aver pagato le bollette.",
     "heroCopy": "Registra spese ed entrate, imposta limiti e segui gli obiettivi di entrata. KOVA Premium consente anche di stimare il reddito in base alle ore e ai turni di lavoro.",
     "heroPrivacy": "Per impostazione predefinita, i dati restano sul tuo dispositivo. Scegli tu cosa condividere con altri dispositivi o con i familiari.",
     "projectStatus": "Controlla lo stato del progetto",
@@ -304,7 +314,7 @@
       "label": "Stato del progetto",
       "title": "Test alpha chiuso di KOVA",
       "intro": "L’alpha chiusa di KOVA per telefono è disponibile su Google Play per gli account autorizzati. L’app non è ancora disponibile al pubblico.",
-      "badge": "2026-12-23 · Versione in sviluppo 1.0.10.0.0.0 (30)",
+      "badge": "2026-12-27 · Versione in sviluppo 1.0.10.0.0.0 (32)",
       "cards": [
         [
           "Cosa porta la prima versione",
@@ -629,7 +639,7 @@
     "analyticsTitle": "Privacy su questo sito",
     "analyticsCopy": "Le analisi del sito e i cookie analitici sono disattivati. Il sito può ricordare la lingua, ma non accede ai dati finanziari dell’app. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. Il lettore di YouTube si connette a Google solo dopo aver premuto il pulsante. Da quel momento, YouTube può utilizzare cookie o memorizzare dati nel browser."
   },
-  "review": "17 dicembre 2026 · Si applica dalla pubblicazione, senza effetto retroattivo.",
+  "review": "Si applica dalla pubblicazione, senza effetto retroattivo.",
   "seo": {
     "titles": {
       "404": "Pagina non trovata: KOVA",

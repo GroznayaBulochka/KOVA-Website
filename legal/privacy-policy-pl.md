@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · Polska · contact@kovacompass.app
 
-Zamknięte testy alfa na telefonie · wewnętrzne testy KOVA Wear. Ta wersja dokumentu obowiązuje od chwili jej publikacji i nie działa wstecz. Wydawca ma w Google Play status przedsiębiorcy (Trader).
+Zamknięte testy alfa aplikacji KOVA na telefonie i KOVA Wear na zegarku. Ta wersja dokumentu obowiązuje od chwili jej publikacji i nie działa wstecz. Wydawca ma w Google Play status przedsiębiorcy (Trader).
 
 Publiczny adres polityki (wersja angielska): [https://kovacompass.app/privacy.html?lang=en](https://kovacompass.app/privacy.html?lang=en).
 

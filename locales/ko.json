@@ -12,6 +12,16 @@
     "navRoadmap": "로드맵",
     "heroKicker": "KOVA: Money & Budget · Android · 알파 테스트",
     "heroTitle": "예산과 지출<br><em>휴대전화에서.</em>",
+    "homeTourKicker": "새로운 홈 화면",
+    "homeTourTitle": "청구액을 내고 나면 얼마가 남을까요?",
+    "homeTourBalance": "잔액과 지출",
+    "homeTourBalanceCopy": "계좌와 기간을 선택해 수입과 지출을 비교해 보세요.",
+    "homeTourSummary": "카테고리별 지출",
+    "homeTourSummaryCopy": "카테고리를 탭하면 합계에 포함된 거래 내역을 볼 수 있어요.",
+    "homeTourFinance": "한눈에 보는 재정 현황",
+    "homeTourFinanceCopy": "KOVA Score와 예상 잔액, 순자산을 한곳에서 확인하세요.",
+    "homeTourWork": "근무와 예산",
+    "homeTourWorkCopy": "다음 근무 일정과 예상 수입, 청구액을 내고 나서 남을 금액을 확인하세요.",
     "heroCopy": "지출과 수입을 기록하고 한도를 설정하며 수입 목표를 확인하세요. KOVA Premium은 근무 시간과 일정에 따라 수입을 추정할 수도 있습니다.",
     "heroPrivacy": "기본적으로 기록은 기기에만 저장됩니다. 다른 기기나 가족 구성원과 공유할 항목은 직접 선택할 수 있습니다.",
     "projectStatus": "프로젝트 상태 확인",
@@ -304,7 +314,7 @@
       "label": "프로젝트 현황",
       "title": "KOVA 비공개 알파 테스트",
       "intro": "휴대전화용 KOVA의 Google Play 비공개 알파 테스트에는 승인된 계정으로 참여할 수 있습니다. 앱은 아직 일반에 공개되지 않았습니다.",
-      "badge": "2026-12-23 · 개발 중인 버전 1.0.10.0.0.0 (30)",
+      "badge": "2026-12-27 · 개발 중인 버전 1.0.10.0.0.0 (32)",
       "cards": [
         [
           "첫 번째 릴리스가 가져오는 것",
@@ -629,7 +639,7 @@
     "analyticsTitle": "이 웹사이트의 개인정보 보호",
     "analyticsCopy": "웹사이트 분석과 분석 쿠키는 비활성화되어 있습니다. 사이트는 언어 설정을 저장할 수 있지만 앱의 금융 기록에는 접근할 수 없습니다. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. YouTube 플레이어는 버튼을 클릭한 후에만 Google에 연결됩니다. 이후 YouTube가 쿠키를 사용하거나 브라우저에 데이터를 저장할 수 있습니다."
   },
-  "review": "2026년 12월 17일 · 게시 시점부터 적용되며 소급 적용되지 않습니다.",
+  "review": "게시 시점부터 적용되며 소급 적용되지 않습니다.",
   "seo": {
     "titles": {
       "404": "페이지를 찾을 수 없음 — KOVA",

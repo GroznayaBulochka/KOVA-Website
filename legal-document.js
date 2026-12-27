@@ -24,9 +24,9 @@
   ]
 };
   const reviewCopy = {
-  "pl": "17 grudnia 2026 r. · Obowiązuje od publikacji, bez działania wstecz.",
-  "en": "17 December 2026 · Applies from publication, without retroactive effect.",
-  "ru": "17 декабря 2026 г. · Действует с момента публикации, без обратной силы."
+  "pl": "Obowiązuje od publikacji, bez działania wstecz.",
+  "en": "Applies from publication, without retroactive effect.",
+  "ru": "Действует с момента публикации, без обратной силы."
 };
   const productNotes = {
   "pl": {

@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · 波蘭 · contact@kovacompass.app
 
-呢個版本適用於 KOVA 手機應用程式嘅封閉 Alpha 測試，由發佈嗰刻起生效，唔會追溯適用。KOVA Wear 只供內部測試。
+呢個版本適用於 KOVA 手機應用程式嘅封閉 Alpha 測試，由發佈嗰刻起生效，唔會追溯適用。KOVA Wear 亦正進行封閉 Alpha 測試。
 
 公開使用條款網址（英文版）： [https://kovacompass.app/terms.html?lang=en](https://kovacompass.app/terms.html?lang=en).
 

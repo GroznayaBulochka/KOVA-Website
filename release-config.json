@@ -4,10 +4,10 @@
   "verificationScope": "CURRENT_LOCAL_SOURCE_FACTS_NOT_RELEASE_QUALIFICATION",
   "appStage": "BETA_PRE_RELEASE",
   "appVersionName": "1.0.10.0.0.0",
-  "appVersionCode": 30,
+  "appVersionCode": 32,
   "appVersionScope": "DEVELOPMENT_SOURCE_NOT_PUBLIC_PLAY",
   "appVersionSource": "../KOVA-App/release.properties",
-  "appVersionSourceRevision": "4a5f6c68",
+  "appVersionSourceRevision": "0c59caa7",
   "lastDocumentedReleaseCandidate": {
     "date": "2026-11-29",
     "versionCode": 14,
@@ -145,7 +145,7 @@
     "effective": "ON_PUBLICATION_NOT_RETROACTIVE",
     "contactScope": "NAME_COUNTRY_EMAIL_ONLY",
     "phone": "CLOSED_ALPHA",
-    "wear": "INTERNAL_TEST",
+    "wear": "CLOSED_ALPHA",
     "publisherPlayStatus": "TRADER_DECLARED_BY_PUBLISHER"
   }
 }

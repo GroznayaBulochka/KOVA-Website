@@ -12,6 +12,16 @@
     "navRoadmap": "路线图",
     "heroKicker": "KOVA: Money & Budget · Android · Alpha 测试",
     "heroTitle": "预算与支出<br><em>在手机上管理。</em>",
+    "homeTourKicker": "全新首页",
+    "homeTourTitle": "付完账单还剩多少钱？",
+    "homeTourBalance": "余额与支出",
+    "homeTourBalanceCopy": "选择账户和日期范围，对比收入与支出。",
+    "homeTourSummary": "分类支出",
+    "homeTourSummaryCopy": "轻点某个类别，查看总额包含哪些交易。",
+    "homeTourFinance": "财务概览",
+    "homeTourFinanceCopy": "你的 KOVA Score、余额预测和净资产一目了然。",
+    "homeTourWork": "工作与预算",
+    "homeTourWorkCopy": "查看下次排班、预计收入，以及付完账单后可能剩下多少钱。",
     "heroCopy": "记录支出和收入，设置限额并跟踪收入目标。KOVA Premium 还可根据工时和排班估算收入。",
     "heroPrivacy": "记录默认保存在本机。你可以选择与其他设备或家庭成员共享哪些内容。",
     "projectStatus": "检查项目状态",
@@ -304,7 +314,7 @@
       "label": "项目状况",
       "title": "KOVA 封闭 Alpha 测试",
       "intro": "KOVA 手机版正在 Google Play 进行封闭 Alpha 测试，仅限获准的账户参加。 应用尚未公开发布。",
-      "badge": "2026-12-23 · 开发版本 1.0.10.0.0.0 (30)",
+      "badge": "2026-12-27 · 开发版本 1.0.10.0.0.0 (32)",
       "cards": [
         [
           "第一个版本带来了什么",
@@ -629,7 +639,7 @@
     "analyticsTitle": "本网站的隐私",
     "analyticsCopy": "网站分析和分析类 Cookie 已停用。网站可以记住语言，但无法访问应用中的财务记录。 Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. 只有点击按钮后，YouTube 播放器才会连接到 Google。届时 YouTube 可能会使用 Cookie 或在浏览器中存储数据。"
   },
-  "review": "2026年12月17日 · 自发布之日起生效，不具有追溯力。",
+  "review": "自发布之日起生效，不具有追溯力。",
   "seo": {
     "titles": {
       "404": "找不到页面 — KOVA",

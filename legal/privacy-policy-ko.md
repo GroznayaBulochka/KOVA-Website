@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · 폴란드 · contact@kovacompass.app
 
-이 개정판은 KOVA 스마트폰 앱의 비공개 알파 테스트에 적용되며, 공개 시점부터 효력이 발생합니다. 소급 적용되지 않습니다. KOVA Wear는 내부 테스트 전용입니다.
+이 개정판은 KOVA 스마트폰 앱의 비공개 알파 테스트에 적용되며, 공개 시점부터 효력이 발생합니다. 소급 적용되지 않습니다. KOVA Wear도 비공개 알파 테스트 중입니다.
 
 공개 개인 정보 보호 정책 URL(영어 버전): [https://kovacompass.app/privacy.html?lang=en](https://kovacompass.app/privacy.html?lang=en).
 

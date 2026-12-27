@@ -12,6 +12,16 @@
     "navRoadmap": "Feuille de route",
     "heroKicker": "KOVA: Money & Budget · Android · Test alpha",
     "heroTitle": "Budgets et dépenses<br><em>sur votre téléphone.</em>",
+    "homeTourKicker": "Nouvel écran d’accueil",
+    "homeTourTitle": "Que vous reste-t-il une fois les factures payées ?",
+    "homeTourBalance": "Solde et dépenses",
+    "homeTourBalanceCopy": "Choisissez un compte et une période pour comparer vos revenus et vos dépenses.",
+    "homeTourSummary": "Dépenses par catégorie",
+    "homeTourSummaryCopy": "Touchez une catégorie pour voir les opérations qui composent le total.",
+    "homeTourFinance": "Vue d’ensemble des finances",
+    "homeTourFinanceCopy": "Retrouvez votre KOVA Score, votre solde prévisionnel et votre patrimoine net au même endroit.",
+    "homeTourWork": "Travail et budget",
+    "homeTourWorkCopy": "Consultez les horaires de votre prochain service, vos gains estimés et ce qui pourrait vous rester une fois les factures payées.",
     "heroCopy": "Enregistrez vos dépenses et vos revenus, fixez des limites et suivez vos objectifs de revenus. KOVA Premium permet aussi d’estimer vos revenus selon vos heures et horaires de travail.",
     "heroPrivacy": "Par défaut, vos données restent sur votre appareil. Vous choisissez ce que vous partagez avec d’autres appareils ou les membres de votre famille.",
     "projectStatus": "Vérifier l'état du projet",
@@ -304,7 +314,7 @@
       "label": "Statut du projet",
       "title": "Test alpha fermé de KOVA",
       "intro": "L’alpha fermée de KOVA pour téléphone est accessible sur Google Play aux comptes autorisés. L’application n’est pas encore accessible au public.",
-      "badge": "2026-12-23 · Version en développement 1.0.10.0.0.0 (30)",
+      "badge": "2026-12-27 · Version en développement 1.0.10.0.0.0 (32)",
       "cards": [
         [
           "Ce qu'apporte la première version",
@@ -629,7 +639,7 @@
     "analyticsTitle": "Confidentialité sur ce site Web",
     "analyticsCopy": "Les statistiques du site et les cookies analytiques sont désactivés. Le site peut mémoriser la langue, mais ne peut pas accéder aux données financières de l’application. Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. Le lecteur YouTube se connecte à Google uniquement après un clic sur le bouton. YouTube peut ensuite utiliser des cookies ou stocker des données dans votre navigateur."
   },
-  "review": "17 décembre 2026 · S’applique dès la publication, sans effet rétroactif.",
+  "review": "S’applique dès la publication, sans effet rétroactif.",
   "seo": {
     "titles": {
       "404": "Page introuvable — KOVA",

@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · Polonia · contact@kovacompass.app
 
-Questa versione ha effetto dalla pubblicazione, senza effetto retroattivo. Si applica alla versione alfa chiusa per telefoni Android. L’app per orologi è riservata ai test interni. La pubblicazione non autorizza la vendita al pubblico.
+Questa versione ha effetto dalla pubblicazione, senza effetto retroattivo. Si applica alla versione alfa chiusa per telefoni Android. Anche KOVA Wear per smartwatch è in fase di test alfa chiuso. La pubblicazione non autorizza la vendita al pubblico.
 
 URL dell'informativa pubblica sulla privacy (versione inglese): [https://kovacompass.app/privacy.html?lang=en](https://kovacompass.app/privacy.html?lang=en).
 

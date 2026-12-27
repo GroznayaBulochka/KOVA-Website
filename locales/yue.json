@@ -12,6 +12,16 @@
     "navRoadmap": "路線圖",
     "heroKicker": "KOVA: Money & Budget · Android · Alpha 測試",
     "heroTitle": "預算同開支<br><em>喺手機管理。</em>",
+    "homeTourKicker": "全新主畫面",
+    "homeTourTitle": "交完費仲剩幾多錢？",
+    "homeTourBalance": "結餘同開支",
+    "homeTourBalanceCopy": "揀個戶口同日期範圍，比較收入同開支。",
+    "homeTourSummary": "各類開支",
+    "homeTourSummaryCopy": "撳一下類別，就睇到總額包括邊幾筆交易。",
+    "homeTourFinance": "財務概覽",
+    "homeTourFinanceCopy": "一次過睇晒你嘅 KOVA Score、預計結餘同淨資產。",
+    "homeTourWork": "工作同預算",
+    "homeTourWorkCopy": "睇吓下次幾時返工、預計賺幾多，同埋交完費可能仲剩幾多錢。",
     "heroCopy": "記錄開支同收入、設定限額同追蹤收入目標。KOVA Premium 亦可以根據工時同更表估算收入。",
     "heroPrivacy": "預設會將記錄儲存喺本機。你可以揀同其他裝置或者家庭成員共享啲咩。",
     "projectStatus": "檢查項目狀態",
@@ -304,7 +314,7 @@
       "label": "項目狀態",
       "title": "KOVA 封閉 Alpha 測試",
       "intro": "KOVA 手機版正喺 Google Play 做封閉 Alpha 測試，只限獲批嘅帳戶參加。 應用程式仲未公開推出。",
-      "badge": "2026-12-23 · 開發版本 1.0.10.0.0.0 (30)",
+      "badge": "2026-12-27 · 開發版本 1.0.10.0.0.0 (32)",
       "cards": [
         [
           "第一個發佈會帶嚟啲咩",
@@ -629,7 +639,7 @@
     "analyticsTitle": "呢個網站嘅私隱",
     "analyticsCopy": "網站分析同分析 Cookie 已停用。網站可以記住語言，但無法存取應用程式入面嘅財務記錄。 Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. 撳掣之後，YouTube 播放器先會連接 Google。之後 YouTube 可能會使用 Cookie 或喺瀏覽器儲存資料。"
   },
-  "review": "2026年12月17日 · 由發布起生效，唔會追溯至發布之前。",
+  "review": "由發布起生效，唔會追溯至發布之前。",
   "seo": {
     "titles": {
       "404": "搵唔到頁面 — KOVA",

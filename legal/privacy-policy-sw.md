@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · Poland · contact@kovacompass.app
 
-Toleo hili linahusu jaribio la alfa la KOVA kwa simu, kwa washiriki walioalikwa pekee. Linaanza kutumika linapochapishwa na halitumiki kwa matukio ya kabla ya uchapishaji. KOVA Wear ni ya majaribio ya ndani pekee.
+Toleo hili linahusu jaribio la alfa la KOVA kwa simu, kwa washiriki walioalikwa pekee. Linaanza kutumika linapochapishwa na halitumiki kwa matukio ya kabla ya uchapishaji. KOVA Wear pia iko katika jaribio la alfa kwa washiriki walioalikwa pekee.
 
 URL ya sera ya faragha ya umma (toleo la Kiingereza): [https://kovacompass.app/privacy.html?lang=en](https://kovacompass.app/privacy.html?lang=en).
 

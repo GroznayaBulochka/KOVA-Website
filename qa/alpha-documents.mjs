@@ -56,6 +56,13 @@ async function collectPins(appRoot,dist) {
         const rendered=await readFile(resolve(root,'dist',html),'utf8');
         checkPublicText(rendered,html,postalAddress);
         assert.ok(rendered.includes(revision) && rendered.includes('Vladyslav Konohrai'),html+': alpha content missing');
+        // Check the static page too: the downloadable Markdown may already be newer.
+        const scope=bytes.toString('utf8').split(/^## /m,1)[0].split(/\r?\n/).find(line=>line.includes('KOVA Wear'));
+        assert.ok(scope && rendered.includes(scope),html+': missing or stale Wear alpha notice');
+        // The translated publication rule must not carry a second, stale revision date.
+        const notice=rendered.match(/<p[^>]*data-legal-review[^>]*>([^<]*)/u)?.[1]?.trim();
+        assert.ok(notice && !/\p{Nd}/u.test(notice),html+': missing or dated publication notice');
+        assert.ok(rendered.includes('<time datetime="'+revision+'">'+revision+'</time>'),html+': wrong displayed revision');
       }
       artifacts.push({path,sha256});
     }

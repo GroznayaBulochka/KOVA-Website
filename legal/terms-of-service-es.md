@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · Polonia · contact@kovacompass.app
 
-Esta versión se aplica desde su publicación, sin efecto retroactivo. Corresponde a la alfa cerrada para teléfonos Android. La aplicación para relojes solo se prueba internamente. Esto no autoriza la venta al público.
+Esta versión se aplica desde su publicación, sin efecto retroactivo. Corresponde a la alfa cerrada para teléfonos Android. KOVA Wear para relojes también está en fase alfa cerrada. Esto no autoriza la venta al público.
 
 URL de términos de uso públicos (versión en inglés): [https://kovacompass.app/terms.html?lang=en](https://kovacompass.app/terms.html?lang=en).
 

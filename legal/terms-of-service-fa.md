@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · لهستان · contact@kovacompass.app
 
-این نسخه مربوط به آزمون آلفای بستهٔ KOVA برای تلفن همراه است. از زمان انتشار لازم‌الاجراست و عطف به ماسبق نمی‌شود. KOVA Wear فقط برای آزمون داخلی است.
+این نسخه مربوط به آزمون آلفای بستهٔ KOVA برای تلفن همراه است. از زمان انتشار لازم‌الاجراست و عطف به ماسبق نمی‌شود. KOVA Wear نیز در مرحلهٔ آزمون آلفای بسته است.
 
 URL شرایط استفاده عمومی (نسخه انگلیسی): [https://kovacompass.app/terms.html?lang=en](https://kovacompass.app/terms.html?lang=en).
 

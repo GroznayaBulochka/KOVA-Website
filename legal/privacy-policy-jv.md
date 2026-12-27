@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · Polandia · contact@kovacompass.app
 
-Versi iki kanggo uji coba alfa tertutup KOVA ing telpon. Versi iki wiwit ditrapake nalika diterbitake lan ora ditrapake surut. KOVA Wear mung kanggo uji coba internal.
+Versi iki kanggo uji coba alfa tertutup KOVA ing telpon. Versi iki wiwit ditrapake nalika diterbitake lan ora ditrapake surut. KOVA Wear uga ana ing tahap uji coba alfa tertutup.
 
 URL privasi umum (versi Inggris): [https://kovacompass.app/privacy.html?lang=en](https://kovacompass.app/privacy.html?lang=en).
 

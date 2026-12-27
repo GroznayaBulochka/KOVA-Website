@@ -12,6 +12,16 @@
     "navRoadmap": "ロードマップ",
     "heroKicker": "KOVA: Money & Budget · Android · アルファテスト",
     "heroTitle": "予算と支出を<br><em>スマートフォンで。</em>",
+    "homeTourKicker": "新しいホーム画面",
+    "homeTourTitle": "支払い後にいくら残る？",
+    "homeTourBalance": "残高と支出",
+    "homeTourBalanceCopy": "口座と期間を選んで、収入と支出を比べられます。",
+    "homeTourSummary": "カテゴリー別の支出",
+    "homeTourSummaryCopy": "カテゴリーをタップすると、合計額の内訳を取引ごとに確認できます。",
+    "homeTourFinance": "家計の概要",
+    "homeTourFinanceCopy": "KOVA Score、残高予測、純資産をひと目で確認できます。",
+    "homeTourWork": "仕事と予算",
+    "homeTourWorkCopy": "次のシフトや収入の見込み、支払い後にいくら残りそうかを確認できます。",
     "heroCopy": "支出や収入を記録し、上限と収入目標を管理できます。KOVA Premium では勤務時間や勤務予定をもとに収入を見積もることもできます。",
     "heroPrivacy": "初期設定では記録は端末内に保存されます。他の端末やファミリーメンバーと何を共有するかはご自身で選べます。",
     "projectStatus": "プロジェクトのステータスを確認する",
@@ -304,7 +314,7 @@
       "label": "プロジェクトのステータス",
       "title": "KOVA クローズドアルファテスト",
       "intro": "KOVA スマートフォン版の Google Play クローズドアルファテストには、承認されたアカウントで参加できます。 アプリはまだ一般公開されていません。",
-      "badge": "2026-12-23 · 開発中のバージョン 1.0.10.0.0.0 (30)",
+      "badge": "2026-12-27 · 開発中のバージョン 1.0.10.0.0.0 (32)",
       "cards": [
         [
           "最初のリリースがもたらすもの",
@@ -629,7 +639,7 @@
     "analyticsTitle": "このウェブサイトにおけるプライバシー",
     "analyticsCopy": "サイトのアクセス解析と解析用Cookieは無効です。言語設定を保存する場合はありますが、アプリ内の財務記録にはアクセスできません。 Google Analytics 4: G-2LE3GWYDZM (OFF). contact@kovacompass.app. ボタンを押した後にのみ、YouTube プレーヤーが Google に接続します。その後、YouTube が Cookie を使用したり、ブラウザーにデータを保存したりする場合があります。"
   },
-  "review": "2026年12月17日 · 公開時から適用され、過去にはさかのぼりません。",
+  "review": "公開時から適用され、過去にはさかのぼりません。",
   "seo": {
     "titles": {
       "404": "ページが見つかりません — KOVA",

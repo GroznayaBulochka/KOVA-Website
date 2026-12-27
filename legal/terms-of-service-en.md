@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · Poland · contact@kovacompass.app
 
-Closed phone alpha · internal KOVA Wear test. This version applies from publication, without retroactive effect. The publisher is listed as a trader on Google Play.
+Closed alpha testing for the KOVA phone app and KOVA Wear. This version applies from publication, without retroactive effect. The publisher is listed as a trader on Google Play.
 
 Public terms of use URL (English version): [https://kovacompass.app/terms.html?lang=en](https://kovacompass.app/terms.html?lang=en).
 

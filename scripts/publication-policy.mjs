@@ -16,6 +16,9 @@ export function publicationBlockers(config) {
   if(config.premium?.salesAvailable!==false)missing.push('prelaunch.premium.salesAvailable=false');
   if(config.websiteAnalytics?.enabled!==false)missing.push('prelaunch.websiteAnalytics.enabled=false');
   if(config.legalState!==alphaDocumentState)missing.push('prelaunch.legalState='+alphaDocumentState);
+  for(const device of ['phone','wear']){
+   if(config.closedAlphaDocuments?.[device]!=='CLOSED_ALPHA')missing.push('prelaunch.closedAlphaDocuments.'+device+'=CLOSED_ALPHA');
+  }
   if(config.legalApproved!==false)missing.push('prelaunch.legalApproved=false');
  }
  if(config.websiteAnalytics?.enabled!==false && config.websiteAnalytics?.accountConfigurationVerified!==true)missing.push('websiteAnalytics.accountConfigurationVerified');

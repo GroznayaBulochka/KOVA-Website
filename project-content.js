@@ -55,7 +55,7 @@ window.KOVA_PROJECT_PAGES = {
       "label": "Stan projektu",
       "title": "Zamknięte testy alfa KOVA",
       "intro": "Zamknięte testy alfa KOVA na telefon w Google Play — dostęp dla zatwierdzonych kont. Aplikacja nie jest jeszcze dostępna publicznie.",
-      "badge": "2026-12-23 · Wersja rozwojowa 1.0.10.0.0.0 (30)",
+      "badge": "2026-12-27 · Wersja rozwojowa 1.0.10.0.0.0 (32)",
       "cards": [
         [
           "Co przyniesie pierwsze wydanie",
@@ -102,7 +102,7 @@ window.KOVA_PROJECT_PAGES = {
       "label": "Project status",
       "title": "KOVA closed alpha test",
       "intro": "KOVA’s closed phone alpha on Google Play is open to approved accounts. The app is not publicly available yet.",
-      "badge": "2026-12-23 · Development version 1.0.10.0.0.0 (30)",
+      "badge": "2026-12-27 · Development version 1.0.10.0.0.0 (32)",
       "cards": [
         [
           "What the first release brings",
@@ -149,7 +149,7 @@ window.KOVA_PROJECT_PAGES = {
       "label": "Статус проекта",
       "title": "Закрытое альфа-тестирование KOVA",
       "intro": "Закрытая альфа-версия KOVA для телефона доступна в Google Play участникам с одобренными аккаунтами. Приложение пока недоступно для публичного скачивания.",
-      "badge": "2026-12-23 · Версия в разработке 1.0.10.0.0.0 (30)",
+      "badge": "2026-12-27 · Версия в разработке 1.0.10.0.0.0 (32)",
       "cards": [
         [
           "Что будет в первом выпуске",

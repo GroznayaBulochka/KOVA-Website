@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · Polonya · contact@kovacompass.app
 
-Bu sürüm yayımlandığı anda yürürlüğe girer ve geriye dönük uygulanmaz. Android telefonlara yönelik kapalı alfa sürümü için geçerlidir. Saat uygulaması yalnızca kurum içi testlerde kullanılır. Bu metnin yayımlanması genel satış onayı anlamına gelmez.
+Bu sürüm yayımlandığı anda yürürlüğe girer ve geriye dönük uygulanmaz. Android telefonlara yönelik kapalı alfa sürümü için geçerlidir. Saatler için KOVA Wear da kapalı alfa testindedir. Bu metnin yayımlanması genel satış onayı anlamına gelmez.
 
 Genel gizlilik politikası URL'si (İngilizce sürüm): [https://kovacompass.app/privacy.html?lang=en](https://kovacompass.app/privacy.html?lang=en).
 

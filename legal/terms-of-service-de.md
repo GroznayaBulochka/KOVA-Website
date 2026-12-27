@@ -4,7 +4,7 @@
 
 Vladyslav Konohrai · Polen · contact@kovacompass.app
 
-Diese Fassung gilt ab ihrer Veröffentlichung, nicht rückwirkend. Sie betrifft die geschlossene Alpha für Android-Smartphones. Die App für Uhren wird nur intern getestet. Dies ist keine Freigabe für den öffentlichen Verkauf.
+Diese Fassung gilt ab ihrer Veröffentlichung, nicht rückwirkend. Sie betrifft die geschlossene Alpha für Android-Smartphones. Auch KOVA Wear für Smartwatches befindet sich in der geschlossenen Alpha. Dies ist keine Freigabe für den öffentlichen Verkauf.
 
 URL der öffentlichen Nutzungsbedingungen (englische Version): [https://kovacompass.app/terms.html?lang=en](https://kovacompass.app/terms.html?lang=en).
 
